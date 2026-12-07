@@ -951,3 +951,10 @@
 {"t":1796635282283,"type":"title","r":"jeongdoyun","v":"정도윤","v2":""}
 {"t":1796635282283,"type":"town_join","r":"Name__Name","tw":["Salva"],"to":"Salva"}
 {"t":1796635282283,"type":"nation_join","r":"Name__Name","na":["South_Sudan_Union"],"to":"South_Sudan_Union"}
+{"t":1796635884778,"type":"town_rank","r":"changminCK1234","tw":["Salva"],"v":"부관","v2":""}
+{"t":1796635884778,"type":"title","r":"changminCK1234","v":"5","v2":""}
+{"t":1796635884778,"type":"nation_rank","r":"Guardian_Fire","na":["South_Sudan_Union"],"v":"군인, PVP","v2":"군인, PVP, 부관"}
+{"t":1796635884778,"type":"resident_new","r":"h1nax","tw":["Germany"],"na":["The_Covenant"]}
+{"t":1796635884778,"type":"title","r":"hamgyuseo","v":"4","v2":""}
+{"t":1796635884778,"type":"resident_new","r":"Vaporysalt67","tw":["카르타고"],"na":["오스만제국"]}
+{"t":1796635884778,"type":"title","r":"woobin24","v":"1","v2":""}
