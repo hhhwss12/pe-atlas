@@ -947,3 +947,7 @@
 {"t":1796634697665,"type":"nation_unenemy","na":["오스만제국","대한"]}
 {"t":1796634697665,"type":"nation_unenemy","na":["오스만제국","몽골제국"]}
 {"t":1796634697665,"type":"resident_new","r":"Name__Name"}
+{"t":1796635282283,"type":"resident_new","r":"Bopang_07","tw":["신_곰국"],"na":["대한"]}
+{"t":1796635282283,"type":"title","r":"jeongdoyun","v":"정도윤","v2":""}
+{"t":1796635282283,"type":"town_join","r":"Name__Name","tw":["Salva"],"to":"Salva"}
+{"t":1796635282283,"type":"nation_join","r":"Name__Name","na":["South_Sudan_Union"],"to":"South_Sudan_Union"}
