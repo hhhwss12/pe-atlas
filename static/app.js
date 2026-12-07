@@ -1099,6 +1099,41 @@ function pageAdminLogin(msg = '') {
   return { html, title: '관리자', mount };
 }
 
+/* 현금 변화: +1.2M (초록) / -340K (빨강). 비교할 기록이 아직 없으면 회색 안내 */
+const delta = (v, full = false) => {
+  if (v === null || v === undefined) return '<span class="muted delta-na" title="기록이 쌓이면 표시됩니다">기록 중</span>';
+  const cls = v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
+  const txt = full ? int(Math.abs(v)) + 'G' : short(Math.abs(v));
+  return `<span class="delta ${cls}" title="${v > 0 ? '+' : v < 0 ? '-' : ''}${int(Math.abs(v))}G">${v > 0 ? '▲ ' : v < 0 ? '▼ ' : ''}${txt}</span>`;
+};
+const PERIOD_LABEL = { '1h': '1시간', '24h': '24시간', '7d': '7일', '30d': '30일' };
+
+/* 7일 총 자산 추이(선) + 국고·마을 금고·주민 잔고(얇은 선). series: [[t, 총자산, 국고, 마을금고, 주민잔고], ...] */
+function cashChart(series) {
+  if (!series || series.length < 2) return '<div class="empty">추이를 그리려면 기록이 더 필요합니다.<br><span class="muted">10분마다 쌓입니다.</span></div>';
+  const W = 640, H = 200, P = { l: 56, r: 12, t: 12, b: 24 };
+  const t0 = series[0][0], t1 = series[series.length - 1][0];
+  const lines = [[1, 'var(--accent-2)', 2.4, '총 자산'], [2, 'var(--yellow)', 1.4, '국고'], [3, 'var(--green)', 1.4, '마을 금고'], [4, 'var(--purple)', 1.4, '주민 잔고']];
+  const vals = series.flatMap((p) => lines.map(([i]) => p[i]));
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  if (hi === lo) { hi += 1; lo -= 1; }
+  const pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
+  const x = (t) => P.l + ((t - t0) / Math.max(1, t1 - t0)) * (W - P.l - P.r);
+  const y = (v) => P.t + (1 - (v - lo) / (hi - lo)) * (H - P.t - P.b);
+  const grid = [0, 0.25, 0.5, 0.75, 1].map((f) => {
+    const v = lo + (hi - lo) * f, yy = y(v).toFixed(1);
+    return `<line x1="${P.l}" x2="${W - P.r}" y1="${yy}" y2="${yy}" class="cc-grid"/><text x="${P.l - 6}" y="${yy}" class="cc-ax" text-anchor="end" dominant-baseline="middle">${short(v)}</text>`;
+  }).join('');
+  const path = (i) => series.map((p, j) => `${j ? 'L' : 'M'}${x(p[0]).toFixed(1)},${y(p[i]).toFixed(1)}`).join('');
+  const fmt = (t) => { const d = new Date(t); return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}시`; };
+  return `<svg class="cash-chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="현금 추이">
+    ${grid}
+    ${lines.map(([i, c, w]) => `<path d="${path(i)}" fill="none" stroke="${c}" stroke-width="${w}" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>`).join('')}
+    <text x="${P.l}" y="${H - 6}" class="cc-ax">${fmt(t0)}</text><text x="${W - P.r}" y="${H - 6}" class="cc-ax" text-anchor="end">${fmt(t1)}</text>
+  </svg>
+  <div class="flow-legend" style="margin-top:8px">${lines.map(([, c, , n]) => `<span><i style="background:${c}"></i>${n}</span>`).join('')}</div>`;
+}
+
 /* 비율 막대: 값/최대값 */
 const share = (v, max) => `<div class="share"><i style="width:${max > 0 ? Math.max(2, Math.round((v / max) * 100)) : 0}%"></i></div>`;
 
@@ -1111,7 +1146,7 @@ async function pageAlliances() {
     <a class="card alliance-card" href="#/admin/alliance/${enc(a.name)}">
       <div class="card-head"><h2 class="card-title">${esc(a.name)}</h2><span class="pill">${a.count}개국</span></div>
       ${a.note ? `<div class="card-sub" style="margin:-6px 0 10px">${esc(a.note)}</div>` : ''}
-      <div class="alliance-big"><span class="num">${short(a.assets)}</span><span class="muted">총 자산</span></div>
+      <div class="alliance-big"><span class="num">${short(a.assets)}</span><span class="muted">총 자산</span><span class="alliance-delta">24시간 ${delta(a.change?.['24h']?.d[0])}</span></div>
       ${share(a.assets, maxAssets)}
       <div class="alliance-meta">
         <span>${dot(a.online > 0)}접속 <b class="num">${int(a.online)}</b>명</span>
@@ -1121,10 +1156,11 @@ async function pageAlliances() {
       <div class="alliance-flags">${a.nations.map((n) => `<span class="chip">${esc(n.name)}</span>`).join('')}</div>
     </a>`);
   const table = `
-    <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>동맹체</th><th class="r">국가</th><th class="r">주민</th><th class="r">접속</th><th class="r">국고 합계</th><th class="r">마을 금고</th><th class="r">주민 잔고</th><th class="r">총 자산</th></tr></thead>
+    <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>동맹체</th><th class="r">국가</th><th class="r">주민</th><th class="r">접속</th><th class="r">국고 합계</th><th class="r">마을 금고</th><th class="r">주민 잔고</th><th class="r">총 자산</th><th class="r">24시간</th><th class="r">7일</th></tr></thead>
     <tbody>${[...rows].sort((x, y) => y.assets - x.assets).map((a, i) => `<tr><td class="num muted">${i + 1}</td><td>${la(a.name)}</td>
       <td class="r num">${a.count}</td><td class="r num">${int(a.members)}</td><td class="r num">${int(a.online)}</td>
-      <td class="r num">${gold(a.nationBank)}</td><td class="r num">${gold(a.townBank)}</td><td class="r num">${gold(a.residentCash)}</td><td class="r num"><b>${gold(a.assets)}</b></td></tr>`).join('')}</tbody></table></div>`;
+      <td class="r num">${gold(a.nationBank)}</td><td class="r num">${gold(a.townBank)}</td><td class="r num">${gold(a.residentCash)}</td><td class="r num"><b>${gold(a.assets)}</b></td>
+      <td class="r num">${delta(a.change?.['24h']?.d[0])}</td><td class="r num">${delta(a.change?.['7d']?.d[0])}</td></tr>`).join('')}</tbody></table></div>`;
   const detected = d.detected || [];
   const html = `
   <section class="hero"><h1>동맹체 현황</h1><p>${ago(d.fetchedAt)} 기준 · ${editHelp}</p></section>
@@ -1146,7 +1182,14 @@ async function pageAlliance(name) {
   const maxAssets = Math.max(0, ...a.nations.map((n) => n.assets));
   const nationRows = a.nations.map((n, i) => `<tr><td class="num muted">${i + 1}</td><td>${ln(n.name)}</td><td>${lr(n.leader)}</td>
     <td class="r num">${int(n.members)}</td><td class="r num">${n.online ? `<span style="color:var(--green)">${int(n.online)}</span>` : '0'}</td><td class="r num">${int(n.towns)}</td>
-    <td class="r num">${gold(n.balance)}</td><td class="r num">${gold(n.residentCash)}</td><td class="r num"><b>${gold(n.assets)}</b>${share(n.assets, maxAssets)}</td></tr>`);
+    <td class="r num">${gold(n.balance)}</td><td class="r num">${gold(n.residentCash)}</td><td class="r num"><b>${gold(n.assets)}</b>${share(n.assets, maxAssets)}</td>
+    <td class="r num">${delta(n.change?.['24h']?.[0])}</td><td class="r num">${delta(n.change?.['7d']?.[0])}</td></tr>`);
+  const periods = Object.keys(PERIOD_LABEL);
+  const changeRows = periods.map((k) => {
+    const c = a.change?.[k];
+    return `<tr><td>${PERIOD_LABEL[k]}${c ? ` <span class="muted" style="font-size:12px">(${ago(c.since)}부터)</span>` : ''}</td>
+      ${[0, 1, 2, 3].map((i) => `<td class="r num">${delta(c ? c.d[i] : null, true)}</td>`).join('')}</tr>`;
+  });
   const byNation = {};
   for (const r of a.onlineMembers) (byNation[r.nation || ''] ||= []).push(r);
   const onlineHTML = a.onlineMembers.length
@@ -1193,9 +1236,21 @@ async function pageAlliance(name) {
 
   <section class="card" style="margin-top:16px">
     <div class="card-head"><h2 class="card-title">소속 국가</h2><span class="pill">${a.count}개국</span></div>
-    <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>국가</th><th>지도자</th><th class="r">주민</th><th class="r">접속</th><th class="r">마을</th><th class="r">국고</th><th class="r">주민 잔고</th><th class="r">총 자산</th></tr></thead>
+    <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>국가</th><th>지도자</th><th class="r">주민</th><th class="r">접속</th><th class="r">마을</th><th class="r">국고</th><th class="r">주민 잔고</th><th class="r">총 자산</th><th class="r">24시간</th><th class="r">7일</th></tr></thead>
     <tbody>${nationRows.join('')}</tbody></table></div>
   </section>
+
+  <div class="grid g2" style="margin-top:16px">
+    <section class="card">
+      <div class="card-head"><div><h2 class="card-title">현금 변화</h2><div class="card-sub">지금 값 − 그때 값</div></div></div>
+      <div class="table-wrap"><table class="tbl"><thead><tr><th>기간</th><th class="r">총 자산</th><th class="r">국고</th><th class="r">마을 금고</th><th class="r">주민 잔고</th></tr></thead>
+      <tbody>${changeRows.join('')}</tbody></table></div>
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">최근 7일 추이</h2></div>
+      ${cashChart(a.series)}
+    </section>
+  </div>
 
   <div class="split">
     <section class="card">

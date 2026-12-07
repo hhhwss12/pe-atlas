@@ -32,6 +32,10 @@ STATIC = ROOT / "static"
 ALLIANCE_FILE = ROOT / "alliances.json"  # 직접 정하는 동맹체 목록
 ADMIN_PASSWORD_FILE = ROOT / "admin-password.txt"  # 관리자 페이지 비밀번호
 ADMIN_ITER = 200_000  # PBKDF2 반복 횟수. static/app.js 는 파일에 적힌 값을 쓴다.
+ADMIN_HISTORY = ROOT / "admin-history.jsonl"  # 동맹체 현금 기록(이 PC 에만 둠)
+HOUR = 3_600_000
+DAY = 24 * HOUR
+CHANGE_PERIODS = {"1h": HOUR, "24h": DAY, "7d": 7 * DAY, "30d": 30 * DAY}
 
 # 조각 파일 개수. static/app.js 의 SHARDS 와 같아야 한다.
 SHARDS = {"t": 64, "n": 16, "r": 1024}
@@ -65,6 +69,81 @@ def admin_password() -> str:
     if not pw and ADMIN_PASSWORD_FILE.exists():
         pw = ADMIN_PASSWORD_FILE.read_text(encoding="utf-8-sig")
     return pw.strip()
+
+
+def update_admin_history(alliances: list[dict], t: int) -> list[dict]:
+    """동맹체·국가별 현금을 기록에 더하고 전체 기록을 돌려준다.
+
+    한 줄: {"t", "a": {동맹체: [총자산, 국고, 마을금고, 주민잔고, 접속]}, "n": {국가: [총자산, 국고, 주민잔고]}}
+    최근 2일은 수집마다, 그보다 오래된 것은 1시간에 하나만 남기고 400일 넘은 것은 지운다.
+    """
+    rows: list[dict] = []
+    if ADMIN_HISTORY.exists():
+        for line in ADMIN_HISTORY.read_text(encoding="utf-8").splitlines():
+            try:
+                rows.append(json.loads(line))
+            except ValueError:
+                pass
+    if not rows or rows[-1]["t"] < t:
+        rows.append({
+            "t": t,
+            "a": {a["name"]: [round(a["assets"]), round(a["nationBank"]), round(a["townBank"]),
+                              round(a["residentCash"]), a["online"]] for a in alliances},
+            "n": {r["name"]: [round(r["assets"]), round(r["balance"]), round(r["residentCash"])]
+                  for a in alliances for r in a["nations"]},
+        })
+    kept, last_hour = [], None
+    for r in rows:
+        age = t - r["t"]
+        if age > 400 * DAY:
+            continue
+        if age > 2 * DAY:
+            hour = r["t"] // HOUR
+            if hour == last_hour:
+                continue
+            last_hour = hour
+        kept.append(r)
+    tmp = ADMIN_HISTORY.with_suffix(".tmp")
+    tmp.write_text("".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n" for r in kept),
+                   encoding="utf-8")
+    tmp.replace(ADMIN_HISTORY)
+    return kept
+
+
+def attach_cash_changes(alliances: list[dict], hist: list[dict], now: int) -> None:
+    """기간별 현금 변화와 7일 추이를 동맹체·국가에 붙인다. 비교할 기록이 없으면 None."""
+
+    def at(period: int):
+        # 기준 시각 이전의 가장 최근 기록. 기록이 짧으면 기간의 절반 이상 지난 가장 오래된 기록을 쓴다.
+        target = now - period
+        best = None
+        for r in hist:
+            if r["t"] <= target:
+                best = r
+            else:
+                break
+        if best is None and hist and now - hist[0]["t"] >= period / 2:
+            best = hist[0]
+        return best
+
+    bases = {k: at(p) for k, p in CHANGE_PERIODS.items()}
+    week = [r for r in hist if now - r["t"] <= 7 * DAY]
+    step = max(1, len(week) // 200)  # 차트 점은 200개 안팎
+    week = week[::step] + ([week[-1]] if week and week[-1] is not week[::step][-1] else [])
+    for a in alliances:
+        cur = [a["assets"], a["nationBank"], a["townBank"], a["residentCash"]]
+        a["change"] = {}
+        for k, base in bases.items():
+            old = base and base["a"].get(a["name"])
+            a["change"][k] = ({"since": base["t"], "d": [round(c - o) for c, o in zip(cur, old[:4])]}
+                              if old else None)
+        a["series"] = [[r["t"]] + r["a"][a["name"]][:4] for r in week if a["name"] in r["a"]]
+        for n in a["nations"]:
+            ncur = [n["assets"], n["balance"], n["residentCash"]]
+            n["change"] = {}
+            for k in ("24h", "7d"):
+                old = bases[k] and bases[k]["n"].get(n["name"])
+                n["change"][k] = [round(c - o) for c, o in zip(ncur, old)] if old else None
 
 
 def encrypt_for_admin(obj, password: str) -> dict:
@@ -329,7 +408,8 @@ def build_site(store: core.Store) -> None:
                         evs.append(e)
             evs.sort(key=lambda e: -e["t"])
             a["events"] = evs[:100]
-        admin = {"rows": alliances, "detected": detect_ally_groups(s), "fetchedAt": s.fetched_at}
+        attach_cash_changes(alliances, update_admin_history(alliances, s.fetched_at), s.fetched_at)
+        admin ={"rows": alliances, "detected": detect_ally_groups(s), "fetchedAt": s.fetched_at}
         write(d / "admin.json", encrypt_for_admin(admin, password))
 
     write(d / "search.json", {
