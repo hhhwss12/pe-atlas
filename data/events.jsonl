@@ -967,3 +967,8 @@
 {"t":1796637682311,"type":"town_join","r":"rojettuk","tw":["노보로시스크"],"to":"노보로시스크"}
 {"t":1796637682311,"type":"nation_join","r":"rojettuk","na":["오스만제국"],"to":"오스만제국"}
 {"t":1796637682311,"type":"nation_rank","r":"ruis09","na":["대한"],"v":"PVP","v2":""}
+{"t":1796638888090,"type":"nation_enemy","na":["Covert","소비에트_주권_공화국_연방"]}
+{"t":1796638888090,"type":"nation_enemy","na":["ONE_PIECE","소비에트_주권_공화국_연방"]}
+{"t":1796638888090,"type":"town_join","r":"HanE__","tw":["Texas"],"to":"Texas"}
+{"t":1796638888090,"type":"nation_join","r":"HanE__","na":["U.S.A"],"to":"U.S.A"}
+{"t":1796638888090,"type":"title","r":"The_wild_NaYoOn","v":"&4&l반포티까지 D-24","v2":"&c&L나윤"}
