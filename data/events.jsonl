@@ -943,3 +943,7 @@
 {"t":1796634076520,"type":"title","r":"RF_asin","v":"카사네","v2":""}
 {"t":1796634076520,"type":"town_move","r":"TEN_ALAM","tw":["빅맘","오로라"],"from":"빅맘","to":"오로라"}
 {"t":1796634076520,"type":"town_move","r":"zhtmak","tw":["빅맘","오로라"],"from":"빅맘","to":"오로라"}
+{"t":1796634697665,"type":"nation_unenemy","na":["오스만제국","Soviet_Union"]}
+{"t":1796634697665,"type":"nation_unenemy","na":["오스만제국","대한"]}
+{"t":1796634697665,"type":"nation_unenemy","na":["오스만제국","몽골제국"]}
+{"t":1796634697665,"type":"resident_new","r":"Name__Name"}
