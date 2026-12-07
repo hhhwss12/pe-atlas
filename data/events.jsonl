@@ -980,3 +980,10 @@
 {"t":1796640084536,"type":"title","r":"sun_river_jun","v":"&l&2쟁이","v2":""}
 {"t":1796640695601,"type":"town_rank","r":"Galicien_4ever","tw":["아르한겔스크"],"v":"사무관, 부시장","v2":"사무관"}
 {"t":1796640695601,"type":"resident_new","r":"Haimiya_Mio157","tw":["에소스"],"na":["동로마_제국"]}
+{"t":1796641292485,"type":"nation_rank","r":"GangBenzamin","na":["백색_용병단"],"v":"PVP","v2":""}
+{"t":1796641292485,"type":"resident_new","r":"Gunhwa01"}
+{"t":1796641292485,"type":"town_move","r":"ohtaejun","tw":["Salekhard","Salva"],"from":"Salekhard","to":"Salva"}
+{"t":1796641292485,"type":"nation_move","r":"ohtaejun","na":["Soviet_Union","South_Sudan_Union"],"from":"Soviet_Union","to":"South_Sudan_Union"}
+{"t":1796641292485,"type":"title","r":"ohtaejun","v":"","v2":""}
+{"t":1796641292485,"type":"title","r":"XimpIe","v":"&l심파이","v2":""}
+{"t":1796641292485,"type":"resident_new","r":"_5x525"}
