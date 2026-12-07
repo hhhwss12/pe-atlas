@@ -93,7 +93,7 @@
 "ONE_PIECE":[
 "alskapdiakd",
 "Covert,Empire_Of_India,대한제국,동로마_제국",
-""
+"로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국"
 ],
 "PSA":[
 "NPC30",
@@ -213,7 +213,7 @@
 "로마_제국":[
 "RM_dugary",
 "오세아니아,오스만제국",
-"Soviet_Union,U.S.A,대영제국,몽골제국"
+"Soviet_Union,U.S.A,대영제국,대한,몽골제국"
 ],
 "만두찐빵대마왕국":[
 "ien9199",
@@ -298,12 +298,12 @@
 "오세아니아":[
 "ZXNM1295",
 "로마_제국,오스만제국",
-"The_Covenant"
+"Soviet_Union,The_Covenant,대한"
 ],
 "오스만제국":[
 "GamePlay1004",
 "로마_제국,오세아니아",
-"The_Covenant"
+"Soviet_Union,The_Covenant,대한"
 ],
 "운하":[
 "NPC73",
@@ -69969,7 +69969,7 @@
 "Novosibirsk",
 "Soviet_Union",
 "부시장",
-"PVP, 군인",
+"PVP, 군인, 부관",
 "&l자겸",
 ""
 ],
@@ -175033,7 +175033,7 @@
 "베스타리아",
 "대한",
 "",
-"",
+"PVP",
 "&x&F&F&C&7&6&D&l화코",
 ""
 ],
@@ -380705,7 +380705,7 @@
 "Brasilia",
 "Latin_American_Federation",
 "",
-"",
+"PVP",
 "&6&lwasd",
 ""
 ],
