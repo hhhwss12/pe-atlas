@@ -1,0 +1,1172 @@
+'use strict';
+
+/* =========================================================================
+   PlanetEarth Tracker — 프론트엔드 (프레임워크 없이 동작하는 SPA)
+   데이터는 모두 같은 서버의 /api/* 에서 받습니다.
+   ========================================================================= */
+
+const $ = (sel, el = document) => el.querySelector(sel);
+const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
+const app = $('#app');
+
+/* ---------------------------------------------------------------- 형식 도우미 */
+
+const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
+const enc = (s) => encodeURIComponent(s);
+
+function short(n) {
+  n = Number(n) || 0;
+  const a = Math.abs(n);
+  if (a >= 1e9) return (n / 1e9).toFixed(2) + 'B';
+  if (a >= 1e6) return (n / 1e6).toFixed(2) + 'M';
+  if (a >= 1e3) return (n / 1e3).toFixed(1) + 'K';
+  return String(Math.round(n));
+}
+const int = (n) => Math.round(Number(n) || 0).toLocaleString('ko-KR');
+const gold = (n) => int(n) + 'G';
+
+function fullDate(ms, time = true) {
+  if (!ms) return '-';
+  const o = { year: 'numeric', month: 'long', day: 'numeric' };
+  if (time) Object.assign(o, { hour: '2-digit', minute: '2-digit' });
+  return new Date(ms).toLocaleString('ko-KR', o);
+}
+const shortDate = (ms) => (ms ? new Date(ms).toLocaleDateString('ko-KR') : '-');
+
+function ago(ms) {
+  if (!ms) return '-';
+  const s = Math.max(0, (Date.now() - ms) / 1000);
+  if (s < 60) return '방금 전';
+  if (s < 3600) return Math.floor(s / 60) + '분 전';
+  if (s < 86400) return Math.floor(s / 3600) + '시간 전';
+  if (s < 86400 * 30) return Math.floor(s / 86400) + '일 전';
+  return shortDate(ms);
+}
+
+/* 마인크래프트 색 코드(&a, §l, <#RRGGBB>, &#RRGGBB)를 HTML 로 바꾼다. */
+const MC_COLORS = {
+  0: '#3a3a3a', 1: '#3b3bd6', 2: '#00AA00', 3: '#00AAAA', 4: '#d33', 5: '#AA00AA', 6: '#FFAA00', 7: '#AAAAAA',
+  8: '#777', 9: '#5555FF', a: '#55FF55', b: '#55FFFF', c: '#FF5555', d: '#FF55FF', e: '#FFFF55', f: '#FFFFFF',
+};
+function mc(text) {
+  if (!text) return '';
+  const re = /<#([0-9a-fA-F]{6})>|[&§]#([0-9a-fA-F]{6})|[&§]([0-9a-fk-orA-FK-OR])/g;
+  let out = '', last = 0, m;
+  let color = null, bold = false, italic = false, under = false, strike = false;
+  const flush = (s) => {
+    if (!s) return;
+    const st = [];
+    if (color) st.push('color:' + color);
+    if (bold) st.push('font-weight:800');
+    if (italic) st.push('font-style:italic');
+    const deco = [under && 'underline', strike && 'line-through'].filter(Boolean).join(' ');
+    if (deco) st.push('text-decoration:' + deco);
+    out += st.length ? `<span style="${st.join(';')}">${esc(s)}</span>` : esc(s);
+  };
+  while ((m = re.exec(text))) {
+    flush(text.slice(last, m.index));
+    last = re.lastIndex;
+    if (m[1] || m[2]) {
+      color = '#' + (m[1] || m[2]);
+      bold = italic = under = strike = false;
+    } else {
+      const c = m[3].toLowerCase();
+      if (MC_COLORS[c]) { color = MC_COLORS[c]; bold = italic = under = strike = false; }
+      else if (c === 'l') bold = true;
+      else if (c === 'o') italic = true;
+      else if (c === 'n') under = true;
+      else if (c === 'm') strike = true;
+      else if (c === 'r') { color = null; bold = italic = under = strike = false; }
+    }
+  }
+  flush(text.slice(last));
+  return out;
+}
+const mcPlain = (text) => String(text || '').replace(/<#[0-9a-fA-F]{6}>|[&§]#[0-9a-fA-F]{6}|[&§][0-9a-fk-orA-FK-OR]/g, '');
+
+/* ---------------------------------------------------------------- 링크/아이콘 */
+
+const lr = (n) => (n ? `<a class="lk lk-res" href="#/resident/${enc(n)}">${esc(n)}</a>` : '<span class="muted">-</span>');
+const lt = (n) => (n ? `<a class="lk lk-town" href="#/town/${enc(n)}">${esc(n)}</a>` : '<span class="muted">없음</span>');
+const ln = (n) => (n ? `<a class="lk lk-nation" href="#/nation/${enc(n)}">${esc(n)}</a>` : '<span class="muted">없음</span>');
+const head = (name, size = 24) =>
+  `<img class="head" src="https://mc-heads.net/avatar/${enc(name)}/${size * 2}" width="${size}" height="${size}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;
+const dot = (on) => `<span class="dot${on ? ' on' : ''}" title="${on ? '접속 중' : '오프라인'}"></span>`;
+
+function hue(str) {
+  let h = 0;
+  for (const ch of String(str)) h = (h * 31 + ch.codePointAt(0)) % 360;
+  return h;
+}
+function letterAvatar(name, kind) {
+  const h = kind === 'nation' ? 215 + (hue(name) % 40) : 150 + (hue(name) % 40);
+  const first = [...String(name)][0] || '?';
+  return `<div class="avatar" style="background:linear-gradient(135deg,hsl(${h} 45% 28%),hsl(${h + 25} 55% 20%))">${esc(first.toUpperCase())}</div>`;
+}
+const DEFAULT_BOARDS = ['/town set board [메세지]', '/nation set board [메세지]', '/town set board [message]', '/nation set board [message]'];
+const realBoard = (b) => (b && !DEFAULT_BOARDS.includes(b.trim()) ? b : '');
+
+function parseSpawn(s) {
+  if (!s) return '-';
+  const p = String(s).split(',').map((x) => x.trim());
+  if (p.length < 4) return esc(s);
+  return `${esc(p[0])} · ${[p[1], p[2], p[3]].map((v) => Math.round(Number(v))).join(', ')}`;
+}
+
+/* ---------------------------------------------------------------- 데이터 (정적 JSON)
+   GitHub Actions 가 collect.py 로 만든 data/*.json 을 읽습니다.
+   api('town?name=...') 처럼 예전 서버 API 와 같은 형태로 부를 수 있게 감쌌습니다. */
+
+const SHARDS = { t: 64, n: 16, r: 1024 }; // collect.py 의 SHARDS 와 같아야 함
+
+class ApiError extends Error {
+  constructor(message, status) { super(message); this.status = status; }
+}
+
+let dataVersion = '';
+const fileCache = new Map();
+
+async function fetchJSON(file, fresh = false) {
+  const url = 'data/' + file + (fresh ? '?t=' + Date.now() : dataVersion ? '?v=' + dataVersion : '');
+  let r;
+  try {
+    r = await fetch(url, fresh ? { cache: 'no-store' } : undefined);
+  } catch {
+    throw new ApiError('사이트 데이터를 불러오지 못했습니다. 네트워크를 확인해 주세요.', 0);
+  }
+  if (r.status === 404) throw new ApiError('아직 첫 데이터가 수집되지 않았습니다. 잠시 후 다시 열어 주세요.', 503);
+  if (!r.ok) throw new ApiError('데이터를 불러오지 못했습니다 (HTTP ' + r.status + ')', r.status);
+  return r.json();
+}
+
+function getJSON(file) {
+  const key = file + '@' + dataVersion;
+  if (!fileCache.has(key)) {
+    const p = fetchJSON(file);
+    fileCache.set(key, p);
+    p.catch(() => fileCache.delete(key));
+  }
+  return fileCache.get(key);
+}
+
+/* FNV-1a 32bit. collect.py 의 shard() 와 같은 결과를 낸다. */
+function shard(name, n) {
+  let h = 0x811c9dc5;
+  for (const b of new TextEncoder().encode(name.toLowerCase())) {
+    h ^= b;
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h % n;
+}
+
+async function detail(kind, name) {
+  const part = await getJSON(`${kind}/${shard(name, SHARDS[kind])}.json`);
+  const d = part[name.toLowerCase()];
+  if (!d) throw new ApiError(`'${name}'을(를) 찾을 수 없습니다.`, 404);
+  return d;
+}
+
+const TOWN_SORTS = {
+  balance: (r) => -r.balance, members: (r) => -r.members, claims: (r) => -r.claims,
+  assets: (r) => -r.assets, online: (r) => -r.online, age: (r) => r.registered || 1e18,
+};
+const NATION_SORTS = {
+  balance: (r) => -r.balance, members: (r) => -r.members, towns: (r) => -r.towns,
+  claims: (r) => -r.claims, assets: (r) => -r.assets, age: (r) => r.registered || 1e18,
+};
+const sortRows = (rows, fn) => rows.slice().sort((a, b) => fn(a) - fn(b));
+
+async function searchLocal(q, per = 6) {
+  const [idx, online] = await Promise.all([getJSON('search.json'), getJSON('online.json')]);
+  const ol = new Set(online.players.map((p) => p.name.toLowerCase()));
+  const ql = q.toLowerCase();
+  const pick = (rows) => {
+    const exact = [], prefix = [], contains = [];
+    for (const row of rows) {
+      const k = row[0].toLowerCase();
+      if (k === ql) exact.push(row);
+      else if (k.startsWith(ql)) prefix.push(row);
+      else if (k.includes(ql)) contains.push(row);
+    }
+    const byLen = (a, b) => a[0].length - b[0].length;
+    prefix.sort(byLen);
+    contains.sort(byLen);
+    return exact.concat(prefix, contains).slice(0, per);
+  };
+  return {
+    residents: pick(idx.r).map(([name, town, nation]) => ({ name, town, nation, online: ol.has(name.toLowerCase()) })),
+    towns: pick(idx.t).map(([name, nation, members]) => ({ name, nation, members })),
+    nations: pick(idx.n).map(([name, members, towns]) => ({ name, members, towns })),
+  };
+}
+
+async function api(path) {
+  const i = path.indexOf('?');
+  const p = i < 0 ? path : path.slice(0, i);
+  const q = new URLSearchParams(i < 0 ? '' : path.slice(i + 1));
+  const num0 = (k, d) => Math.max(0, parseInt(q.get(k), 10) || d);
+  switch (p) {
+    case 'status': {
+      const s = await fetchJSON('status.json', true);
+      dataVersion = String(s.fetchedAt || '');
+      return s;
+    }
+    case 'summary':
+      return getJSON('summary.json');
+    case 'history': {
+      const r = q.get('range');
+      return getJSON(`history-${['24h', '7d', '30d', '1y'].includes(r) ? r : '24h'}.json`);
+    }
+    case 'events': {
+      const all = (await getJSON('events.json')).events;
+      const types = (q.get('types') || '').split(',').filter(Boolean);
+      const list = types.length ? all.filter((e) => types.includes(e.type)) : all;
+      const off = num0('offset', 0), lim = num0('limit', 30);
+      return { events: list.slice(off, off + lim) };
+    }
+    case 'rankings': {
+      const kind = q.get('kind'), sort = q.get('sort') || 'balance';
+      const off = num0('offset', 0), lim = num0('limit', 50);
+      let rows;
+      if (kind === 'town') rows = sortRows((await getJSON('towns.json')).rows, TOWN_SORTS[sort] || TOWN_SORTS.balance);
+      else if (kind === 'nation') rows = sortRows((await getJSON('nations.json')).rows, NATION_SORTS[sort] || NATION_SORTS.balance);
+      else rows = (await getJSON('rank-residents.json')).items;
+      return { total: rows.length, items: rows.slice(off, off + lim) };
+    }
+    case 'online':
+      return getJSON('online.json');
+    case 'search':
+      return searchLocal(q.get('q') || '');
+    case 'town':
+      return detail('t', q.get('name') || '');
+    case 'nation':
+      return detail('n', q.get('name') || '');
+    case 'resident':
+      return detail('r', q.get('name') || '');
+  }
+  throw new ApiError('알 수 없는 데이터 경로입니다.', 404);
+}
+
+/* ---------------------------------------------------------------- 토스트 */
+
+let toastTimer;
+function toast(msg) {
+  const el = $('#toast');
+  el.textContent = msg;
+  el.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => (el.hidden = true), 2800);
+}
+
+/* ---------------------------------------------------------------- 활동 기록 */
+
+const EVENT_DEFS = {
+  resident_new: (e) => ['신규 주민', 'tag-green', e.tw ? `${lt(e.tw[0])}에서 시작` : '서버에 처음 등록'],
+  town_join: (e) => ['마을 가입', 'tag-green', lt(e.to)],
+  town_leave: (e) => ['마을 탈퇴', 'tag-red', lt(e.from)],
+  town_move: (e) => ['마을 이동', 'tag-blue', `${lt(e.from)}<span class="arrow">→</span>${lt(e.to)}`],
+  nation_join: (e) => ['국가 가입', 'tag-green', ln(e.to)],
+  nation_leave: (e) => ['국가 탈퇴', 'tag-red', ln(e.from)],
+  nation_move: (e) => ['국가 이동', 'tag-blue', `${ln(e.from)}<span class="arrow">→</span>${ln(e.to)}`],
+  town_rank: (e) => ['마을 랭크', 'tag-purple', e.v ? esc(e.v) : '<span class="muted">랭크 해제</span>'],
+  nation_rank: (e) => ['국가 랭크', 'tag-purple', e.v ? esc(e.v) : '<span class="muted">랭크 해제</span>'],
+  title: (e) => ['칭호 변경', 'tag-yellow', [mc(e.v), mc(e.v2)].filter(Boolean).join(' · ') || '<span class="muted">칭호 제거</span>'],
+  town_new: (e) => ['마을 설립', 'tag-green', `${lt(e.tw?.[0])}${e.na ? ` <span class="muted">(${esc(e.na[0])})</span>` : ''}`],
+  town_gone: () => ['마을 해체', 'tag-red', ''],
+  town_mayor: (e) => ['시장 변경', 'tag-blue', `${lr(e.from)}<span class="arrow">→</span>${lr(e.to)}`],
+  town_nation: (e) => ['국가 변경', 'tag-blue', `${ln(e.from)}<span class="arrow">→</span>${ln(e.to)}`],
+  nation_new: (e) => ['국가 설립', 'tag-green', ln(e.na?.[0])],
+  nation_gone: () => ['국가 해체', 'tag-red', ''],
+  nation_leader: (e) => ['지도자 변경', 'tag-blue', `${lr(e.from)}<span class="arrow">→</span>${lr(e.to)}`],
+};
+
+function eventSubject(e) {
+  if (e.r) return `${head(e.r, 22)}${lr(e.r)}`;
+  if (e.type === 'town_gone') return `<span>${esc(e.tw?.[0])}</span>`;
+  if (e.type === 'nation_gone') return `<span>${esc(e.na?.[0])}</span>`;
+  if (e.type.startsWith('town_')) return lt(e.tw?.[0]);
+  return ln(e.na?.[0]);
+}
+
+function eventRow(e) {
+  const def = EVENT_DEFS[e.type];
+  if (!def) return '';
+  const [label, cls, detail] = def(e);
+  return `<div class="ev">
+    <div class="ev-sub">${eventSubject(e)}</div>
+    <span class="tag ${cls}">${label}</span>
+    <div class="ev-detail">${detail}</div>
+    <time datetime="${new Date(e.t).toISOString()}" title="${esc(fullDate(e.t))}">${ago(e.t)}</time>
+  </div>`;
+}
+
+function eventList(events, emptyMsg) {
+  if (!events || !events.length) {
+    return `<div class="empty">${emptyMsg || '아직 기록된 활동이 없습니다.<br><span class="muted">트래커가 5분마다 데이터를 비교해 변화를 기록합니다.</span>'}</div>`;
+  }
+  return `<div class="ev-list">${events.map(eventRow).join('')}</div>`;
+}
+
+/* 최근 7일 가입/탈퇴 막대 그래프 */
+function flowChart(events, isJoin, isLeave) {
+  const days = [];
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date(today);
+    d.setDate(d.getDate() - i);
+    days.push({ start: d.getTime(), join: 0, leave: 0, label: `${d.getMonth() + 1}. ${d.getDate()}.` });
+  }
+  const first = days[0].start;
+  for (const e of events) {
+    if (e.t < first) continue;
+    const idx = Math.min(6, Math.floor((e.t - first) / 86400000));
+    if (isJoin(e)) days[idx].join++;
+    if (isLeave(e)) days[idx].leave++;
+  }
+  const max = Math.max(4, ...days.map((d) => Math.max(d.join, d.leave)));
+  const W = 560, H = 190, L = 30, R = 8, T = 10, B = 26;
+  const cw = (W - L - R) / 7, bw = Math.min(18, cw / 3.2);
+  const Y = (v) => T + (1 - v / max) * (H - T - B);
+  let g = '';
+  for (let i = 0; i <= 4; i++) {
+    const v = Math.round((max * i) / 4);
+    g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`;
+  }
+  let bars = '';
+  days.forEach((d, i) => {
+    const cx = L + cw * i + cw / 2;
+    bars += `<rect x="${cx - bw - 1}" y="${Y(d.join)}" width="${bw}" height="${H - B - Y(d.join)}" rx="3" fill="var(--green)"><title>${d.label} 가입 ${d.join}</title></rect>`;
+    bars += `<rect x="${cx + 1}" y="${Y(d.leave)}" width="${bw}" height="${H - B - Y(d.leave)}" rx="3" fill="var(--red)"><title>${d.label} 탈퇴 ${d.leave}</title></rect>`;
+    g += `<text x="${cx}" y="${H - 8}" text-anchor="middle">${d.label}</text>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="최근 7일 가입 탈퇴 추이"><g class="axis">${g}</g>${bars}</svg>`;
+}
+
+/* ---------------------------------------------------------------- 경제 차트 */
+
+const SERIES = {
+  total: { label: '서버 총 현금', color: '#8b6dff', fmt: short, full: gold },
+  res: { label: '주민 보유 현금', color: '#3ec6ff', fmt: short, full: gold },
+  online: { label: '접속자 수', color: '#34d399', fmt: (v) => int(v), full: (v) => int(v) + '명' },
+  residents: { label: '주민 수', color: '#fbbf24', fmt: short, full: (v) => int(v) + '명' },
+};
+
+function chartCard() {
+  return `<section class="card chart-card" id="econ">
+    <div class="card-head">
+      <div><h2 class="card-title">서버 경제 차트</h2><div class="card-sub">차트 영역을 드래그하면 확대, 더블클릭하면 원래대로 돌아갑니다.</div></div>
+      <div class="chart-tools">
+        <div class="seg" role="group" aria-label="기간">
+          <button data-range="24h" class="on">24시간</button><button data-range="7d">7일</button><button data-range="30d">30일</button><button data-range="1y">1년</button>
+        </div>
+        <div class="seg" role="group" aria-label="지표">
+          ${Object.entries(SERIES).map(([k, s], i) => `<button data-series="${k}" class="${i ? '' : 'on'}">${s.label}</button>`).join('')}
+        </div>
+      </div>
+    </div>
+    <div class="chart-box"></div>
+  </section>`;
+}
+
+let cleanups = [];
+function onCleanup(fn) { cleanups.push(fn); }
+
+function mountChart(root, intervalMin) {
+  const box = $('.chart-box', root);
+  const tip = $('#chart-tip');
+  let range = '24h', series = 'total', data = [], zoom = null, seq = 0, loading = true;
+
+  const setOn = (attr, btn) => $$(`[${attr}]`, root).forEach((b) => b.classList.toggle('on', b === btn));
+  $$('[data-range]', root).forEach((b) => (b.onclick = () => { range = b.dataset.range; setOn('data-range', b); load(); }));
+  $$('[data-series]', root).forEach((b) => (b.onclick = () => { series = b.dataset.series; setOn('data-series', b); draw(); }));
+
+  async function load() {
+    const my = ++seq;
+    loading = true;
+    box.innerHTML = '<div class="chart-empty"><div class="loader"></div></div>';
+    try {
+      const d = await api('history?range=' + range);
+      if (my !== seq) return;
+      data = d.points || [];
+    } catch {
+      data = [];
+    }
+    zoom = null;
+    loading = false;
+    draw();
+  }
+
+  function timeLabel(t, span) {
+    const d = new Date(t);
+    const p = (n) => String(n).padStart(2, '0');
+    if (span <= 2 * 86400000) return `${p(d.getHours())}:${p(d.getMinutes())}`;
+    if (span <= 90 * 86400000) return `${d.getMonth() + 1}/${d.getDate()}`;
+    return `${String(d.getFullYear()).slice(2)}.${p(d.getMonth() + 1)}`;
+  }
+
+  function draw() {
+    tip.hidden = true;
+    const s = SERIES[series];
+    let pts = data.filter((p) => p[series] != null);
+    if (zoom) pts = pts.filter((p) => p.t >= zoom[0] && p.t <= zoom[1]);
+    if (pts.length < 2) {
+      box.innerHTML = `<div class="chart-empty"><div>
+        ${zoom ? '이 구간에는 데이터가 부족합니다.' : '아직 차트에 그릴 기록이 부족합니다.'}<br>
+        <span class="muted">트래커가 ${intervalMin}분마다 한 포인트씩 기록합니다. 두 번째 기록부터 선이 그려집니다.</span>
+        ${zoom ? '<br><button class="btn" data-reset style="margin-top:10px">확대 초기화</button>' : ''}
+      </div></div>`;
+      const rb = $('[data-reset]', box);
+      if (rb) rb.onclick = () => { zoom = null; draw(); };
+      return;
+    }
+    const W = box.clientWidth, H = box.clientHeight;
+    const m = { l: 62, r: 12, t: 12, b: 26 };
+    if (W - m.l - m.r < 20 || H - m.t - m.b < 20) return; // 아직 크기가 없으면 ResizeObserver 가 다시 그린다
+    const t0 = pts[0].t, t1 = pts[pts.length - 1].t;
+    const vals = pts.map((p) => p[series]);
+    let v0 = Math.min(...vals), v1 = Math.max(...vals);
+    if (v0 === v1) { const d = Math.abs(v0) * 0.01 || 1; v0 -= d; v1 += d; }
+    const pad = (v1 - v0) * 0.08;
+    v0 -= pad; v1 += pad;
+    if (series !== 'total' && series !== 'res') v0 = Math.max(0, v0);
+    const iw = W - m.l - m.r, ih = H - m.t - m.b;
+    const X = (t) => m.l + ((t - t0) / (t1 - t0)) * iw;
+    const Y = (v) => m.t + (1 - (v - v0) / (v1 - v0)) * ih;
+
+    let axis = '';
+    for (let i = 0; i <= 4; i++) {
+      const v = v0 + ((v1 - v0) * i) / 4;
+      const y = Y(v).toFixed(1);
+      axis += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}"/><text x="${m.l - 8}" y="${+y + 4}" text-anchor="end">${s.fmt(v)}</text>`;
+    }
+    const nx = Math.max(2, Math.min(8, Math.floor(iw / 110)));
+    for (let i = 0; i < nx; i++) {
+      const t = t0 + ((t1 - t0) * i) / (nx - 1);
+      const anchor = i === 0 ? 'start' : i === nx - 1 ? 'end' : 'middle';
+      axis += `<text x="${X(t).toFixed(1)}" y="${H - 6}" text-anchor="${anchor}">${timeLabel(t, t1 - t0)}</text>`;
+    }
+    const line = pts.map((p, i) => `${i ? 'L' : 'M'}${X(p.t).toFixed(1)},${Y(p[series]).toFixed(1)}`).join('');
+    const area = `${line}L${X(t1).toFixed(1)},${m.t + ih}L${X(t0).toFixed(1)},${m.t + ih}Z`;
+
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${s.label} 추이">
+      <defs><linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="${s.color}" stop-opacity=".32"/><stop offset="1" stop-color="${s.color}" stop-opacity="0"/>
+      </linearGradient></defs>
+      <g class="axis">${axis}</g>
+      <path d="${area}" fill="url(#chart-fill)"/>
+      <path d="${line}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <line class="xh" y1="${m.t}" y2="${m.t + ih}" stroke="#55556a" stroke-dasharray="3 3" visibility="hidden"/>
+      <circle class="pt" r="4.5" fill="${s.color}" stroke="#0a0a0e" stroke-width="2" visibility="hidden"/>
+      <rect class="sel" y="${m.t}" height="${ih}" fill="rgba(124,92,255,.16)" stroke="rgba(124,92,255,.6)" visibility="hidden"/>
+      <rect class="hit" x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" style="cursor:crosshair;touch-action:pan-y"/>
+    </svg>${zoom ? '<button class="btn chart-reset" data-reset>확대 초기화</button>' : ''}`;
+
+    const svg = $('svg', box), hit = $('.hit', svg), xh = $('.xh', svg), pt = $('.pt', svg), sel = $('.sel', svg);
+    const rb = $('[data-reset]', box);
+    if (rb) rb.onclick = () => { zoom = null; draw(); };
+    const localX = (ev) => Math.max(m.l, Math.min(W - m.r, ev.clientX - svg.getBoundingClientRect().left));
+    const tAt = (x) => t0 + ((x - m.l) / iw) * (t1 - t0);
+    let dragX = null;
+
+    function nearest(t) {
+      let lo = 0, hi = pts.length - 1;
+      while (hi - lo > 1) {
+        const mid = (lo + hi) >> 1;
+        if (pts[mid].t < t) lo = mid; else hi = mid;
+      }
+      return t - pts[lo].t < pts[hi].t - t ? pts[lo] : pts[hi];
+    }
+    hit.addEventListener('pointermove', (ev) => {
+      const x = localX(ev);
+      const p = nearest(tAt(x));
+      const px = X(p.t), py = Y(p[series]);
+      xh.setAttribute('x1', px); xh.setAttribute('x2', px); xh.setAttribute('visibility', 'visible');
+      pt.setAttribute('cx', px); pt.setAttribute('cy', py); pt.setAttribute('visibility', 'visible');
+      tip.innerHTML = `<div class="muted">${esc(fullDate(p.t))}</div><div>${s.label} <b>${esc(s.full(p[series]))}</b></div>`;
+      tip.hidden = false;
+      const tw = tip.offsetWidth;
+      const left = ev.clientX + 16 + tw > window.innerWidth ? ev.clientX - tw - 16 : ev.clientX + 16;
+      tip.style.left = left + 'px';
+      tip.style.top = ev.clientY - 14 + 'px';
+      if (dragX !== null) {
+        const a = Math.min(dragX, x), b = Math.max(dragX, x);
+        sel.setAttribute('x', a); sel.setAttribute('width', b - a); sel.setAttribute('visibility', 'visible');
+      }
+    });
+    hit.addEventListener('pointerleave', () => {
+      if (dragX !== null) return;
+      tip.hidden = true;
+      xh.setAttribute('visibility', 'hidden');
+      pt.setAttribute('visibility', 'hidden');
+    });
+    hit.addEventListener('pointerdown', (ev) => {
+      if (ev.pointerType !== 'mouse' || ev.button !== 0) return;
+      dragX = localX(ev);
+      hit.setPointerCapture(ev.pointerId);
+    });
+    hit.addEventListener('pointerup', (ev) => {
+      if (dragX === null) return;
+      const x = localX(ev);
+      const a = Math.min(dragX, x), b = Math.max(dragX, x);
+      dragX = null;
+      sel.setAttribute('visibility', 'hidden');
+      if (b - a > 8) { zoom = [tAt(a), tAt(b)]; draw(); }
+    });
+    hit.addEventListener('dblclick', () => { if (zoom) { zoom = null; draw(); } });
+  }
+
+  let raf = 0;
+  const ro = new ResizeObserver(() => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => !loading && draw()); });
+  ro.observe(box);
+  onCleanup(() => { ro.disconnect(); tip.hidden = true; });
+  load();
+}
+
+/* ---------------------------------------------------------------- 공통 조각 */
+
+function stat(icon, label, value, title, sub) {
+  return `<div class="stat">
+    <div class="stat-label"><span aria-hidden="true">${icon}</span>${label}</div>
+    <div class="stat-value num" title="${esc(title || '')}">${value}</div>
+    ${sub ? `<div class="stat-sub">${sub}</div>` : ''}
+  </div>`;
+}
+function fact(k, v) {
+  return `<div><div class="fact-k">${k}</div><div class="fact-v">${v}</div></div>`;
+}
+function kv(k, v) {
+  return `<div class="kv"><span class="k">${k}</span><span class="v">${v}</span></div>`;
+}
+function box(k, v, cls = '') {
+  return `<div class="box"><div class="box-k">${k}</div><div class="box-v ${cls}">${v}</div></div>`;
+}
+function rankRows(items, nameFn, valFn) {
+  if (!items.length) return '<div class="empty">데이터가 없습니다.</div>';
+  return `<div class="rank-list">${items
+    .map((it, i) => `<div class="rank-row"><span class="rank-no${i < 3 ? ' top' : ''}">${i + 1}</span>${nameFn(it)}<span class="rank-val">${valFn(it)}</span></div>`)
+    .join('')}</div>`;
+}
+// 정적 사이트라 '새로고침(실시간 조회)' 기능은 없다. 페이지 코드는 그대로 두고 빈 값으로 둔다.
+const refreshBtn = () => '';
+function wireRefresh() {}
+
+function wireFilter(inputSel, itemSel) {
+  const input = $(inputSel);
+  if (!input) return;
+  input.oninput = () => {
+    const q = input.value.trim().toLowerCase();
+    $$(itemSel).forEach((el) => (el.style.display = !q || el.dataset.name.includes(q) ? '' : 'none'));
+  };
+}
+
+/* ---------------------------------------------------------------- 페이지: 대시보드 */
+
+let statusCache = null;
+
+async function pageDashboard() {
+  const [s, ev, rich, towns, nations] = await Promise.all([
+    api('summary'),
+    api('events?limit=20'),
+    api('rankings?kind=resident&limit=10'),
+    api('rankings?kind=town&sort=members&limit=10'),
+    api('rankings?kind=nation&sort=members&limit=8'),
+  ]);
+  const interval = Math.round((statusCache?.interval || 300) / 60);
+  const html = `
+  <section class="hero">
+    <h1>PlanetEarth <span class="grad">Tracker</span></h1>
+    <p>서버의 주민, 마을, 국가, 경제 흐름을 한곳에서 봅니다.</p>
+  </section>
+
+  <div class="section-label">서버 현황</div>
+  <div class="grid g4">
+    ${stat('👤', '플레이어', short(s.residents), int(s.residents) + '명', `<span class="dot on"></span> 현재 접속 <b>${int(s.online)}</b>명`)}
+    ${stat('🏘️', '마을', int(s.towns), int(s.towns) + '개', `무소속 주민 ${short(s.townless)}명`)}
+    ${stat('🏛️', '국가', int(s.nations), int(s.nations) + '개', `총 클레임 ${int(s.claims)} 청크`)}
+    ${stat('💰', '서버 총 현금', short(s.totalCash), gold(s.totalCash), `주민 ${short(s.residentCash)} · 마을 ${short(s.townCash)} · 국가 ${short(s.nationCash)}`)}
+  </div>
+
+  <div class="section-label">주민 경제 지표 (개인 기준)</div>
+  <div class="grid g3">
+    ${stat('📊', '평균 잔고', short(s.avgBalance), gold(s.avgBalance), '전체 주민 기준')}
+    ${stat('⚖️', '중앙값 잔고', short(s.medianBalance), gold(s.medianBalance), '주민 절반이 이보다 적게 보유')}
+    ${stat('📈', '최대 잔고', short(s.maxBalance), gold(s.maxBalance), s.richest ? `1위 ${lr(s.richest)}` : '')}
+  </div>
+
+  ${chartCard()}
+
+  <div class="split">
+    <section class="card">
+      <div class="card-head">
+        <div><h2 class="card-title">최근 활동</h2><div class="card-sub">${interval}분마다 스냅샷을 비교해 기록합니다</div></div>
+        <a class="pill" href="#/activity">전체 보기 →</a>
+      </div>
+      ${eventList(ev.events)}
+    </section>
+    <div class="stack">
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">부자 순위</h2><a class="pill" href="#/rankings?kind=resident">더 보기 →</a></div>
+        ${rankRows(rich.items, (r) => `${head(r.name, 22)}<span class="rank-name">${lr(r.name)}</span>`, (r) => gold(r.balance))}
+      </section>
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">큰 마을</h2><a class="pill" href="#/rankings?kind=town&sort=members">더 보기 →</a></div>
+        ${rankRows(towns.items, (t) => `<span class="rank-name">${lt(t.name)}</span>`, (t) => `${int(t.members)}명`)}
+      </section>
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">큰 국가</h2><a class="pill" href="#/rankings?kind=nation&sort=members">더 보기 →</a></div>
+        ${rankRows(nations.items, (n) => `<span class="rank-name">${ln(n.name)}</span>`, (n) => `${int(n.members)}명 · ${n.towns}마을`)}
+      </section>
+    </div>
+  </div>`;
+  return { html, title: '대시보드', mount: () => mountChart($('#econ'), interval) };
+}
+
+/* ---------------------------------------------------------------- 페이지: 순위 */
+
+const RANK_KINDS = {
+  resident: { label: '주민', sorts: { balance: '잔고' } },
+  town: { label: '마을', sorts: { balance: '금고', assets: '총 자산', members: '주민 수', online: '접속 중', claims: '클레임', age: '오래된 순' } },
+  nation: { label: '국가', sorts: { balance: '국고', assets: '총 자산', members: '주민 수', towns: '마을 수', claims: '클레임', age: '오래된 순' } },
+};
+const PAGE = 50;
+
+async function pageRankings() {
+  const p = currentRoute().query;
+  const kind = RANK_KINDS[p.get('kind')] ? p.get('kind') : 'resident';
+  const sorts = RANK_KINDS[kind].sorts;
+  const sort = sorts[p.get('sort')] ? p.get('sort') : 'balance';
+  const page = Math.max(1, parseInt(p.get('page'), 10) || 1);
+  const d = await api(`rankings?kind=${kind}&sort=${sort}&offset=${(page - 1) * PAGE}&limit=${PAGE}`);
+  const pages = Math.max(1, Math.ceil(d.total / PAGE));
+  const link = (k, s, pg) => `#/rankings?kind=${k}${s && s !== 'balance' ? `&sort=${s}` : ''}${pg > 1 ? `&page=${pg}` : ''}`;
+  const n0 = (page - 1) * PAGE;
+
+  let thead, rows;
+  if (kind === 'resident') {
+    thead = '<th>#</th><th>주민</th><th>마을</th><th>국가</th><th class="r">잔고</th>';
+    rows = d.items.map((r, i) => `<tr><td class="num muted">${n0 + i + 1}</td>
+      <td><div class="cell-name">${dot(r.online)}${head(r.name, 20)}${lr(r.name)}</div></td>
+      <td>${lt(r.town)}</td><td>${ln(r.nation)}</td><td class="r num">${gold(r.balance)}</td></tr>`);
+  } else if (kind === 'town') {
+    thead = '<th>#</th><th>마을</th><th>국가</th><th>시장</th><th class="r">주민</th><th class="r">접속</th><th class="r">클레임</th><th class="r">금고</th><th class="r">총 자산</th>';
+    rows = d.items.map((t, i) => `<tr><td class="num muted">${n0 + i + 1}</td>
+      <td>${lt(t.name)}</td><td>${ln(t.nation)}</td><td>${lr(t.mayor)}</td>
+      <td class="r num">${int(t.members)}</td><td class="r num">${int(t.online)}</td><td class="r num">${int(t.claims)}</td>
+      <td class="r num">${gold(t.balance)}</td><td class="r num">${gold(t.assets)}</td></tr>`);
+  } else {
+    thead = '<th>#</th><th>국가</th><th>지도자</th><th>수도</th><th class="r">마을</th><th class="r">주민</th><th class="r">클레임</th><th class="r">국고</th><th class="r">총 자산</th>';
+    rows = d.items.map((n, i) => `<tr><td class="num muted">${n0 + i + 1}</td>
+      <td>${ln(n.name)}</td><td>${lr(n.leader)}</td><td>${lt(n.capital)}</td>
+      <td class="r num">${int(n.towns)}</td><td class="r num">${int(n.members)}</td><td class="r num">${int(n.claims)}</td>
+      <td class="r num">${gold(n.balance)}</td><td class="r num">${gold(n.assets)}</td></tr>`);
+  }
+
+  const html = `
+  <section class="hero"><h1>순위</h1><p>총 자산은 금고에 소속 주민(국가는 소속 마을 포함)의 잔고를 더한 값입니다.${kind === 'resident' ? ' 주민 순위는 상위 1,000명까지 보여줍니다.' : ''}</p></section>
+  <div class="card" style="margin-top:22px">
+    <div class="card-head">
+      <div class="tabs">${Object.entries(RANK_KINDS).map(([k, v]) => `<a href="${link(k)}" class="${k === kind ? 'on' : ''}">${v.label}</a>`).join('')}</div>
+      <div class="seg">${Object.entries(sorts).map(([k, v]) => `<button data-href="${link(kind, k)}" class="${k === sort ? 'on' : ''}">${v}</button>`).join('')}</div>
+    </div>
+    <div class="table-wrap"><table class="tbl"><thead><tr>${thead}</tr></thead><tbody>${rows.join('')}</tbody></table></div>
+    ${pages > 1 ? `<div class="pager">
+      ${page > 1 ? `<a class="btn" href="${link(kind, sort, page - 1)}">← 이전</a>` : ''}
+      <span class="muted num">${page} / ${pages}</span>
+      ${page < pages ? `<a class="btn" href="${link(kind, sort, page + 1)}">다음 →</a>` : ''}
+    </div>` : ''}
+  </div>`;
+  return {
+    html,
+    title: `${RANK_KINDS[kind].label} 순위`,
+    mount: () => $$('[data-href]').forEach((b) => (b.onclick = () => navigate(b.dataset.href))),
+  };
+}
+
+/* ---------------------------------------------------------------- 페이지: 접속자 */
+
+async function pageOnline() {
+  const d = await api('online');
+  const html = `
+  <section class="hero"><h1>현재 접속자 <span class="grad">${int(d.total)}</span>명</h1>
+    <p>${ago(d.fetchedAt)} 기준 · 서버 목록은 최대 5분 늦을 수 있습니다.</p></section>
+  <div class="split">
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">플레이어</h2><input class="filter" id="online-filter" placeholder="이름, 마을, 국가로 거르기" aria-label="접속자 거르기"></div>
+      ${d.players.length ? `<div class="chips">${d.players
+        .map((p) => `<a class="chip" data-name="${esc([p.name, p.town, p.nation].join(' ').toLowerCase())}" href="#/resident/${enc(p.name)}" title="${esc([p.town, p.nation].filter(Boolean).join(' · ') || '무소속')}">${head(p.name, 18)}${esc(p.name)}${p.town ? `<span class="num">${esc(p.town)}</span>` : ''}</a>`)
+        .join('')}</div>` : '<div class="empty">지금 접속한 플레이어가 없습니다.</div>'}
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">국가별 접속</h2></div>
+      ${rankRows(d.byNation.slice(0, 25), ([n]) => `<span class="rank-name">${n ? ln(n) : '<span class="muted">무소속</span>'}</span>`, ([, c]) => `${c}명`)}
+    </section>
+  </div>`;
+  return { html, title: '접속자', mount: () => wireFilter('#online-filter', '.chip[data-name]') };
+}
+
+/* ---------------------------------------------------------------- 페이지: 활동 기록 */
+
+const ACTIVITY_FILTERS = {
+  all: ['전체', ''],
+  town: ['마을 가입/탈퇴', 'town_join,town_leave,town_move'],
+  nation: ['국가 가입/탈퇴', 'nation_join,nation_leave,nation_move'],
+  rank: ['랭크', 'town_rank,nation_rank'],
+  title: ['칭호', 'title'],
+  new: ['신규 주민', 'resident_new'],
+  gov: ['마을·국가 변화', 'town_new,town_gone,town_mayor,town_nation,nation_new,nation_gone,nation_leader'],
+};
+
+async function pageActivity() {
+  const p = currentRoute().query;
+  const f = ACTIVITY_FILTERS[p.get('f')] ? p.get('f') : 'all';
+  const types = ACTIVITY_FILTERS[f][1];
+  const q = (offset) => `events?limit=50&offset=${offset}${types ? `&types=${types}` : ''}`;
+  const d = await api(q(0));
+  const html = `
+  <section class="hero"><h1>활동 기록</h1><p>트래커가 데이터를 수집할 때마다 직전 상태와 비교해 생긴 변화입니다.</p></section>
+  <div class="card" style="margin-top:22px">
+    <div class="card-head"><div class="tabs">${Object.entries(ACTIVITY_FILTERS)
+      .map(([k, [label]]) => `<a href="#/activity${k === 'all' ? '' : `?f=${k}`}" class="${k === f ? 'on' : ''}">${label}</a>`).join('')}</div></div>
+    <div id="act-list">${eventList(d.events)}</div>
+    ${d.events.length === 50 ? '<div class="pager"><button class="btn" id="act-more">더 보기</button></div>' : ''}
+  </div>`;
+  return {
+    html,
+    title: '활동 기록',
+    mount: () => {
+      let offset = d.events.length;
+      const more = $('#act-more');
+      if (!more) return;
+      more.onclick = async () => {
+        more.disabled = true;
+        const n = await api(q(offset)).catch(() => ({ events: [] }));
+        offset += n.events.length;
+        $('.ev-list', $('#act-list'))?.insertAdjacentHTML('beforeend', n.events.map(eventRow).join(''));
+        if (n.events.length < 50) more.parentElement.remove();
+        else more.disabled = false;
+      };
+    },
+  };
+}
+
+/* ---------------------------------------------------------------- 페이지: 마을 */
+
+async function pageTown(name) {
+  const d = await api('town?name=' + enc(name));
+  const t = d.town, row = d.row;
+  const richest = d.members[0];
+  const board = realBoard(t.townBoard);
+  const evs = d.events;
+  const membership = evs.filter((e) => ['town_join', 'town_leave', 'town_move'].includes(e.type));
+  const isJoin = (e) => e.type === 'town_join' || (e.type === 'town_move' && e.to === t.name);
+  const isLeave = (e) => e.type === 'town_leave' || (e.type === 'town_move' && e.from === t.name);
+
+  const memberRows = membership.map((e) => {
+    const join = isJoin(e);
+    const note = e.type === 'town_move' ? (join ? `이전 마을: ${lt(e.from)}` : `옮긴 마을: ${lt(e.to)}`) : '';
+    return `<div class="ev"><div class="ev-sub">${head(e.r, 22)}${lr(e.r)}</div>
+      <span class="tag ${join ? 'tag-green' : 'tag-red'}">${join ? '가입' : '탈퇴'}</span>
+      <div class="ev-detail">${note}</div><time title="${esc(fullDate(e.t))}">${ago(e.t)}</time></div>`;
+  });
+
+  const html = `
+  <nav class="crumbs"><a href="#/">대시보드</a>›${t.nation ? `<a href="#/nation/${enc(t.nation)}">${esc(t.nation)}</a>›` : ''}<b>${esc(t.name)}</b></nav>
+
+  <section class="card">
+    <div class="profile">
+      ${letterAvatar(t.name, 'town')}
+      <div class="profile-main">
+        <div class="profile-title">
+          <h1>${esc(t.name)}</h1>
+          <div class="badges">
+            <span class="tag tag-green">시장: ${esc(t.mayor || '-')}</span>
+            ${t.nation ? `<span class="tag tag-blue">소속 국가: ${esc(t.nation)}</span>` : '<span class="tag tag-gray">무소속</span>'}
+            ${t.founder ? `<span class="tag tag-purple">설립자: ${esc(t.founder)}</span>` : ''}
+          </div>
+        </div>
+        <div class="facts">
+          ${fact('시장', lr(t.mayor))}
+          ${fact('소속 국가', ln(t.nation))}
+          ${fact('총 주민 수', `${int(t.memberCount)}명`)}
+          ${fact('접속 중', `${int(row.online)}명`)}
+          ${fact('마을 금고', `<span class="num">${gold(t.balance)}</span>`)}
+          ${fact('클레임 영토', `<span class="num">${int(t.claimSize)}</span> 청크`)}
+          ${fact('설립일', esc(fullDate(t.registered)))}
+        </div>
+      </div>
+      <div class="profile-actions">${refreshBtn()}</div>
+    </div>
+  </section>
+
+  ${board ? `<section class="card" style="margin-top:16px"><h2 class="card-title" style="margin-bottom:12px">마을 공지사항</h2><div class="board">${mc(board)}</div></section>` : ''}
+
+  <div class="grid g2" style="margin-top:16px">
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">경제 및 영토 현황</h2><span class="pill">금고 순위 ${d.balanceRank ? `#${d.balanceRank}` : '-'} / ${d.totalTowns}</span></div>
+      <div class="grid g2">
+        ${box('마을 금고 잔고', gold(t.balance))}
+        ${box('마을 + 주민 총 자산', gold(d.assets), 'green')}
+      </div>
+      <div class="box" style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div><div class="box-k">마을 최고 부자 주민</div><div style="margin-top:6px;display:flex;gap:8px;align-items:center">${richest ? `${head(richest.name, 22)}${lr(richest.name)}` : '-'}</div></div>
+        <div style="text-align:right"><div class="box-k">보유 잔고</div><div class="box-v">${richest ? gold(richest.balance) : '-'}</div></div>
+      </div>
+      <div style="margin-top:10px">
+        ${kv('주민 보유 합계', `<span class="num">${gold(d.memberCash)}</span>`)}
+        ${kv('클레임 영토 크기', `${int(t.claimSize)} 청크`)}
+        ${kv('마을 설립자', lr(t.founder))}
+        ${kv('국가 가입일', t.nation && t.joinedNationAt ? esc(fullDate(t.joinedNationAt)) : '-')}
+        ${kv('스폰 좌표', `<span class="mono" title="${esc(t.spawn || '')}">${parseSpawn(t.spawn)}</span>`)}
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">보안 및 소속 주민</h2><span class="pill">총 ${int(d.members.length)}명</span></div>
+      <div class="grid g2">
+        <div class="box"><div class="box-k">트러스트 주민 <span class="tag tag-blue" style="float:right">${d.trusted.length}명</span></div>
+          <div class="name-list">${d.trusted.length ? d.trusted.map(lr).join(', ') : '<span class="muted">등록된 트러스트 없음</span>'}</div></div>
+        <div class="box"><div class="box-k">아웃로 (무법자) <span class="tag tag-red" style="float:right">${d.outlaws.length}명</span></div>
+          <div class="name-list">${d.outlaws.length ? d.outlaws.map(lr).join(', ') : '<span class="muted">등록된 아웃로 없음</span>'}</div></div>
+      </div>
+      <div class="card-head" style="margin:16px 0 10px"><div class="card-sub">소속 주민 목록 · 잔고 순</div><input class="filter" id="member-filter" placeholder="주민 거르기" aria-label="주민 거르기"></div>
+      <div class="chips chips-scroll">${d.members
+        .map((r) => `<a class="chip" data-name="${esc(r.name.toLowerCase())}" href="#/resident/${enc(r.name)}" title="${esc([r.townRanks, r.online ? '접속 중' : '마지막 접속 ' + ago(r.lastOnline)].filter(Boolean).join(' · '))}">${r.online ? dot(true) : ''}${head(r.name, 18)}${esc(r.name)}<span class="num">${short(r.balance)}</span></a>`)
+        .join('')}</div>
+    </section>
+  </div>
+
+  <div class="grid g2" style="margin-top:16px">
+    <section class="card">
+      <div class="card-head"><div><h2 class="card-title">주간 인구 흐름</h2><div class="card-sub">최근 7일간 추이</div></div>
+        <div class="flow-legend"><span><i style="background:var(--green)"></i>가입</span><span><i style="background:var(--red)"></i>탈퇴</span></div></div>
+      ${flowChart(evs, isJoin, isLeave)}
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">주민 가입 및 탈퇴 이력</h2><span class="pill">최근 ${membership.length}건</span></div>
+      ${memberRows.length ? `<div class="ev-list chips-scroll">${memberRows.join('')}</div>` : eventList([], '기록된 가입·탈퇴 이력이 없습니다')}
+    </section>
+  </div>
+
+  <div class="grid g2" style="margin-top:16px">
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">시장 변경 이력</h2><span class="pill">${evs.filter((e) => e.type === 'town_mayor').length}건</span></div>
+      ${eventList(evs.filter((e) => e.type === 'town_mayor'), '기록된 시장 변경 이력이 없습니다')}
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">소속 국가 이동 이력</h2><span class="pill">${evs.filter((e) => e.type === 'town_nation').length}건</span></div>
+      ${eventList(evs.filter((e) => e.type === 'town_nation'), '기록된 소속 국가 이동 이력이 없습니다')}
+    </section>
+  </div>`;
+  return {
+    html,
+    title: t.name,
+    mount: () => { wireRefresh('town', t.name); wireFilter('#member-filter', '.chip[data-name]'); },
+  };
+}
+
+/* ---------------------------------------------------------------- 페이지: 국가 */
+
+async function pageNation(name) {
+  const d = await api('nation?name=' + enc(name));
+  const n = d.nation, row = d.row;
+  const board = realBoard(n.nationBoard);
+  const evs = d.events;
+  const isJoin = (e) => e.type === 'nation_join' || (e.type === 'nation_move' && e.to === n.name) || (e.type === 'town_nation' && e.to === n.name);
+  const isLeave = (e) => e.type === 'nation_leave' || (e.type === 'nation_move' && e.from === n.name) || (e.type === 'town_nation' && e.from === n.name);
+
+  const townRows = d.towns.map((t, i) => `<tr><td class="num muted">${i + 1}</td>
+    <td>${lt(t.name)}${t.name === n.capital ? ' <span class="tag tag-yellow">수도</span>' : ''}</td><td>${lr(t.mayor)}</td>
+    <td class="r num">${int(t.members)}</td><td class="r num">${int(t.claims)}</td><td class="r num">${gold(t.balance)}</td></tr>`);
+
+  const html = `
+  <nav class="crumbs"><a href="#/">대시보드</a>›<b>${esc(n.name)}</b></nav>
+
+  <section class="card">
+    <div class="profile">
+      ${letterAvatar(n.name, 'nation')}
+      <div class="profile-main">
+        <div class="profile-title">
+          <h1>${esc(n.name)}</h1>
+          <div class="badges">
+            <span class="tag tag-green">지도자: ${esc(n.leader || '-')}</span>
+            <span class="tag tag-yellow">수도: ${esc(n.capital || '-')}</span>
+          </div>
+        </div>
+        <div class="facts">
+          ${fact('지도자', lr(n.leader))}
+          ${fact('수도', lt(n.capital))}
+          ${fact('마을 수', `${int(row.towns)}개`)}
+          ${fact('주민 수', `${int(n.memberCount)}명`)}
+          ${fact('접속 중', `${int(d.onlineMembers.length)}명`)}
+          ${fact('총 클레임', `<span class="num">${int(row.claims)}</span> 청크`)}
+          ${fact('설립일', esc(fullDate(n.registered)))}
+        </div>
+      </div>
+      <div class="profile-actions">${refreshBtn()}</div>
+    </div>
+  </section>
+
+  ${board ? `<section class="card" style="margin-top:16px"><h2 class="card-title" style="margin-bottom:12px">국가 공지사항</h2><div class="board">${mc(board)}</div></section>` : ''}
+
+  <div class="grid g4" style="margin-top:16px">
+    ${stat('🏦', '국고', short(n.balance), gold(n.balance), `국고 순위 #${d.balanceRank || '-'} / ${d.totalNations}`)}
+    ${stat('💎', '국가 총 자산', short(row.assets), gold(row.assets), '국고 + 마을 금고 + 주민 잔고')}
+    ${stat('👥', '주민 보유 합계', short(d.residentCash), gold(d.residentCash), `1인 평균 ${short(n.memberCount ? d.residentCash / n.memberCount : 0)}`)}
+    ${stat('🗺️', '총 클레임', int(row.claims), int(row.claims) + ' 청크', `마을 평균 ${int(row.towns ? row.claims / row.towns : 0)} 청크`)}
+  </div>
+
+  <div class="split">
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">소속 마을</h2><span class="pill">${d.towns.length}개</span></div>
+      <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>마을</th><th>시장</th><th class="r">주민</th><th class="r">클레임</th><th class="r">금고</th></tr></thead>
+      <tbody>${townRows.join('')}</tbody></table></div>
+    </section>
+    <div class="stack">
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">외교</h2></div>
+        <div class="box-k" style="margin-bottom:8px">동맹 <span class="tag tag-green">${d.allies.length}</span></div>
+        <div class="chips">${d.allies.length ? d.allies.map((a) => `<span class="chip">${ln(a)}</span>`).join('') : '<span class="muted">없음</span>'}</div>
+        <div class="box-k" style="margin:16px 0 8px">적대 <span class="tag tag-red">${d.enemies.length}</span></div>
+        <div class="chips">${d.enemies.length ? d.enemies.map((a) => `<span class="chip">${ln(a)}</span>`).join('') : '<span class="muted">없음</span>'}</div>
+      </section>
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">국가 부자 순위</h2></div>
+        ${rankRows(d.topResidents.slice(0, 10), (r) => `${head(r.name, 22)}<span class="rank-name">${lr(r.name)}</span>`, (r) => gold(r.balance))}
+      </section>
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">접속 중인 국민</h2><span class="pill">${d.onlineMembers.length}명</span></div>
+        ${d.onlineMembers.length ? `<div class="chips">${d.onlineMembers.map((r) => `<a class="chip" href="#/resident/${enc(r.name)}">${head(r.name, 18)}${esc(r.name)}</a>`).join('')}</div>` : '<div class="empty">지금 접속한 국민이 없습니다.</div>'}
+      </section>
+    </div>
+  </div>
+
+  <div class="grid g2" style="margin-top:16px">
+    <section class="card">
+      <div class="card-head"><div><h2 class="card-title">주간 인구 흐름</h2><div class="card-sub">최근 7일 · 주민 가입/탈퇴 + 마을 편입/이탈</div></div>
+        <div class="flow-legend"><span><i style="background:var(--green)"></i>가입</span><span><i style="background:var(--red)"></i>탈퇴</span></div></div>
+      ${flowChart(evs, isJoin, isLeave)}
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">국가 활동 기록</h2><span class="pill">최근 ${evs.length}건</span></div>
+      <div class="chips-scroll">${eventList(evs, '기록된 활동이 없습니다')}</div>
+    </section>
+  </div>`;
+  return { html, title: n.name, mount: () => wireRefresh('nation', n.name) };
+}
+
+/* ---------------------------------------------------------------- 페이지: 주민 */
+
+async function pageResident(name) {
+  const d = await api('resident?name=' + enc(name));
+  const r = d.resident, b = d.brief;
+  const styled = r.title || r.surname;
+  const html = `
+  <nav class="crumbs"><a href="#/">대시보드</a>›${r.nation ? `<a href="#/nation/${enc(r.nation)}">${esc(r.nation)}</a>›` : ''}${r.town ? `<a href="#/town/${enc(r.town)}">${esc(r.town)}</a>›` : ''}<b>${esc(r.name)}</b></nav>
+
+  <section class="card">
+    <div class="profile">
+      <div class="avatar img"><img src="https://mc-heads.net/avatar/${enc(r.name)}/112" alt="" onerror="this.style.visibility='hidden'"></div>
+      <div class="profile-main">
+        <div class="profile-title">
+          <h1>${esc(r.name)}</h1>
+          <div class="badges">
+            ${b.online ? '<span class="tag tag-green">● 접속 중</span>' : `<span class="tag tag-gray">오프라인 · ${ago(r.lastOnline)}</span>`}
+          </div>
+        </div>
+        ${styled ? `<div style="margin-top:6px;font-weight:600" title="${esc(mcPlain(r.title) + ' ' + r.name + ' ' + mcPlain(r.surname))}">${mc(r.title)} <span class="muted">${esc(r.name)}</span> ${mc(r.surname)}</div>` : ''}
+        <div class="facts">
+          ${fact('마을', lt(r.town))}
+          ${fact('국가', ln(r.nation))}
+          ${fact('잔고', `<span class="num">${gold(r.balance)}</span>`)}
+          ${fact('잔고 순위', d.balanceRank ? `#${int(d.balanceRank)} <span class="muted">/ ${short(d.totalResidents)}</span>` : '-')}
+          ${fact('마을 랭크', esc(r.townRanks) || '<span class="muted">없음</span>')}
+          ${fact('국가 랭크', esc(r.nationRanks) || '<span class="muted">없음</span>')}
+        </div>
+      </div>
+      <div class="profile-actions">${refreshBtn()}</div>
+    </div>
+  </section>
+
+  <div class="grid g2" style="margin-top:16px">
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">기본 정보</h2></div>
+      ${kv('첫 접속', esc(fullDate(r.registered)))}
+      ${kv('마지막 접속', b.online ? '<span style="color:var(--green)">지금 접속 중</span>' : esc(fullDate(r.lastOnline)))}
+      ${kv('마을 가입일', r.town && r.joinedTownAt ? esc(fullDate(r.joinedTownAt)) : '-')}
+      ${d.town ? kv('소속 마을 규모', `${int(d.town.members)}명 · ${int(d.town.claims)} 청크`) : ''}
+      ${kv('UUID', `<span class="mono" style="font-size:12px">${esc(r.uuid || '-')}</span>`)}
+      <div class="card-head" style="margin:18px 0 10px"><h2 class="card-title">친구</h2><span class="pill">${d.friends.length}명</span></div>
+      ${d.friends.length ? `<div class="chips">${d.friends.map((f) => `<a class="chip" href="#/resident/${enc(f)}">${head(f, 18)}${esc(f)}</a>`).join('')}</div>` : '<div class="muted">등록된 친구가 없습니다.</div>'}
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">활동 기록</h2><span class="pill">최근 ${d.events.length}건</span></div>
+      <div class="chips-scroll">${eventList(d.events, '기록된 활동이 없습니다')}</div>
+    </section>
+  </div>`;
+  return { html, title: r.name, mount: () => wireRefresh('resident', r.name) };
+}
+
+/* ---------------------------------------------------------------- 라우터 */
+
+const routes = [
+  [/^\/$/, pageDashboard],
+  [/^\/rankings\/?$/, pageRankings],
+  [/^\/online\/?$/, pageOnline],
+  [/^\/activity\/?$/, pageActivity],
+  [/^\/town\/([^/]+)\/?$/, pageTown],
+  [/^\/nation\/([^/]+)\/?$/, pageNation],
+  [/^\/resident\/([^/]+)\/?$/, pageResident],
+];
+
+const stateHTML = (title, body, loader = false) =>
+  `<div class="state">${loader ? '<div class="loader"></div>' : ''}<h2>${title}</h2><p>${body}</p></div>`;
+
+let renderSeq = 0, retryTimer;
+
+async function route(opts = {}) {
+  const seq = ++renderSeq;
+  clearTimeout(retryTimer);
+  const path = currentRoute().path;
+  $$('[data-nav]').forEach((a) => {
+    const n = a.dataset.nav;
+    a.classList.toggle('active', n === '/' ? path === '/' : path.startsWith(n));
+  });
+  closeMenu();
+  hideSearch();
+
+  let found = null;
+  for (const [re, fn] of routes) {
+    const m = path.match(re);
+    if (m) { found = [fn, m.slice(1).map((x) => { try { return decodeURIComponent(x); } catch { return x; } })]; break; }
+  }
+  const runCleanups = () => { cleanups.forEach((f) => f()); cleanups = []; };
+  if (!found) {
+    runCleanups();
+    app.innerHTML = stateHTML('페이지를 찾을 수 없습니다', '<a class="btn" href="#/">대시보드로</a>');
+    document.title = 'PlanetEarth Tracker';
+    return;
+  }
+  if (!opts.keepScroll) app.innerHTML = stateHTML('불러오는 중…', '', true);
+  try {
+    const page = await found[0](...found[1]);
+    if (seq !== renderSeq) return;
+    runCleanups();
+    const y = window.scrollY;
+    app.innerHTML = page.html;
+    document.title = page.title ? `${page.title} · PlanetEarth Tracker` : 'PlanetEarth Tracker';
+    page.mount?.();
+    if (opts.keepScroll) window.scrollTo(0, y);
+  } catch (e) {
+    if (seq !== renderSeq) return;
+    runCleanups();
+    if (e.status === 503) {
+      app.innerHTML = stateHTML('데이터 수집 중', esc(e.message) + '<br><span class="muted">준비되면 자동으로 다시 불러옵니다.</span>', true);
+      retryTimer = setTimeout(() => route(), 5000);
+    } else if (e.status === 404) {
+      app.innerHTML = stateHTML('찾을 수 없습니다', esc(e.message) + '<br><span class="muted">이름이 바뀌었거나 해체되었을 수 있습니다. 위 검색창으로 찾아보세요.</span>');
+    } else {
+      app.innerHTML = stateHTML('불러오지 못했습니다', esc(e.message) + '<br><br><button class="btn" onclick="route()">다시 시도</button>');
+    }
+  }
+}
+
+/* 주소는 #/town/이름 형태(해시 라우팅)라 GitHub Pages 같은 정적 호스팅에서도 새로고침과 공유가 된다. */
+function currentRoute() {
+  const h = location.hash.replace(/^#/, '') || '/';
+  const i = h.indexOf('?');
+  return { path: i < 0 ? h : h.slice(0, i), query: new URLSearchParams(i < 0 ? '' : h.slice(i + 1)) };
+}
+
+function navigate(href) {
+  const target = href.startsWith('#') ? href : '#' + href;
+  if (location.hash === target || (target === '#/' && !location.hash)) return route({ keepScroll: true });
+  location.hash = target; // hashchange 에서 route() 가 실행된다
+}
+
+window.addEventListener('hashchange', () => {
+  window.scrollTo(0, 0);
+  route();
+});
+
+/* ---------------------------------------------------------------- 모바일 메뉴 */
+
+const nav = $('#nav'), menuBtn = $('#menu-btn');
+function closeMenu() { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+menuBtn.onclick = () => {
+  const open = !nav.classList.contains('open');
+  nav.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', String(open));
+};
+
+/* ---------------------------------------------------------------- 검색 */
+
+const sInput = $('#search-input'), sBox = $('#search-results');
+let sTimer, sSeq = 0, sIdx = -1;
+
+function hideSearch() { sBox.hidden = true; sIdx = -1; }
+function searchItems() { return $$('.sr-item', sBox); }
+function highlight(i) {
+  const items = searchItems();
+  sIdx = items.length ? (i + items.length) % items.length : -1;
+  items.forEach((el, j) => el.classList.toggle('active', j === sIdx));
+  items[sIdx]?.scrollIntoView({ block: 'nearest' });
+}
+
+async function doSearch() {
+  const q = sInput.value.trim();
+  if (!q) return hideSearch();
+  const my = ++sSeq;
+  let d;
+  try { d = await api('search?q=' + enc(q)); } catch (e) { d = null; }
+  if (my !== sSeq) return;
+  if (!d) { sBox.innerHTML = '<div class="sr-empty">검색할 수 없습니다. 데이터 수집이 끝나면 다시 시도해 주세요.</div>'; sBox.hidden = false; return; }
+  const group = (label, items, fn) => (items.length ? `<div class="sr-group">${label}</div>${items.map(fn).join('')}` : '');
+  const html =
+    group('플레이어', d.residents, (r) => `<a class="sr-item" href="#/resident/${enc(r.name)}">${r.online ? dot(true) : ''}${head(r.name, 22)}<span>${esc(r.name)}</span><span class="sr-sub">${esc([r.town, r.nation].filter(Boolean).join(' · ') || '무소속')}</span></a>`) +
+    group('마을', d.towns, (t) => `<a class="sr-item" href="#/town/${enc(t.name)}"><span aria-hidden="true">🏘️</span><span>${esc(t.name)}</span><span class="sr-sub">${int(t.members)}명${t.nation ? ' · ' + esc(t.nation) : ''}</span></a>`) +
+    group('국가', d.nations, (n) => `<a class="sr-item" href="#/nation/${enc(n.name)}"><span aria-hidden="true">🏛️</span><span>${esc(n.name)}</span><span class="sr-sub">${int(n.members)}명 · ${n.towns}마을</span></a>`);
+  sBox.innerHTML = html || `<div class="sr-empty">‘${esc(q)}’에 맞는 결과가 없습니다.</div>`;
+  sBox.hidden = false;
+  sIdx = -1;
+}
+
+sInput.addEventListener('input', () => { clearTimeout(sTimer); sTimer = setTimeout(doSearch, 160); });
+sInput.addEventListener('focus', () => { if (sInput.value.trim() && sBox.innerHTML) sBox.hidden = false; });
+sInput.addEventListener('blur', () => setTimeout(hideSearch, 120));
+sBox.addEventListener('mousedown', (e) => e.preventDefault()); // 클릭 전에 blur 로 닫히지 않게
+sBox.addEventListener('click', () => { sInput.value = ''; sInput.blur(); hideSearch(); });
+sInput.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowDown') { e.preventDefault(); if (sBox.hidden) doSearch(); else highlight(sIdx + 1); }
+  else if (e.key === 'ArrowUp') { e.preventDefault(); highlight(sIdx - 1); }
+  else if (e.key === 'Escape') { hideSearch(); sInput.blur(); }
+  else if (e.key === 'Enter') {
+    e.preventDefault();
+    const items = searchItems();
+    const target = items[sIdx] || items[0];
+    if (target) { navigate(target.getAttribute('href')); sInput.value = ''; sInput.blur(); }
+  }
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === '/' && document.activeElement !== sInput && !/input|textarea/i.test(document.activeElement?.tagName)) {
+    e.preventDefault();
+    sInput.focus();
+  }
+});
+
+/* ---------------------------------------------------------------- 하단 상태 */
+
+async function updateStatus() {
+  try {
+    statusCache = await api('status');
+    const el = $('#footer-status');
+    if (!statusCache.ready) el.textContent = '첫 데이터 수집 중…';
+    else el.textContent = `마지막 갱신 ${ago(statusCache.fetchedAt)}${statusCache.lastError ? ' · 최근 수집 오류 있음' : ''}`;
+  } catch {
+    $('#footer-status').textContent = '트래커 서버 연결 끊김';
+  }
+}
+
+updateStatus().finally(() => route());
+setInterval(updateStatus, 60000);
