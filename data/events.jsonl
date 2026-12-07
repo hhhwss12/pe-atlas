@@ -932,3 +932,14 @@
 {"t":1796632896768,"type":"town_rank","r":"moonk1","tw":["예루살렘"],"v":"부관","v2":""}
 {"t":1796632896768,"type":"town_join","r":"RunamiYachiyo","tw":["예루살렘"],"to":"예루살렘"}
 {"t":1796632896768,"type":"nation_join","r":"RunamiYachiyo","na":["이스라엘"],"to":"이스라엘"}
+{"t":1796634076520,"type":"town_new","r":"zhtmak","tw":["오로라"],"na":["하치노스"]}
+{"t":1796634076520,"type":"town_gone","tw":["대구광역시"]}
+{"t":1796634076520,"type":"town_gone","tw":["빅맘"]}
+{"t":1796634076520,"type":"town_move","r":"ansorely","tw":["빅맘","오로라"],"from":"빅맘","to":"오로라"}
+{"t":1796634076520,"type":"town_move","r":"eletric817chair","tw":["빅맘","오로라"],"from":"빅맘","to":"오로라"}
+{"t":1796634076520,"type":"town_move","r":"FURSSY","tw":["빅맘","오로라"],"from":"빅맘","to":"오로라"}
+{"t":1796634076520,"type":"town_leave","r":"NPC144","tw":["대구광역시"],"from":"대구광역시"}
+{"t":1796634076520,"type":"town_move","r":"NZ10203040","tw":["빅맘","오로라"],"from":"빅맘","to":"오로라"}
+{"t":1796634076520,"type":"title","r":"RF_asin","v":"카사네","v2":""}
+{"t":1796634076520,"type":"town_move","r":"TEN_ALAM","tw":["빅맘","오로라"],"from":"빅맘","to":"오로라"}
+{"t":1796634076520,"type":"town_move","r":"zhtmak","tw":["빅맘","오로라"],"from":"빅맘","to":"오로라"}
