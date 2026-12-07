@@ -3,3 +3,9 @@
 {"t":1796613077253,"type":"nation_join","r":"Randomman7777","na":["에르디아_제국"],"to":"에르디아_제국"}
 {"t":1796614241692,"type":"nation_rank","r":"corgi77","na":["동로마_제국"],"v":"PVP","v2":""}
 {"t":1796617885607,"type":"resident_new","r":"33oldboy","tw":["Novosibirsk"],"na":["Soviet_Union"]}
+{"t":1796619082502,"type":"town_leave","r":"33oldboy","tw":["Novosibirsk"],"from":"Novosibirsk"}
+{"t":1796619082502,"type":"nation_leave","r":"33oldboy","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1796619082502,"type":"town_move","r":"Ac_Kannabi","tw":["Zaun","신_곰국"],"from":"Zaun","to":"신_곰국"}
+{"t":1796619082502,"type":"nation_move","r":"Ac_Kannabi","na":["Arcane","대한"],"from":"Arcane","to":"대한"}
+{"t":1796619082502,"type":"title","r":"Ac_Kannabi","v":"","v2":""}
+{"t":1796619082502,"type":"title","r":"Randomman7777","v":"&l훈련병단","v2":"랜덤"}
