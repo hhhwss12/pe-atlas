@@ -93,7 +93,7 @@
 "ONE_PIECE":[
 "alskapdiakd",
 "Covert,Empire_Of_India,대한제국,동로마_제국",
-"로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국"
+""
 ],
 "PSA":[
 "NPC30",
@@ -113,12 +113,12 @@
 "Soviet_Union":[
 "HexWrx2",
 "The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"Empire_Of_India,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국"
+"Covert,Empire_Of_India,ONE_PIECE,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국"
 ],
 "The_Covenant":[
 "Ludwig_H",
 "Soviet_Union,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"대한제국,동로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국"
+"대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국"
 ],
 "U.S.A":[
 "White_lyxxng",
@@ -298,12 +298,12 @@
 "오세아니아":[
 "ZXNM1295",
 "로마_제국,오스만제국",
-"Soviet_Union,The_Covenant,대한"
+"The_Covenant"
 ],
 "오스만제국":[
 "GamePlay1004",
 "로마_제국,오세아니아",
-"Soviet_Union,The_Covenant,대한"
+"Soviet_Union,The_Covenant,대한,몽골제국"
 ],
 "운하":[
 "NPC73",
@@ -146110,10 +146110,10 @@
 ""
 ],
 "RunamiYachiyo":[
-"",
-"",
-"",
-"",
+"예루살렘",
+"이스라엘",
+"부관",
+"부관",
 "",
 ""
 ],
@@ -316184,7 +316184,7 @@
 "moonk1":[
 "예루살렘",
 "이스라엘",
-"",
+"부관",
 "PVP, 군인, 부왕",
 "&a&l뭉슨생님",
 ""
