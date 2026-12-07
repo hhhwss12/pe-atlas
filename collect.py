@@ -11,6 +11,7 @@
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import shutil
 import sys
@@ -146,7 +147,12 @@ def build_site(store: core.Store) -> None:
     if SITE.exists():
         shutil.rmtree(SITE)
     shutil.copytree(STATIC, SITE / "static")
-    shutil.copy(STATIC / "index.html", SITE / "index.html")
+    # 디자인을 바꾸면 브라우저가 예전 CSS/JS 를 쓰지 않도록 내용 해시를 붙인다.
+    html = (STATIC / "index.html").read_text(encoding="utf-8")
+    for name in ("style.css", "app.js"):
+        h = hashlib.md5((STATIC / name).read_bytes()).hexdigest()[:8]
+        html = html.replace(f"static/{name}\"", f"static/{name}?v={h}\"")
+    (SITE / "index.html").write_text(html, encoding="utf-8")
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
     d = SITE / "data"
 
