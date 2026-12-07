@@ -201,6 +201,83 @@ async function searchLocal(q, per = 6) {
   };
 }
 
+/* ---------------------------------------------------------------- 관리자 데이터
+ * 사이트는 공개 정적 호스팅이라 관리자 데이터(data/admin.json)는 비밀번호로 암호화되어 있다.
+ * collect.py 의 encrypt_for_admin() 과 짝: PBKDF2 → HMAC-SHA256 키 흐름 XOR → zlib → JSON.
+ */
+
+const ADMIN_PW_KEY = 'pe-admin-pw';
+let adminCache = null; // { ver, data }
+
+const b64bytes = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+const concatBytes = (...arrs) => {
+  const out = new Uint8Array(arrs.reduce((n, a) => n + a.length, 0));
+  let o = 0;
+  for (const a of arrs) { out.set(a, o); o += a.length; }
+  return out;
+};
+
+async function adminDecrypt(box, password) {
+  const subtle = crypto.subtle;
+  if (!subtle) throw new ApiError('이 브라우저에서는 관리자 페이지를 열 수 없습니다.', 400);
+  const salt = b64bytes(box.salt), nonce = b64bytes(box.nonce), ct = b64bytes(box.ct), mac = b64bytes(box.mac);
+  const base = await subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveBits']);
+  const bits = new Uint8Array(await subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: box.iter }, base, 512));
+  const hmacKey = (raw) => subtle.importKey('raw', raw, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const [encKey, macKey] = await Promise.all([hmacKey(bits.slice(0, 32)), hmacKey(bits.slice(32))]);
+  const want = new Uint8Array(await subtle.sign('HMAC', macKey, concatBytes(nonce, ct)));
+  if (want.length !== mac.length || want.some((b, i) => b !== mac[i])) return null; // 비밀번호가 틀림
+  const blocks = await Promise.all(Array.from({ length: Math.ceil(ct.length / 32) }, (_, i) => {
+    const ctr = new Uint8Array(4);
+    new DataView(ctr.buffer).setUint32(0, i);
+    return subtle.sign('HMAC', encKey, concatBytes(nonce, ctr));
+  }));
+  const plain = new Uint8Array(ct.length);
+  blocks.forEach((blk, i) => {
+    const k = new Uint8Array(blk);
+    for (let j = 0; j < 32 && i * 32 + j < ct.length; j++) plain[i * 32 + j] = ct[i * 32 + j] ^ k[j];
+  });
+  const text = await new Response(new Blob([plain]).stream().pipeThrough(new DecompressionStream('deflate'))).text();
+  return JSON.parse(text);
+}
+
+async function loadAdminBox() {
+  try {
+    return await getJSON('admin.json');
+  } catch (e) {
+    if (e.status === 503) throw new ApiError('관리자 데이터가 아직 없습니다. PC 에 admin-password.txt 가 있는지 확인해 주세요.', 404);
+    throw e;
+  }
+}
+
+/* 저장된 비밀번호로 관리자 데이터를 푼다. 비밀번호가 없거나 틀리면 로그인 화면으로 보낸다. */
+async function adminData() {
+  if (adminCache && adminCache.ver === dataVersion) return adminCache.data;
+  const pw = sessionStorage.getItem(ADMIN_PW_KEY);
+  if (!pw) throw new ApiError('관리자 로그인이 필요합니다.', 401);
+  const data = await adminDecrypt(await loadAdminBox(), pw);
+  if (!data) {
+    sessionStorage.removeItem(ADMIN_PW_KEY);
+    throw new ApiError('비밀번호가 바뀌었습니다. 다시 로그인해 주세요.', 401);
+  }
+  adminCache = { ver: dataVersion, data };
+  return data;
+}
+
+async function adminLogin(pw) {
+  const data = await adminDecrypt(await loadAdminBox(), pw);
+  if (!data) return false;
+  sessionStorage.setItem(ADMIN_PW_KEY, pw);
+  adminCache = { ver: dataVersion, data };
+  return true;
+}
+
+function adminLogout() {
+  sessionStorage.removeItem(ADMIN_PW_KEY);
+  adminCache = null;
+  navigate('#/admin');
+}
+
 async function api(path) {
   const i = path.indexOf('?');
   const p = i < 0 ? path : path.slice(0, i);
@@ -244,6 +321,14 @@ async function api(path) {
       return detail('n', q.get('name') || '');
     case 'resident':
       return detail('r', q.get('name') || '');
+    case 'alliances':
+      return adminData();
+    case 'alliance': {
+      const want = (q.get('name') || '').toLowerCase();
+      const a = (await adminData()).rows.find((x) => x.name.toLowerCase() === want);
+      if (!a) throw new ApiError('동맹체를 찾을 수 없습니다.', 404);
+      return a;
+    }
   }
   throw new ApiError('알 수 없는 데이터 경로입니다.', 404);
 }
@@ -279,6 +364,10 @@ const EVENT_DEFS = {
   nation_new: (e) => ['국가 설립', 'tag-green', ln(e.na?.[0])],
   nation_gone: () => ['국가 해체', 'tag-red', ''],
   nation_leader: (e) => ['지도자 변경', 'tag-blue', `${lr(e.from)}<span class="arrow">→</span>${lr(e.to)}`],
+  nation_ally: (e) => ['동맹 체결', 'tag-green', `<span class="arrow">↔</span>${ln(e.na?.[1])}`],
+  nation_unally: (e) => ['동맹 해제', 'tag-red', `<span class="arrow">↔</span>${ln(e.na?.[1])}`],
+  nation_enemy: (e) => ['적대 선언', 'tag-red', `<span class="arrow">→</span>${ln(e.na?.[1])}`],
+  nation_unenemy: (e) => ['적대 해제', 'tag-blue', `<span class="arrow">→</span>${ln(e.na?.[1])}`],
 };
 
 function eventSubject(e) {
@@ -717,6 +806,7 @@ const ACTIVITY_FILTERS = {
   title: ['칭호', 'title'],
   new: ['신규 주민', 'resident_new'],
   gov: ['마을·국가 변화', 'town_new,town_gone,town_mayor,town_nation,nation_new,nation_gone,nation_leader'],
+  diplo: ['외교', 'nation_ally,nation_unally,nation_enemy,nation_unenemy'],
 };
 
 async function pageActivity() {
@@ -957,6 +1047,183 @@ async function pageNation(name) {
   return { html, title: n.name, mount: () => wireRefresh('nation', n.name) };
 }
 
+/* ---------------------------------------------------------------- 페이지: 관리자 · 동맹체 */
+
+const la = (n) => (n ? `<a class="lk lk-nation" href="#/admin/alliance/${enc(n)}">${esc(n)}</a>` : '<span class="muted">없음</span>');
+const ALLIANCE_FILE_HELP = '동맹체는 수집하는 PC 의 <span class="mono">alliances.json</span> 에 이름과 국가 목록을 적어 정합니다. 저장하면 다음 수집(최대 10분) 때 반영됩니다.';
+
+/* 로그인되어 있으면 page 를, 아니면 비밀번호 입력 화면을 보여준다. */
+async function adminGate(page) {
+  try {
+    const p = await page();
+    p.html = `<div class="admin-bar"><span class="tag tag-purple">🔒 관리자</span><button class="btn btn-sm" type="button" id="admin-logout">로그아웃</button></div>` + p.html;
+    const mount = p.mount;
+    p.mount = () => { $('#admin-logout').onclick = adminLogout; mount?.(); };
+    return p;
+  } catch (e) {
+    if (e.status !== 401) throw e;
+    return pageAdminLogin(e.message === '관리자 로그인이 필요합니다.' ? '' : e.message);
+  }
+}
+
+function pageAdminLogin(msg = '') {
+  const html = `
+  <section class="card admin-login">
+    <div class="admin-lock" aria-hidden="true">🔒</div>
+    <h1>관리자</h1>
+    <p class="muted">동맹체 현황을 보려면 비밀번호를 입력하세요.</p>
+    <form id="admin-form" autocomplete="off">
+      <input class="filter" id="admin-pw" type="password" placeholder="비밀번호" aria-label="관리자 비밀번호" autocomplete="current-password" required>
+      <button class="btn" type="submit" id="admin-submit">들어가기</button>
+    </form>
+    <div class="admin-msg" id="admin-msg" role="alert">${esc(msg)}</div>
+  </section>`;
+  const mount = () => {
+    const form = $('#admin-form'), input = $('#admin-pw'), out = $('#admin-msg'), btn = $('#admin-submit');
+    input.focus();
+    form.onsubmit = async (ev) => {
+      ev.preventDefault();
+      btn.disabled = true;
+      out.textContent = '확인 중…';
+      try {
+        if (await adminLogin(input.value)) return route({ keepScroll: true });
+        out.textContent = '비밀번호가 맞지 않습니다.';
+        input.select();
+      } catch (e) {
+        out.textContent = e.message || '확인하지 못했습니다.';
+      } finally {
+        btn.disabled = false;
+      }
+    };
+  };
+  return { html, title: '관리자', mount };
+}
+
+/* 비율 막대: 값/최대값 */
+const share = (v, max) => `<div class="share"><i style="width:${max > 0 ? Math.max(2, Math.round((v / max) * 100)) : 0}%"></i></div>`;
+
+async function pageAlliances() {
+  const d = await api('alliances');
+  const rows = d.rows;
+  const maxAssets = Math.max(0, ...rows.map((a) => a.assets));
+  const editHelp = ALLIANCE_FILE_HELP;
+  const cards = rows.map((a) => `
+    <a class="card alliance-card" href="#/admin/alliance/${enc(a.name)}">
+      <div class="card-head"><h2 class="card-title">${esc(a.name)}</h2><span class="pill">${a.count}개국</span></div>
+      ${a.note ? `<div class="card-sub" style="margin:-6px 0 10px">${esc(a.note)}</div>` : ''}
+      <div class="alliance-big"><span class="num">${short(a.assets)}</span><span class="muted">총 자산</span></div>
+      ${share(a.assets, maxAssets)}
+      <div class="alliance-meta">
+        <span>${dot(a.online > 0)}접속 <b class="num">${int(a.online)}</b>명</span>
+        <span>주민 <b class="num">${int(a.members)}</b>명</span>
+        <span>국고 <b class="num">${short(a.nationBank)}</b></span>
+      </div>
+      <div class="alliance-flags">${a.nations.map((n) => `<span class="chip">${esc(n.name)}</span>`).join('')}</div>
+    </a>`);
+  const table = `
+    <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>동맹체</th><th class="r">국가</th><th class="r">주민</th><th class="r">접속</th><th class="r">국고 합계</th><th class="r">마을 금고</th><th class="r">주민 잔고</th><th class="r">총 자산</th></tr></thead>
+    <tbody>${[...rows].sort((x, y) => y.assets - x.assets).map((a, i) => `<tr><td class="num muted">${i + 1}</td><td>${la(a.name)}</td>
+      <td class="r num">${a.count}</td><td class="r num">${int(a.members)}</td><td class="r num">${int(a.online)}</td>
+      <td class="r num">${gold(a.nationBank)}</td><td class="r num">${gold(a.townBank)}</td><td class="r num">${gold(a.residentCash)}</td><td class="r num"><b>${gold(a.assets)}</b></td></tr>`).join('')}</tbody></table></div>`;
+  const detected = d.detected || [];
+  const html = `
+  <section class="hero"><h1>동맹체 현황</h1><p>${ago(d.fetchedAt)} 기준 · ${editHelp}</p></section>
+  ${rows.length ? `
+  <div class="grid g3">${cards.join('')}</div>
+  <section class="card" style="margin-top:16px">
+    <div class="card-head"><h2 class="card-title">동맹체 비교</h2><span class="card-sub">총 자산 = 국고 + 마을 금고 + 주민 잔고</span></div>
+    ${table}
+  </section>` : `<section class="card"><div class="empty">아직 정한 동맹체가 없습니다.<br><span class="muted">${editHelp}</span></div></section>`}
+  <section class="card" style="margin-top:16px">
+    <div class="card-head"><div><h2 class="card-title">게임 안 동맹 관계</h2><div class="card-sub">서로 동맹으로 등록한 국가끼리 이은 무리입니다. 동맹체를 정할 때 참고하세요.</div></div></div>
+    ${detected.length ? detected.map((g) => `<div class="chips" style="margin-bottom:10px">${g.map((n) => `<span class="chip">${ln(n)}</span>`).join('')}</div>`).join('') : '<div class="empty">서로 동맹인 국가가 없습니다.</div>'}
+  </section>`;
+  return { html, title: '동맹체' };
+}
+
+async function pageAlliance(name) {
+  const a = await api('alliance?name=' + enc(name));
+  const maxAssets = Math.max(0, ...a.nations.map((n) => n.assets));
+  const nationRows = a.nations.map((n, i) => `<tr><td class="num muted">${i + 1}</td><td>${ln(n.name)}</td><td>${lr(n.leader)}</td>
+    <td class="r num">${int(n.members)}</td><td class="r num">${n.online ? `<span style="color:var(--green)">${int(n.online)}</span>` : '0'}</td><td class="r num">${int(n.towns)}</td>
+    <td class="r num">${gold(n.balance)}</td><td class="r num">${gold(n.residentCash)}</td><td class="r num"><b>${gold(n.assets)}</b>${share(n.assets, maxAssets)}</td></tr>`);
+  const byNation = {};
+  for (const r of a.onlineMembers) (byNation[r.nation || ''] ||= []).push(r);
+  const onlineHTML = a.onlineMembers.length
+    ? Object.entries(byNation).sort((x, y) => y[1].length - x[1].length).map(([nat, list]) => `
+      <div class="box-k" style="margin:4px 0 8px">${nat ? ln(nat) : '<span class="muted">무소속</span>'} <span class="tag tag-green">${list.length}</span></div>
+      <div class="chips" style="margin-bottom:12px">${list.map((r) => `<a class="chip" href="#/resident/${enc(r.name)}" title="${esc(r.town || '')}">${head(r.name, 18)}${esc(r.name)}</a>`).join('')}</div>`).join('')
+    : '<div class="empty">지금 접속한 사람이 없습니다.</div>';
+  const chipList = (list) => (list.length ? `<div class="chips">${list.map((x) => `<span class="chip">${ln(x)}</span>`).join('')}</div>` : '<span class="muted">없음</span>');
+
+  const html = `
+  <nav class="crumbs"><a href="#/admin">동맹체 현황</a>›<b>${esc(a.name)}</b></nav>
+
+  <section class="card">
+    <div class="profile">
+      ${letterAvatar(a.name, 'nation')}
+      <div class="profile-main">
+        <div class="profile-title">
+          <h1>${esc(a.name)}</h1>
+          <div class="badges">
+            <span class="tag tag-blue">${a.count}개국</span>
+            ${a.online ? `<span class="tag tag-green">● ${int(a.online)}명 접속 중</span>` : '<span class="tag tag-gray">접속자 없음</span>'}
+          </div>
+        </div>
+        ${a.note ? `<div class="muted" style="margin-top:6px">${esc(a.note)}</div>` : ''}
+        <div class="facts">
+          ${fact('국가 수', `${a.count}개`)}
+          ${fact('마을 수', `${int(a.towns)}개`)}
+          ${fact('주민 수', `${int(a.members)}명`)}
+          ${fact('접속 중', `${int(a.online)}명`)}
+          ${fact('총 클레임', `<span class="num">${int(a.claims)}</span> 청크`)}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  ${a.missing.length ? `<section class="card warn-card" style="margin-top:16px">서버에서 찾지 못한 국가: ${a.missing.map(esc).join(', ')} <span class="muted">· 이름이 바뀌었거나 해체되었을 수 있습니다. PC 의 alliances.json 을 확인해 주세요.</span></section>` : ''}
+
+  <div class="grid g4" style="margin-top:16px">
+    ${stat('💎', '총 자산', short(a.assets), gold(a.assets), '국고 + 마을 금고 + 주민 잔고')}
+    ${stat('🏦', '국고 합계', short(a.nationBank), gold(a.nationBank), `국가 평균 ${short(a.count ? a.nationBank / a.count : 0)}`)}
+    ${stat('🏘️', '마을 금고 합계', short(a.townBank), gold(a.townBank), `마을 평균 ${short(a.towns ? a.townBank / a.towns : 0)}`)}
+    ${stat('👥', '주민 잔고 합계', short(a.residentCash), gold(a.residentCash), `1인 평균 ${short(a.members ? a.residentCash / a.members : 0)}`)}
+  </div>
+
+  <section class="card" style="margin-top:16px">
+    <div class="card-head"><h2 class="card-title">소속 국가</h2><span class="pill">${a.count}개국</span></div>
+    <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>국가</th><th>지도자</th><th class="r">주민</th><th class="r">접속</th><th class="r">마을</th><th class="r">국고</th><th class="r">주민 잔고</th><th class="r">총 자산</th></tr></thead>
+    <tbody>${nationRows.join('')}</tbody></table></div>
+  </section>
+
+  <div class="split">
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">접속 중인 사람</h2><span class="pill">${a.onlineMembers.length}명</span></div>
+      ${onlineHTML}
+    </section>
+    <div class="stack">
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">동맹체 부자 순위</h2></div>
+        ${rankRows(a.topResidents.slice(0, 10), (r) => `${head(r.name, 22)}<span class="rank-name">${lr(r.name)}</span> <span class="muted">${esc(r.nation || '')}</span>`, (r) => gold(r.balance))}
+      </section>
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">외교</h2></div>
+        <div class="box-k" style="margin-bottom:8px">동맹체 밖 동맹국 <span class="tag tag-green">${a.outsideAllies.length}</span></div>
+        ${chipList(a.outsideAllies)}
+        <div class="box-k" style="margin:16px 0 8px">적대국 <span class="tag tag-red">${a.enemies.length}</span></div>
+        ${chipList(a.enemies)}
+      </section>
+    </div>
+  </div>
+
+  <section class="card" style="margin-top:16px">
+    <div class="card-head"><h2 class="card-title">외교·지도부 변화</h2><span class="pill">최근 ${a.events.length}건</span></div>
+    <div class="chips-scroll">${eventList(a.events, '기록된 변화가 없습니다')}</div>
+  </section>`;
+  return { html, title: a.name };
+}
+
 /* ---------------------------------------------------------------- 페이지: 주민 */
 
 async function pageResident(name) {
@@ -1019,6 +1286,8 @@ const routes = [
   [/^\/town\/([^/]+)\/?$/, pageTown],
   [/^\/nation\/([^/]+)\/?$/, pageNation],
   [/^\/resident\/([^/]+)\/?$/, pageResident],
+  [/^\/admin\/?$/, () => adminGate(pageAlliances)],
+  [/^\/admin\/alliance\/([^/]+)\/?$/, (name) => adminGate(() => pageAlliance(name))],
 ];
 
 const stateHTML = (title, body, loader = false) =>

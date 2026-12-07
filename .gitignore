@@ -3,3 +3,6 @@ __pycache__/
 *.tmp
 publish.log
 publish.log.old
+# 관리자 전용: 이 PC 에만 둔다
+alliances.json
+admin-password.txt

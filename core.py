@@ -237,7 +237,15 @@ def compact_snapshot(towns, nations, residents) -> dict:
             if r.get("name")
         },
         "t": {t["name"]: [t.get("mayor") or "", t.get("nation") or ""] for t in towns if t.get("name")},
-        "n": {n["name"]: [n.get("leader") or ""] for n in nations if n.get("name")},
+        "n": {
+            n["name"]: [
+                n.get("leader") or "",
+                ",".join(sorted(split_list(n.get("allies")))),
+                ",".join(sorted(split_list(n.get("enemies")))),
+            ]
+            for n in nations
+            if n.get("name")
+        },
     }
 
 
@@ -265,7 +273,7 @@ def diff_snapshots(prev: dict, cur: dict, t: int) -> list[dict]:
         events.append(e)
 
     pn, cn = prev["n"], cur["n"]
-    for name, (leader,) in cn.items():
+    for name, (leader, *_) in cn.items():
         if name not in pn:
             ev("nation_new", r=leader, na=[name])
         elif pn[name][0] != leader:
@@ -273,6 +281,27 @@ def diff_snapshots(prev: dict, cur: dict, t: int) -> list[dict]:
     for name in pn:
         if name not in cn:
             ev("nation_gone", na=[name])
+
+    # 동맹/적대 변화. 예전 스냅샷에는 이 필드가 없으므로 양쪽 모두 있을 때만 비교한다.
+    if pn and all(len(v) >= 3 for v in pn.values()):
+        def ally_pairs(snap):
+            return {tuple(sorted((a, b))) for a, v in snap.items() for b in split_list(v[1]) if b in snap and b != a}
+
+        def enemy_pairs(snap):
+            return {(a, b) for a, v in snap.items() for b in split_list(v[2]) if b in snap and b != a}
+
+        p_al, c_al = ally_pairs(pn), ally_pairs(cn)
+        for a, b in sorted(c_al - p_al):
+            ev("nation_ally", na=[a, b])
+        for a, b in sorted(p_al - c_al):
+            if a in cn and b in cn:  # 국가가 사라져 끊긴 동맹은 nation_gone 으로 충분하다
+                ev("nation_unally", na=[a, b])
+        p_en, c_en = enemy_pairs(pn), enemy_pairs(cn)
+        for a, b in sorted(c_en - p_en):
+            ev("nation_enemy", na=[a, b])
+        for a, b in sorted(p_en - c_en):
+            if a in cn and b in cn:
+                ev("nation_unenemy", na=[a, b])
 
     pt, ct = prev["t"], cur["t"]
     town_nation_changed = set()

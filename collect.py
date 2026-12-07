@@ -11,11 +11,15 @@
 """
 from __future__ import annotations
 
+import base64
 import hashlib
+import hmac
 import json
+import os
 import shutil
 import sys
 import time
+import zlib
 from pathlib import Path
 
 import core
@@ -24,6 +28,10 @@ from core import Snapshot, log, num, split_list
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "site"
 STATIC = ROOT / "static"
+# 관리자 전용. 두 파일 모두 이 PC 에만 두고 GitHub 에 올리지 않는다(.gitignore).
+ALLIANCE_FILE = ROOT / "alliances.json"  # 직접 정하는 동맹체 목록
+ADMIN_PASSWORD_FILE = ROOT / "admin-password.txt"  # 관리자 페이지 비밀번호
+ADMIN_ITER = 200_000  # PBKDF2 반복 횟수. static/app.js 는 파일에 적힌 값을 쓴다.
 
 # 조각 파일 개수. static/app.js 의 SHARDS 와 같아야 한다.
 SHARDS = {"t": 64, "n": 16, "r": 1024}
@@ -31,6 +39,10 @@ INTERVAL_SEC = 600  # 워크플로 예약 주기(표시용)
 RES_RANK_TOP = 1000
 EVENTS_RECENT = 3000
 EV_CAP = {"r": 200, "t": 300, "n": 300}
+ALLIANCE_EVENT_TYPES = {
+    "nation_ally", "nation_unally", "nation_enemy", "nation_unenemy",
+    "nation_new", "nation_gone", "nation_leader", "town_nation",
+}
 RESIDENT_FROM_TO = {"town_mayor", "nation_leader"}  # from/to 가 주민 이름인 활동
 
 
@@ -46,6 +58,33 @@ def shard(name: str, n: int) -> int:
 def write(path: Path, obj) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def admin_password() -> str:
+    pw = os.environ.get("PE_ADMIN_PASSWORD", "")
+    if not pw and ADMIN_PASSWORD_FILE.exists():
+        pw = ADMIN_PASSWORD_FILE.read_text(encoding="utf-8-sig")
+    return pw.strip()
+
+
+def encrypt_for_admin(obj, password: str) -> dict:
+    """관리자 데이터를 비밀번호로 암호화한다. 사이트는 공개 정적 호스팅이라 이 방법으로만 숨길 수 있다.
+
+    PBKDF2-HMAC-SHA256 으로 키 64바이트(암호화 32 + 검증 32)를 만들고,
+    HMAC-SHA256(키, nonce || 블록번호) 를 키 흐름으로 XOR 한 뒤 HMAC 으로 변조와 비밀번호를 검증한다.
+    표준 라이브러리만으로 만들 수 있고 브라우저 WebCrypto 로 풀 수 있다. static/app.js 의 adminDecrypt() 와 짝이다.
+    """
+    plain = zlib.compress(json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode("utf-8"), 9)
+    salt, nonce = os.urandom(16), os.urandom(16)
+    key = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, ADMIN_ITER, 64)
+    enc_key, mac_key = key[:32], key[32:]
+    stream = bytearray()
+    for i in range((len(plain) + 31) // 32):
+        stream += hmac.new(enc_key, nonce + i.to_bytes(4, "big"), hashlib.sha256).digest()
+    ct = bytes(a ^ b for a, b in zip(plain, stream))
+    mac = hmac.new(mac_key, nonce + ct, hashlib.sha256).digest()
+    b64 = lambda b: base64.b64encode(b).decode("ascii")
+    return {"v": 1, "iter": ADMIN_ITER, "salt": b64(salt), "nonce": b64(nonce), "ct": b64(ct), "mac": b64(mac)}
 
 
 def index_events(events: list[dict]):
@@ -112,6 +151,109 @@ def nation_detail(s: Snapshot, n: dict, events: list) -> dict:
     }
 
 
+def detect_ally_groups(s: Snapshot) -> list[list[str]]:
+    """게임 안에서 서로 동맹인 국가끼리 이어 묶은 무리. 동맹체를 정할 때 참고용으로 보여준다."""
+    allies = {k: {a.lower() for a in split_list(n.get("allies")) if a.lower() in s.nations and a.lower() != k}
+              for k, n in s.nations.items()}
+    mutual = {k: {a for a in v if k in allies[a]} for k, v in allies.items()}
+    seen: set[str] = set()
+    groups: list[list[str]] = []
+    for start in sorted(mutual):
+        if start in seen or not mutual[start]:
+            continue
+        group, stack = set(), [start]
+        while stack:
+            x = stack.pop()
+            if x not in group:
+                group.add(x)
+                stack.extend(mutual[x] - group)
+        seen |= group
+        rows = sorted((s.nations[k] for k in group), key=lambda n: (-int(n.get("memberCount") or 0), n["name"]))
+        groups.append([n["name"] for n in rows])
+    groups.sort(key=lambda g: (-len(g), g[0]))
+    return groups
+
+
+def load_alliance_config() -> list[dict]:
+    """alliances.json(직접 정하는 동맹체 목록)을 읽는다. 잘못된 항목은 건너뛴다."""
+    try:
+        cfg = json.loads(ALLIANCE_FILE.read_text(encoding="utf-8-sig"))
+    except FileNotFoundError:
+        return []
+    except (OSError, ValueError) as e:
+        log(f"alliances.json 을 읽지 못했습니다: {e}")
+        return []
+    out, seen = [], set()
+    for a in cfg.get("alliances", []) if isinstance(cfg, dict) else []:
+        if not isinstance(a, dict):
+            continue
+        name = str(a.get("name") or "").strip()
+        nations = [str(x).strip() for x in a.get("nations") or [] if str(x).strip()]
+        if not name or not nations or name.lower() in seen:
+            continue
+        seen.add(name.lower())
+        out.append({"name": name, "nations": nations, "note": str(a.get("note") or "").strip()})
+    return out
+
+
+def build_alliances(s: Snapshot) -> tuple[list[dict], dict[str, list[str]]]:
+    """alliances.json 에 적은 국가들을 묶어 동맹체별 합계를 낸다.
+
+    돌려주는 값: (동맹체 목록, 국가 소문자 이름 → 속한 동맹체 이름들)
+    """
+    out: list[dict] = []
+    of: dict[str, list[str]] = {}
+    # 손으로 적은 이름도 맞춰 준다: 대소문자, 공백↔밑줄, 끝의 마침표("U.S.A." → U.S.A) 차이는 무시한다.
+    def norm(x: str) -> str:
+        return "_".join(x.replace("_", " ").split()).rstrip(".").lower()
+
+    by_norm = {norm(n["name"]): k for k, n in s.nations.items()}
+    for cfg in load_alliance_config():
+        keys, missing = [], []
+        for nm in cfg["nations"]:
+            k = s.nations.get(nm.lower()) and nm.lower() or by_norm.get(norm(nm))
+            if k:
+                if k not in keys:
+                    keys.append(k)
+            else:
+                missing.append(nm)
+        rows = sorted((s.nation_row(s.nations[k]) for k in keys), key=lambda r: (-r["assets"], r["name"]))
+        towns = [t for k in keys for t in s.nation_towns.get(k, [])]
+        residents = [r for t in towns for r in s.town_members.get(t["name"].lower(), [])]
+        residents.sort(key=lambda r: -num(r.get("balance")))
+        online = [r for r in residents if r["name"].lower() in s.online_set]
+        names = {r["name"] for r in rows}
+        allies = sorted({x for k in keys for x in split_list(s.nations[k].get("allies"))
+                         if x.lower() in s.nations and x not in names})
+        enemies = sorted({x for k in keys for x in split_list(s.nations[k].get("enemies"))
+                          if x.lower() in s.nations and x not in names})
+        for r in rows:
+            r["online"] = sum(1 for p in online if (p.get("nation") or "") == r["name"])
+            r["residentCash"] = sum(num(p.get("balance")) for p in residents if (p.get("nation") or "") == r["name"])
+        out.append({
+            "name": cfg["name"],
+            "note": cfg["note"],
+            "nations": rows,
+            "missing": missing,  # 서버에 없는 국가 이름(오타나 해체)
+            "count": len(rows),
+            "members": sum(r["members"] for r in rows),
+            "towns": len(towns),
+            "claims": sum(r["claims"] for r in rows),
+            "nationBank": sum(r["balance"] for r in rows),
+            "townBank": sum(num(t.get("balance")) for t in towns),
+            "residentCash": sum(num(r.get("balance")) for r in residents),
+            "assets": sum(r["assets"] for r in rows),
+            "online": len(online),
+            "onlineMembers": [s.res_brief(r) for r in online],
+            "topResidents": [s.res_brief(r) for r in residents[:15]],
+            "outsideAllies": allies,
+            "enemies": enemies,
+        })
+        for k in keys:
+            of.setdefault(k, []).append(cfg["name"])
+    return out, of
+
+
 def resident_detail(s: Snapshot, r: dict, events: list) -> dict:
     town = s.towns.get((r.get("town") or "").lower())
     return {
@@ -171,13 +313,31 @@ def build_site(store: core.Store) -> None:
     write(d / "towns.json", {"rows": [s.town_row(t) for t in s.towns.values()]})
     write(d / "nations.json", {"rows": [s.nation_row(n) for n in s.nations.values()]})
     write(d / "online.json", online_payload(s))
+    by_r, by_t, by_n = index_events(store.events)
+
+    # 관리자 페이지: 동맹체 현황. 비밀번호가 없으면 만들지 않는다.
+    password = admin_password()
+    if password:
+        alliances, _ = build_alliances(s)
+        for a in alliances:
+            # 동맹체 국가들의 외교·지도부 변화만 모은다.
+            seen_ev, evs = set(), []
+            for r in a["nations"]:
+                for e in by_n.get(r["name"], []):
+                    if e["type"] in ALLIANCE_EVENT_TYPES and id(e) not in seen_ev:
+                        seen_ev.add(id(e))
+                        evs.append(e)
+            evs.sort(key=lambda e: -e["t"])
+            a["events"] = evs[:100]
+        admin = {"rows": alliances, "detected": detect_ally_groups(s), "fetchedAt": s.fetched_at}
+        write(d / "admin.json", encrypt_for_admin(admin, password))
+
     write(d / "search.json", {
         "r": [[r["name"], r.get("town") or "", r.get("nation") or ""] for r in s.residents.values()],
         "t": [[t["name"], t.get("nation") or "", int(t.get("memberCount") or 0)] for t in s.towns.values()],
         "n": [[n["name"], int(n.get("memberCount") or 0), s.nation_stats[k]["towns"]] for k, n in s.nations.items()],
     })
 
-    by_r, by_t, by_n = index_events(store.events)
     groups = {
         "t": (s.towns, lambda o: town_detail(s, o, by_t.get(o["name"], []))),
         "n": (s.nations, lambda o: nation_detail(s, o, by_n.get(o["name"], []))),
