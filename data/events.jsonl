@@ -972,3 +972,5 @@
 {"t":1796638888090,"type":"town_join","r":"HanE__","tw":["Texas"],"to":"Texas"}
 {"t":1796638888090,"type":"nation_join","r":"HanE__","na":["U.S.A"],"to":"U.S.A"}
 {"t":1796638888090,"type":"title","r":"The_wild_NaYoOn","v":"&4&l반포티까지 D-24","v2":"&c&L나윤"}
+{"t":1796639484498,"type":"nation_rank","r":"Dudagy","na":["대한제국"],"v":"PVP","v2":""}
+{"t":1796639484498,"type":"title","r":"The_wild_NaYoOn","v":"&4&l나윤","v2":"&4&l반포티까지 D-24"}
