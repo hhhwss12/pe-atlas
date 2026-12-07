@@ -364,7 +364,7 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
   }
   .nav.open { display: flex; }
   .nav a { padding: 11px 12px; }
-  .g3, .g2 { grid-template-columns: 1fr; }
+  .g3, .g2 { grid-template-columns: minmax(0, 1fr); }
   .hero h1 { font-size: 27px; }
   .stat-value { font-size: 22px; }
   .ev { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; }

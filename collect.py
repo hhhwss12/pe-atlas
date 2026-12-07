@@ -23,6 +23,7 @@ import zlib
 from pathlib import Path
 
 import core
+import spend
 from core import Snapshot, log, num, split_list
 
 ROOT = Path(__file__).resolve().parent
@@ -271,7 +272,8 @@ def load_alliance_config() -> list[dict]:
         if not name or not nations or name.lower() in seen:
             continue
         seen.add(name.lower())
-        out.append({"name": name, "nations": nations, "note": str(a.get("note") or "").strip()})
+        out.append({"name": name, "nations": nations, "note": str(a.get("note") or "").strip(),
+                    "watch": bool(a.get("watch"))})
     return out
 
 
@@ -312,6 +314,7 @@ def build_alliances(s: Snapshot) -> tuple[list[dict], dict[str, list[str]]]:
         out.append({
             "name": cfg["name"],
             "note": cfg["note"],
+            "watch": cfg["watch"],  # 돈 쓰임새를 추적하는 감시 대상
             "nations": rows,
             "missing": missing,  # 서버에 없는 국가 이름(오타나 해체)
             "count": len(rows),
@@ -409,6 +412,13 @@ def build_site(store: core.Store) -> None:
             evs.sort(key=lambda e: -e["t"])
             a["events"] = evs[:100]
         attach_cash_changes(alliances, update_admin_history(alliances, s.fetched_at), s.fetched_at)
+        try:
+            spend_rows = spend.track(s, alliances, s.fetched_at)
+            for a in alliances:
+                if a["watch"]:
+                    a["spend"] = spend.summarize(spend_rows, a, s, s.fetched_at)
+        except Exception as e:  # 추적이 실패해도 사이트는 만든다
+            log(f"돈 쓰임새 추적 실패: {e}")
         admin ={"rows": alliances, "detected": detect_ally_groups(s), "fetchedAt": s.fetched_at}
         write(d / "admin.json", encrypt_for_admin(admin, password))
 

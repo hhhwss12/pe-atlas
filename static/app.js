@@ -1134,6 +1134,98 @@ function cashChart(series) {
   <div class="flow-legend" style="margin-top:8px">${lines.map(([, c, , n]) => `<span><i style="background:${c}"></i>${n}</span>`).join('')}</div>`;
 }
 
+/* ---------- 감시 동맹: 돈 쓰임새(추정) */
+
+const SPEND_KIND = {
+  buy: ['거래소 구매', 'tag-blue'],
+  pay: ['송금', 'tag-yellow'],
+  town_deposit: ['마을 금고 입금', 'tag-green'],
+  nation_deposit: ['국가 금고 입금', 'tag-green'],
+  other: ['기타 지출', 'tag-gray'],
+  sell: ['거래소 판매', 'tag-purple'],
+  claim: ['땅 확장', 'tag-green'],
+};
+const itemLabel = (it) => (it ? `${esc(it.name)}${it.amount > 1 ? ` <span class="muted">×${it.amount}</span>` : ''}${it.ench?.length ? ` <span class="muted" style="font-size:12px">(${esc(it.ench.join(', '))})</span>` : ''}` : '');
+
+function spendEventRow(e) {
+  const [label, cls] = SPEND_KIND[e.kind] || [e.kind, 'tag-gray'];
+  let detail = '';
+  if (e.kind === 'buy') detail = (e.items || [e.item]).map(itemLabel).join(' + ') + (e.from ? ` <span class="muted">← ${esc(e.from)}</span>` : '');
+  else if (e.kind === 'sell') detail = itemLabel(e.item);
+  else if (e.kind === 'pay') detail = `<span class="arrow">→</span>${e.to.map(lr).join(', ')}${e.toN ? ` <span class="muted">(${esc(e.toN)})</span>` : ''}${e.ambiguous ? ' <span class="muted">· 후보 여럿</span>' : ''}`;
+  else if (e.kind === 'town_deposit') detail = lt(e.town);
+  else if (e.kind === 'nation_deposit') detail = ln(e.n);
+  else if (e.kind === 'claim') detail = `${lt(e.town)} +${int(e.chunks)} 청크${e.amt > 0 ? ` <span class="muted">· 금고 -${short(e.amt)}</span>` : ''}`;
+  const who = e.r ? `${head(e.r, 20)}${lr(e.r)}` : lt(e.town);
+  const money = e.kind === 'claim' ? '' : `<b class="num ${e.kind === 'sell' ? 'delta up' : ''}">${e.kind === 'sell' ? '+' : '-'}${short(e.amt)}</b>`;
+  return `<div class="ev">
+    <div class="ev-sub">${who}</div>
+    <span class="tag ${cls}">${label}</span>
+    <div class="ev-detail">${money} ${detail}</div>
+    <time datetime="${new Date(e.t).toISOString()}" title="${esc(fullDate(e.t))}">${ago(e.t)}</time>
+  </div>`;
+}
+
+function spendSection(sp) {
+  if (!sp) return '';
+  const kinds = ['buy', 'pay', 'town_deposit', 'nation_deposit', 'other', 'sell'];
+  const cell = (v) => (v && v[1] ? `${gold(v[0])} <span class="muted">· ${int(v[1])}건</span>` : '<span class="muted">-</span>');
+  const totalRows = kinds.map((k) => `<tr><td><span class="tag ${SPEND_KIND[k][1]}">${SPEND_KIND[k][0]}</span></td><td class="r num">${cell(sp.day[k])}</td><td class="r num">${cell(sp.week[k])}</td></tr>`).join('')
+    + `<tr><td><span class="tag tag-green">땅 확장</span></td><td class="r num">${sp.day.claim[0] ? `+${int(sp.day.claim[0])} 청크` : '<span class="muted">-</span>'}</td><td class="r num">${sp.week.claim[0] ? `+${int(sp.week.claim[0])} 청크` : '<span class="muted">-</span>'}</td></tr>`;
+  const spentSum = (t) => ['buy', 'pay', 'town_deposit', 'nation_deposit', 'other'].reduce((n, k) => n + (t[k]?.[0] || 0), 0);
+  const itemsTable = (rows, empty) => (rows.length
+    ? `<div class="table-wrap"><table class="tbl"><thead><tr><th>물건</th><th class="r">건수</th><th class="r">개수</th><th class="r">금액</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${esc(r.name)}</td><td class="r num">${int(r.count)}</td><td class="r num">${int(r.qty)}</td><td class="r num">${gold(r.total)}</td></tr>`).join('')}</tbody></table></div>`
+    : `<div class="empty">${empty}</div>`);
+  const kindsOf = (by) => Object.entries(by).sort((x, y) => y[1] - x[1]).map(([k, v]) => `${SPEND_KIND[k]?.[0] || k} ${short(v)}`).join(' · ');
+  return `
+  <section class="card spend-head" style="margin-top:16px">
+    <div class="card-head"><div><h2 class="card-title">💸 돈 쓰임새 <span class="tag tag-red">감시</span></h2>
+      <div class="card-sub">${sp.since ? `${esc(fullDate(sp.since))}부터 추적 · ` : ''}10분마다 잔고 변화를 거래소 거래·금고·다른 주민 잔고와 금액이 정확히 같은지 맞춰 본 <b>추정</b>입니다. API 가 구매자를 알려주지 않아서 우연히 금액이 같으면 틀릴 수 있습니다.</div></div></div>
+    <div class="grid g4" style="margin-bottom:14px">
+      ${stat('🔻', '24시간 지출', short(spentSum(sp.day)), gold(spentSum(sp.day)), '구매 + 송금 + 입금 + 기타')}
+      ${stat('🔻', '7일 지출', short(spentSum(sp.week)), gold(spentSum(sp.week)), '')}
+      ${stat('🛒', '7일 거래소 구매', short(sp.week.buy[0]), gold(sp.week.buy[0]), `${int(sp.week.buy[1])}건`)}
+      ${stat('📤', '7일 거래소 판매', short(sp.week.sell[0]), gold(sp.week.sell[0]), `${int(sp.week.sell[1])}건`)}
+    </div>
+    <div class="table-wrap"><table class="tbl"><thead><tr><th>어디에</th><th class="r">24시간</th><th class="r">7일</th></tr></thead><tbody>${totalRows}</tbody></table></div>
+  </section>
+
+  <div class="grid g2" style="margin-top:16px">
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">많이 쓴 사람</h2><span class="pill">7일</span></div>
+      ${sp.topSpenders.length ? rankRows(sp.topSpenders, (p) => `${head(p.name, 22)}<span class="rank-name">${lr(p.name)}</span> <span class="muted" style="font-size:12px">${esc(kindsOf(p.by))}</span>`, (p) => gold(p.total)) : '<div class="empty">아직 기록이 없습니다.</div>'}
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">거래소에서 산 물건</h2><span class="pill">7일 · 추정</span></div>
+      ${itemsTable(sp.bought, '아직 기록이 없습니다.')}
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">돈을 받은 사람</h2><span class="pill">7일 · 송금 추정</span></div>
+      ${sp.payees.length ? rankRows(sp.payees, (p) => `${head(p.name, 22)}<span class="rank-name">${lr(p.name)}</span> <span class="muted">${esc(p.nation || '무소속')} · ${int(p.count)}번</span>`, (p) => gold(p.total)) : '<div class="empty">아직 기록이 없습니다.</div>'}
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">거래소에서 판 물건</h2><span class="pill">7일</span></div>
+      ${itemsTable(sp.sold, '아직 기록이 없습니다.')}
+    </section>
+  </div>
+
+  <div class="grid g2" style="margin-top:16px">
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">지금 거래소에 올린 매물</h2><span class="pill">${sp.listings.length}개</span></div>
+      ${sp.listings.length ? `<div class="table-wrap chips-scroll"><table class="tbl"><thead><tr><th>판매자</th><th>물건</th><th class="r">가격</th><th class="r">마감</th></tr></thead><tbody>${sp.listings.map((l) => `<tr><td>${lr(l.seller)}</td><td>${itemLabel(l.item)}</td><td class="r num">${gold(l.price)}</td><td class="r muted">${l.expire ? esc(fullDate(l.expire)) : '-'}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">올린 매물이 없습니다.</div>'}
+    </section>
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">땅 확장</h2><span class="pill">7일</span></div>
+      ${sp.claims.length ? rankRows(sp.claims, (c) => `<span class="rank-name">${lt(c.town)}</span> <span class="muted">${esc(c.nation)}</span>`, (c) => `+${int(c.chunks)} 청크`) : '<div class="empty">늘어난 땅이 없습니다.</div>'}
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:16px">
+    <div class="card-head"><h2 class="card-title">최근 돈 흐름</h2><span class="pill">최근 ${sp.recent.length}건</span></div>
+    <div class="chips-scroll">${sp.recent.length ? `<div class="ev-list">${sp.recent.map(spendEventRow).join('')}</div>` : '<div class="empty">아직 기록이 없습니다.<br><span class="muted">다음 수집(10분)부터 쌓입니다.</span></div>'}</div>
+  </section>`;
+}
+
 /* 비율 막대: 값/최대값 */
 const share = (v, max) => `<div class="share"><i style="width:${max > 0 ? Math.max(2, Math.round((v / max) * 100)) : 0}%"></i></div>`;
 
@@ -1144,7 +1236,8 @@ async function pageAlliances() {
   const editHelp = ALLIANCE_FILE_HELP;
   const cards = rows.map((a) => `
     <a class="card alliance-card" href="#/admin/alliance/${enc(a.name)}">
-      <div class="card-head"><h2 class="card-title">${esc(a.name)}</h2><span class="pill">${a.count}개국</span></div>
+      <div class="card-head"><h2 class="card-title">${esc(a.name)}${a.watch ? ' <span class="tag tag-red">감시</span>' : ''}</h2><span class="pill">${a.count}개국</span></div>
+      ${a.spend ? `<div class="card-sub" style="margin:-6px 0 10px">💸 24시간 지출(추정) ${short(['buy', 'pay', 'town_deposit', 'nation_deposit', 'other'].reduce((n, k) => n + (a.spend.day[k]?.[0] || 0), 0))}</div>` : ''}
       ${a.note ? `<div class="card-sub" style="margin:-6px 0 10px">${esc(a.note)}</div>` : ''}
       <div class="alliance-big"><span class="num">${short(a.assets)}</span><span class="muted">총 자산</span><span class="alliance-delta">24시간 ${delta(a.change?.['24h']?.d[0])}</span></div>
       ${share(a.assets, maxAssets)}
@@ -1210,6 +1303,7 @@ async function pageAlliance(name) {
           <h1>${esc(a.name)}</h1>
           <div class="badges">
             <span class="tag tag-blue">${a.count}개국</span>
+            ${a.watch ? '<span class="tag tag-red">감시 · 돈 쓰임새 추적 중</span>' : ''}
             ${a.online ? `<span class="tag tag-green">● ${int(a.online)}명 접속 중</span>` : '<span class="tag tag-gray">접속자 없음</span>'}
           </div>
         </div>
@@ -1239,6 +1333,8 @@ async function pageAlliance(name) {
     <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>국가</th><th>지도자</th><th class="r">주민</th><th class="r">접속</th><th class="r">마을</th><th class="r">국고</th><th class="r">주민 잔고</th><th class="r">총 자산</th><th class="r">24시간</th><th class="r">7일</th></tr></thead>
     <tbody>${nationRows.join('')}</tbody></table></div>
   </section>
+
+  ${spendSection(a.spend)}
 
   <div class="grid g2" style="margin-top:16px">
     <section class="card">

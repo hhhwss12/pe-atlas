@@ -8,3 +8,6 @@ alliances.json
 admin-password.txt
 admin-history.jsonl
 admin-history.tmp
+admin-spend.jsonl
+admin-spend-state.json
+*.tmp
