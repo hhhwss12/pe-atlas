@@ -978,3 +978,5 @@
 {"t":1796640084536,"type":"town_join","r":"sun_river_jun","tw":["다윈"],"to":"다윈"}
 {"t":1796640084536,"type":"nation_join","r":"sun_river_jun","na":["오세아니아"],"to":"오세아니아"}
 {"t":1796640084536,"type":"title","r":"sun_river_jun","v":"&l&2쟁이","v2":""}
+{"t":1796640695601,"type":"town_rank","r":"Galicien_4ever","tw":["아르한겔스크"],"v":"사무관, 부시장","v2":"사무관"}
+{"t":1796640695601,"type":"resident_new","r":"Haimiya_Mio157","tw":["에소스"],"na":["동로마_제국"]}
