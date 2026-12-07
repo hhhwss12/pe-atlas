@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-한 번 수집하고 정적 사이트(site/)를 만든다. GitHub Actions 가 주기적으로 실행한다.
+한 번 수집하고 정적 사이트(site/)를 만든다. publish.py 가 10분마다 실행한다.
 
 - data/ : 차트 기록(history.jsonl), 활동 기록(events.jsonl), 직전 스냅샷(snapshot.json).
-          저장소에 커밋되어 다음 실행으로 이어진다.
-- site/ : GitHub Pages 에 올리는 결과물. index.html, static/, data/*.json
+          main 브랜치에 커밋되어 다음 실행으로 이어진다.
+- site/ : gh-pages 브랜치로 올리는 결과물. index.html, static/, data/*.json
           상세 정보는 이름의 해시로 나눈 조각 파일(t/, n/, r/)에 담는다.
 
 로컬 확인:  python collect.py  →  python -m http.server 8000 -d site

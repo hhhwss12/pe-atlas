@@ -1,3 +1,5 @@
 site/
 __pycache__/
 *.tmp
+publish.log
+publish.log.old

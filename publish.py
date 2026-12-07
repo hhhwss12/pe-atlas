@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""
+내 PC 에서 수집하고 GitHub Pages 에 올린다. Windows 작업 스케줄러가 10분마다 실행한다.
+
+PlanetEarth API 는 데이터센터 IP(GitHub Actions 등)의 요청을 막기 때문에 수집은 이 PC 에서 한다.
+
+1. collect.py 로 한 번 수집하고 site/ 를 만든다.
+2. 누적 기록(data/)을 main 브랜치에 커밋하고 올린다.
+3. site/ 를 gh-pages 브랜치에 커밋하고 올린다. GitHub Pages 는 이 브랜치를 공개한다.
+   저장소가 커지지 않도록 날짜가 바뀌면 gh-pages 이력을 한 커밋으로 새로 시작한다.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+SITE = ROOT / "site"
+LOG = ROOT / "publish.log"
+PAGES_BRANCH = "gh-pages"
+NO_WINDOW = 0x08000000 if os.name == "nt" else 0  # 예약 실행 때 콘솔 창이 뜨지 않게
+
+
+def log(msg: str) -> None:
+    line = f"[{dt.datetime.now():%Y-%m-%d %H:%M:%S}] {msg}"
+    try:
+        print(line, flush=True)
+    except Exception:
+        pass
+    if LOG.exists() and LOG.stat().st_size > 1_000_000:
+        LOG.replace(LOG.with_suffix(".log.old"))
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+
+def git(*args: str, env: dict | None = None, check: bool = True) -> subprocess.CompletedProcess:
+    r = subprocess.run(
+        ["git", *args], cwd=ROOT, env=env, capture_output=True, text=True,
+        encoding="utf-8", errors="replace", creationflags=NO_WINDOW,
+    )
+    if check and r.returncode != 0:
+        raise RuntimeError(f"git {' '.join(args)} 실패: {(r.stderr or r.stdout).strip()}")
+    return r
+
+
+def push(refspec: str) -> None:
+    for attempt in range(3):
+        r = git("push", "--quiet", "origin", refspec, check=False)
+        if r.returncode == 0:
+            return
+        log(f"push 재시도 ({attempt + 1}): {r.stderr.strip()[:200]}")
+    raise RuntimeError(f"push 실패: {refspec}")
+
+
+def save_history(stamp: str) -> None:
+    git("add", "data")
+    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+        return
+    git("commit", "--quiet", "-m", f"data: {stamp}")
+    push("main")
+
+
+def publish_site(stamp: str) -> None:
+    # main 의 작업 폴더/인덱스와 섞이지 않게 site/ 전용 인덱스로 트리를 만든다.
+    env = dict(os.environ, GIT_INDEX_FILE=str(ROOT / ".git" / "pages-index"))
+    git("--work-tree", str(SITE), "add", "-A", "--", ".", env=env)
+    tree = git("--work-tree", str(SITE), "write-tree", env=env).stdout.strip()
+
+    parent = git("rev-parse", "--verify", "--quiet", f"refs/heads/{PAGES_BRANCH}", check=False).stdout.strip()
+    if parent and git("rev-parse", f"{parent}^{{tree}}").stdout.strip() == tree:
+        log("사이트 변경 없음")
+        return
+    today = dt.date.today().isoformat()
+    parent_day = git("log", "-1", "--format=%cs", parent).stdout.strip() if parent else ""
+    fresh = parent_day != today  # 하루에 한 번 이력을 새로 시작
+
+    args = ["commit-tree", tree, "-m", f"site: {stamp}"]
+    if not fresh:
+        args += ["-p", parent]
+    commit = git(*args).stdout.strip()
+    git("update-ref", f"refs/heads/{PAGES_BRANCH}", commit)
+    push(("+" if fresh else "") + f"{PAGES_BRANCH}:{PAGES_BRANCH}")
+
+
+def main() -> int:
+    os.chdir(ROOT)
+    sys.path.insert(0, str(ROOT))
+    import collect
+
+    if collect.main() != 0:
+        log("수집 실패, 이번 회차는 올리지 않습니다")
+        return 1
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    try:
+        save_history(stamp)
+        publish_site(stamp)
+    except Exception as e:
+        log(f"올리기 실패: {e}")
+        return 1
+    log("올리기 완료")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
