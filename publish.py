@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-내 PC 에서 수집하고 GitHub Pages 에 올린다. Windows 작업 스케줄러가 10분마다 실행한다.
+PE Atlas: 내 PC 에서 수집하고 GitHub Pages 에 올린다. Windows 작업 스케줄러가 10분마다 실행한다.
 
 PlanetEarth API 는 데이터센터 IP(GitHub Actions 등)의 요청을 막기 때문에 수집은 이 PC 에서 한다.
 
@@ -87,6 +87,10 @@ def publish_site(stamp: str) -> None:
 
 def main() -> int:
     os.chdir(ROOT)
+    # 다른 곳에서 올린 코드 수정을 먼저 받는다. 실패해도 수집은 계속한다.
+    r = git("pull", "--rebase", "--autostash", "--quiet", "origin", "main", check=False)
+    if r.returncode != 0:
+        log(f"pull 실패: {(r.stderr or r.stdout).strip()[:200]}")
     sys.path.insert(0, str(ROOT))
     import collect
 

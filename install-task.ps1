@@ -4,7 +4,7 @@
 # PC 가 켜져 있고 로그인한 동안 실행됩니다. 실행 기록은 publish.log 에 남습니다.
 param([switch]$Remove)
 $ErrorActionPreference = "Stop"
-$name = "PlanetEarth Tracker"
+$name = "PE Atlas"
 
 if ($Remove) {
     Unregister-ScheduledTask -TaskName $name -Confirm:$false
@@ -25,5 +25,5 @@ $trigger = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) -Repetiti
 $settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable `
     -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 9)
 Register-ScheduledTask -TaskName $name -Action $action -Trigger $trigger -Settings $settings `
-    -Description "PlanetEarth API 를 수집해 GitHub Pages 사이트를 갱신합니다" -Force | Out-Null
+    -Description "PlanetEarth API 를 수집해 PE Atlas 사이트(GitHub Pages)를 갱신합니다" -Force | Out-Null
 Write-Host "예약 작업을 등록했습니다: $name (10분마다, Python: $py)"

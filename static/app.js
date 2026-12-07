@@ -1,7 +1,7 @@
 'use strict';
 
 /* =========================================================================
-   PlanetEarth Tracker — 프론트엔드 (프레임워크 없이 동작하는 SPA)
+   PE Atlas — 프론트엔드 (프레임워크 없이 동작하는 SPA)
    데이터는 모두 같은 서버의 /api/* 에서 받습니다.
    ========================================================================= */
 
@@ -458,7 +458,7 @@ function mountChart(root, intervalMin) {
       <path d="${area}" fill="url(#chart-fill)"/>
       <path d="${line}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <line class="xh" y1="${m.t}" y2="${m.t + ih}" stroke="#55556a" stroke-dasharray="3 3" visibility="hidden"/>
-      <circle class="pt" r="4.5" fill="${s.color}" stroke="#0a0a0e" stroke-width="2" visibility="hidden"/>
+      <circle class="pt" r="4.5" fill="${s.color}" stroke="#050713" stroke-width="2" visibility="hidden"/>
       <rect class="sel" y="${m.t}" height="${ih}" fill="rgba(124,92,255,.16)" stroke="rgba(124,92,255,.6)" visibility="hidden"/>
       <rect class="hit" x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" style="cursor:crosshair;touch-action:pan-y"/>
     </svg>${zoom ? '<button class="btn chart-reset" data-reset>확대 초기화</button>' : ''}`;
@@ -576,7 +576,8 @@ async function pageDashboard() {
   const interval = Math.round((statusCache?.interval || 300) / 60);
   const html = `
   <section class="hero">
-    <h1>PlanetEarth <span class="grad">Tracker</span></h1>
+    <div class="hero-kicker">PlanetEarth 서버 지도책</div>
+    <h1>PE <span class="grad">Atlas</span></h1>
     <p>서버의 주민, 마을, 국가, 경제 흐름을 한곳에서 봅니다.</p>
   </section>
 
@@ -1045,7 +1046,7 @@ async function route(opts = {}) {
   if (!found) {
     runCleanups();
     app.innerHTML = stateHTML('페이지를 찾을 수 없습니다', '<a class="btn" href="#/">대시보드로</a>');
-    document.title = 'PlanetEarth Tracker';
+    document.title = 'PE Atlas';
     return;
   }
   if (!opts.keepScroll) app.innerHTML = stateHTML('불러오는 중…', '', true);
@@ -1055,7 +1056,7 @@ async function route(opts = {}) {
     runCleanups();
     const y = window.scrollY;
     app.innerHTML = page.html;
-    document.title = page.title ? `${page.title} · PlanetEarth Tracker` : 'PlanetEarth Tracker';
+    document.title = page.title ? `${page.title} · PE Atlas` : 'PE Atlas';
     page.mount?.();
     if (opts.keepScroll) window.scrollTo(0, y);
   } catch (e) {

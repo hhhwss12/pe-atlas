@@ -1,4 +1,4 @@
-# PlanetEarth Tracker
+# PE Atlas
 
 PlanetEarth 서버의 주민, 마을, 국가, 경제 지표를 보는 웹사이트입니다.
 사이트는 **GitHub Pages** 에서 24시간 무료로 열려 있고, 데이터는 **내 PC** 가 10분마다 모아서 올립니다.
@@ -19,8 +19,8 @@ PC 가 꺼져 있거나 로그아웃한 동안에는 갱신이 멈추고, 사이
 ## 설치 (PC)
 
 ```powershell
-git clone https://github.com/hhhwss12/planetearth-tracker.git
-cd planetearth-tracker
+git clone https://github.com/hhhwss12/pe-atlas.git
+cd pe-atlas
 python publish.py          # 한 번 실행해 보기 (처음엔 GitHub 승인 창이 뜰 수 있음)
 .\install-task.ps1         # 10분마다 자동 실행 등록
 ```

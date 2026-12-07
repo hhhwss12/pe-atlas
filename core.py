@@ -1,5 +1,5 @@
 """
-PlanetEarth Tracker 수집 코어.
+PE Atlas 수집 코어.
 
 - PlanetEarth API의 bulk 데이터(마을/국가/주민)와 접속자 목록을 받아 인덱스를 만듭니다.
 - 직전 스냅샷과 비교해 활동 기록(마을 가입·탈퇴, 칭호 변경, 시장 변경 등)을 만듭니다.
@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = Path(os.environ.get("PE_DATA_DIR") or (ROOT / "data"))
 UPSTREAM = "https://api.planetearth.kr"
 NICKNAME = os.environ.get("PE_NICKNAME", "JD_Hasung")
-USER_AGENT = f"PlanetEarthTracker/1.0 (Minecraft:{NICKNAME})"
+USER_AGENT = f"PEAtlas/1.0 (Minecraft:{NICKNAME})"
 INTERVAL = 300  # 연속 실행 모드(run_forever)에서만 쓰는 주기(초)
 
 DAY_MS = 86_400_000
