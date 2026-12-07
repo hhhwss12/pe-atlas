@@ -10,4 +10,5 @@ admin-history.jsonl
 admin-history.tmp
 admin-spend.jsonl
 admin-spend-state.json
+admin-trades.jsonl
 *.tmp

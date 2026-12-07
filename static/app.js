@@ -1056,7 +1056,12 @@ const ALLIANCE_FILE_HELP = '동맹체는 수집하는 PC 의 <span class="mono">
 async function adminGate(page) {
   try {
     const p = await page();
-    p.html = `<div class="admin-bar"><span class="tag tag-purple">🔒 관리자</span><button class="btn btn-sm" type="button" id="admin-logout">로그아웃</button></div>` + p.html;
+    const path = currentRoute().path;
+    const tab = (href, label, on) => `<a class="admin-tab${on ? ' active' : ''}" href="${href}">${label}</a>`;
+    p.html = `<div class="admin-bar"><div class="admin-tabs"><span class="tag tag-purple">🔒 관리자</span>
+      ${tab('#/admin', '🤝 동맹체 현황', !path.startsWith('/admin/strategic'))}
+      ${tab('#/admin/strategic', '⚔️ 전략 물자', path.startsWith('/admin/strategic'))}</div>
+      <button class="btn btn-sm" type="button" id="admin-logout">로그아웃</button></div>` + p.html;
     const mount = p.mount;
     p.mount = () => { $('#admin-logout').onclick = adminLogout; mount?.(); };
     return p;
@@ -1224,6 +1229,110 @@ function spendSection(sp) {
     <div class="card-head"><h2 class="card-title">최근 돈 흐름</h2><span class="pill">최근 ${sp.recent.length}건</span></div>
     <div class="chips-scroll">${sp.recent.length ? `<div class="ev-list">${sp.recent.map(spendEventRow).join('')}</div>` : '<div class="empty">아직 기록이 없습니다.<br><span class="muted">다음 수집(10분)부터 쌓입니다.</span></div>'}</div>
   </section>`;
+}
+
+/* ---------- 관리자: 전략 물자(광물 자원·군수 물자) 거래 */
+
+const CAT_ICON = { mineral: '⛏️', military: '⚔️' };
+const unitPrice = (price, units) => (units > 0 ? price / units : null);
+const unitFmt = (v) => (v === null || v === undefined ? '<span class="muted">-</span>' : (v >= 100 ? int(v) : (Math.round(v * 100) / 100).toLocaleString('ko-KR')) + 'G');
+
+function sparkline(series) {
+  if (!series || series.length < 2) return '<span class="muted" style="font-size:12px">-</span>';
+  const W = 110, H = 28, vs = series.map((p) => p[1]);
+  let lo = Math.min(...vs), hi = Math.max(...vs);
+  if (hi === lo) { hi += 1; lo -= 1; }
+  const pts = series.map((p, i) => `${(i / (series.length - 1) * W).toFixed(1)},${(H - 2 - (p[1] - lo) / (hi - lo) * (H - 4)).toFixed(1)}`).join(' ');
+  const up = vs[vs.length - 1] >= vs[0];
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-label="일별 평균 단가"><polyline points="${pts}" fill="none" stroke="${up ? 'var(--green)' : 'var(--red)'}" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+}
+
+function partyHTML(p, watch) {
+  if (!p) return '<span class="muted">?</span>';
+  const al = p.alliance ? ` <span class="tag ${watch.has(p.alliance) ? 'tag-red' : 'tag-gray'}" style="font-size:11px">${esc(p.alliance)}</span>` : '';
+  return `${lr(p.name)} <span class="muted" style="font-size:12px">${esc(p.nation || '무소속')}</span>${al}`;
+}
+
+async function pageStrategic() {
+  const d = await adminData();
+  const sv = d.strategic;
+  if (!sv) return { html: '<section class="card"><div class="empty">전략 물자 데이터가 아직 없습니다. 다음 수집(10분) 뒤에 다시 열어 주세요.</div></section>', title: '전략 물자' };
+  const watch = new Set(d.rows.filter((a) => a.watch).map((a) => a.name));
+  const q = currentRoute().query;
+  const sel = q.get('item') || '';
+  const selCat = sel ? (sv.items.find((i) => i.key === sel)?.cat || sv.categories.find((c) => c.items.includes(sel))?.key) : '';
+  const link = (key) => `#/admin/strategic${key ? '?item=' + enc(key) : ''}`;
+  const keysText = (keys) => Object.entries(keys).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, n]) => `${esc(k)} ${n}`).join(' · ');
+
+  const itemTables = sv.categories.map((c) => {
+    const rows = sv.items.filter((i) => i.cat === c.key);
+    const body = rows.length ? rows.map((i) => `<tr class="${sel === i.key ? 'row-on' : ''}">
+        <td><a class="lk" href="${link(sel === i.key ? '' : i.key)}">${esc(i.key)}</a></td>
+        <td class="r num">${i.day.count ? `${int(i.day.count)}건 · ${gold(i.day.total)}` : '<span class="muted">-</span>'}</td>
+        <td class="r num">${i.week.count ? `${int(i.week.count)}건 · ${gold(i.week.total)}` : '<span class="muted">-</span>'}</td>
+        <td class="r num">${c.key === 'mineral' ? int(i.week.units) : int(i.week.units) + '개'}</td>
+        <td class="r num">${unitFmt(i.unitWeek)}${i.unitDay && i.unitWeek ? ` <span class="muted" style="font-size:11px">(오늘 ${unitFmt(i.unitDay)})</span>` : ''}</td>
+        <td>${sparkline(i.series)}</td>
+        <td class="muted" style="font-size:12.5px">${ago(i.last.t)} · ${gold(i.last.price)}</td></tr>`).join('')
+      : `<tr><td colspan="7"><div class="empty">아직 거래가 없습니다. (${c.items.map(esc).join(', ')})</div></td></tr>`;
+    return `<section class="card" style="margin-top:16px">
+      <div class="card-head"><div><h2 class="card-title">${CAT_ICON[c.key] || ''} ${esc(c.label)}</h2><div class="card-sub">${c.items.map((k) => `<a class="lk${sel === k ? ' on' : ''}" href="${link(sel === k ? '' : k)}">${esc(k)}</a>`).join(' · ')}</div></div></div>
+      <div class="table-wrap"><table class="tbl"><thead><tr><th>품목</th><th class="r">24시간</th><th class="r">7일</th><th class="r">7일 수량${c.key === 'mineral' ? '<span class="muted" style="font-weight:400"> (주괴 환산)</span>' : ''}</th><th class="r">평균 단가 (7일)</th><th>30일 단가</th><th>최근 거래</th></tr></thead>
+      <tbody>${body}</tbody></table></div></section>`;
+  }).join('');
+
+  const groupTable = (rows, label, isAlliance) => (rows.length ? `<div class="table-wrap"><table class="tbl"><thead><tr><th>${label}</th><th class="r">산 것</th><th class="r">판 것</th><th>주요 품목</th></tr></thead><tbody>${rows.map((g) => `<tr>
+      <td>${isAlliance ? `${la(g.name)}${watch.has(g.name) ? ' <span class="tag tag-red" style="font-size:11px">감시</span>' : ''}` : ln(g.name)}</td>
+      <td class="r num">${g.buy[0] ? `${int(g.buy[0])}건 · ${gold(g.buy[1])}` : '<span class="muted">-</span>'}</td>
+      <td class="r num">${g.sell[0] ? `${int(g.sell[0])}건 · ${gold(g.sell[1])}` : '<span class="muted">-</span>'}</td>
+      <td class="muted" style="font-size:12.5px">${keysText(g.keys)}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">아직 확인된 거래가 없습니다.</div>');
+
+  const partyRank = (rows) => (rows.length ? rankRows(rows, (p) => `${head(p.name, 22)}<span class="rank-name">${partyHTML(p, watch)}</span> <span class="muted" style="font-size:12px">${keysText(p.keys)}</span>`, (p) => `${gold(p.total)} <span class="muted">· ${p.count}건</span>`) : '<div class="empty">아직 확인된 거래가 없습니다.</div>');
+
+  const recent = sv.recent.filter((e) => !sel || e.key === sel);
+  const listings = sv.listings.filter((l) => !sel || l.key === sel);
+  const recentHTML = recent.length ? `<div class="table-wrap chips-scroll" style="max-height:520px"><table class="tbl"><thead><tr><th>언제</th><th>품목</th><th>물건</th><th class="r">가격</th><th class="r">단가</th><th>판 사람</th><th>산 사람 (추정)</th></tr></thead><tbody>${recent.slice(0, 200).map((e) => `<tr>
+      <td class="muted" title="${esc(fullDate(e.t))}">${ago(e.t)}</td>
+      <td><span class="tag ${e.cat === 'military' ? 'tag-red' : 'tag-yellow'}" style="font-size:11px">${esc(e.key)}</span></td>
+      <td>${itemLabel(e.item)}</td>
+      <td class="r num">${gold(e.price)}</td>
+      <td class="r num">${unitFmt(unitPrice(e.price, e.units))}</td>
+      <td>${e.seller ? partyHTML(e.seller, watch) : '<span class="muted">?</span>'}</td>
+      <td>${e.buyer ? partyHTML(e.buyer, watch) : e.buyerCandidates ? `<span class="muted" style="font-size:12px">후보: </span>${e.buyerCandidates.map((p) => partyHTML(p, watch)).join(', ')}` : '<span class="muted">?</span>'}</td></tr>`).join('')}</tbody></table></div>`
+    : '<div class="empty">아직 기록된 거래가 없습니다.<br><span class="muted">10분마다 새 거래를 확인합니다.</span></div>';
+
+  const listingHTML = listings.length ? `<div class="table-wrap chips-scroll" style="max-height:420px"><table class="tbl"><thead><tr><th>품목</th><th>물건</th><th>판매자</th><th class="r">가격</th><th class="r">단가</th><th class="r">마감</th></tr></thead><tbody>${listings.map((l) => `<tr>
+      <td><span class="tag ${l.cat === 'military' ? 'tag-red' : 'tag-yellow'}" style="font-size:11px">${esc(l.key)}</span></td>
+      <td>${itemLabel(l.item)}</td>
+      <td>${partyHTML({ name: l.seller, nation: l.nation, alliance: l.alliance }, watch)}</td>
+      <td class="r num">${gold(l.price)}</td><td class="r num">${unitFmt(unitPrice(l.price, l.units))}</td>
+      <td class="r muted" style="font-size:12.5px">${l.expire ? esc(fullDate(l.expire)) : '-'}</td></tr>`).join('')}</tbody></table></div>`
+    : '<div class="empty">지금 올라온 매물이 없습니다.</div>';
+
+  const known = sv.weekCount ? Math.round((sv.weekBuyerKnown / sv.weekCount) * 100) : 0;
+  const html = `
+  <section class="hero"><h1>전략 물자 거래</h1>
+    <p>광물 자원(다이아몬드·네더라이트·철·금 등)과 군수 물자(군함·함포·머스킷·피스톨·납탄 등)의 거래소 거래만 모았습니다.
+    ${sv.since ? `${esc(fullDate(sv.since))}부터 기록 · ` : ''}7일 ${int(sv.weekCount)}건 중 산 사람 확인 ${known}%.
+    <br><span class="muted">판 사람은 사라진 매물로, 산 사람은 거래 가격과 똑같이 잔고가 준 사람으로 추정합니다. 같은 금액이 우연히 겹치면 틀릴 수 있습니다.</span></p>
+    ${sel ? `<p><span class="tag tag-blue">${esc(sel)}</span> 만 보는 중 · <a class="lk" href="${link('')}">전체 보기</a></p>` : ''}
+  </section>
+  ${itemTables}
+  <div class="grid g2" style="margin-top:16px">
+    <section class="card"><div class="card-head"><h2 class="card-title">동맹체별</h2><span class="pill">7일</span></div>${groupTable(sv.alliances, '동맹체', true)}</section>
+    <section class="card"><div class="card-head"><h2 class="card-title">국가별</h2><span class="pill">7일</span></div>${groupTable(sv.nations.slice(0, 15), '국가', false)}</section>
+    <section class="card"><div class="card-head"><h2 class="card-title">많이 산 사람</h2><span class="pill">7일 · 추정</span></div>${partyRank(sv.buyers)}</section>
+    <section class="card"><div class="card-head"><h2 class="card-title">많이 판 사람</h2><span class="pill">7일</span></div>${partyRank(sv.sellers)}</section>
+  </div>
+  <section class="card" style="margin-top:16px">
+    <div class="card-head"><h2 class="card-title">최근 거래</h2><span class="pill">${recent.length}건${sel ? ` · ${esc(sel)}` : ''}</span></div>
+    ${recentHTML}
+  </section>
+  <section class="card" style="margin-top:16px">
+    <div class="card-head"><h2 class="card-title">지금 올라온 매물</h2><span class="pill">${listings.length}개 · 단가 싼 순</span></div>
+    ${listingHTML}
+  </section>`;
+  return { html, title: '전략 물자' };
 }
 
 /* 비율 막대: 값/최대값 */
@@ -1439,6 +1548,7 @@ const routes = [
   [/^\/resident\/([^/]+)\/?$/, pageResident],
   [/^\/admin\/?$/, () => adminGate(pageAlliances)],
   [/^\/admin\/alliance\/([^/]+)\/?$/, (name) => adminGate(() => pageAlliance(name))],
+  [/^\/admin\/strategic\/?$/, () => adminGate(pageStrategic)],
 ];
 
 const stateHTML = (title, body, loader = false) =>

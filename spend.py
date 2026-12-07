@@ -21,6 +21,7 @@ import re
 from pathlib import Path
 
 import core
+import strategic
 from core import Snapshot, log, num
 
 ROOT = Path(__file__).resolve().parent
@@ -47,8 +48,10 @@ def item_brief(info) -> dict:
     if not isinstance(info, dict):
         return {"name": "알 수 없는 물건", "type": "", "amount": 1}
     typ = str(info.get("type") or "").replace("minecraft:", "")
-    name = _COLOR.sub("", str(info.get("displayName") or "")).strip() or typ.replace("_", " ")
-    out = {"name": name, "type": typ, "amount": int(info.get("amount") or 1)}
+    custom = _COLOR.sub("", str(info.get("displayName") or "")).replace("§", "").strip()
+    out = {"name": custom or typ.replace("_", " "), "type": typ, "amount": int(info.get("amount") or 1)}
+    if custom:
+        out["customName"] = custom  # 이름이 붙은 물건(커스텀 아이템 포함)
     ench = info.get("enchants") or []
     if ench:
         out["ench"] = [f"{str(e.get('id', '')).replace('minecraft:', '')} {e.get('level', '')}".strip() for e in ench[:4]]
@@ -86,11 +89,12 @@ def _save(path: Path, text: str) -> None:
     tmp.replace(path)
 
 
-def track(s: Snapshot, alliances: list[dict], now: int) -> list[dict]:
-    """이번 수집분을 비교해 기록에 더하고, 최근 30일 기록 전체를 돌려준다."""
+def track(s: Snapshot, alliances: list[dict], now: int) -> tuple[list[dict], list[dict]]:
+    """이번 수집분을 비교해 기록에 더한다. (감시 동맹 돈 흐름 30일, 전략 물자 거래 60일) 를 돌려준다."""
     people, watch_towns = _members(s, alliances)
-    listings = _fetch("/auction/list") if people else None
-    txs = _fetch("/auction/transactions/list") if people else None
+    nation_alliance = {r["name"]: a["name"] for a in alliances for r in a["nations"]}
+    listings = _fetch("/auction/list")
+    txs = _fetch("/auction/transactions/list")
 
     cur_bal = {r["name"]: round(num(r.get("balance")), 2) for r in s.residents.values()}
     cur_town = {t["name"]: [round(num(t.get("balance")), 2), int(t.get("claimSize") or 0)] for t in s.towns.values()}
@@ -105,10 +109,12 @@ def track(s: Snapshot, alliances: list[dict], now: int) -> list[dict]:
 
     prev = _load_state()
     events: list[dict] = []
+    trades: list[dict] = []
     seen_tx = set(prev.get("txSeen", [])) if prev else set()
-    if prev and prev.get("t", 0) < now and people:
-        events = _compare(s, prev, now, people, watch_towns, cur_bal, cur_town, cur_nat,
-                          cur_list, txs, seen_tx)
+    if prev and prev.get("t", 0) < now:
+        events, new_tx, tx_seller, drops_all = _compare(s, prev, now, people, watch_towns, cur_bal, cur_town,
+                                                        cur_nat, cur_list, txs, seen_tx)
+        trades = strategic.record(new_tx, tx_seller, drops_all, s, nation_alliance, now, item_brief)
 
     if txs is not None:
         seen_tx |= {t["id"] for t in txs if "id" in t}
@@ -135,9 +141,10 @@ def track(s: Snapshot, alliances: list[dict], now: int) -> list[dict]:
                 rows.append(e)
     rows.extend(events)
     _save(LOG_FILE, "".join(json.dumps(e, ensure_ascii=False, separators=(",", ":")) + "\n" for e in rows))
-    if events:
-        log(f"감시 동맹 돈 흐름 {len(events)}건 기록")
-    return rows
+    trade_rows = strategic.append(trades, now)
+    if events or trades:
+        log(f"감시 동맹 돈 흐름 {len(events)}건, 전략 물자 거래 {len(trades)}건 기록")
+    return rows, trade_rows
 
 
 def _compare(s, prev, now, people, watch_towns, cur_bal, cur_town, cur_nat, cur_list, txs, seen_tx):
@@ -162,11 +169,16 @@ def _compare(s, prev, now, people, watch_towns, cur_bal, cur_town, cur_nat, cur_
                     tx_seller[t["id"]] = it["s"]
                     break
 
-    # 잔고가 늘어난 사람: 금액 → 이름들 (송금 받은 사람 찾기)
+    # 잔고가 늘어난/준 사람: 금액 → 이름들 (송금 받은 사람, 거래소에서 산 사람 찾기)
     rises: dict = {}
+    drops_all: dict = {}
     for name, b in cur_bal.items():
-        if name in pbal and b - pbal[name] >= MIN_AMOUNT:
-            rises.setdefault(round(b - pbal[name], 2), []).append(name)
+        if name in pbal:
+            d = round(b - pbal[name], 2)
+            if d >= MIN_AMOUNT:
+                rises.setdefault(d, []).append(name)
+            elif d <= -MIN_AMOUNT:
+                drops_all.setdefault(-d, []).append(name)
 
     def rose(cur, prv, key, amt):
         if key not in cur or key not in prv:
@@ -242,7 +254,7 @@ def _compare(s, prev, now, people, watch_towns, cur_bal, cur_town, cur_nat, cur_
             if gain > 0:
                 events.append({"t": now, "a": a_, "n": nation, "town": town, "kind": "claim", "chunks": gain,
                                "amt": round(ptown[town][0] - cur_town[town][0], 2)})
-    return events
+    return events, new_tx, tx_seller, drops_all
 
 
 def summarize(rows: list[dict], alliance: dict, s: Snapshot, now: int) -> dict:

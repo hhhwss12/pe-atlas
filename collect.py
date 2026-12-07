@@ -24,6 +24,7 @@ from pathlib import Path
 
 import core
 import spend
+import strategic
 from core import Snapshot, log, num, split_list
 
 ROOT = Path(__file__).resolve().parent
@@ -412,14 +413,20 @@ def build_site(store: core.Store) -> None:
             evs.sort(key=lambda e: -e["t"])
             a["events"] = evs[:100]
         attach_cash_changes(alliances, update_admin_history(alliances, s.fetched_at), s.fetched_at)
+        strategic_view = None
         try:
-            spend_rows = spend.track(s, alliances, s.fetched_at)
+            spend_rows, trade_rows = spend.track(s, alliances, s.fetched_at)
             for a in alliances:
                 if a["watch"]:
                     a["spend"] = spend.summarize(spend_rows, a, s, s.fetched_at)
+            state = spend._load_state() or {}
+            nation_alliance = {r["name"]: a["name"] for a in alliances for r in a["nations"]}
+            strategic_view = strategic.summarize(trade_rows, state.get("list") or {}, s, nation_alliance,
+                                                 state.get("start"), s.fetched_at)
         except Exception as e:  # 추적이 실패해도 사이트는 만든다
-            log(f"돈 쓰임새 추적 실패: {e}")
-        admin ={"rows": alliances, "detected": detect_ally_groups(s), "fetchedAt": s.fetched_at}
+            log(f"돈 쓰임새·전략 물자 추적 실패: {e!r}")
+        admin = {"rows": alliances, "detected": detect_ally_groups(s), "fetchedAt": s.fetched_at,
+                 "strategic": strategic_view}
         write(d / "admin.json", encrypt_for_admin(admin, password))
 
     write(d / "search.json", {
