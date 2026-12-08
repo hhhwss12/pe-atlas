@@ -26,6 +26,7 @@ python publish.py          # 한 번 실행해 보기 (처음엔 GitHub 승인 �
 ```
 
 - 자동 실행 해제: `.\install-task.ps1 -Remove`
+- 지금 바로 업데이트: `update-now.ps1` 을 실행합니다(바탕 화면 바로 가기로 만들어 두면 편합니다). 이미 실행 중이면 끝날 때까지 기다렸다가 결과를 알림 창으로 보여줍니다.
 - 실행 기록: `publish.log`
 - **닉네임:** API 요청의 User-Agent 에 넣는 마인크래프트 닉네임은 기본 `JD_Hasung` 입니다. 환경 변수 `PE_NICKNAME` 으로 바꿀 수 있습니다.
 - **Pages 설정:** 저장소 **Settings → Pages → Source** 를 **Deploy from a branch**, 브랜치 `gh-pages` / `(root)` 로 둡니다.
