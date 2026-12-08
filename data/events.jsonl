@@ -1601,3 +1601,5 @@
 {"t":1796687459594,"type":"town_move","r":"___page___","tw":["Mumbai","뭄바이"],"from":"Mumbai","to":"뭄바이"}
 {"t":1796687459594,"type":"nation_move","r":"___page___","na":["Empire_Of_India","인도_제국"],"from":"Empire_Of_India","to":"인도_제국"}
 {"t":1796689279335,"type":"nation_rank","r":"___Mashiro","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1796699493344,"type":"town_leave","r":"Heiz","tw":["바스라_항구"],"from":"바스라_항구"}
+{"t":1796699493344,"type":"nation_leave","r":"Heiz","na":["정기선"],"from":"정기선"}
