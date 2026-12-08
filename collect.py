@@ -23,6 +23,7 @@ import zlib
 from pathlib import Path
 
 import core
+import progress
 import spend
 import strategic
 from core import Snapshot, log, num, split_list
@@ -369,6 +370,7 @@ def online_payload(s: Snapshot) -> dict:
 
 def build_site(store: core.Store) -> None:
     s = store.snap
+    progress.step("build")
     if SITE.exists():
         shutil.rmtree(SITE)
     shutil.copytree(STATIC, SITE / "static")
@@ -415,6 +417,7 @@ def build_site(store: core.Store) -> None:
         attach_cash_changes(alliances, update_admin_history(alliances, s.fetched_at), s.fetched_at)
         strategic_view = None
         try:
+            progress.step("auction")
             spend_rows, trade_rows = spend.track(s, alliances, s.fetched_at)
             for a in alliances:
                 if a["watch"]:
@@ -458,6 +461,7 @@ def main() -> int:
         if attempt < 2:
             wait = min(90, int(retry or 30) + 1)
             log(f"{wait}초 뒤 다시 시도합니다")
+            progress.note("resident" if "resident" in (store.last_error or "") else "town", f"{store.last_error[:80]} · {wait}초 뒤 다시 시도")
             time.sleep(wait)
     if store.snap is None:
         log("수집에 실패해 사이트를 만들지 않았습니다:", store.last_error)

@@ -56,14 +56,17 @@ def push(refspec: str) -> None:
 
 
 def save_history(stamp: str) -> None:
+    import progress
+
     git("add", "data")
     if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+        progress.note("history", "바뀐 것 없음")
         return
     git("commit", "--quiet", "-m", f"data: {stamp}")
     push("main")
 
 
-def publish_site(stamp: str) -> None:
+def publish_site(stamp: str) -> bool:
     # main 의 작업 폴더/인덱스와 섞이지 않게 site/ 전용 인덱스로 트리를 만든다.
     env = dict(os.environ, GIT_INDEX_FILE=str(ROOT / ".git" / "pages-index"))
     git("--work-tree", str(SITE), "add", "-A", "--", ".", env=env)
@@ -72,7 +75,7 @@ def publish_site(stamp: str) -> None:
     parent = git("rev-parse", "--verify", "--quiet", f"refs/heads/{PAGES_BRANCH}", check=False).stdout.strip()
     if parent and git("rev-parse", f"{parent}^{{tree}}").stdout.strip() == tree:
         log("사이트 변경 없음")
-        return
+        return False
     today = dt.date.today().isoformat()
     parent_day = git("log", "-1", "--format=%cs", parent).stdout.strip() if parent else ""
     fresh = parent_day != today  # 하루에 한 번 이력을 새로 시작
@@ -83,28 +86,45 @@ def publish_site(stamp: str) -> None:
     commit = git(*args).stdout.strip()
     git("update-ref", f"refs/heads/{PAGES_BRANCH}", commit)
     push(("+" if fresh else "") + f"{PAGES_BRANCH}:{PAGES_BRANCH}")
+    return True
 
 
 def main() -> int:
     os.chdir(ROOT)
+    sys.path.insert(0, str(ROOT))
+    import progress
+
+    progress.start()
+    progress.step("pull")
     # 다른 곳에서 올린 코드 수정을 먼저 받는다. 실패해도 수집은 계속한다.
     r = git("pull", "--rebase", "--autostash", "--quiet", "origin", "main", check=False)
     if r.returncode != 0:
         log(f"pull 실패: {(r.stderr or r.stdout).strip()[:200]}")
-    sys.path.insert(0, str(ROOT))
+        progress.note("pull", "실패했지만 계속합니다")
     import collect
 
-    if collect.main() != 0:
+    try:
+        code = collect.main()
+    except Exception as e:
+        progress.finish(False, f"수집 중 오류: {e}")
+        raise
+    if code != 0:
         log("수집 실패, 이번 회차는 올리지 않습니다")
+        progress.finish(False, "수집에 실패해 이번 회차는 올리지 않았습니다.")
         return 1
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     try:
+        progress.step("history")
         save_history(stamp)
-        publish_site(stamp)
+        progress.step("pages")
+        if not publish_site(stamp):
+            progress.note("pages", "바뀐 것이 없어 올리지 않음")
     except Exception as e:
         log(f"올리기 실패: {e}")
+        progress.finish(False, f"올리기 실패: {e}")
         return 1
     log("올리기 완료")
+    progress.finish(True)
     return 0
 
 

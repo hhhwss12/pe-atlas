@@ -18,6 +18,8 @@ import threading
 import time
 import urllib.error
 import urllib.request
+
+import progress
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -432,9 +434,11 @@ class Store:
         self.last_attempt = now_ms()
         lists: dict[str, list] = {}
         for kind in ("town", "nation", "resident"):
+            progress.step(kind)
             st, payload, etag, retry = upstream_get(f"/{kind}/bulk", self.etags.get(kind))
             if st == 304 and kind in self.raw:
                 lists[kind] = self.raw[kind]
+                progress.note(kind, "바뀐 것 없음")
             elif st == 200 and isinstance(payload, dict) and payload.get("status") == "SUCCESS":
                 lists[kind] = payload.get("data") or []
                 self.raw[kind] = lists[kind]
@@ -443,8 +447,10 @@ class Store:
             else:
                 self.last_error = f"/{kind}/bulk {st or '연결 실패'}: {upstream_error_message(payload)}"
                 log("수집 실패", self.last_error)
+                progress.note(kind, self.last_error[:120])
                 return float(retry) if retry and str(retry).isdigit() else None
 
+        progress.step("online")
         st, payload, _, _ = upstream_get("/online", timeout=30)
         if st == 200 and isinstance(payload, dict) and payload.get("status") == "SUCCESS":
             self.online = list((payload.get("data") or {}).get("players") or [])

@@ -12,3 +12,4 @@ admin-spend.jsonl
 admin-spend-state.json
 admin-trades.jsonl
 *.tmp
+progress.json
