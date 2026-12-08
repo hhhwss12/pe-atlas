@@ -151,16 +151,39 @@ class Handler(BaseHTTPRequestHandler):
             self._send(404, b"not found", "text/plain")
 
 
+APP_BROWSERS = [
+    Path(os.environ.get("ProgramFiles(x86)", r"C:\Program Files (x86)")) / "Microsoft/Edge/Application/msedge.exe",
+    Path(os.environ.get("ProgramFiles", r"C:\Program Files")) / "Microsoft/Edge/Application/msedge.exe",
+    Path(os.environ.get("ProgramFiles", r"C:\Program Files")) / "Google/Chrome/Application/chrome.exe",
+    Path(os.environ.get("LOCALAPPDATA", "")) / "Google/Chrome/Application/chrome.exe",
+]
+
+
+def open_window(url: str) -> None:
+    """주소창·탭 없는 앱 창으로 연다(Edge/Chrome 앱 모드). 없으면 기본 브라우저."""
+    profile = Path(os.environ.get("LOCALAPPDATA", str(ROOT))) / "PEAtlasUpdater"
+    for exe in APP_BROWSERS:
+        if exe.is_file():
+            try:
+                subprocess.Popen([str(exe), f"--app={url}", "--window-size=540,800", "--window-position=120,60",
+                                  f"--user-data-dir={profile}", "--no-first-run", "--no-default-browser-check",
+                                  "--disable-features=Translate"], creationflags=NO_WINDOW)
+                return
+            except OSError:
+                continue
+    webbrowser.open(url)
+
+
 def main() -> int:
     url = f"http://127.0.0.1:{PORT}/"
     try:
         server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     except OSError:
-        webbrowser.open(url)  # 이미 진행 화면이 떠 있으면 그 화면을 다시 연다
+        open_window(url)  # 이미 진행 화면이 떠 있으면 그 화면을 다시 연다
         return 0
     threading.Thread(target=server.serve_forever, daemon=True).start()
     threading.Thread(target=worker, daemon=True).start()
-    webbrowser.open(url)
+    open_window(url)
     started = time.time()
     while True:
         time.sleep(2)
@@ -212,6 +235,16 @@ PAGE = r"""<!DOCTYPE html>
   .up-actions a { text-decoration: none; }
   .btn-primary { background: linear-gradient(90deg, rgba(139,123,255,.5), rgba(79,209,255,.35)); border-color: rgba(139,123,255,.7); }
   @keyframes spin { to { transform: rotate(360deg); } }
+  /* 작은 앱 창에 맞춤 */
+  html, body { min-height: 100%; }
+  .topbar-inner { height: 52px; }
+  .brand-name { display: inline !important; }
+  .up-wrap { padding: 18px 18px 24px !important; }
+  .hero h1 { font-size: 28px; margin: 4px 0; }
+  .hero-kicker { font-size: 11px; }
+  .up-wrap .card { padding: 14px 16px; }
+  .st { padding: 9px 4px; }
+  .footer-note { text-align: center; font-size: 12px; color: var(--muted); margin-top: 14px; }
 </style></head>
 <body>
 <header class="topbar"><div class="topbar-inner">
@@ -221,7 +254,7 @@ PAGE = r"""<!DOCTYPE html>
   </a>
   <span class="tag tag-purple" style="margin-left:auto">🔄 지금 업데이트</span>
 </div></header>
-<main class="container up-wrap" style="padding-top:28px;padding-bottom:40px">
+<main class="container up-wrap">
   <section class="hero">
     <div class="hero-kicker">PE Atlas Update</div>
     <h1 id="title">업데이트 준비 중</h1>
@@ -234,6 +267,7 @@ PAGE = r"""<!DOCTYPE html>
     <ol class="steps" id="steps"></ol>
   </section>
   <section class="card up-result" id="result"></section>
+  <div class="footer-note">이 창을 닫아도 업데이트는 계속됩니다.</div>
 </main>
 <script>
 const $ = (s) => document.querySelector(s);
@@ -273,7 +307,7 @@ function render(s) {
     r.innerHTML = `<h2>${bad ? '⚠️ 확인이 필요합니다' : '✅ 모두 끝났습니다'}</h2>
       <div class="muted">${bad ? '' : '사이트를 새로고침하면 새 데이터가 보입니다. 이 탭은 닫아도 됩니다.'}</div>
       ${msg ? `<pre>${esc(msg)}</pre>` : ''}
-      <div class="up-actions"><a class="btn btn-primary" href="__SITE__" target="_blank" rel="noopener">사이트 열기</a></div>`;
+      <div class="up-actions"><a class="btn btn-primary" href="__SITE__" target="_blank" rel="noopener">사이트 열기</a><button class="btn" type="button" onclick="window.close()">닫기</button></div>`;
     document.title = (bad ? '⚠️ ' : '✅ ') + '업데이트 · PE Atlas';
   } else {
     $('#title').textContent = s.attached ? '진행 중인 업데이트' : '업데이트 중';
