@@ -140,6 +140,8 @@ class Handler(BaseHTTPRequestHandler):
         path = self.path.split("?")[0]
         if path == "/":
             self._send(200, PAGE.replace("__SITE__", SITE_URL).encode("utf-8"), "text/html; charset=utf-8")
+        elif path == "/icon.png":
+            self._send(200, (ROOT / "static" / "icon-192.png").read_bytes(), "image/png")
         elif path == "/style.css":
             self._send(200, (ROOT / "static" / "style.css").read_bytes(), "text/css; charset=utf-8")
         elif path == "/state":
@@ -201,7 +203,7 @@ def main() -> int:
 PAGE = r"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark"><title>지금 업데이트 · PE Atlas</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b7bff'/%3E%3Cstop offset='1' stop-color='%234fd1ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ccircle cx='16' cy='16' r='7' fill='white'/%3E%3Cellipse cx='16' cy='16' rx='13' ry='4.5' fill='none' stroke='white' stroke-width='2' stroke-opacity='.8' transform='rotate(-22 16 16)'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon.png">
 <link rel="stylesheet" href="/style.css">
 <style>
   .up-wrap { max-width: 760px; }

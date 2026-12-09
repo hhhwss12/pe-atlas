@@ -7,8 +7,13 @@ API 는 누가 무엇을 샀는지 직접 알려주지 않는다. 그래서 수�
   1. 그 사이 거래소 거래(/auction/transactions/list) 중 같은 가격 → 거래소 구매
   2. 자기 마을/국가 금고가 같은 금액만큼 늘었음 → 금고 입금
   3. 다른 주민 잔고가 같은 금액만큼 늘었음 → 송금(받은 사람)
-  4. 거래 두 건의 합이 같음 → 거래소 구매(여러 개)
-  5. 그 밖 → 기타 지출(상점, 세금, 명령어 비용 등)
+  4. 거래 두세 건의 합이 같음 → 거래소 구매(여러 개), 두 사람이 받은 합이 같음 → 송금(여러 명)
+  5. 새 마을/국가의 시장·지도자가 됨 → 마을·국가 창설
+  6. 같은 회차에 거래소에 매물을 새로 올렸고 금액이 작음 → 매물 등록 비용
+  7. 한 마을 주민 대부분의 잔고가 한꺼번에 줆 → 세금·유지비
+  8. PC 가 꺼져 있다 켜져서 비교 간격이 30분을 넘음 → 공백 기간 지출(여러 일이 섞임)
+  9. 소수점 없는 금액 → 정가 지출(서버 상점·명령어 비용 등으로 추정)
+  10. 그 밖 → 기타 지출
 - 거래소 매물(/auction/list)이 만료 전에 사라지고 같은 가격·종류의 거래가 생기면 → 판매(판 사람을 앎)
 - 감시 마을의 클레임이 늘면 → 땅 확장
 
@@ -30,7 +35,10 @@ LOG_FILE = ROOT / "admin-spend.jsonl"
 DAY = 86_400_000
 KEEP_DAYS = 30
 MIN_AMOUNT = 10  # 이보다 작은 변화는 무시
-SPEND_KINDS = ("buy", "pay", "town_deposit", "nation_deposit", "other")
+SPEND_KINDS = ("buy", "pay", "town_deposit", "nation_deposit", "found", "fee", "tax", "shop", "gap", "other")
+GAP_MS = 30 * 60 * 1000  # 비교 간격이 이보다 길면 공백 기간으로 본다
+TAX_SHARE = 0.6  # 마을 주민 중 이 비율 이상이 한꺼번에 돈이 줄면 세금·유지비로 본다
+STATE_VERSION = 2
 
 
 def _fetch(path: str):
@@ -119,6 +127,7 @@ def track(s: Snapshot, alliances: list[dict], now: int) -> tuple[list[dict], lis
     if txs is not None:
         seen_tx |= {t["id"] for t in txs if "id" in t}
     state = {
+        "v": STATE_VERSION,
         "start": (prev or {}).get("start", now),  # 추적을 시작한 시각
         "t": now,
         "bal": cur_bal,
@@ -139,6 +148,8 @@ def track(s: Snapshot, alliances: list[dict], now: int) -> tuple[list[dict], lis
                 continue
             if now - e.get("t", 0) <= KEEP_DAYS * DAY:
                 rows.append(e)
+    if (prev or {}).get("v", 1) < STATE_VERSION:
+        _relabel_old(rows, s)
     rows.extend(events)
     _save(LOG_FILE, "".join(json.dumps(e, ensure_ascii=False, separators=(",", ":")) + "\n" for e in rows))
     trade_rows = strategic.append(trades, now)
@@ -150,6 +161,7 @@ def track(s: Snapshot, alliances: list[dict], now: int) -> tuple[list[dict], lis
 def _compare(s, prev, now, people, watch_towns, cur_bal, cur_town, cur_nat, cur_list, txs, seen_tx):
     events: list[dict] = []
     pbal, ptown, pnat = prev.get("bal", {}), prev.get("town", {}), prev.get("nat", {})
+    gap_min = round((now - prev.get("t", now)) / 60000) if now - prev.get("t", now) > GAP_MS else 0
 
     # 이번에 새로 보인 거래소 거래
     new_tx = [t for t in (txs or []) if t.get("id") not in seen_tx]
@@ -207,6 +219,34 @@ def _compare(s, prev, now, people, watch_towns, cur_bal, cur_town, cur_nat, cur_
             if d <= -MIN_AMOUNT:
                 drops.append((name, round(-d, 2)))
     drops.sort(key=lambda x: -x[1])
+
+    # 한 마을 주민 대부분이 한꺼번에 돈이 줄면 세금·유지비(새 날 정산)로 본다.
+    dropped_by_town: dict = {}
+    for name, _ in drops:
+        dropped_by_town[people[name][2]] = dropped_by_town.get(people[name][2], 0) + 1
+    tax_towns = {t for t, n in dropped_by_town.items()
+                 if len(s.town_members.get(t.lower(), [])) >= 3 and n >= len(s.town_members[t.lower()]) * TAX_SHARE}
+    # 이번에 새로 생긴 마을·국가의 시장·지도자
+    founders: dict = {}
+    for tname in cur_town:
+        if ptown and tname not in ptown:
+            t = s.towns.get(tname.lower())
+            if t and t.get("mayor"):
+                founders[t["mayor"]] = ("town", tname)
+    for nname in cur_nat:
+        if pnat and nname not in pnat:
+            n = s.nations.get(nname.lower())
+            if n and n.get("leader"):
+                founders[n["leader"]] = ("nation", nname)
+    # 이번에 새로 올린 매물: 판매자 → [개수, 가격 합]
+    new_list: dict = {}
+    if cur_list is not None:
+        old = prev.get("list") or {}
+        for lid, it in cur_list.items():
+            if lid not in old:
+                v = new_list.setdefault(it["s"], [0, 0.0])
+                v[0] += 1
+                v[1] += it["p"]
     for name, amt in drops:
         e = base(name)
         e["amt"] = amt
@@ -239,10 +279,49 @@ def _compare(s, prev, now, people, watch_towns, cur_bal, cur_town, cur_nat, cur_
                         break
                 if pair:
                     break
+            if not pair and len(free) <= 40:  # 세 건
+                for i in range(len(free)):
+                    for j in range(i + 1, len(free)):
+                        for k in range(j + 1, len(free)):
+                            if _same(sum(num(x.get("price")) for x in (free[i], free[j], free[k])), amt):
+                                pair = (free[i], free[j], free[k])
+                                break
+                        if pair:
+                            break
+                    if pair:
+                        break
+            split = None
+            if not pair:  # 두 사람에게 나눠 보냄
+                for r1, names1 in rises.items():
+                    r2 = round(amt - r1, 2)
+                    if r2 < MIN_AMOUNT or r2 < r1:
+                        continue
+                    a1 = [x for x in names1 if x != name]
+                    a2 = [x for x in rises.get(r2, []) if x != name and x not in a1[:1]]
+                    if len(a1) == 1 and len(a2) == 1:
+                        split = (a1[0], a2[0])
+                        break
+            listed = new_list.get(name)
             if pair:
                 tx_used.update(p["id"] for p in pair)
                 e.update(kind="buy", item=item_brief(pair[0].get("itemInfo")),
                          items=[item_brief(p.get("itemInfo")) for p in pair])
+            elif split:
+                e.update(kind="pay", to=list(split), split=True)
+                first = s.residents.get(split[0].lower())
+                if first and first.get("nation"):
+                    e["toN"] = first["nation"]
+            elif name in founders:
+                what, where = founders[name]
+                e.update(kind="found", what=what, place=where)
+            elif listed and amt <= listed[1] * 0.2:
+                e.update(kind="fee", listed=listed[0], listedTotal=round(listed[1]))
+            elif town in tax_towns:
+                e["kind"] = "tax"
+            elif gap_min:
+                e.update(kind="gap", gapMin=gap_min)
+            elif _is_round(amt):
+                e["kind"] = "shop"
             else:
                 e["kind"] = "other"
         events.append(e)
@@ -255,6 +334,30 @@ def _compare(s, prev, now, people, watch_towns, cur_bal, cur_town, cur_nat, cur_
                 events.append({"t": now, "a": a_, "n": nation, "town": town, "kind": "claim", "chunks": gain,
                                "amt": round(ptown[town][0] - cur_town[town][0], 2)})
     return events, new_tx, tx_seller, drops_all
+
+
+def _is_round(amt: float) -> bool:
+    return abs(amt - round(amt)) < 0.005
+
+
+def _relabel_old(rows: list[dict], s: Snapshot) -> None:
+    """예전 방식으로 '기타'가 된 기록을 새 분류(세금·공백·정가)로 다시 나눈다. 한 번만 한다."""
+    times = sorted({e["t"] for e in rows})
+    gap_t = {t for a, t in zip(times, times[1:]) if t - a > GAP_MS}
+    count: dict = {}
+    for e in rows:
+        if e.get("kind") == "other":
+            count[(e["t"], e.get("town"))] = count.get((e["t"], e.get("town")), 0) + 1
+    for e in rows:
+        if e.get("kind") != "other":
+            continue
+        members = len(s.town_members.get((e.get("town") or "").lower(), []))
+        if members >= 3 and count[(e["t"], e.get("town"))] >= members * TAX_SHARE:
+            e["kind"] = "tax"
+        elif e["t"] in gap_t:
+            e["kind"] = "gap"
+        elif _is_round(e["amt"]):
+            e["kind"] = "shop"
 
 
 def summarize(rows: list[dict], alliance: dict, s: Snapshot, now: int) -> dict:
@@ -333,8 +436,20 @@ def summarize(rows: list[dict], alliance: dict, s: Snapshot, now: int) -> dict:
                              "expire": it.get("x"), "item": it["i"]})
     listings.sort(key=lambda x: -x["price"])
 
+    # 정가·기타 지출의 같은 금액 반복: 상점 가격·명령어 비용을 알아보는 데 쓴다.
+    amounts: dict = {}
+    for e in week:
+        if e["kind"] in ("shop", "other"):
+            a = amounts.setdefault(e["amt"], {"amt": e["amt"], "kind": e["kind"], "count": 0, "people": set()})
+            a["count"] += 1
+            a["people"].add(e["r"])
+    rep = sorted((a for a in amounts.values() if a["count"] >= 2), key=lambda a: (-a["count"], -a["amt"]))[:15]
+    for a in rep:
+        a["people"] = sorted(a["people"])[:5]
+
     return {
         "since": state.get("start"),
+        "amounts": rep,
         "day": totals(now - DAY),
         "week": totals(now - 7 * DAY),
         "topSpenders": top_spenders,

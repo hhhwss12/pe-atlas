@@ -1146,10 +1146,30 @@ const SPEND_KIND = {
   pay: ['송금', 'tag-yellow'],
   town_deposit: ['마을 금고 입금', 'tag-green'],
   nation_deposit: ['국가 금고 입금', 'tag-green'],
+  found: ['마을·국가 창설', 'tag-blue'],
+  fee: ['매물 등록 비용', 'tag-purple'],
+  tax: ['세금·유지비', 'tag-yellow'],
+  shop: ['정가 지출', 'tag-gray'],
+  gap: ['공백 기간 지출', 'tag-gray'],
   other: ['기타 지출', 'tag-gray'],
   sell: ['거래소 판매', 'tag-purple'],
   claim: ['땅 확장', 'tag-green'],
 };
+/* 지출 종류(판매·땅 확장 제외)와 짧은 설명 */
+const SPEND_OUT = ['buy', 'pay', 'town_deposit', 'nation_deposit', 'found', 'fee', 'tax', 'shop', 'gap', 'other'];
+const SPEND_HELP = {
+  buy: '거래소 거래 가격과 금액이 같음',
+  pay: '다른 주민 잔고가 같은 금액만큼 늘었음',
+  town_deposit: '자기 마을 금고가 같은 금액만큼 늘었음',
+  nation_deposit: '자기 국가 금고가 같은 금액만큼 늘었음',
+  found: '같은 회차에 새 마을·국가의 시장·지도자가 됨',
+  fee: '같은 회차에 거래소에 매물을 새로 올림',
+  tax: '마을 주민 대부분의 돈이 한꺼번에 줆 (매일 정산)',
+  shop: '소수점 없는 금액 · 서버 상점·명령어 비용 등으로 추정',
+  gap: 'PC 가 꺼져 있던 동안 여러 일이 섞여 나눌 수 없음',
+  other: '위 어디에도 맞지 않음',
+};
+const spentSum = (t) => SPEND_OUT.reduce((n, k) => n + (t[k]?.[0] || 0), 0);
 /* 이름 없는 바닐라 아이템은 한국어 이름으로 보여준다 */
 const ITEM_KO = {
   diamond: '다이아몬드', diamond_block: '다이아몬드 블록', diamond_ore: '다이아몬드 광석', deepslate_diamond_ore: '심층암 다이아몬드 광석',
@@ -1183,6 +1203,11 @@ function spendEventRow(e) {
   else if (e.kind === 'pay') detail = `<span class="arrow">→</span>${e.to.map(lr).join(', ')}${e.toN ? ` <span class="muted">(${esc(e.toN)})</span>` : ''}${e.ambiguous ? ' <span class="muted">· 후보 여럿</span>' : ''}`;
   else if (e.kind === 'town_deposit') detail = lt(e.town);
   else if (e.kind === 'nation_deposit') detail = ln(e.n);
+  else if (e.kind === 'found') detail = `${e.what === 'nation' ? '국가' : '마을'} ${e.what === 'nation' ? ln(e.place) : lt(e.place)} 창설`;
+  else if (e.kind === 'fee') detail = `매물 ${int(e.listed)}개 등록 <span class="muted">(합계 ${short(e.listedTotal)})</span>`;
+  else if (e.kind === 'tax') detail = `${lt(e.town)} <span class="muted">· 주민 대부분 동시 감소</span>`;
+  else if (e.kind === 'gap') detail = `<span class="muted">${e.gapMin ? `약 ${e.gapMin >= 60 ? Math.round(e.gapMin / 60) + '시간' : e.gapMin + '분'} 공백 동안` : 'PC 가 꺼진 동안'}</span>`;
+  else if (e.kind === 'shop') detail = '<span class="muted">상점·명령어 등 (추정)</span>';
   else if (e.kind === 'claim') detail = `${lt(e.town)} +${int(e.chunks)} 청크${e.amt > 0 ? ` <span class="muted">· 금고 -${short(e.amt)}</span>` : ''}`;
   const who = e.r ? `${head(e.r, 20)}${lr(e.r)}` : lt(e.town);
   const money = e.kind === 'claim' ? '' : `<b class="num ${e.kind === 'sell' ? 'delta up' : ''}">${e.kind === 'sell' ? '+' : '-'}${short(e.amt)}</b>`;
@@ -1196,11 +1221,10 @@ function spendEventRow(e) {
 
 function spendSection(sp) {
   if (!sp) return '';
-  const kinds = ['buy', 'pay', 'town_deposit', 'nation_deposit', 'other', 'sell'];
+  const kinds = [...SPEND_OUT, 'sell'];
   const cell = (v) => (v && v[1] ? `${gold(v[0])} <span class="muted">· ${int(v[1])}건</span>` : '<span class="muted">-</span>');
-  const totalRows = kinds.map((k) => `<tr><td><span class="tag ${SPEND_KIND[k][1]}">${SPEND_KIND[k][0]}</span></td><td class="r num">${cell(sp.day[k])}</td><td class="r num">${cell(sp.week[k])}</td></tr>`).join('')
+  const totalRows = kinds.filter((k) => sp.week[k]?.[1] || ['buy', 'pay', 'sell'].includes(k)).map((k) => `<tr><td><span class="tag ${SPEND_KIND[k][1]}">${SPEND_KIND[k][0]}</span>${SPEND_HELP[k] ? `<div class="sub-note" style="margin-top:3px">${SPEND_HELP[k]}</div>` : ''}</td><td class="r num">${cell(sp.day[k])}</td><td class="r num">${cell(sp.week[k])}</td></tr>`).join('')
     + `<tr><td><span class="tag tag-green">땅 확장</span></td><td class="r num">${sp.day.claim[0] ? `+${int(sp.day.claim[0])} 청크` : '<span class="muted">-</span>'}</td><td class="r num">${sp.week.claim[0] ? `+${int(sp.week.claim[0])} 청크` : '<span class="muted">-</span>'}</td></tr>`;
-  const spentSum = (t) => ['buy', 'pay', 'town_deposit', 'nation_deposit', 'other'].reduce((n, k) => n + (t[k]?.[0] || 0), 0);
   const itemsTable = (rows, empty) => (rows.length
     ? `<div class="table-wrap"><table class="tbl"><thead><tr><th>물건</th><th class="r">건수</th><th class="r">개수</th><th class="r">금액</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${esc(r.name)}</td><td class="r num">${int(r.count)}</td><td class="r num">${int(r.qty)}</td><td class="r num">${gold(r.total)}</td></tr>`).join('')}</tbody></table></div>`
     : `<div class="empty">${empty}</div>`);
@@ -1210,7 +1234,7 @@ function spendSection(sp) {
     <div class="card-head"><div><h2 class="card-title">💸 돈 쓰임새 <span class="tag tag-red">감시</span></h2>
       <div class="card-sub">${sp.since ? `${esc(fullDate(sp.since))}부터 추적 · ` : ''}10분마다 잔고 변화를 거래소 거래·금고·다른 주민 잔고와 금액이 정확히 같은지 맞춰 본 <b>추정</b>입니다. API 가 구매자를 알려주지 않아서 우연히 금액이 같으면 틀릴 수 있습니다.</div></div></div>
     <div class="grid g4" style="margin-bottom:14px">
-      ${stat('🔻', '24시간 지출', short(spentSum(sp.day)), gold(spentSum(sp.day)), '구매 + 송금 + 입금 + 기타')}
+      ${stat('🔻', '24시간 지출', short(spentSum(sp.day)), gold(spentSum(sp.day)), '아래 지출 종류를 모두 더한 값')}
       ${stat('🔻', '7일 지출', short(spentSum(sp.week)), gold(spentSum(sp.week)), '')}
       ${stat('🛒', '7일 거래소 구매', short(sp.week.buy[0]), gold(sp.week.buy[0]), `${int(sp.week.buy[1])}건`)}
       ${stat('📤', '7일 거래소 판매', short(sp.week.sell[0]), gold(sp.week.sell[0]), `${int(sp.week.sell[1])}건`)}
@@ -1247,6 +1271,14 @@ function spendSection(sp) {
       ${sp.claims.length ? rankRows(sp.claims, (c) => `<span class="rank-name">${lt(c.town)}</span> <span class="muted">${esc(c.nation)}</span>`, (c) => `+${int(c.chunks)} 청크`) : '<div class="empty">늘어난 땅이 없습니다.</div>'}
     </section>
   </div>
+
+  ${sp.amounts?.length ? `<section class="card" style="margin-top:16px">
+    <div class="card-head"><div><h2 class="card-title">자주 나온 금액</h2><div class="card-sub">정가·기타 지출에서 같은 금액이 여러 번 나온 것입니다. 상점 물건 값이나 명령어 비용을 알아보는 데 쓸 수 있습니다.</div></div><span class="pill">7일</span></div>
+    <div class="table-wrap"><table class="tbl tbl-lg"><thead><tr><th class="r">금액</th><th class="r">횟수</th><th>종류</th><th>쓴 사람</th></tr></thead><tbody>${sp.amounts.map((a) => `<tr>
+      <td class="r num"><b>${gold(a.amt)}</b></td><td class="r num">${int(a.count)}번</td>
+      <td><span class="tag ${SPEND_KIND[a.kind][1]} tag-xs">${SPEND_KIND[a.kind][0]}</span></td>
+      <td>${a.people.map(lr).join(', ')}</td></tr>`).join('')}</tbody></table></div>
+  </section>` : ''}
 
   <section class="card" style="margin-top:16px">
     <div class="card-head"><h2 class="card-title">최근 돈 흐름</h2><span class="pill">최근 ${sp.recent.length}건</span></div>
@@ -1412,7 +1444,7 @@ async function pageAlliances() {
   const cards = rows.map((a) => `
     <a class="card alliance-card" href="#/admin/alliance/${enc(a.name)}">
       <div class="card-head"><h2 class="card-title">${esc(a.name)}${a.watch ? ' <span class="tag tag-red">감시</span>' : ''}</h2><span class="pill">${a.count}개국</span></div>
-      ${a.spend ? `<div class="card-sub" style="margin:-6px 0 10px">💸 24시간 지출(추정) ${short(['buy', 'pay', 'town_deposit', 'nation_deposit', 'other'].reduce((n, k) => n + (a.spend.day[k]?.[0] || 0), 0))}</div>` : ''}
+      ${a.spend ? `<div class="card-sub" style="margin:-6px 0 10px">💸 24시간 지출(추정) ${short(spentSum(a.spend.day))}</div>` : ''}
       ${a.note ? `<div class="card-sub" style="margin:-6px 0 10px">${esc(a.note)}</div>` : ''}
       <div class="alliance-big"><span class="num">${short(a.assets)}</span><span class="muted">총 자산</span><span class="alliance-delta">24시간 ${delta(a.change?.['24h']?.d[0])}</span></div>
       ${share(a.assets, maxAssets)}

@@ -271,10 +271,13 @@ def load_alliance_config() -> list[dict]:
             continue
         name = str(a.get("name") or "").strip()
         nations = [str(x).strip() for x in a.get("nations") or [] if str(x).strip()]
-        if not name or not nations or name.lower() in seen:
+        # "alliesOf": 이 국가들과 그 게임 안 동맹국을 수집할 때마다 자동으로 넣는다.
+        allies_of = a.get("alliesOf") or []
+        allies_of = [str(x).strip() for x in ([allies_of] if isinstance(allies_of, str) else allies_of) if str(x).strip()]
+        if not name or not (nations or allies_of) or name.lower() in seen:
             continue
         seen.add(name.lower())
-        out.append({"name": name, "nations": nations, "note": str(a.get("note") or "").strip(),
+        out.append({"name": name, "nations": nations, "alliesOf": allies_of, "note": str(a.get("note") or "").strip(),
                     "watch": bool(a.get("watch"))})
     return out
 
@@ -293,7 +296,13 @@ def build_alliances(s: Snapshot) -> tuple[list[dict], dict[str, list[str]]]:
     by_norm = {norm(n["name"]): k for k, n in s.nations.items()}
     for cfg in load_alliance_config():
         keys, missing = [], []
-        for nm in cfg["nations"]:
+        names = list(cfg["nations"])
+        for nm in cfg["alliesOf"]:
+            k = s.nations.get(nm.lower()) and nm.lower() or by_norm.get(norm(nm))
+            names.append(nm)
+            if k:
+                names.extend(split_list(s.nations[k].get("allies")))
+        for nm in names:
             k = s.nations.get(nm.lower()) and nm.lower() or by_norm.get(norm(nm))
             if k:
                 if k not in keys:
