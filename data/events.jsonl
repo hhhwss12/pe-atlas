@@ -1840,3 +1840,7 @@
 {"t":1796773204243,"type":"title","r":"_woosang__","v":"&a","v2":"ㅣ 우상"}
 {"t":1796773204243,"type":"town_join","r":"_zzang_","tw":["마데이라"],"to":"마데이라"}
 {"t":1796773204243,"type":"nation_join","r":"_zzang_","na":["김밥천국"],"to":"김밥천국"}
+{"t":1796777078422,"type":"nation_leader","na":["백색_용병단"],"from":"GangBenzamin","to":"suho20130"}
+{"t":1796777078422,"type":"town_mayor","tw":["태기와_서켜니"],"from":"GangBenzamin","to":"suho20130"}
+{"t":1796777078422,"type":"town_leave","r":"GangBenzamin","tw":["태기와_서켜니"],"from":"태기와_서켜니"}
+{"t":1796777078422,"type":"nation_leave","r":"GangBenzamin","na":["백색_용병단"],"from":"백색_용병단"}
