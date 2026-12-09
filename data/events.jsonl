@@ -1845,3 +1845,5 @@
 {"t":1796777078422,"type":"town_leave","r":"GangBenzamin","tw":["태기와_서켜니"],"from":"태기와_서켜니"}
 {"t":1796777078422,"type":"nation_leave","r":"GangBenzamin","na":["백색_용병단"],"from":"백색_용병단"}
 {"t":1796786128867,"type":"resident_new","r":"Hyeonbeom08"}
+{"t":1796786729875,"type":"town_join","r":"Heiz","tw":["Dev_Island"],"to":"Dev_Island"}
+{"t":1796786729875,"type":"nation_join","r":"Heiz","na":["Dev"],"to":"Dev"}
