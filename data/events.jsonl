@@ -2422,3 +2422,4 @@
 {"t":1796859842668,"type":"town_leave","r":"_YuAni_","tw":["NDK_영구동토"],"from":"NDK_영구동토"}
 {"t":1796859842668,"type":"nation_leave","r":"_YuAni_","na":["아르텔_학장국"],"from":"아르텔_학장국"}
 {"t":1796868931485,"type":"nation_rank","r":"_fored_","na":["대한"],"v":"PVP","v2":""}
+{"t":1796873127639,"type":"resident_new","r":"RD_HC"}
