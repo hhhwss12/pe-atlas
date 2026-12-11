@@ -3036,3 +3036,6 @@
 {"t":1796980263338,"type":"town_move","r":"Korea_1004","tw":["Alfheim","Germany"],"from":"Alfheim","to":"Germany"}
 {"t":1796980263338,"type":"nation_move","r":"Korea_1004","na":["Asgard","The_Covenant"],"from":"Asgard","to":"The_Covenant"}
 {"t":1796980263338,"type":"nation_rank","r":"Umirisa","na":["대한"],"v":"PVP","v2":""}
+{"t":1796980856043,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-24","v2":""}
+{"t":1796980856043,"type":"nation_rank","r":"St_Taehyun","na":["로마_제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1796980856043,"type":"title","r":"White_mxnsxo","v":"&e&l미쿡사람","v2":""}
