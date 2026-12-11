@@ -2896,3 +2896,13 @@
 {"t":1796946598353,"type":"resident_new","r":"_UFACE"}
 {"t":1796946598353,"type":"town_move","r":"__GGuk","tw":["스프링필드","시칠리아령_스프링필드_식민지"],"from":"스프링필드","to":"시칠리아령_스프링필드_식민지"}
 {"t":1796946598353,"type":"resident_new","r":"___Loser_","tw":["Dream"],"na":["Iris"]}
+{"t":1796960859754,"type":"nation_new","r":"bokdog","na":["시대인재"]}
+{"t":1796960859754,"type":"nation_gone","na":["Planet"]}
+{"t":1796960859754,"type":"nation_enemy","na":["이스라엘","시대인재"]}
+{"t":1796960859754,"type":"town_new","r":"bokdog","tw":["N재수종합"],"na":["시대인재"]}
+{"t":1796960859754,"type":"town_gone","tw":["Earth"]}
+{"t":1796960859754,"type":"nation_rank","r":"ART_ROPE","na":["U.S.A"],"v":"군인, PVP, 부관, 지휘관","v2":"군인, PVP, 부관, 지휘관, 부왕"}
+{"t":1796960859754,"type":"town_move","r":"bokdog","tw":["Earth","N재수종합"],"from":"Earth","to":"N재수종합"}
+{"t":1796960859754,"type":"nation_move","r":"bokdog","na":["Planet","시대인재"],"from":"Planet","to":"시대인재"}
+{"t":1796960859754,"type":"town_move","r":"Yachat","tw":["Earth","N재수종합"],"from":"Earth","to":"N재수종합"}
+{"t":1796960859754,"type":"nation_move","r":"Yachat","na":["Planet","시대인재"],"from":"Planet","to":"시대인재"}
