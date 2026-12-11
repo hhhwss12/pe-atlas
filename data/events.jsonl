@@ -3039,3 +3039,12 @@
 {"t":1796980856043,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-24","v2":""}
 {"t":1796980856043,"type":"nation_rank","r":"St_Taehyun","na":["로마_제국"],"v":"군인, PVP","v2":"군인"}
 {"t":1796980856043,"type":"title","r":"White_mxnsxo","v":"&e&l미쿡사람","v2":""}
+{"t":1796981455937,"type":"town_leave","r":"bonelaphy","tw":["Germany"],"from":"Germany"}
+{"t":1796981455937,"type":"nation_leave","r":"bonelaphy","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1796981455937,"type":"title","r":"bonelaphy","v":"","v2":""}
+{"t":1796981455937,"type":"resident_new","r":"june12120902","tw":["Argent"]}
+{"t":1796981455937,"type":"town_leave","r":"Korea_1004","tw":["Germany"],"from":"Germany"}
+{"t":1796981455937,"type":"nation_leave","r":"Korea_1004","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1796981455937,"type":"resident_new","r":"lilil11","tw":["Argent"]}
+{"t":1796981455937,"type":"town_move","r":"ruis09","tw":["Germany","Dream"],"from":"Germany","to":"Dream"}
+{"t":1796981455937,"type":"nation_move","r":"ruis09","na":["The_Covenant","Iris"],"from":"The_Covenant","to":"Iris"}
