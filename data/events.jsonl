@@ -3078,3 +3078,5 @@
 {"t":1796985056192,"type":"title","r":"ruis09","v":"&#D5BAFF&l루이스","v2":""}
 {"t":1796985056192,"type":"town_join","r":"_TwilightAurora_","tw":["유카탄"],"to":"유카탄"}
 {"t":1796985056192,"type":"nation_join","r":"_TwilightAurora_","na":["멕시코"],"to":"멕시코"}
+{"t":1796985655756,"type":"town_leave","r":"_XiGi1A_","tw":["프리토리아"],"from":"프리토리아"}
+{"t":1796985655756,"type":"nation_leave","r":"_XiGi1A_","na":["로마_제국"],"from":"로마_제국"}
