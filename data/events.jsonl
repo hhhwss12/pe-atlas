@@ -3033,3 +3033,6 @@
 {"t":1796979655942,"type":"nation_move","r":"Korea_1004","na":["The_Covenant","Asgard"],"from":"The_Covenant","to":"Asgard"}
 {"t":1796979655942,"type":"town_join","r":"RF_asin","tw":["Balti"],"to":"Balti"}
 {"t":1796979655942,"type":"nation_join","r":"RF_asin","na":["Cupid"],"to":"Cupid"}
+{"t":1796980263338,"type":"town_move","r":"Korea_1004","tw":["Alfheim","Germany"],"from":"Alfheim","to":"Germany"}
+{"t":1796980263338,"type":"nation_move","r":"Korea_1004","na":["Asgard","The_Covenant"],"from":"Asgard","to":"The_Covenant"}
+{"t":1796980263338,"type":"nation_rank","r":"Umirisa","na":["대한"],"v":"PVP","v2":""}
