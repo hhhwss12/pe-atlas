@@ -3129,3 +3129,5 @@
 {"t":1796989861474,"type":"nation_leave","r":"whitebear0","na":["오스만제국"],"from":"오스만제국"}
 {"t":1796989861474,"type":"title","r":"whitebear0","v":"","v2":""}
 {"t":1796989861474,"type":"resident_new","r":"y_jh1013"}
+{"t":1796990455678,"type":"title","r":"ART_ROPE","v":"&b&l포병대장&f","v2":"&b&l로프"}
+{"t":1796990455678,"type":"nation_rank","r":"Roni","na":["Cupid"],"v":"PVP","v2":""}
