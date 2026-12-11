@@ -3325,3 +3325,24 @@
 {"t":1796999455322,"type":"resident_new","r":"HanSeR1m","tw":["호치민"],"na":["동남아시아_제국"]}
 {"t":1796999455322,"type":"town_rank","r":"Noqux_R","tw":["알제리"],"v":"사무관, 부시장","v2":"사무관"}
 {"t":1796999455322,"type":"title","r":"vinas117","v":"&6&l금성&f","v2":"&4&l강철노조&f"}
+{"t":1797000064393,"type":"nation_new","r":"Lenkue","na":["Republic_Of_Lenkue"]}
+{"t":1797000064393,"type":"town_mayor","tw":["비키니시티"],"from":"zian7732","to":"Lenkue"}
+{"t":1797000064393,"type":"town_nation","tw":["비키니시티"],"na":["소비에트_주권_공화국_연방","Republic_Of_Lenkue"],"from":"소비에트_주권_공화국_연방","to":"Republic_Of_Lenkue"}
+{"t":1797000064393,"type":"title","r":"1w4ntg0h0M3","v":"","v2":""}
+{"t":1797000064393,"type":"title","r":"bagi2508","v":"{FFFFFF}&l바지","v2":""}
+{"t":1797000064393,"type":"town_join","r":"bonelaphy","tw":["코스탄티니예"],"to":"코스탄티니예"}
+{"t":1797000064393,"type":"nation_join","r":"bonelaphy","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797000064393,"type":"title","r":"Destinied_Ruina","v":"","v2":""}
+{"t":1797000064393,"type":"title","r":"Kh4xl","v":"","v2":""}
+{"t":1797000064393,"type":"town_move","r":"kkbin0427","tw":["비키니시티","모스크바"],"from":"비키니시티","to":"모스크바"}
+{"t":1797000064393,"type":"nation_rank","r":"kkbin0427","na":["소비에트_주권_공화국_연방"],"v":"군인","v2":"PVP, 군인, 부왕"}
+{"t":1797000064393,"type":"title","r":"kkbin0427","v":"","v2":""}
+{"t":1797000064393,"type":"title","r":"KSP0000","v":"","v2":""}
+{"t":1797000064393,"type":"town_rank","r":"Lenkue","tw":["비키니시티"],"v":"","v2":"부시장"}
+{"t":1797000064393,"type":"title","r":"Lenkue","v":"","v2":""}
+{"t":1797000064393,"type":"town_rank","r":"Noqux_R","tw":["알제리"],"v":"부시장","v2":"사무관, 부시장"}
+{"t":1797000064393,"type":"title","r":"Paulovski22","v":"","v2":""}
+{"t":1797000064393,"type":"title","r":"Spica_A","v":"&3&l스피카","v2":"&8청년치매"}
+{"t":1797000064393,"type":"title","r":"Wqtti","v":"","v2":""}
+{"t":1797000064393,"type":"title","r":"zian7732","v":"","v2":""}
+{"t":1797000064393,"type":"title","r":"_fored_","v":"{FFFFFF}&l포드","v2":""}
