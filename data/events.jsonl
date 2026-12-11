@@ -3136,3 +3136,23 @@
 {"t":1796991055700,"type":"nation_enemy","na":["에르디아_제국","조정"]}
 {"t":1796991055700,"type":"nation_enemy","na":["조정","에르디아_제국"]}
 {"t":1796991055700,"type":"nation_rank","r":"Sp_NU_NU","na":["오세아니아"],"v":"PVP, 군인, 부관, 보급관, 지휘관","v2":"PVP, 군인, 부관, 보급관"}
+{"t":1796991656918,"type":"nation_enemy","na":["오스만제국","U.S.A"]}
+{"t":1796991656918,"type":"nation_enemy","na":["오스만제국","UK_Canada"]}
+{"t":1796991656918,"type":"nation_enemy","na":["오스만제국","UK_Reino_Bolivar"]}
+{"t":1796991656918,"type":"nation_enemy","na":["오스만제국","아르텔_학장국"]}
+{"t":1796991656918,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
+{"t":1796991656918,"type":"nation_rank","r":"5nowHa1224","na":["Iris"],"v":"PVP","v2":""}
+{"t":1796991656918,"type":"town_leave","r":"Craft_CSAM","tw":["Salekhard"],"from":"Salekhard"}
+{"t":1796991656918,"type":"nation_leave","r":"Craft_CSAM","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1796991656918,"type":"town_leave","r":"DANNY102846","tw":["다낭"],"from":"다낭"}
+{"t":1796991656918,"type":"nation_leave","r":"DANNY102846","na":["동남아시아_제국"],"from":"동남아시아_제국"}
+{"t":1796991656918,"type":"title","r":"DANNY102846","v":"","v2":""}
+{"t":1796991656918,"type":"nation_rank","r":"Kubek12369","na":["대한"],"v":"PVP","v2":""}
+{"t":1796991656918,"type":"nation_rank","r":"KwaiiLenia","na":["몽골제국"],"v":"군인, PVP, 지휘관","v2":"군인, PVP"}
+{"t":1796991656918,"type":"town_join","r":"laemon6008","tw":["뭄바이"],"to":"뭄바이"}
+{"t":1796991656918,"type":"nation_join","r":"laemon6008","na":["인도_제국"],"to":"인도_제국"}
+{"t":1796991656918,"type":"nation_rank","r":"ME_ppvpdrnls","na":["몽골제국"],"v":"군인, PVP, 지휘관","v2":"군인, PVP"}
+{"t":1796991656918,"type":"town_move","r":"St_Yuripin","tw":["아르카나","헤자즈"],"from":"아르카나","to":"헤자즈"}
+{"t":1796991656918,"type":"nation_rank","r":"St_Yuripin","na":["오스만제국"],"v":"","v2":"PVP"}
+{"t":1796991656918,"type":"title","r":"St_Yuripin","v":"","v2":""}
+{"t":1796991656918,"type":"town_rank","r":"VI_All","tw":["France"],"v":"부시장","v2":""}
