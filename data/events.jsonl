@@ -3093,3 +3093,12 @@
 {"t":1796986855854,"type":"nation_rank","r":"redgame77","na":["로마_제국"],"v":"군인","v2":"군인, PVP"}
 {"t":1796986855854,"type":"title","r":"redgame77","v":"","v2":""}
 {"t":1796986855854,"type":"title","r":"zerocline","v":"","v2":"10:20"}
+{"t":1796987455497,"type":"town_mayor","tw":["경성"],"from":"vincezzz","to":"CandyLizard"}
+{"t":1796987455497,"type":"town_move","r":"asm10041","tw":["사하라","프리토리아"],"from":"사하라","to":"프리토리아"}
+{"t":1796987455497,"type":"nation_rank","r":"asm10041","na":["로마_제국"],"v":"","v2":"부관, PVP"}
+{"t":1796987455497,"type":"title","r":"asm10041","v":"","v2":""}
+{"t":1796987455497,"type":"nation_rank","r":"godarma","na":["대한"],"v":"PVP","v2":""}
+{"t":1796987455497,"type":"nation_rank","r":"Jxvne","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1796987455497,"type":"town_move","r":"vincezzz","tw":["경성","상해"],"from":"경성","to":"상해"}
+{"t":1796987455497,"type":"nation_rank","r":"vincezzz","na":["대한"],"v":"군인, 부왕","v2":"부왕, PVP, 군인"}
+{"t":1796987455497,"type":"title","r":"vincezzz","v":"{FFAA00}&l공작(公爵)","v2":""}
