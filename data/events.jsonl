@@ -3173,3 +3173,15 @@
 {"t":1796993456035,"type":"resident_new","r":"Craft_V0SLAX"}
 {"t":1796993456035,"type":"resident_new","r":"gkfghawyyy"}
 {"t":1796993456035,"type":"nation_rank","r":"St_jinwoo","na":["오스만제국"],"v":"군인, PVP, 지휘관","v2":"군인, PVP"}
+{"t":1796994056779,"type":"town_join","r":"Ac_sumyu0206","tw":["백야"],"to":"백야"}
+{"t":1796994056779,"type":"nation_join","r":"Ac_sumyu0206","na":["대한"],"to":"대한"}
+{"t":1796994056779,"type":"title","r":"Craft_CSAM","v":"","v2":"&a아루네코"}
+{"t":1796994056779,"type":"resident_new","r":"GamoQun"}
+{"t":1796994056779,"type":"town_move","r":"HexHam9","tw":["Taiga","Norilsk"],"from":"Taiga","to":"Norilsk"}
+{"t":1796994056779,"type":"nation_rank","r":"HexHam9","na":["Soviet_Union"],"v":"군인, 부왕","v2":"군인, 부왕, PVP"}
+{"t":1796994056779,"type":"title","r":"HexHam9","v":"","v2":""}
+{"t":1796994056779,"type":"town_rank","r":"JK_elbowno5","tw":["편자백월_[片白紫月]"],"v":"부관, 부시장, 사무관","v2":""}
+{"t":1796994056779,"type":"nation_rank","r":"JK_elbowno5","na":["백자월향"],"v":"보급관, 부관, 외교관, 지휘관","v2":""}
+{"t":1796994056779,"type":"title","r":"laemon6008","v":"&a","v2":"ㅣ 레몬"}
+{"t":1796994056779,"type":"resident_new","r":"Siciumt777","tw":["세베라보스토크"],"na":["러시아_제국"]}
+{"t":1796994056779,"type":"nation_rank","r":"SIC_Lustitia","na":["오스만제국"],"v":"PVP, 군인, 부관, 지휘관","v2":"PVP, 군인"}
