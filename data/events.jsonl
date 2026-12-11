@@ -3258,3 +3258,35 @@
 {"t":1796997656185,"type":"town_gone","tw":["Paraguay"]}
 {"t":1796997656185,"type":"town_gone","tw":["Pastel"]}
 {"t":1796997656185,"type":"town_gone","tw":["콩고중화짬봉민국"]}
+{"t":1796998255517,"type":"nation_unenemy","na":["DOGE","Asgard"]}
+{"t":1796998255517,"type":"town_leave","r":"0315kiwi","tw":["콩고중화짬봉민국"],"from":"콩고중화짬봉민국"}
+{"t":1796998255517,"type":"nation_leave","r":"CC_JAMACKK","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1796998255517,"type":"title","r":"CC_JAMACKK","v":"","v2":""}
+{"t":1796998255517,"type":"town_leave","r":"cervelo_duckie","tw":["Pastel"],"from":"Pastel"}
+{"t":1796998255517,"type":"town_join","r":"choisjjang","tw":["Ottawa"],"to":"Ottawa"}
+{"t":1796998255517,"type":"nation_join","r":"choisjjang","na":["UK_Canada"],"to":"UK_Canada"}
+{"t":1796998255517,"type":"nation_rank","r":"Cla_77","na":["대한"],"v":"PVP, 군인","v2":""}
+{"t":1796998255517,"type":"title","r":"Cla_77","v":"{FFC76D}&l클라","v2":"경비견"}
+{"t":1796998255517,"type":"nation_leave","r":"editmaster","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1796998255517,"type":"title","r":"editmaster","v":"","v2":""}
+{"t":1796998255517,"type":"town_join","r":"Fried_PoTaTo_o9","tw":["Wellington"],"to":"Wellington"}
+{"t":1796998255517,"type":"nation_join","r":"Fried_PoTaTo_o9","na":["Latin_American_Federation"],"to":"Latin_American_Federation"}
+{"t":1796998255517,"type":"town_leave","r":"gangho","tw":["콩고중화짬봉민국"],"from":"콩고중화짬봉민국"}
+{"t":1796998255517,"type":"town_leave","r":"glwl","tw":["Pastel"],"from":"Pastel"}
+{"t":1796998255517,"type":"nation_rank","r":"Gracid","na":["Cupid"],"v":"PVP, 보급관, 총리","v2":"PVP, 부왕"}
+{"t":1796998255517,"type":"town_leave","r":"helmet3737","tw":["Pastel"],"from":"Pastel"}
+{"t":1796998255517,"type":"nation_leave","r":"juwondrous","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1796998255517,"type":"town_move","r":"minjuneeo","tw":["세베라보스토크","로사리오"],"from":"세베라보스토크","to":"로사리오"}
+{"t":1796998255517,"type":"nation_move","r":"minjuneeo","na":["러시아_제국","Argentina"],"from":"러시아_제국","to":"Argentina"}
+{"t":1796998255517,"type":"town_leave","r":"notori_","tw":["Pastel"],"from":"Pastel"}
+{"t":1796998255517,"type":"resident_new","r":"NPC148","tw":["Joker"]}
+{"t":1796998255517,"type":"town_leave","r":"Pnj_1023","tw":["Pastel"],"from":"Pastel"}
+{"t":1796998255517,"type":"nation_leave","r":"Seudji","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1796998255517,"type":"title","r":"Seudji","v":"","v2":""}
+{"t":1796998255517,"type":"town_leave","r":"SharkJefff","tw":["콩고중화짬봉민국"],"from":"콩고중화짬봉민국"}
+{"t":1796998255517,"type":"nation_leave","r":"Tartaros_01","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1796998255517,"type":"title","r":"Tartaros_01","v":"","v2":""}
+{"t":1796998255517,"type":"town_leave","r":"ttt01234","tw":["콩고중화짬봉민국"],"from":"콩고중화짬봉민국"}
+{"t":1796998255517,"type":"nation_leave","r":"VexM1r","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1796998255517,"type":"title","r":"VexM1r","v":"","v2":""}
+{"t":1796998255517,"type":"town_leave","r":"_bineul_","tw":["Pastel"],"from":"Pastel"}
