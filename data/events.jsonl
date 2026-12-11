@@ -3362,3 +3362,14 @@
 {"t":1797001256038,"type":"title","r":"_TwilightAurora_","v":"","v2":"오로라"}
 {"t":1797001855478,"type":"title","r":"VexM1r","v":"&f&l시장[추밀원]","v2":"&f&l미르"}
 {"t":1797001855478,"type":"nation_rank","r":"_Larrick","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1797002455015,"type":"town_leave","r":"12_giga","tw":["모스크바"],"from":"모스크바"}
+{"t":1797002455015,"type":"nation_leave","r":"12_giga","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
+{"t":1797002455015,"type":"town_leave","r":"mieyaonggukguk","tw":["모스크바"],"from":"모스크바"}
+{"t":1797002455015,"type":"nation_leave","r":"mieyaonggukguk","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
+{"t":1797002455015,"type":"title","r":"mieyaonggukguk","v":"","v2":""}
+{"t":1797002455015,"type":"town_leave","r":"OC_Coke","tw":["연화"],"from":"연화"}
+{"t":1797002455015,"type":"nation_leave","r":"OC_Coke","na":["백록제국"],"from":"백록제국"}
+{"t":1797002455015,"type":"title","r":"OC_Coke","v":"","v2":""}
+{"t":1797002455015,"type":"title","r":"Oc_SaRam","v":"고위직 사람","v2":"신창섭"}
+{"t":1797002455015,"type":"town_leave","r":"_risingstar","tw":["모스크바"],"from":"모스크바"}
+{"t":1797002455015,"type":"nation_leave","r":"_risingstar","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
