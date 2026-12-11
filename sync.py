@@ -171,7 +171,8 @@ def upload(git, password: str, push) -> None:
         blob = git("hash-object", "-w", tmp).stdout.strip()
     finally:
         os.unlink(tmp)
-    tree = git("mktree", input_text=f"100644 blob {blob}\tprivate.json\n").stdout.strip()
+    # -z: 줄바꿈 대신 NUL 로 끝낸다(Windows 텍스트 모드가 \n 을 \r\n 으로 바꿔 파일 이름에 \r 이 붙는 것 방지)
+    tree = git("mktree", "-z", input_text=f"100644 blob {blob}\tprivate.json\0").stdout.strip()
     commit = git("commit-tree", tree, "-m", f"private: {machine_id()} {now}").stdout.strip()
     push(f"+{commit}:refs/heads/{BRANCH}")
     _set_stamp(now)
