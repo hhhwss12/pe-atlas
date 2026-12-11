@@ -2925,3 +2925,8 @@
 {"t":1796974855788,"type":"title","r":"bonelaphy","v":"&e&l은마","v2":""}
 {"t":1796974855788,"type":"town_rank","r":"COOKEE1217","tw":["Maria"],"v":"부시장","v2":""}
 {"t":1796974855788,"type":"title","r":"_Miyu_____","v":"{FFFFFF}&l민준","v2":""}
+{"t":1796976055949,"type":"resident_new","r":"Craft_puri","tw":["Novosibirsk"],"na":["Soviet_Union"]}
+{"t":1796976055949,"type":"resident_new","r":"Craft_Rynox"}
+{"t":1796976055949,"type":"town_leave","r":"tjfxd","tw":["페르시아"],"from":"페르시아"}
+{"t":1796976055949,"type":"nation_leave","r":"tjfxd","na":["인도_제국"],"from":"인도_제국"}
+{"t":1796976055949,"type":"title","r":"tjfxd","v":"","v2":""}
