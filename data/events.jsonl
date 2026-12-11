@@ -3230,3 +3230,17 @@
 {"t":1796995856067,"type":"nation_rank","r":"_chan712_","na":["로마_제국"],"v":"PVP, 군인, 부관","v2":"PVP, 부왕, 군인"}
 {"t":1796995856067,"type":"nation_rank","r":"_Lilith","na":["로마_제국"],"v":"PVP, 군인, 부관","v2":"PVP, 부왕, 군인"}
 {"t":1796995856067,"type":"town_rank","r":"__SPARR0W__","tw":["사하라"],"v":"","v2":"부시장"}
+{"t":1796996456024,"type":"nation_enemy","na":["AURA_Parming","Dev"]}
+{"t":1796996456024,"type":"nation_unenemy","na":["AURA_Parming","대한제국"]}
+{"t":1796996456024,"type":"town_rank","r":"0____zero","tw":["프리토리아"],"v":"부관","v2":"부시장"}
+{"t":1796996456024,"type":"town_rank","r":"Daramjie","tw":["프리토리아"],"v":"부관","v2":"부시장"}
+{"t":1796996456024,"type":"town_rank","r":"JK_e1bowno5","tw":["프리토리아"],"v":"부관","v2":"부시장"}
+{"t":1796996456024,"type":"town_rank","r":"JK_Haribo","tw":["프리토리아"],"v":"부관, 부시장","v2":"부시장"}
+{"t":1796996456024,"type":"town_move","r":"jyoma_","tw":["Spain","Salekhard"],"from":"Spain","to":"Salekhard"}
+{"t":1796996456024,"type":"nation_move","r":"jyoma_","na":["The_Covenant","Soviet_Union"],"from":"The_Covenant","to":"Soviet_Union"}
+{"t":1796996456024,"type":"title","r":"jyoma_","v":"","v2":""}
+{"t":1796996456024,"type":"nation_rank","r":"St_Taehyun","na":["로마_제국"],"v":"군인, PVP, 부왕","v2":"군인, PVP"}
+{"t":1796996456024,"type":"town_move","r":"tjfxd","tw":["마을","유실상사"],"from":"마을","to":"유실상사"}
+{"t":1796996456024,"type":"nation_move","r":"tjfxd","na":["국가","곰국"],"from":"국가","to":"곰국"}
+{"t":1796996456024,"type":"town_rank","r":"vinas117","tw":["프리토리아"],"v":"부관","v2":"부시장"}
+{"t":1796996456024,"type":"nation_rank","r":"YiRam_","na":["오스만제국"],"v":"부왕","v2":"부관, 부왕"}
