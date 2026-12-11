@@ -3057,3 +3057,9 @@
 {"t":1796982055847,"type":"nation_join","r":"parkbaesung","na":["소비에트_주권_공화국_연방"],"to":"소비에트_주권_공화국_연방"}
 {"t":1796982055847,"type":"title","r":"peanutbutter1006","v":"&6&l고향친구","v2":""}
 {"t":1796982055847,"type":"title","r":"vinas117","v":"","v2":"&4&l강철노조&f"}
+{"t":1796982655821,"type":"town_leave","r":"bonelaphy","tw":["Salva"],"from":"Salva"}
+{"t":1796982655821,"type":"nation_leave","r":"bonelaphy","na":["South_Sudan_Union"],"from":"South_Sudan_Union"}
+{"t":1796982655821,"type":"town_leave","r":"Korea_1004","tw":["Salva"],"from":"Salva"}
+{"t":1796982655821,"type":"nation_leave","r":"Korea_1004","na":["South_Sudan_Union"],"from":"South_Sudan_Union"}
+{"t":1796982655821,"type":"town_join","r":"YoRuha_","tw":["New_Sealand"],"to":"New_Sealand"}
+{"t":1796982655821,"type":"nation_join","r":"YoRuha_","na":["The_Covenant"],"to":"The_Covenant"}
