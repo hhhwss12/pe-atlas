@@ -3355,3 +3355,8 @@
 {"t":1797000655121,"type":"title","r":"RF_June","v":"&4『 중앙집행위원회 』 : &f","v2":"&6이현준"}
 {"t":1797000655121,"type":"title","r":"RF_Pumpk1n","v":"&e『 은행부 』 : &f","v2":"&a호박이"}
 {"t":1797000655121,"type":"nation_rank","r":"zian7732","na":["Republic_Of_Lenkue"],"v":"총리","v2":""}
+{"t":1797001256038,"type":"nation_new","r":"ijuwon0227","na":["Sudan_Empire"]}
+{"t":1797001256038,"type":"nation_gone","na":["South_Sudan_Union"]}
+{"t":1797001256038,"type":"town_nation","tw":["Salva"],"na":["South_Sudan_Union","Sudan_Empire"],"from":"South_Sudan_Union","to":"Sudan_Empire"}
+{"t":1797001256038,"type":"title","r":"Puuk9","v":"{AA0000}&l푸쿠","v2":""}
+{"t":1797001256038,"type":"title","r":"_TwilightAurora_","v":"","v2":"오로라"}
