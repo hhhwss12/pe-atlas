@@ -3029,3 +3029,7 @@
 {"t":1796979056273,"type":"town_leave","r":"RF_asin","tw":["Maria"],"from":"Maria"}
 {"t":1796979056273,"type":"nation_leave","r":"RF_asin","na":["대한제국"],"from":"대한제국"}
 {"t":1796979056273,"type":"title","r":"RF_asin","v":"","v2":""}
+{"t":1796979655942,"type":"town_move","r":"Korea_1004","tw":["Germany","Alfheim"],"from":"Germany","to":"Alfheim"}
+{"t":1796979655942,"type":"nation_move","r":"Korea_1004","na":["The_Covenant","Asgard"],"from":"The_Covenant","to":"Asgard"}
+{"t":1796979655942,"type":"town_join","r":"RF_asin","tw":["Balti"],"to":"Balti"}
+{"t":1796979655942,"type":"nation_join","r":"RF_asin","na":["Cupid"],"to":"Cupid"}
