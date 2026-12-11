@@ -3131,3 +3131,8 @@
 {"t":1796989861474,"type":"resident_new","r":"y_jh1013"}
 {"t":1796990455678,"type":"title","r":"ART_ROPE","v":"&b&l포병대장&f","v2":"&b&l로프"}
 {"t":1796990455678,"type":"nation_rank","r":"Roni","na":["Cupid"],"v":"PVP","v2":""}
+{"t":1796991055700,"type":"nation_enemy","na":["Asgard","DOGE"]}
+{"t":1796991055700,"type":"nation_enemy","na":["DOGE","Asgard"]}
+{"t":1796991055700,"type":"nation_enemy","na":["에르디아_제국","조정"]}
+{"t":1796991055700,"type":"nation_enemy","na":["조정","에르디아_제국"]}
+{"t":1796991055700,"type":"nation_rank","r":"Sp_NU_NU","na":["오세아니아"],"v":"PVP, 군인, 부관, 보급관, 지휘관","v2":"PVP, 군인, 부관, 보급관"}
