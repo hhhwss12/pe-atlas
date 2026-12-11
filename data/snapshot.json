@@ -191,7 +191,7 @@
 "AURA_Parming,Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,곰국,대영제국,대한,몽골제국,아르텔_학장국"
 ],
 "동남아시아_제국":[
-"raycal0618",
+"HanSeR1m",
 "",
 ""
 ],
@@ -18099,10 +18099,10 @@
 ""
 ],
 "BANHAN4":[
-"MessiOfVillage",
+"Puerto_Madryn",
 "",
 "",
-"",
+"군인",
 "",
 ""
 ],
@@ -26668,7 +26668,7 @@
 ],
 "CC_JAMACKK":[
 "Manaus",
-"",
+"Latin_American_Federation",
 "",
 "",
 "",
@@ -67367,6 +67367,14 @@
 "",
 "",
 "",
+"",
+""
+],
+"HanSeR1m":[
+"호치민",
+"동남아시아_제국",
+"",
+"PVP, 군인",
 "",
 ""
 ],
@@ -126037,7 +126045,7 @@
 "Noqux_R":[
 "알제리",
 "로마_제국",
-"사무관",
+"사무관, 부시장",
 "군인, PVP",
 "&6&l노큐&r",
 ""
@@ -154660,7 +154668,7 @@
 ],
 "Seudji":[
 "Manaus",
-"",
+"Latin_American_Federation",
 "",
 "",
 "",
@@ -166188,7 +166196,7 @@
 ],
 "Tartaros_01":[
 "Manaus",
-"",
+"Latin_American_Federation",
 "",
 "",
 "",
@@ -172844,9 +172852,9 @@
 ],
 "VexM1r":[
 "Manaus",
+"Latin_American_Federation",
 "",
-"",
-"",
+"부왕",
 "",
 ""
 ],
@@ -208523,11 +208531,11 @@
 ""
 ],
 "bonelaphy":[
-"화준이와_친구들",
-"AURA_Parming",
-"부시장",
-"총리",
-"&a아우라 999 화준",
+"",
+"",
+"",
+"",
+"",
 ""
 ],
 "bongbongcraft":[
@@ -215759,7 +215767,7 @@
 "UK_Canada",
 "",
 "군인, PVP",
-"",
+"&f초장",
 ""
 ],
 "choisso":[
@@ -235164,7 +235172,7 @@
 ],
 "editmaster":[
 "Manaus",
-"",
+"Latin_American_Federation",
 "",
 "",
 "",
@@ -248607,7 +248615,7 @@
 "대한",
 "",
 "PVP",
-"",
+"{FFAA00}&l민하",
 ""
 ],
 "gonyang1309":[
@@ -282812,7 +282820,7 @@
 ],
 "juwondrous":[
 "Manaus",
-"",
+"Latin_American_Federation",
 "",
 "",
 "",
@@ -339786,14 +339794,6 @@
 "",
 ""
 ],
-"raycal0618":[
-"호치민",
-"동남아시아_제국",
-"",
-"PVP, 군인",
-"",
-""
-],
 "raygogo139":[
 "",
 "",
@@ -379967,7 +379967,7 @@
 "로마_제국",
 "부관",
 "PVP",
-"",
+"&6&l금성&f",
 "&4&l강철노조&f"
 ],
 "vincentyun":[
@@ -401126,7 +401126,7 @@
 ],
 "Manaus":[
 "VexM1r",
-""
+"Latin_American_Federation"
 ],
 "Manitoba":[
 "yulwooJ",
@@ -402269,7 +402269,7 @@
 "오스만제국"
 ],
 "호치민":[
-"raycal0618",
+"HanSeR1m",
 "동남아시아_제국"
 ],
 "홍삼":[

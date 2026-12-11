@@ -3313,3 +3313,15 @@
 {"t":1796998855175,"type":"title","r":"whofffox9711","v":"{DCC4FF}&l올이오","v2":""}
 {"t":1796998855175,"type":"town_move","r":"_fored_","tw":["카르테아","백야"],"from":"카르테아","to":"백야"}
 {"t":1796998855175,"type":"title","r":"_fored_","v":"","v2":""}
+{"t":1796999455322,"type":"nation_leader","na":["동남아시아_제국"],"from":"raycal0618","to":"HanSeR1m"}
+{"t":1796999455322,"type":"town_nation","tw":["Manaus"],"na":["Latin_American_Federation"],"from":"","to":"Latin_American_Federation"}
+{"t":1796999455322,"type":"town_mayor","tw":["호치민"],"from":"raycal0618","to":"HanSeR1m"}
+{"t":1796999455322,"type":"town_move","r":"BANHAN4","tw":["MessiOfVillage","Puerto_Madryn"],"from":"MessiOfVillage","to":"Puerto_Madryn"}
+{"t":1796999455322,"type":"town_leave","r":"bonelaphy","tw":["화준이와_친구들"],"from":"화준이와_친구들"}
+{"t":1796999455322,"type":"nation_leave","r":"bonelaphy","na":["AURA_Parming"],"from":"AURA_Parming"}
+{"t":1796999455322,"type":"title","r":"bonelaphy","v":"","v2":""}
+{"t":1796999455322,"type":"title","r":"choisjjang","v":"&f초장","v2":""}
+{"t":1796999455322,"type":"title","r":"gontage","v":"{FFAA00}&l민하","v2":""}
+{"t":1796999455322,"type":"resident_new","r":"HanSeR1m","tw":["호치민"],"na":["동남아시아_제국"]}
+{"t":1796999455322,"type":"town_rank","r":"Noqux_R","tw":["알제리"],"v":"사무관, 부시장","v2":"사무관"}
+{"t":1796999455322,"type":"title","r":"vinas117","v":"&6&l금성&f","v2":"&4&l강철노조&f"}
