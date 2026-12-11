@@ -3113,3 +3113,5 @@
 {"t":1796988654938,"type":"resident_new","r":"Craft_CSAM"}
 {"t":1796988654938,"type":"title","r":"Umirisa","v":"{FFFFFF}&l코필","v2":""}
 {"t":1796988654938,"type":"town_move","r":"YiRam_","tw":["노보로시스크","헤자즈"],"from":"노보로시스크","to":"헤자즈"}
+{"t":1796989255463,"type":"resident_new","r":"Jjuman_good"}
+{"t":1796989255463,"type":"nation_rank","r":"jonjalminchan","na":["Soviet_Union"],"v":"PVP","v2":""}
