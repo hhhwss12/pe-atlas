@@ -3428,3 +3428,11 @@
 {"t":1797005455114,"type":"nation_join","r":"bonelaphy","na":["Asgard"],"to":"Asgard"}
 {"t":1797005455114,"type":"town_leave","r":"Korea_1004","tw":["Vardheim"],"from":"Vardheim"}
 {"t":1797005455114,"type":"nation_leave","r":"Korea_1004","na":["Asgard"],"from":"Asgard"}
+{"t":1797006054827,"type":"town_new","r":"bonelaphy","tw":["화준이와친구들"]}
+{"t":1797006054827,"type":"town_move","r":"bonelaphy","tw":["Vardheim","화준이와친구들"],"from":"Vardheim","to":"화준이와친구들"}
+{"t":1797006054827,"type":"nation_leave","r":"bonelaphy","na":["Asgard"],"from":"Asgard"}
+{"t":1797006054827,"type":"town_move","r":"GyeoulBalm","tw":["Ottawa","Hawaii"],"from":"Ottawa","to":"Hawaii"}
+{"t":1797006054827,"type":"nation_move","r":"GyeoulBalm","na":["UK_Canada","하와이_제국"],"from":"UK_Canada","to":"하와이_제국"}
+{"t":1797006054827,"type":"title","r":"GyeoulBalm","v":"","v2":""}
+{"t":1797006054827,"type":"town_rank","r":"JK_eIbowno5","tw":["모스크바"],"v":"부관","v2":""}
+{"t":1797006054827,"type":"town_join","r":"Korea_1004","tw":["화준이와친구들"],"to":"화준이와친구들"}
