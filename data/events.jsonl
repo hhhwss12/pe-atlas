@@ -2999,3 +2999,4 @@
 {"t":1796976665495,"type":"town_move","r":"_kkamja","tw":["시칠리아령_스프링필드_식민지","Sicilian_Of_Springfield"],"from":"시칠리아령_스프링필드_식민지","to":"Sicilian_Of_Springfield"}
 {"t":1796976665495,"type":"town_move","r":"_Mars_Alien_","tw":["시칠리아령_스프링필드_식민지","Sicilian_Of_Springfield"],"from":"시칠리아령_스프링필드_식민지","to":"Sicilian_Of_Springfield"}
 {"t":1796976665495,"type":"town_move","r":"__GGuk","tw":["시칠리아령_스프링필드_식민지","Sicilian_Of_Springfield"],"from":"시칠리아령_스프링필드_식민지","to":"Sicilian_Of_Springfield"}
+{"t":1796977255860,"type":"nation_rank","r":"Cruzsh","na":["소비에트_주권_공화국_연방"],"v":"군인, PVP","v2":"군인"}
