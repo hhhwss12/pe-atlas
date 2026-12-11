@@ -31,6 +31,22 @@ python publish.py          # 한 번 실행해 보기 (처음엔 GitHub 승인 �
 - **닉네임:** API 요청의 User-Agent 에 넣는 마인크래프트 닉네임은 기본 `JD_Hasung` 입니다. 환경 변수 `PE_NICKNAME` 으로 바꿀 수 있습니다.
 - **Pages 설정:** 저장소 **Settings → Pages → Source** 를 **Deploy from a branch**, 브랜치 `gh-pages` / `(root)` 로 둡니다.
 
+## 여러 PC 에서 수집하기
+
+이 PC 가 꺼져 있어도 다른 PC 가 수집을 이어받을 수 있습니다.
+
+```powershell
+git clone https://github.com/hhhwss12/pe-atlas.git
+cd pe-atlas
+powershell -ExecutionPolicy Bypass -File .\setup-pc.ps1   # 관리자 비밀번호 입력, 자동 실행·바로 가기 등록
+```
+
+- 동맹체 목록과 추적 기록은 관리자 비밀번호로 암호화해 `private` 브랜치에 한 커밋으로 덮어써 둡니다(`sync.py`). 비밀번호가 없으면 풀 수 없습니다.
+- 수집할 때마다 다른 PC 가 더 최근에 올린 기록이 있으면 먼저 받습니다.
+- 다른 PC 가 8분 30초 안에 수집했으면 자동 수집은 건너뜁니다. "지금 업데이트" 버튼은 1분만 기다립니다.
+- 동맹체 목록(`alliances.json`)은 한 PC 에서만 고치세요. 다음 수집 때 다른 PC 로 퍼집니다.
+- PC 이름은 컴퓨터 이름을 씁니다. 바꾸려면 환경 변수 `PE_MACHINE`.
+
 ## 관리자 페이지 (동맹체 현황)
 
 사이트 맨 아래 **관리자** 링크(`#/admin`)에서 비밀번호를 넣으면 동맹체별 접속자, 국고·마을 금고·주민 잔고 합계,

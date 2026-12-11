@@ -36,9 +36,9 @@ def log(msg: str) -> None:
         f.write(line + "\n")
 
 
-def git(*args: str, env: dict | None = None, check: bool = True) -> subprocess.CompletedProcess:
+def git(*args: str, env: dict | None = None, check: bool = True, input_text: str | None = None) -> subprocess.CompletedProcess:
     r = subprocess.run(
-        ["git", *args], cwd=ROOT, env=env, capture_output=True, text=True,
+        ["git", *args], cwd=ROOT, env=env, capture_output=True, text=True, input=input_text,
         encoding="utf-8", errors="replace", creationflags=NO_WINDOW,
     )
     if check and r.returncode != 0:
@@ -102,6 +102,20 @@ def main() -> int:
         log(f"pull 실패: {(r.stderr or r.stdout).strip()[:200]}")
         progress.note("pull", "실패했지만 계속합니다")
     import collect
+    import sync
+
+    # 여러 PC 가 번갈아 수집: 다른 PC 가 방금 수집했으면 건너뛰고, 더 최근 관리자 파일이 있으면 받는다.
+    info = sync.remote_info(git)
+    busy = sync.busy_elsewhere(info)
+    if busy:
+        msg = f"다른 PC({busy[0]})가 {busy[1] // 60}분 {busy[1] % 60}초 전에 업데이트해서 이번에는 건너뛰었습니다. 사이트는 이미 최신입니다."
+        log(msg)
+        progress.finish(True, msg)
+        return 0
+    try:
+        sync.restore(git, info, collect.admin_password(), log)
+    except Exception as e:
+        log(f"관리자 파일 받기 실패: {e}")
 
     try:
         code = collect.main()
@@ -119,6 +133,10 @@ def main() -> int:
         progress.step("pages")
         if not publish_site(stamp):
             progress.note("pages", "바뀐 것이 없어 올리지 않음")
+        try:
+            sync.upload(git, collect.admin_password(), push)
+        except Exception as e:
+            log(f"관리자 파일 올리기 실패(다음 회차에 다시 시도): {e}")
     except Exception as e:
         log(f"올리기 실패: {e}")
         progress.finish(False, f"올리기 실패: {e}")

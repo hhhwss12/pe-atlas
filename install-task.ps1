@@ -5,9 +5,11 @@
 param([switch]$Remove)
 $ErrorActionPreference = "Stop"
 $name = "PE Atlas"
+$lnk = Join-Path ([Environment]::GetFolderPath("Desktop")) "PE Atlas 지금 업데이트.lnk"
 
 if ($Remove) {
     Unregister-ScheduledTask -TaskName $name -Confirm:$false
+    Remove-Item $lnk -ErrorAction SilentlyContinue
     Write-Host "예약 작업을 삭제했습니다: $name"
     return
 }
@@ -27,3 +29,13 @@ $settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoi
 Register-ScheduledTask -TaskName $name -Action $action -Trigger $trigger -Settings $settings `
     -Description "PlanetEarth API 를 수집해 PE Atlas 사이트(GitHub Pages)를 갱신합니다" -Force | Out-Null
 Write-Host "예약 작업을 등록했습니다: $name (10분마다, Python: $py)"
+
+# 바탕 화면 "PE Atlas 지금 업데이트" 바로 가기 (진행 과정을 앱 창으로 보여줌)
+$s = (New-Object -ComObject WScript.Shell).CreateShortcut($lnk)
+$s.TargetPath = $py
+$s.Arguments = "`"$PSScriptRoot\update-now.py`""
+$s.WorkingDirectory = $PSScriptRoot
+$s.IconLocation = "$PSScriptRoot\static\pe-atlas.ico,0"
+$s.Description = "PE Atlas 데이터를 지금 수집해서 올립니다"
+$s.Save()
+Write-Host "바탕 화면에 바로 가기를 만들었습니다: PE Atlas 지금 업데이트"

@@ -13,3 +13,6 @@ admin-spend-state.json
 admin-trades.jsonl
 *.tmp
 progress.json
+.private-stamp
+.force-run
+*.sync.tmp

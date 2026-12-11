@@ -93,6 +93,10 @@ def worker() -> None:
         mine = p.get("started", 0)
     else:
         mine = ms() - 2000
+        try:
+            (ROOT / ".force-run").write_text("1", encoding="utf-8")  # 다른 PC 가 1분 안에 한 게 아니면 바로 수집
+        except OSError:
+            pass
         r = subprocess.run(["schtasks", "/run", "/tn", TASK], capture_output=True, creationflags=NO_WINDOW)
         if r.returncode != 0:
             out = (r.stderr or r.stdout).decode("cp949", errors="replace").strip()
@@ -115,8 +119,11 @@ def worker() -> None:
         if p.get("done") or ms() - p.get("started", 0) > RUN_LIMIT_MS + 30_000:
             break
         time.sleep(0.7)
-    if p.get("done") and p.get("ok"):
+    pages_ok = any(s["key"] == "pages" and s["state"] == "ok" for s in p.get("steps", []))
+    if p.get("done") and p.get("ok") and pages_ok:
         watch_deploy(p)
+    elif p.get("done") and p.get("ok"):
+        set_state(deploy={"state": "skip", "note": ""})
     elif not p.get("done"):
         set_state(error="수집이 제한 시간 안에 끝나지 않았습니다. publish.log 를 확인해 주세요.")
     else:
