@@ -79,13 +79,15 @@ def publish_site(stamp: str) -> bool:
     today = dt.date.today().isoformat()
     parent_day = git("log", "-1", "--format=%cs", parent).stdout.strip() if parent else ""
     fresh = parent_day != today  # 하루에 한 번 이력을 새로 시작
+    # gh-pages 는 만들어 낸 결과물이라 가장 최근 것이 정답이다. 여러 PC 가 번갈아 올리면 이 PC 의
+    # gh-pages 가 GitHub 것보다 뒤처져 있을 수 있으므로 항상 덮어쓴다.
 
     args = ["commit-tree", tree, "-m", f"site: {stamp}"]
     if not fresh:
         args += ["-p", parent]
     commit = git(*args).stdout.strip()
     git("update-ref", f"refs/heads/{PAGES_BRANCH}", commit)
-    push(("+" if fresh else "") + f"{PAGES_BRANCH}:{PAGES_BRANCH}")
+    push(f"+{PAGES_BRANCH}:{PAGES_BRANCH}")
     return True
 
 
@@ -105,7 +107,12 @@ def main() -> int:
     import sync
 
     # 여러 PC 가 번갈아 수집: 다른 PC 가 방금 수집했으면 건너뛰고, 더 최근 관리자 파일이 있으면 받는다.
-    info = sync.remote_info(git)
+    share_ok = True  # False 면 이번 회차에 관리자 파일을 올리지 않는다(다른 PC 기록 덮어쓰기 방지)
+    try:
+        info = sync.remote_info(git)
+    except sync.Unreachable as e:
+        info, share_ok = None, False
+        log(f"공유 브랜치를 받지 못해 이번에는 관리자 파일을 올리지 않습니다: {e}")
     busy = sync.busy_elsewhere(info)
     if busy:
         msg = f"다른 PC({sync.remote_name(git, info, collect.admin_password())})가 {busy[1] // 60}분 {busy[1] % 60}초 전에 업데이트해서 이번에는 건너뛰었습니다. 사이트는 이미 최신입니다."
@@ -115,7 +122,8 @@ def main() -> int:
     try:
         sync.restore(git, info, collect.admin_password(), log)
     except Exception as e:
-        log(f"관리자 파일 받기 실패: {e}")
+        share_ok = False
+        log(f"관리자 파일 받기 실패(이번에는 올리지 않음): {e}")
 
     try:
         code = collect.main()
@@ -134,7 +142,8 @@ def main() -> int:
         if not publish_site(stamp):
             progress.note("pages", "바뀐 것이 없어 올리지 않음")
         try:
-            sync.upload(git, collect.admin_password(), push)
+            if share_ok:
+                sync.upload(git, collect.admin_password(), info, log)
         except Exception as e:
             log(f"관리자 파일 올리기 실패(다음 회차에 다시 시도): {e}")
     except Exception as e:

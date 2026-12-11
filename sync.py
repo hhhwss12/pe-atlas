@@ -90,11 +90,19 @@ def _set_stamp(ms: int) -> None:
     STAMP_FILE.write_text(str(ms), encoding="utf-8")
 
 
+class Unreachable(Exception):
+    """공유 브랜치를 받지 못함(인터넷·GitHub 문제). 이때 올리면 다른 PC 의 기록을 덮어쓸 수 있다."""
+
+
 def remote_info(git) -> tuple[str, int, str] | None:
-    """private 브랜치를 받아 (올린 PC, 올린 시각, 커밋) 를 돌려준다. 없거나 받지 못하면 None."""
+    """private 브랜치를 받아 (올린 PC, 올린 시각, 커밋) 를 돌려준다. 브랜치가 아직 없으면 None.
+    받지 못하면 Unreachable."""
     r = git("fetch", "--quiet", "origin", f"+refs/heads/{BRANCH}:refs/remotes/origin/{BRANCH}", check=False)
     if r.returncode != 0:
-        return None
+        err = (r.stderr or r.stdout).strip()
+        if "couldn't find remote ref" in err.lower():
+            return None
+        raise Unreachable(err.splitlines()[-1] if err else "git fetch 실패")
     r = git("log", "-1", "--format=%H %s", f"refs/remotes/origin/{BRANCH}", check=False)
     parts = r.stdout.strip().split()
     if r.returncode != 0 or len(parts) < 4 or parts[1] != "private:":
@@ -133,14 +141,9 @@ def restore(git, info, password: str, log) -> bool:
     """다른 PC 가 더 최근에 올린 관리자 파일이 있으면 받아서 이 PC 의 파일을 바꾼다."""
     if not info or not password or info[0] == machine_id() or info[1] <= _local_stamp():
         return False
-    r = git("show", f"{info[2]}:private.json", check=False)
-    if r.returncode != 0:
-        return False
-    try:
-        files = decrypt(json.loads(r.stdout), password)["files"]
-    except Exception as e:
-        log(f"다른 PC 의 관리자 파일을 풀지 못했습니다: {e}")
-        return False
+    # 더 최근 기록을 받지 못하면 예외를 낸다: 호출한 쪽은 이번 회차에 올리지 않아야 한다(덮어쓰기 방지).
+    r = git("show", f"{info[2]}:private.json")
+    files = decrypt(json.loads(r.stdout), password)["files"]
     for name in PRIVATE_FILES:
         if name in files:
             tmp = ROOT / (name + ".sync.tmp")
@@ -151,8 +154,9 @@ def restore(git, info, password: str, log) -> bool:
     return True
 
 
-def upload(git, password: str, push) -> None:
-    """이 PC 의 관리자 파일을 암호화해 private 브랜치에 한 커밋으로 덮어쓴다."""
+def upload(git, password: str, info, log) -> None:
+    """이 PC 의 관리자 파일을 암호화해 private 브랜치에 한 커밋으로 덮어쓴다.
+    수집하는 사이에 다른 PC 가 먼저 올렸으면(info 이후 바뀜) 덮어쓰지 않는다."""
     if not password:
         return
     files = {}
@@ -174,7 +178,14 @@ def upload(git, password: str, push) -> None:
     # -z: 줄바꿈 대신 NUL 로 끝낸다(Windows 텍스트 모드가 \n 을 \r\n 으로 바꿔 파일 이름에 \r 이 붙는 것 방지)
     tree = git("mktree", "-z", input_text=f"100644 blob {blob}\tprivate.json\0").stdout.strip()
     commit = git("commit-tree", tree, "-m", f"private: {machine_id()} {now}").stdout.strip()
-    push(f"+{commit}:refs/heads/{BRANCH}")
+    lease = f"--force-with-lease=refs/heads/{BRANCH}:{info[2] if info else ''}"
+    r = git("push", "--quiet", lease, "origin", f"{commit}:refs/heads/{BRANCH}", check=False)
+    if r.returncode != 0:
+        err = (r.stderr or r.stdout).strip()
+        if "stale info" in err or "rejected" in err:
+            log("다른 PC 가 방금 관리자 파일을 올려서 이번 것은 올리지 않았습니다(다음 회차에 그것을 받음)")
+            return
+        raise RuntimeError(err[:200] or "push 실패")
     _set_stamp(now)
 
 
