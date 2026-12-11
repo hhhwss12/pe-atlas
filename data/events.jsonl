@@ -3019,3 +3019,13 @@
 {"t":1796978456029,"type":"resident_new","r":"parkbaesung"}
 {"t":1796978456029,"type":"town_move","r":"ruis09","tw":["유실상사","Germany"],"from":"유실상사","to":"Germany"}
 {"t":1796978456029,"type":"nation_move","r":"ruis09","na":["곰국","The_Covenant"],"from":"곰국","to":"The_Covenant"}
+{"t":1796979056273,"type":"town_move","r":"Deepu130","tw":["유실상사","Chile"],"from":"유실상사","to":"Chile"}
+{"t":1796979056273,"type":"nation_move","r":"Deepu130","na":["곰국","UK_Reino_Bolivar"],"from":"곰국","to":"UK_Reino_Bolivar"}
+{"t":1796979056273,"type":"title","r":"Deepu130","v":"디퓨","v2":""}
+{"t":1796979056273,"type":"town_rank","r":"Gracid","tw":["Balti"],"v":"부시장","v2":""}
+{"t":1796979056273,"type":"nation_rank","r":"Gracid","na":["Cupid"],"v":"PVP, 부왕","v2":"PVP"}
+{"t":1796979056273,"type":"town_join","r":"jonjal_thswlgh","tw":["DEATH_METAL"],"to":"DEATH_METAL"}
+{"t":1796979056273,"type":"nation_join","r":"jonjal_thswlgh","na":["ONE_PIECE"],"to":"ONE_PIECE"}
+{"t":1796979056273,"type":"town_leave","r":"RF_asin","tw":["Maria"],"from":"Maria"}
+{"t":1796979056273,"type":"nation_leave","r":"RF_asin","na":["대한제국"],"from":"대한제국"}
+{"t":1796979056273,"type":"title","r":"RF_asin","v":"","v2":""}
