@@ -3166,3 +3166,10 @@
 {"t":1796992863840,"type":"nation_rank","r":"MEOWL_MysTic","na":["대한제국"],"v":"PVP, 군인, 부왕","v2":"PVP, 군인"}
 {"t":1796992863840,"type":"town_join","r":"tjfxd","tw":["마을"],"to":"마을"}
 {"t":1796992863840,"type":"nation_join","r":"tjfxd","na":["국가"],"to":"국가"}
+{"t":1796993456035,"type":"nation_enemy","na":["Covert","대한"]}
+{"t":1796993456035,"type":"nation_unenemy","na":["로마_제국","Dreamless"]}
+{"t":1796993456035,"type":"nation_rank","r":"Avyve","na":["Asgard"],"v":"PVP, 지휘관, 부왕","v2":"PVP"}
+{"t":1796993456035,"type":"nation_rank","r":"blackcat999999","na":["대한제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1796993456035,"type":"resident_new","r":"Craft_V0SLAX"}
+{"t":1796993456035,"type":"resident_new","r":"gkfghawyyy"}
+{"t":1796993456035,"type":"nation_rank","r":"St_jinwoo","na":["오스만제국"],"v":"군인, PVP, 지휘관","v2":"군인, PVP"}
