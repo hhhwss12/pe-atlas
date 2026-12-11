@@ -3000,3 +3000,10 @@
 {"t":1796976665495,"type":"town_move","r":"_Mars_Alien_","tw":["시칠리아령_스프링필드_식민지","Sicilian_Of_Springfield"],"from":"시칠리아령_스프링필드_식민지","to":"Sicilian_Of_Springfield"}
 {"t":1796976665495,"type":"town_move","r":"__GGuk","tw":["시칠리아령_스프링필드_식민지","Sicilian_Of_Springfield"],"from":"시칠리아령_스프링필드_식민지","to":"Sicilian_Of_Springfield"}
 {"t":1796977255860,"type":"nation_rank","r":"Cruzsh","na":["소비에트_주권_공화국_연방"],"v":"군인, PVP","v2":"군인"}
+{"t":1796977856128,"type":"nation_leader","na":["Cupid"],"from":"Gracid","to":"_Run2"}
+{"t":1796977856128,"type":"nation_enemy","na":["인도_제국","소비에트_주권_공화국_연방"]}
+{"t":1796977856128,"type":"town_mayor","tw":["Balti"],"from":"Gracid","to":"_Run2"}
+{"t":1796977856128,"type":"town_leave","r":"Korea_1004","tw":["Germany"],"from":"Germany"}
+{"t":1796977856128,"type":"nation_leave","r":"Korea_1004","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1796977856128,"type":"nation_rank","r":"ruis09","na":["곰국"],"v":"PVP","v2":""}
+{"t":1796977856128,"type":"town_rank","r":"_Run2","tw":["Balti"],"v":"","v2":"부시장"}
