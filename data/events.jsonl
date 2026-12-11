@@ -3373,3 +3373,10 @@
 {"t":1797002455015,"type":"title","r":"Oc_SaRam","v":"고위직 사람","v2":"신창섭"}
 {"t":1797002455015,"type":"town_leave","r":"_risingstar","tw":["모스크바"],"from":"모스크바"}
 {"t":1797002455015,"type":"nation_leave","r":"_risingstar","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
+{"t":1797003060981,"type":"nation_new","r":"Lenkue","na":["사나이클럽"]}
+{"t":1797003060981,"type":"nation_gone","na":["Republic_Of_Lenkue"]}
+{"t":1797003060981,"type":"town_nation","tw":["비키니시티"],"na":["Republic_Of_Lenkue","사나이클럽"],"from":"Republic_Of_Lenkue","to":"사나이클럽"}
+{"t":1797003060981,"type":"town_join","r":"Craft_XoNs","tw":["한양"],"to":"한양"}
+{"t":1797003060981,"type":"nation_join","r":"Craft_XoNs","na":["대한"],"to":"대한"}
+{"t":1797003060981,"type":"town_join","r":"OC_Coke","tw":["시드니"],"to":"시드니"}
+{"t":1797003060981,"type":"nation_join","r":"OC_Coke","na":["오세아니아"],"to":"오세아니아"}
