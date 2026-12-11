@@ -6,7 +6,8 @@
 - 수집 전에 그 브랜치를 받아, 다른 PC 가 더 최근에 올렸으면 이 PC 의 파일을 그것으로 바꾼다.
 - 다른 PC 가 방금 수집했으면 이번 회차는 건너뛴다(두 PC 가 동시에 수집해 기록이 엉키지 않게).
 
-커밋 메시지: "private: <PC 이름> <밀리초 시각>"
+커밋 메시지: "private: <PC ID> <밀리초 시각>". 저장소가 공개라 PC 이름 대신 이름의 해시를 쓰고,
+진짜 이름은 암호화한 내용 안에만 둔다.
 """
 from __future__ import annotations
 
@@ -33,6 +34,10 @@ BUSY_FORCE_MS = 60_000  # 버튼으로 실행하면 1분만 기다림
 
 def machine() -> str:
     return (os.environ.get("PE_MACHINE") or socket.gethostname() or "pc").replace(" ", "_")
+
+
+def machine_id() -> str:
+    return hashlib.sha256(machine().encode("utf-8")).hexdigest()[:10]
 
 
 def _ms() -> int:
@@ -108,7 +113,7 @@ def busy_elsewhere(info) -> tuple[str, int] | None:
             FORCE_FILE.unlink()
         except OSError:
             pass
-    if not info or info[0] == machine():
+    if not info or info[0] == machine_id():
         return None
     age = _ms() - info[1]
     if 0 <= age < (BUSY_FORCE_MS if forced else BUSY_MS):
@@ -116,9 +121,17 @@ def busy_elsewhere(info) -> tuple[str, int] | None:
     return None
 
 
+def remote_name(git, info, password: str) -> str:
+    """암호화한 내용 안의 PC 이름. 못 풀면 ID."""
+    try:
+        return decrypt(json.loads(git("show", f"{info[2]}:private.json", check=False).stdout), password).get("machine") or info[0]
+    except Exception:
+        return info[0]
+
+
 def restore(git, info, password: str, log) -> bool:
     """다른 PC 가 더 최근에 올린 관리자 파일이 있으면 받아서 이 PC 의 파일을 바꾼다."""
-    if not info or not password or info[0] == machine() or info[1] <= _local_stamp():
+    if not info or not password or info[0] == machine_id() or info[1] <= _local_stamp():
         return False
     r = git("show", f"{info[2]}:private.json", check=False)
     if r.returncode != 0:
@@ -134,7 +147,7 @@ def restore(git, info, password: str, log) -> bool:
             tmp.write_text(files[name], encoding="utf-8")
             os.replace(tmp, ROOT / name)
     _set_stamp(info[1])
-    log(f"{info[0]} 에서 올린 관리자 파일을 받았습니다")
+    log(f"다른 PC({decrypt(json.loads(r.stdout), password).get('machine', info[0])})가 올린 관리자 파일을 받았습니다")
     return True
 
 
@@ -159,7 +172,7 @@ def upload(git, password: str, push) -> None:
     finally:
         os.unlink(tmp)
     tree = git("mktree", input_text=f"100644 blob {blob}\tprivate.json\n").stdout.strip()
-    commit = git("commit-tree", tree, "-m", f"private: {machine()} {now}").stdout.strip()
+    commit = git("commit-tree", tree, "-m", f"private: {machine_id()} {now}").stdout.strip()
     push(f"+{commit}:refs/heads/{BRANCH}")
     _set_stamp(now)
 
@@ -187,7 +200,7 @@ def _check() -> int:
         print(f"풀지 못했습니다: {e}")
         return 2
     age = (_ms() - info[1]) // 60000
-    print(f"공유된 관리자 파일 확인: {info[0]} 가 {age}분 전에 올림, 파일 {len(files)}개")
+    print(f"공유된 관리자 파일 확인: {remote_name(git, info, pw)} 가 {age}분 전에 올림, 파일 {len(files)}개")
     restore(git, info, pw, log)
     return 0
 

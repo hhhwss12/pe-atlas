@@ -108,7 +108,7 @@ def main() -> int:
     info = sync.remote_info(git)
     busy = sync.busy_elsewhere(info)
     if busy:
-        msg = f"다른 PC({busy[0]})가 {busy[1] // 60}분 {busy[1] % 60}초 전에 업데이트해서 이번에는 건너뛰었습니다. 사이트는 이미 최신입니다."
+        msg = f"다른 PC({sync.remote_name(git, info, collect.admin_password())})가 {busy[1] // 60}분 {busy[1] % 60}초 전에 업데이트해서 이번에는 건너뛰었습니다. 사이트는 이미 최신입니다."
         log(msg)
         progress.finish(True, msg)
         return 0
