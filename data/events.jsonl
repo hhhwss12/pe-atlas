@@ -2912,3 +2912,5 @@
 {"t":1796965255629,"type":"nation_join","r":"Heiz","na":["Dev"],"to":"Dev"}
 {"t":1796966455650,"type":"title","r":"Healia_","v":"&6솔방울","v2":"&6솔방울"}
 {"t":1796968855618,"type":"nation_rank","r":"rooney1011","na":["프린스오브_웨일스_대공국"],"v":"PVP","v2":""}
+{"t":1796969455773,"type":"town_rank","r":"angngreindeer","tw":["유실상사"],"v":"부시장","v2":""}
+{"t":1796969455773,"type":"town_rank","r":"ER_Nokdu","tw":["유실상사"],"v":"부시장","v2":""}
