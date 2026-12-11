@@ -3198,3 +3198,15 @@
 {"t":1796994655847,"type":"title","r":"UN_KICE","v":"&8&l카이스","v2":""}
 {"t":1796994655847,"type":"town_rank","r":"vincezzz","tw":["상해"],"v":"","v2":"부시장"}
 {"t":1796994655847,"type":"title","r":"yevia","v":"","v2":""}
+{"t":1796995256315,"type":"nation_new","r":"Korea_1004","na":["AURA_Parming"]}
+{"t":1796995256315,"type":"nation_gone","na":["Aurapaming"]}
+{"t":1796995256315,"type":"nation_ally","na":["AURA_Parming","Argentina"]}
+{"t":1796995256315,"type":"nation_enemy","na":["AURA_Parming","대한제국"]}
+{"t":1796995256315,"type":"town_nation","tw":["화준이와_친구들"],"na":["Aurapaming","AURA_Parming"],"from":"Aurapaming","to":"AURA_Parming"}
+{"t":1796995256315,"type":"title","r":"Ac_sumyu0206","v":"{FFFFFF}&l섬유","v2":""}
+{"t":1796995256315,"type":"town_rank","r":"Love_Changmin","tw":["뉴질랜드"],"v":"부관, 부시장","v2":""}
+{"t":1796995256315,"type":"title","r":"TurnThisTVoff","v":"{FFFFFF}&l토비","v2":""}
+{"t":1796995256315,"type":"town_rank","r":"WealthyKebab","tw":["홍콩"],"v":"부시장","v2":""}
+{"t":1796995256315,"type":"town_rank","r":"woolsquash53645","tw":["상해"],"v":"부시장","v2":""}
+{"t":1796995256315,"type":"nation_rank","r":"XimpIe","na":["대한"],"v":"PVP, 지휘관","v2":"PVP"}
+{"t":1796995256315,"type":"nation_rank","r":"Yellow1005","na":["인도_제국"],"v":"PVP, 군인","v2":"PVP"}

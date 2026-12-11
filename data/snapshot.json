@@ -1,5 +1,10 @@
 {
 "n":{
+"AURA_Parming":[
+"Korea_1004",
+"Argentina",
+"대한제국"
+],
 "Affinity":[
 "Verity_6",
 "",
@@ -14,11 +19,6 @@
 "jinjin59",
 "",
 "DOGE"
-],
-"Aurapaming":[
-"Korea_1004",
-"Argentina",
-""
 ],
 "Covert":[
 "minimini_umini",
@@ -188,7 +188,7 @@
 "대한제국":[
 "_KIUU",
 "Covert,ONE_PIECE,동로마_제국,인도_제국",
-"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,곰국,대영제국,대한,몽골제국,아르텔_학장국"
+"Aurapaming,Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,곰국,대영제국,대한,몽골제국,아르텔_학장국"
 ],
 "동남아시아_제국":[
 "raycal0618",
@@ -12223,7 +12223,7 @@
 "대한",
 "",
 "",
-"",
+"{FFFFFF}&l섬유",
 ""
 ],
 "Acacia0904":[
@@ -97868,7 +97868,7 @@
 ],
 "Korea_1004":[
 "화준이와_친구들",
-"Aurapaming",
+"AURA_Parming",
 "",
 "",
 "",
@@ -106397,7 +106397,7 @@
 "Love_Changmin":[
 "뉴질랜드",
 "오세아니아",
-"",
+"부관, 부시장",
 "PVP, 군인",
 "&#E76363&l창민",
 "🚽"
@@ -169447,7 +169447,7 @@
 "대한",
 "",
 "",
-"",
+"{FFFFFF}&l토비",
 ""
 ],
 "Turtle1308":[
@@ -175101,7 +175101,7 @@
 "WealthyKebab":[
 "홍콩",
 "광동국",
-"",
+"부시장",
 "PVP",
 "",
 ""
@@ -177998,7 +177998,7 @@
 "백야",
 "대한",
 "부시장",
-"PVP",
+"PVP, 지휘관",
 "{FFFFFF}&l심파이",
 ""
 ],
@@ -180806,7 +180806,7 @@
 "뭄바이",
 "인도_제국",
 "",
-"PVP",
+"PVP, 군인",
 "",
 ""
 ],
@@ -208548,9 +208548,9 @@
 ],
 "bonelaphy":[
 "화준이와_친구들",
-"Aurapaming",
+"AURA_Parming",
 "부시장",
-"",
+"총리",
 "",
 ""
 ],
@@ -387061,7 +387061,7 @@
 "woolsquash53645":[
 "상해",
 "대한",
-"",
+"부시장",
 "부왕, PVP, 군인",
 "{FFAA00}&l공작(公爵)",
 "&b&l북양함대 제독 &r&b⚓"
@@ -402322,7 +402322,7 @@
 ],
 "화준이와_친구들":[
 "Korea_1004",
-"Aurapaming"
+"AURA_Parming"
 ],
 "흑요석__광산":[
 "NPC146",
