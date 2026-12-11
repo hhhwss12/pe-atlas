@@ -3063,3 +3063,7 @@
 {"t":1796982655821,"type":"nation_leave","r":"Korea_1004","na":["South_Sudan_Union"],"from":"South_Sudan_Union"}
 {"t":1796982655821,"type":"town_join","r":"YoRuha_","tw":["New_Sealand"],"to":"New_Sealand"}
 {"t":1796982655821,"type":"nation_join","r":"YoRuha_","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1796983256001,"type":"title","r":"JD_HanSur","v":"<#3B90FF>&l🌟","v2":"&c&l홍어"}
+{"t":1796983256001,"type":"nation_rank","r":"VVEDD","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1796983256001,"type":"title","r":"YoRuha_","v":"<#BAD8FF>&l✨","v2":"르하"}
+{"t":1796983256001,"type":"resident_new","r":"ZeR03_0","tw":["RIOT"],"na":["대한제국"]}
