@@ -3102,3 +3102,9 @@
 {"t":1796987455497,"type":"town_move","r":"vincezzz","tw":["경성","상해"],"from":"경성","to":"상해"}
 {"t":1796987455497,"type":"nation_rank","r":"vincezzz","na":["대한"],"v":"군인, 부왕","v2":"부왕, PVP, 군인"}
 {"t":1796987455497,"type":"title","r":"vincezzz","v":"{FFAA00}&l공작(公爵)","v2":""}
+{"t":1796988062591,"type":"nation_rank","r":"Akshobhya","na":["러시아_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1796988062591,"type":"title","r":"asm10041","v":"&6&lasm","v2":""}
+{"t":1796988062591,"type":"title","r":"redgame77","v":"&6&l식빵&f","v2":""}
+{"t":1796988062591,"type":"title","r":"St_Taehyun","v":"&6&l태현&f","v2":""}
+{"t":1796988062591,"type":"town_rank","r":"vincezzz","tw":["상해"],"v":"부시장","v2":""}
+{"t":1796988062591,"type":"resident_new","r":"yoon140721","tw":["Salva"],"na":["South_Sudan_Union"]}
