@@ -3115,3 +3115,17 @@
 {"t":1796988654938,"type":"town_move","r":"YiRam_","tw":["노보로시스크","헤자즈"],"from":"노보로시스크","to":"헤자즈"}
 {"t":1796989255463,"type":"resident_new","r":"Jjuman_good"}
 {"t":1796989255463,"type":"nation_rank","r":"jonjalminchan","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1796989861474,"type":"nation_unenemy","na":["로마_제국","동로마_제국"]}
+{"t":1796989861474,"type":"nation_unenemy","na":["로마_제국","소비에트_주권_공화국_연방"]}
+{"t":1796989861474,"type":"nation_rank","r":"Ac_Kannabi","na":["대한"],"v":"PVP","v2":""}
+{"t":1796989861474,"type":"town_join","r":"Craft_CSAM","tw":["Salekhard"],"to":"Salekhard"}
+{"t":1796989861474,"type":"nation_join","r":"Craft_CSAM","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1796989861474,"type":"town_leave","r":"creed0604","tw":["RIOT"],"from":"RIOT"}
+{"t":1796989861474,"type":"nation_leave","r":"creed0604","na":["대한제국"],"from":"대한제국"}
+{"t":1796989861474,"type":"town_join","r":"Jjuman_good","tw":["RIOT"],"to":"RIOT"}
+{"t":1796989861474,"type":"nation_join","r":"Jjuman_good","na":["대한제국"],"to":"대한제국"}
+{"t":1796989861474,"type":"nation_rank","r":"Kihe","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1796989861474,"type":"town_leave","r":"whitebear0","tw":["이라크"],"from":"이라크"}
+{"t":1796989861474,"type":"nation_leave","r":"whitebear0","na":["오스만제국"],"from":"오스만제국"}
+{"t":1796989861474,"type":"title","r":"whitebear0","v":"","v2":""}
+{"t":1796989861474,"type":"resident_new","r":"y_jh1013"}
