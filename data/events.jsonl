@@ -3244,3 +3244,11 @@
 {"t":1796996456024,"type":"nation_move","r":"tjfxd","na":["국가","곰국"],"from":"국가","to":"곰국"}
 {"t":1796996456024,"type":"town_rank","r":"vinas117","tw":["프리토리아"],"v":"부관","v2":"부시장"}
 {"t":1796996456024,"type":"nation_rank","r":"YiRam_","na":["오스만제국"],"v":"부왕","v2":"부관, 부왕"}
+{"t":1796997064808,"type":"nation_unally","na":["AURA_Parming","Argentina"]}
+{"t":1796997064808,"type":"nation_enemy","na":["AURA_Parming","Argentina"]}
+{"t":1796997064808,"type":"nation_unenemy","na":["인도_제국","오스만제국"]}
+{"t":1796997064808,"type":"title","r":"etyu1","v":"&e&l이튜&f","v2":""}
+{"t":1796997064808,"type":"title","r":"jyoma_","v":"&d&l죠마","v2":""}
+{"t":1796997064808,"type":"title","r":"soa3si","v":"{00AAAA}&l융","v2":"&3&l빈스의 떨어져나가버린 오른팔"}
+{"t":1796997064808,"type":"nation_rank","r":"_CookieAddict","na":["U.S.A"],"v":"군인","v2":"PVP, 군인, 부관"}
+{"t":1796997064808,"type":"title","r":"_CookieAddict","v":"","v2":""}
