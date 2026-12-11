@@ -3252,3 +3252,9 @@
 {"t":1796997064808,"type":"title","r":"soa3si","v":"{00AAAA}&l융","v2":"&3&l빈스의 떨어져나가버린 오른팔"}
 {"t":1796997064808,"type":"nation_rank","r":"_CookieAddict","na":["U.S.A"],"v":"군인","v2":"PVP, 군인, 부관"}
 {"t":1796997064808,"type":"title","r":"_CookieAddict","v":"","v2":""}
+{"t":1796997656185,"type":"town_mayor","tw":["Joker"],"from":"oboe_11","to":"NPC148"}
+{"t":1796997656185,"type":"town_nation","tw":["Manaus"],"na":["Latin_American_Federation"],"from":"Latin_American_Federation","to":""}
+{"t":1796997656185,"type":"town_gone","tw":["Ag_FORERVER"]}
+{"t":1796997656185,"type":"town_gone","tw":["Paraguay"]}
+{"t":1796997656185,"type":"town_gone","tw":["Pastel"]}
+{"t":1796997656185,"type":"town_gone","tw":["콩고중화짬봉민국"]}
