@@ -2908,3 +2908,5 @@
 {"t":1796960859754,"type":"nation_move","r":"Yachat","na":["Planet","시대인재"],"from":"Planet","to":"시대인재"}
 {"t":1796964055556,"type":"title","r":"vinas117","v":"","v2":""}
 {"t":1796964655557,"type":"nation_rank","r":"Us3_","na":["대한"],"v":"부왕, PVP","v2":"부왕"}
+{"t":1796965255629,"type":"town_join","r":"Heiz","tw":["Dev_Island"],"to":"Dev_Island"}
+{"t":1796965255629,"type":"nation_join","r":"Heiz","na":["Dev"],"to":"Dev"}
