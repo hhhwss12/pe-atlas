@@ -3080,3 +3080,11 @@
 {"t":1796985056192,"type":"nation_join","r":"_TwilightAurora_","na":["멕시코"],"to":"멕시코"}
 {"t":1796985655756,"type":"town_leave","r":"_XiGi1A_","tw":["프리토리아"],"from":"프리토리아"}
 {"t":1796985655756,"type":"nation_leave","r":"_XiGi1A_","na":["로마_제국"],"from":"로마_제국"}
+{"t":1796986255893,"type":"nation_new","r":"Bello01","na":["김밥천국"]}
+{"t":1796986255893,"type":"nation_gone","na":["황동건_제국"]}
+{"t":1796986255893,"type":"town_nation","tw":["마데이라"],"na":["황동건_제국","김밥천국"],"from":"황동건_제국","to":"김밥천국"}
+{"t":1796986255893,"type":"nation_rank","r":"Grimmzoh","na":["Cupid"],"v":"PVP","v2":""}
+{"t":1796986255893,"type":"resident_new","r":"Min_2min1","tw":["아르한겔스크"],"na":["소비에트_주권_공화국_연방"]}
+{"t":1796986255893,"type":"town_rank","r":"YiRam_","tw":["노보로시스크"],"v":"","v2":"부시장"}
+{"t":1796986255893,"type":"nation_rank","r":"YiRam_","na":["오스만제국"],"v":"","v2":"부관, PVP"}
+{"t":1796986255893,"type":"title","r":"YiRam_","v":"","v2":""}
