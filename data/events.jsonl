@@ -3290,3 +3290,26 @@
 {"t":1796998255517,"type":"nation_leave","r":"VexM1r","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
 {"t":1796998255517,"type":"title","r":"VexM1r","v":"","v2":""}
 {"t":1796998255517,"type":"town_leave","r":"_bineul_","tw":["Pastel"],"from":"Pastel"}
+{"t":1796998855175,"type":"nation_enemy","na":["AURA_Parming","文"]}
+{"t":1796998855175,"type":"town_gone","tw":["카르테아"]}
+{"t":1796998855175,"type":"town_move","r":"bagi2508","tw":["카르테아","백야"],"from":"카르테아","to":"백야"}
+{"t":1796998855175,"type":"title","r":"bagi2508","v":"","v2":""}
+{"t":1796998855175,"type":"town_move","r":"GGM_Kimb0","tw":["카르테아","백야"],"from":"카르테아","to":"백야"}
+{"t":1796998855175,"type":"title","r":"GGM_Kimb0","v":"","v2":""}
+{"t":1796998855175,"type":"town_move","r":"hbak09","tw":["카르테아","백야"],"from":"카르테아","to":"백야"}
+{"t":1796998855175,"type":"nation_rank","r":"HexHam9","na":["Soviet_Union"],"v":"군인, 부왕, PVP","v2":"군인, 부왕"}
+{"t":1796998855175,"type":"town_move","r":"hsh0918","tw":["카르테아","백야"],"from":"카르테아","to":"백야"}
+{"t":1796998855175,"type":"town_move","r":"HS_0729","tw":["카르테아","백야"],"from":"카르테아","to":"백야"}
+{"t":1796998855175,"type":"town_move","r":"Oind","tw":["비키니시티","New_Sealand"],"from":"비키니시티","to":"New_Sealand"}
+{"t":1796998855175,"type":"nation_move","r":"Oind","na":["소비에트_주권_공화국_연방","The_Covenant"],"from":"소비에트_주권_공화국_연방","to":"The_Covenant"}
+{"t":1796998855175,"type":"title","r":"Oind","v":"","v2":""}
+{"t":1796998855175,"type":"title","r":"Puuk9","v":"","v2":""}
+{"t":1796998855175,"type":"town_move","r":"RTY_Penguin","tw":["카르테아","백야"],"from":"카르테아","to":"백야"}
+{"t":1796998855175,"type":"town_leave","r":"RTZZANG","tw":["Germany"],"from":"Germany"}
+{"t":1796998855175,"type":"nation_leave","r":"RTZZANG","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1796998855175,"type":"town_move","r":"vvvvvvvterry","tw":["카르테아","백야"],"from":"카르테아","to":"백야"}
+{"t":1796998855175,"type":"town_move","r":"whofffox9711","tw":["카르테아","모리아"],"from":"카르테아","to":"모리아"}
+{"t":1796998855175,"type":"nation_rank","r":"whofffox9711","na":["대한"],"v":"","v2":"PVP"}
+{"t":1796998855175,"type":"title","r":"whofffox9711","v":"{DCC4FF}&l올이오","v2":""}
+{"t":1796998855175,"type":"town_move","r":"_fored_","tw":["카르테아","백야"],"from":"카르테아","to":"백야"}
+{"t":1796998855175,"type":"title","r":"_fored_","v":"","v2":""}
