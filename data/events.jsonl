@@ -3414,3 +3414,10 @@
 {"t":1797003655594,"type":"nation_move","r":"_Doctor_Dong_","na":["Republic_Of_Lenkue","사나이클럽"],"from":"Republic_Of_Lenkue","to":"사나이클럽"}
 {"t":1797003655594,"type":"nation_move","r":"_SGT_Hwang","na":["Republic_Of_Lenkue","사나이클럽"],"from":"Republic_Of_Lenkue","to":"사나이클럽"}
 {"t":1797003655594,"type":"nation_move","r":"_Walk_pepsi","na":["Republic_Of_Lenkue","사나이클럽"],"from":"Republic_Of_Lenkue","to":"사나이클럽"}
+{"t":1797004256051,"type":"nation_gone","na":["AURA_Parming"]}
+{"t":1797004256051,"type":"town_mayor","tw":["화준이와_친구들"],"from":"Korea_1004","to":"NPC144"}
+{"t":1797004256051,"type":"town_nation","tw":["화준이와_친구들"],"na":["AURA_Parming"],"from":"AURA_Parming","to":""}
+{"t":1797004256051,"type":"town_leave","r":"Korea_1004","tw":["화준이와_친구들"],"from":"화준이와_친구들"}
+{"t":1797004256051,"type":"nation_leave","r":"Korea_1004","na":["AURA_Parming"],"from":"AURA_Parming"}
+{"t":1797004256051,"type":"title","r":"Korea_1004","v":"","v2":""}
+{"t":1797004256051,"type":"resident_new","r":"NPC144","tw":["화준이와_친구들"]}

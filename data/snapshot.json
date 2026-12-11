@@ -1,10 +1,5 @@
 {
 "n":{
-"AURA_Parming":[
-"Korea_1004",
-"",
-"Argentina,Dev,文"
-],
 "Affinity":[
 "Verity_6",
 "",
@@ -188,7 +183,7 @@
 "대한제국":[
 "_KIUU",
 "Covert,ONE_PIECE,동로마_제국,인도_제국",
-"AURA_Parming,Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,곰국,대영제국,대한,몽골제국,아르텔_학장국"
+"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,곰국,대영제국,대한,몽골제국,아르텔_학장국"
 ],
 "동남아시아_제국":[
 "HanSeR1m",
@@ -97880,11 +97875,11 @@
 ""
 ],
 "Korea_1004":[
-"화준이와_친구들",
-"AURA_Parming",
 "",
 "",
-"&a 아우라 -999 용산",
+"",
+"",
+"",
 ""
 ],
 "Korea_1005":[
@@ -121418,6 +121413,14 @@
 "NPC143":[
 "교역소",
 "무역",
+"",
+"",
+"",
+""
+],
+"NPC144":[
+"화준이와_친구들",
+"",
 "",
 "",
 "",
@@ -402290,8 +402293,8 @@
 "정기선"
 ],
 "화준이와_친구들":[
-"Korea_1004",
-"AURA_Parming"
+"NPC144",
+""
 ],
 "흑요석__광산":[
 "NPC146",
