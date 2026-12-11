@@ -3360,3 +3360,5 @@
 {"t":1797001256038,"type":"town_nation","tw":["Salva"],"na":["South_Sudan_Union","Sudan_Empire"],"from":"South_Sudan_Union","to":"Sudan_Empire"}
 {"t":1797001256038,"type":"title","r":"Puuk9","v":"{AA0000}&l푸쿠","v2":""}
 {"t":1797001256038,"type":"title","r":"_TwilightAurora_","v":"","v2":"오로라"}
+{"t":1797001855478,"type":"title","r":"VexM1r","v":"&f&l시장[추밀원]","v2":"&f&l미르"}
+{"t":1797001855478,"type":"nation_rank","r":"_Larrick","na":["The_Covenant"],"v":"PVP","v2":""}
