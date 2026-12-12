@@ -4286,3 +4286,13 @@
 {"t":1797080455872,"type":"nation_rank","r":"Pengdol1205","na":["아르카디아"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797080455872,"type":"town_join","r":"_ManchesterIsRed","tw":["DEATH_METAL"],"to":"DEATH_METAL"}
 {"t":1797080455872,"type":"nation_join","r":"_ManchesterIsRed","na":["ONE_PIECE"],"to":"ONE_PIECE"}
+{"t":1797081056236,"type":"nation_enemy","na":["Covert","오스만제국"]}
+{"t":1797081056236,"type":"nation_enemy","na":["ONE_PIECE","Iris"]}
+{"t":1797081056236,"type":"nation_enemy","na":["로마_제국","Iris"]}
+{"t":1797081056236,"type":"nation_unenemy","na":["Covert","대한"]}
+{"t":1797081056236,"type":"nation_unenemy","na":["이스라엘","러시아_제국"]}
+{"t":1797081056236,"type":"nation_unenemy","na":["인도_제국","오스만제국"]}
+{"t":1797081056236,"type":"town_leave","r":"20M1N","tw":["Spain"],"from":"Spain"}
+{"t":1797081056236,"type":"nation_leave","r":"20M1N","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797081056236,"type":"town_move","r":"jung110331","tw":["우비라이칸","성우라이칸"],"from":"우비라이칸","to":"성우라이칸"}
+{"t":1797081056236,"type":"nation_rank","r":"jung110331","na":["유만라이칸"],"v":"군인","v2":"군인, PVP, 외교관"}
