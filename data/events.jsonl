@@ -3893,3 +3893,6 @@
 {"t":1797057055839,"type":"title","r":"ttttttty1","v":"","v2":""}
 {"t":1797057656005,"type":"title","r":"Ctrl141130","v":"천지","v2":""}
 {"t":1797057656005,"type":"nation_rank","r":"CuteChiYo","na":["오스만제국"],"v":"PVP","v2":""}
+{"t":1797058255451,"type":"town_leave","r":"OC_Coke","tw":["시드니"],"from":"시드니"}
+{"t":1797058255451,"type":"nation_leave","r":"OC_Coke","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797058255451,"type":"title","r":"OC_Coke","v":"","v2":""}
