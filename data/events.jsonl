@@ -3887,3 +3887,4 @@
 {"t":1797055855640,"type":"town_move","r":"GECKO_CHANKYO","tw":["다낭","노보로시스크"],"from":"다낭","to":"노보로시스크"}
 {"t":1797055855640,"type":"nation_move","r":"GECKO_CHANKYO","na":["동남아시아_제국","오스만제국"],"from":"동남아시아_제국","to":"오스만제국"}
 {"t":1797055855640,"type":"title","r":"GECKO_CHANKYO","v":"","v2":""}
+{"t":1797056461824,"type":"nation_unenemy","na":["Asgard","조정"]}
