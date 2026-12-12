@@ -3568,3 +3568,6 @@
 {"t":1797039655732,"type":"nation_join","r":"player1234765","na":["Sudan_Empire"],"to":"Sudan_Empire"}
 {"t":1797041461453,"type":"nation_rank","r":"Chernichy","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797042055438,"type":"resident_new","r":"hana_song11"}
+{"t":1797042655357,"type":"town_join","r":"hana_song11","tw":["마왕성"],"to":"마왕성"}
+{"t":1797042655357,"type":"nation_join","r":"hana_song11","na":["몽골제국"],"to":"몽골제국"}
+{"t":1797042655357,"type":"nation_rank","r":"ninsel","na":["몽골제국"],"v":"PVP, 군인","v2":"PVP"}
