@@ -4188,3 +4188,8 @@
 {"t":1797067856153,"type":"nation_rank","r":"mangsick","na":["소비에트_주권_공화국_연방"],"v":"","v2":"PVP"}
 {"t":1797067856153,"type":"title","r":"mangsick","v":"","v2":"&a엠엔쥐"}
 {"t":1797067856153,"type":"resident_new","r":"matsa14","tw":["DEATH_METAL"],"na":["ONE_PIECE"]}
+{"t":1797068456123,"type":"town_new","r":"_EXIT___","tw":["보석맛있나요여러분들"]}
+{"t":1797068456123,"type":"town_gone","tw":["뽀로로코딩컴퓨터로파이썬독학"]}
+{"t":1797068456123,"type":"nation_rank","r":"muxiaoxia","na":["필리핀_연방"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797068456123,"type":"resident_new","r":"PICO_Sroay","tw":["Salekhard"],"na":["Soviet_Union"]}
+{"t":1797068456123,"type":"town_move","r":"_EXIT___","tw":["뽀로로코딩컴퓨터로파이썬독학","보석맛있나요여러분들"],"from":"뽀로로코딩컴퓨터로파이썬독학","to":"보석맛있나요여러분들"}
