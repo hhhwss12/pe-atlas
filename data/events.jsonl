@@ -4228,3 +4228,6 @@
 {"t":1797072055907,"type":"town_join","r":"OC_Coke","tw":["핑란트"],"to":"핑란트"}
 {"t":1797072055907,"type":"nation_join","r":"OC_Coke","na":["아르텔_학장국"],"to":"아르텔_학장국"}
 {"t":1797072055907,"type":"nation_rank","r":"orionoh","na":["조정"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797073255831,"type":"title","r":"Ag_happypengsun","v":"&6&l⟪G⟫&4 Ag_","v2":"&5『재정관리부』"}
+{"t":1797073255831,"type":"town_leave","r":"pmk0108","tw":["사하라"],"from":"사하라"}
+{"t":1797073255831,"type":"nation_leave","r":"pmk0108","na":["로마_제국"],"from":"로마_제국"}
