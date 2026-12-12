@@ -4403,3 +4403,9 @@
 {"t":1797087055371,"type":"town_join","r":"Nidzilo","tw":["Island"],"to":"Island"}
 {"t":1797087055371,"type":"resident_new","r":"TC_Yustin","tw":["백운군관구"],"na":["조정"]}
 {"t":1797087055371,"type":"title","r":"tjsvlf44","v":"&x&6&9&E&F&8&8훈련병단","v2":"사사"}
+{"t":1797087654950,"type":"nation_unenemy","na":["이스라엘","시대인재"]}
+{"t":1797087654950,"type":"town_gone","tw":["화준이와_친구들"]}
+{"t":1797087654950,"type":"town_join","r":"gtyhujs","tw":["바이칼-호수"],"to":"바이칼-호수"}
+{"t":1797087654950,"type":"nation_join","r":"gtyhujs","na":["몽골제국"],"to":"몽골제국"}
+{"t":1797087654950,"type":"town_leave","r":"NPC144","tw":["화준이와_친구들"],"from":"화준이와_친구들"}
+{"t":1797087654950,"type":"title","r":"Ppoillsee","v":"<#A42424>おかしい&f 박정혁","v2":""}
