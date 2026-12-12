@@ -4140,3 +4140,20 @@
 {"t":1797063655736,"type":"town_new","r":"ttttttty1","tw":["남극점"]}
 {"t":1797063655736,"type":"nation_rank","r":"IPARI_12","na":["프린스오브_웨일스_대공국"],"v":"PVP","v2":""}
 {"t":1797063655736,"type":"town_join","r":"ttttttty1","tw":["남극점"],"to":"남극점"}
+{"t":1797064256173,"type":"town_new","r":"KR_UNDER","tw":["대한민국"]}
+{"t":1797064256173,"type":"town_leave","r":"akcatsnose","tw":["헤자즈"],"from":"헤자즈"}
+{"t":1797064256173,"type":"nation_leave","r":"akcatsnose","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797064256173,"type":"nation_rank","r":"BOKZAS","na":["Cupid"],"v":"PVP","v2":""}
+{"t":1797064256173,"type":"title","r":"Fadeom","v":"","v2":"&x&f&f&f&7&a&d&l 바나나맛 리"}
+{"t":1797064256173,"type":"town_leave","r":"fruitboy0504","tw":["헤자즈"],"from":"헤자즈"}
+{"t":1797064256173,"type":"nation_leave","r":"fruitboy0504","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797064256173,"type":"town_leave","r":"Hoarfrost_06","tw":["헤자즈"],"from":"헤자즈"}
+{"t":1797064256173,"type":"nation_leave","r":"Hoarfrost_06","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797064256173,"type":"title","r":"Hoarfrost_06","v":"","v2":""}
+{"t":1797064256173,"type":"town_join","r":"KR_UNDER","tw":["대한민국"],"to":"대한민국"}
+{"t":1797064256173,"type":"town_leave","r":"mosoo_","tw":["헤자즈"],"from":"헤자즈"}
+{"t":1797064256173,"type":"nation_leave","r":"mosoo_","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797064256173,"type":"title","r":"Rm_Kaya","v":"&6&L카야&R","v2":"&c김장중"}
+{"t":1797064256173,"type":"town_leave","r":"Rozqn","tw":["헤자즈"],"from":"헤자즈"}
+{"t":1797064256173,"type":"nation_leave","r":"Rozqn","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797064256173,"type":"title","r":"xhcl_","v":"&c❤ &6&l토치&f","v2":""}
