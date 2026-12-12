@@ -3639,3 +3639,7 @@
 {"t":1797043255215,"type":"town_move","r":"_kkamja","tw":["Sicilian_Of_Springfield","스프링필드"],"from":"Sicilian_Of_Springfield","to":"스프링필드"}
 {"t":1797043255215,"type":"town_move","r":"_Mars_Alien_","tw":["Sicilian_Of_Springfield","스프링필드"],"from":"Sicilian_Of_Springfield","to":"스프링필드"}
 {"t":1797043255215,"type":"town_move","r":"__GGuk","tw":["Sicilian_Of_Springfield","스프링필드"],"from":"Sicilian_Of_Springfield","to":"스프링필드"}
+{"t":1797043855257,"type":"town_leave","r":"hana_song11","tw":["마고특별시"],"from":"마고특별시"}
+{"t":1797043855257,"type":"nation_leave","r":"hana_song11","na":["조정"],"from":"조정"}
+{"t":1797043855257,"type":"town_leave","r":"Kh4xl","tw":["비키니시티"],"from":"비키니시티"}
+{"t":1797043855257,"type":"nation_leave","r":"Kh4xl","na":["사나이클럽"],"from":"사나이클럽"}
