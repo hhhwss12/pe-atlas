@@ -4252,3 +4252,14 @@
 {"t":1797075655972,"type":"nation_join","r":"zpqm_6","na":["하치노스"],"to":"하치노스"}
 {"t":1797075655972,"type":"resident_new","r":"zupasubukang","tw":["France"],"na":["The_Covenant"]}
 {"t":1797075655972,"type":"town_move","r":"_EXIT___","tw":["NoThink","쉼표물음표느낌표따옴표쌍따옴표마침표"],"from":"NoThink","to":"쉼표물음표느낌표따옴표쌍따옴표마침표"}
+{"t":1797076255941,"type":"nation_enemy","na":["아우라_파밍","프린스오브_웨일스_대공국"]}
+{"t":1797076255941,"type":"nation_enemy","na":["프린스오브_웨일스_대공국","아우라_파밍"]}
+{"t":1797076255941,"type":"town_leave","r":"jgh1233","tw":["에세키보"],"from":"에세키보"}
+{"t":1797076255941,"type":"nation_leave","r":"jgh1233","na":["아르카디아"],"from":"아르카디아"}
+{"t":1797076255941,"type":"title","r":"jgh1233","v":"","v2":""}
+{"t":1797076255941,"type":"title","r":"OC_Coke","v":"폭팔콜라","v2":""}
+{"t":1797076255941,"type":"town_leave","r":"sonwoojin1","tw":["에세키보"],"from":"에세키보"}
+{"t":1797076255941,"type":"nation_leave","r":"sonwoojin1","na":["아르카디아"],"from":"아르카디아"}
+{"t":1797076255941,"type":"nation_rank","r":"sunwoo2913","na":["오스만제국"],"v":"PVP","v2":""}
+{"t":1797076255941,"type":"title","r":"sunwoo2913","v":"&a선우&f","v2":""}
+{"t":1797076255941,"type":"nation_rank","r":"_Kkui","na":["조정"],"v":"PVP, 군인, 부관","v2":"PVP, 군인"}
