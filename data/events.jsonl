@@ -4381,3 +4381,7 @@
 {"t":1797084654959,"type":"resident_new","r":"StarCanvas31611"}
 {"t":1797084654959,"type":"town_rank","r":"_ManchesterIsRed","tw":["DEATH_METAL"],"v":"부시장","v2":""}
 {"t":1797084654959,"type":"nation_rank","r":"_ManchesterIsRed","na":["ONE_PIECE"],"v":"군인, 부왕, PVP","v2":"군인"}
+{"t":1797085255028,"type":"nation_enemy","na":["Asgard","Dreamless"]}
+{"t":1797085255028,"type":"town_rank","r":"fal1h","tw":["카라타"],"v":"부관","v2":"부관, 부시장"}
+{"t":1797085255028,"type":"title","r":"fal1h","v":"&c&l 치밀이","v2":""}
+{"t":1797085255028,"type":"resident_new","r":"gtyhujs","tw":["세베라보스토크"],"na":["러시아_제국"]}
