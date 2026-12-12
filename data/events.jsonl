@@ -4223,3 +4223,8 @@
 {"t":1797071455684,"type":"town_join","r":"MapleRion","tw":["오로라"],"to":"오로라"}
 {"t":1797071455684,"type":"nation_join","r":"MapleRion","na":["하치노스"],"to":"하치노스"}
 {"t":1797071455684,"type":"town_rank","r":"yellow_1069","tw":["Stellive"],"v":"사무관","v2":""}
+{"t":1797072055907,"type":"town_join","r":"EungJoming","tw":["부에노스아이레스"],"to":"부에노스아이레스"}
+{"t":1797072055907,"type":"nation_join","r":"EungJoming","na":["UK_Reino_Bolivar"],"to":"UK_Reino_Bolivar"}
+{"t":1797072055907,"type":"town_join","r":"OC_Coke","tw":["핑란트"],"to":"핑란트"}
+{"t":1797072055907,"type":"nation_join","r":"OC_Coke","na":["아르텔_학장국"],"to":"아르텔_학장국"}
+{"t":1797072055907,"type":"nation_rank","r":"orionoh","na":["조정"],"v":"PVP, 군인","v2":"PVP"}
