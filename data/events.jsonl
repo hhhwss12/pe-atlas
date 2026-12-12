@@ -4397,3 +4397,9 @@
 {"t":1797086455022,"type":"nation_rank","r":"Ppoillsee","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1797086455022,"type":"title","r":"tjsvlf44","v":"&x&6&9&E&F&8&8훈련병단","v2":""}
 {"t":1797086455022,"type":"title","r":"_PixeI_","v":"","v2":"&x&1&4&0&0&D&4&l픽셀"}
+{"t":1797087055371,"type":"town_new","r":"Nidzilo","tw":["Island"]}
+{"t":1797087055371,"type":"title","r":"CNR_S","v":"&#EEADAD知&#F18D8D足&#EA4545常&4樂&c","v2":""}
+{"t":1797087055371,"type":"resident_new","r":"K4Mx_D","tw":["Argent"]}
+{"t":1797087055371,"type":"town_join","r":"Nidzilo","tw":["Island"],"to":"Island"}
+{"t":1797087055371,"type":"resident_new","r":"TC_Yustin","tw":["백운군관구"],"na":["조정"]}
+{"t":1797087055371,"type":"title","r":"tjsvlf44","v":"&x&6&9&E&F&8&8훈련병단","v2":"사사"}
