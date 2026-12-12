@@ -3924,3 +3924,15 @@
 {"t":1797058855863,"type":"town_leave","r":"S_amYuk","tw":["호치민"],"from":"호치민"}
 {"t":1797058855863,"type":"nation_leave","r":"S_amYuk","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
 {"t":1797058855863,"type":"nation_rank","r":"_CookieAddict","na":["U.S.A"],"v":"군인, PVP","v2":"군인"}
+{"t":1797059455541,"type":"nation_leader","na":["빠이짜이찌엔_동남아"],"from":"HanSeR1m","to":"TC_com0061"}
+{"t":1797059455541,"type":"nation_enemy","na":["ONE_PIECE","Soviet_Union"]}
+{"t":1797059455541,"type":"nation_enemy","na":["ONE_PIECE","몽골제국"]}
+{"t":1797059455541,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
+{"t":1797059455541,"type":"town_new","r":"_EXIT___","tw":["뽀로로코딩컴퓨터로파이썬독학"]}
+{"t":1797059455541,"type":"town_nation","tw":["호치민"],"na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아","to":""}
+{"t":1797059455541,"type":"town_gone","tw":["부팅_가능한_장치가_없습니다"]}
+{"t":1797059455541,"type":"resident_new","r":"gosox","tw":["Edo[江戸]"],"na":["일본"]}
+{"t":1797059455541,"type":"resident_new","r":"kinfox3"}
+{"t":1797059455541,"type":"title","r":"z4ox","v":"&4『 중앙집행위원회 』 : &f","v2":"&a한별"}
+{"t":1797059455541,"type":"title","r":"zerocline","v":"","v2":""}
+{"t":1797059455541,"type":"town_move","r":"_EXIT___","tw":["부팅_가능한_장치가_없습니다","뽀로로코딩컴퓨터로파이썬독학"],"from":"부팅_가능한_장치가_없습니다","to":"뽀로로코딩컴퓨터로파이썬독학"}
