@@ -3662,3 +3662,5 @@
 {"t":1797048655641,"type":"nation_rank","r":"ROUN_KR","na":["Latin_American_Federation"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797049263675,"type":"title","r":"ddang9yo","v":"&4『 중앙집행위원회 』 : &f","v2":"&a땅구왕왕"}
 {"t":1797049855458,"type":"town_rank","r":"Hex3unboi","tw":["Novosibirsk"],"v":"부시장","v2":""}
+{"t":1797051055654,"type":"nation_rank","r":"PaKimchiboi","na":["The_Covenant"],"v":"군인, PVP","v2":"군인"}
+{"t":1797051055654,"type":"title","r":"PaKimchiboi","v":"<#A42424>おかしい&f","v2":""}
