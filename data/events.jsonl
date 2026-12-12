@@ -4180,3 +4180,6 @@
 {"t":1797066056088,"type":"title","r":"Lie_pan","v":"","v2":"&a라이팬"}
 {"t":1797066056088,"type":"resident_new","r":"wwzwz"}
 {"t":1797066665244,"type":"town_rank","r":"Craft_CSAM","tw":["러시아_SFSR"],"v":"부관","v2":""}
+{"t":1797067255805,"type":"town_join","r":"wwzwz","tw":["노보로시스크"],"to":"노보로시스크"}
+{"t":1797067255805,"type":"nation_join","r":"wwzwz","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797067255805,"type":"title","r":"wwzwz","v":"&6더블유&r","v2":""}
