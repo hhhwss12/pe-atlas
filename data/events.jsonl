@@ -4349,3 +4349,25 @@
 {"t":1797083462801,"type":"nation_rank","r":"dlgusgml1212","na":["멕시코"],"v":"PVP","v2":""}
 {"t":1797083462801,"type":"town_leave","r":"kimyuno777","tw":["브리즈번"],"from":"브리즈번"}
 {"t":1797083462801,"type":"nation_leave","r":"kimyuno777","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797084055079,"type":"nation_gone","na":["Nordheim"]}
+{"t":1797084055079,"type":"nation_gone","na":["빠이짜이찌엔_동남아"]}
+{"t":1797084055079,"type":"town_mayor","tw":["Ansan"],"from":"7BULETT","to":"NPC150"}
+{"t":1797084055079,"type":"town_nation","tw":["Ansan"],"na":["Nordheim"],"from":"Nordheim","to":""}
+{"t":1797084055079,"type":"town_mayor","tw":["MessiOfVillage"],"from":"TheFoolArcana_","to":"NPC153"}
+{"t":1797084055079,"type":"town_nation","tw":["다낭"],"na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아","to":""}
+{"t":1797084055079,"type":"town_gone","tw":["Joker"]}
+{"t":1797084055079,"type":"town_leave","r":"2Avocado2","tw":["Joker"],"from":"Joker"}
+{"t":1797084055079,"type":"town_leave","r":"ADHD_hydroxycut","tw":["브리즈번"],"from":"브리즈번"}
+{"t":1797084055079,"type":"nation_leave","r":"ADHD_hydroxycut","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797084055079,"type":"title","r":"ADHD_hydroxycut","v":"","v2":""}
+{"t":1797084055079,"type":"title","r":"fal1h","v":"&c&l 치밀이 Iskra","v2":""}
+{"t":1797084055079,"type":"title","r":"fallh","v":"&c&l 치밀이 Iskra","v2":"&#A500EA&l마우&#6100D9&l마우"}
+{"t":1797084055079,"type":"town_move","r":"kk_saegseong","tw":["에소스","New_Sealand"],"from":"에소스","to":"New_Sealand"}
+{"t":1797084055079,"type":"nation_move","r":"kk_saegseong","na":["동로마_제국","The_Covenant"],"from":"동로마_제국","to":"The_Covenant"}
+{"t":1797084055079,"type":"title","r":"kk_saegseong","v":"","v2":""}
+{"t":1797084055079,"type":"title","r":"K_Byeolug","v":"&d&l벼룩","v2":""}
+{"t":1797084055079,"type":"resident_new","r":"NPC150","tw":["Ansan"]}
+{"t":1797084055079,"type":"resident_new","r":"NPC153","tw":["MessiOfVillage"]}
+{"t":1797084055079,"type":"town_leave","r":"oboe_11","tw":["Joker"],"from":"Joker"}
+{"t":1797084055079,"type":"town_rank","r":"TC_com0061","tw":["다낭"],"v":"","v2":"부관"}
+{"t":1797084055079,"type":"town_leave","r":"_Harib0","tw":["Joker"],"from":"Joker"}
