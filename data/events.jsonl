@@ -3566,3 +3566,4 @@
 {"t":1797038684355,"type":"resident_new","r":"_Dalie"}
 {"t":1797039655732,"type":"town_join","r":"player1234765","tw":["Salva"],"to":"Salva"}
 {"t":1797039655732,"type":"nation_join","r":"player1234765","na":["Sudan_Empire"],"to":"Sudan_Empire"}
+{"t":1797041461453,"type":"nation_rank","r":"Chernichy","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP"}
