@@ -4296,3 +4296,6 @@
 {"t":1797081056236,"type":"nation_leave","r":"20M1N","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1797081056236,"type":"town_move","r":"jung110331","tw":["우비라이칸","성우라이칸"],"from":"우비라이칸","to":"성우라이칸"}
 {"t":1797081056236,"type":"nation_rank","r":"jung110331","na":["유만라이칸"],"v":"군인","v2":"군인, PVP, 외교관"}
+{"t":1797081655007,"type":"nation_enemy","na":["Covert","로마_제국"]}
+{"t":1797081655007,"type":"resident_new","r":"Altria_dnart"}
+{"t":1797081655007,"type":"resident_new","r":"K_Byeolug","tw":["알레포"],"na":["이스라엘"]}
