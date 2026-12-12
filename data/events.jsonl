@@ -4069,3 +4069,8 @@
 {"t":1797061855668,"type":"title","r":"kinfox3","v":"킨폭스","v2":""}
 {"t":1797061855668,"type":"town_join","r":"Melian","tw":["Texas"],"to":"Texas"}
 {"t":1797061855668,"type":"nation_join","r":"Melian","na":["U.S.A"],"to":"U.S.A"}
+{"t":1797062455747,"type":"nation_unenemy","na":["아우라_파밍","하치노스"]}
+{"t":1797062455747,"type":"title","r":"gosox","v":"","v2":"카미무라 타케히로"}
+{"t":1797062455747,"type":"title","r":"Melian","v":"&e티슈","v2":""}
+{"t":1797062455747,"type":"title","r":"squidward0701","v":"&e『 국토건설부 』 : &f","v2":"&a오징어"}
+{"t":1797062455747,"type":"resident_new","r":"super_siajin"}
