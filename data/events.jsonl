@@ -4170,3 +4170,12 @@
 {"t":1797065455959,"type":"resident_new","r":"NPC147","tw":["대한민국"]}
 {"t":1797065455959,"type":"title","r":"PowerSJYO","v":"","v2":"&a블루"}
 {"t":1797065455959,"type":"title","r":"StokCity","v":"&b&l우준 Ag_","v2":""}
+{"t":1797066056088,"type":"title","r":"alk_woser","v":"&4『 포병 사령관 』 : &f","v2":"&a물빗"}
+{"t":1797066056088,"type":"title","r":"gangur","v":"&8&l멘헤라 갱","v2":""}
+{"t":1797066056088,"type":"title","r":"jinjin59","v":"&6&l오딘","v2":"&6&l[국왕]"}
+{"t":1797066056088,"type":"title","r":"k1ssmES0mebOdY","v":"&e『 뉴비 관리부 』 : &f","v2":"&a우빈"}
+{"t":1797066056088,"type":"nation_rank","r":"Klyckz","na":["오스만제국"],"v":"PVP","v2":""}
+{"t":1797066056088,"type":"town_move","r":"Lie_pan","tw":["무르만스크","러시아_SFSR"],"from":"무르만스크","to":"러시아_SFSR"}
+{"t":1797066056088,"type":"nation_rank","r":"Lie_pan","na":["소비에트_주권_공화국_연방"],"v":"군인, PVP","v2":"PVP"}
+{"t":1797066056088,"type":"title","r":"Lie_pan","v":"","v2":"&a라이팬"}
+{"t":1797066056088,"type":"resident_new","r":"wwzwz"}
