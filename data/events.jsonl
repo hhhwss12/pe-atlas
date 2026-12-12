@@ -3655,3 +3655,5 @@
 {"t":1797046255408,"type":"nation_unenemy","na":["에르디아_제국","조정"]}
 {"t":1797046255408,"type":"nation_unenemy","na":["조정","에르디아_제국"]}
 {"t":1797046255408,"type":"nation_rank","r":"1O14","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1797047456868,"type":"town_move","r":"korealeesunjae","tw":["모스크바","연화"],"from":"모스크바","to":"연화"}
+{"t":1797047456868,"type":"nation_move","r":"korealeesunjae","na":["소비에트_주권_공화국_연방","백록제국"],"from":"소비에트_주권_공화국_연방","to":"백록제국"}
