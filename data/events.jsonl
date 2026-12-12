@@ -3871,3 +3871,8 @@
 {"t":1797054655692,"type":"town_join","r":"DANNY102846","tw":["다낭"],"to":"다낭"}
 {"t":1797054655692,"type":"nation_join","r":"DANNY102846","na":["동남아시아_제국"],"to":"동남아시아_제국"}
 {"t":1797054655692,"type":"town_rank","r":"minjuneeo","tw":["로사리오"],"v":"부시장","v2":""}
+{"t":1797055257117,"type":"town_mayor","tw":["다낭"],"from":"GECKO_CHANKYO","to":"TC_com0061"}
+{"t":1797055257117,"type":"town_join","r":"Ctrl141130","tw":["백하"],"to":"백하"}
+{"t":1797055257117,"type":"nation_join","r":"Ctrl141130","na":["백록제국"],"to":"백록제국"}
+{"t":1797055257117,"type":"town_rank","r":"Healia_","tw":["러시아_SFSR"],"v":"부관, 부시장","v2":"부관"}
+{"t":1797055257117,"type":"nation_rank","r":"hihi0602","na":["Soviet_Union"],"v":"PVP, 군인, 부왕","v2":"PVP, 부관, 군인, 부왕"}
