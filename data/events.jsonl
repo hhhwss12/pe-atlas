@@ -4371,3 +4371,13 @@
 {"t":1797084055079,"type":"town_leave","r":"oboe_11","tw":["Joker"],"from":"Joker"}
 {"t":1797084055079,"type":"town_rank","r":"TC_com0061","tw":["다낭"],"v":"","v2":"부관"}
 {"t":1797084055079,"type":"town_leave","r":"_Harib0","tw":["Joker"],"from":"Joker"}
+{"t":1797084654959,"type":"title","r":"fal1h","v":"&#FF4343치밀2","v2":""}
+{"t":1797084654959,"type":"town_rank","r":"fallh","tw":["인도네시아"],"v":"부관","v2":"사무관"}
+{"t":1797084654959,"type":"title","r":"fallh","v":"&B&L가을&R","v2":"&#A500EA&l마우&#6100D9&l마우"}
+{"t":1797084654959,"type":"town_rank","r":"imjihan","tw":["마딱도란"],"v":"부시장","v2":""}
+{"t":1797084654959,"type":"title","r":"kk_saegseong","v":"","v2":"색성"}
+{"t":1797084654959,"type":"title","r":"mines_mines_","v":"&6&l이스크라에디","v2":"&6&l카운실"}
+{"t":1797084654959,"type":"nation_rank","r":"R3xls","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797084654959,"type":"resident_new","r":"StarCanvas31611"}
+{"t":1797084654959,"type":"town_rank","r":"_ManchesterIsRed","tw":["DEATH_METAL"],"v":"부시장","v2":""}
+{"t":1797084654959,"type":"nation_rank","r":"_ManchesterIsRed","na":["ONE_PIECE"],"v":"군인, 부왕, PVP","v2":"군인"}
