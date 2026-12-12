@@ -4054,3 +4054,13 @@
 {"t":1797060655880,"type":"town_move","r":"yoonseojun14","tw":["레티_전역_안옴_ㅋㅋ","캔버라"],"from":"레티_전역_안옴_ㅋㅋ","to":"캔버라"}
 {"t":1797060655880,"type":"town_move","r":"ytmaro","tw":["레티_전역_안옴_ㅋㅋ","캔버라"],"from":"레티_전역_안옴_ㅋㅋ","to":"캔버라"}
 {"t":1797060655880,"type":"town_move","r":"_yzyszn","tw":["레티_전역_안옴_ㅋㅋ","캔버라"],"from":"레티_전역_안옴_ㅋㅋ","to":"캔버라"}
+{"t":1797061264822,"type":"town_join","r":"dongdong_leon","tw":["Water_Fall"],"to":"Water_Fall"}
+{"t":1797061264822,"type":"nation_join","r":"dongdong_leon","na":["프린스오브_웨일스_대공국"],"to":"프린스오브_웨일스_대공국"}
+{"t":1797061264822,"type":"town_leave","r":"KR_UNDER","tw":["연화"],"from":"연화"}
+{"t":1797061264822,"type":"nation_leave","r":"KR_UNDER","na":["백록제국"],"from":"백록제국"}
+{"t":1797061264822,"type":"title","r":"KR_UNDER","v":"","v2":""}
+{"t":1797061264822,"type":"resident_new","r":"Melian"}
+{"t":1797061264822,"type":"resident_new","r":"SantaJeomto","tw":["마닐라"],"na":["필리핀_연방"]}
+{"t":1797061264822,"type":"town_move","r":"squidward0701","tw":["무르만스크","러시아_SFSR"],"from":"무르만스크","to":"러시아_SFSR"}
+{"t":1797061264822,"type":"nation_rank","r":"squidward0701","na":["소비에트_주권_공화국_연방"],"v":"군인","v2":"군인, PVP, 부관"}
+{"t":1797061264822,"type":"title","r":"squidward0701","v":"","v2":""}
