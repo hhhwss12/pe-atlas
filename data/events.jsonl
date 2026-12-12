@@ -3891,3 +3891,5 @@
 {"t":1797057055839,"type":"town_leave","r":"ttttttty1","tw":["다낭"],"from":"다낭"}
 {"t":1797057055839,"type":"nation_leave","r":"ttttttty1","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
 {"t":1797057055839,"type":"title","r":"ttttttty1","v":"","v2":""}
+{"t":1797057656005,"type":"title","r":"Ctrl141130","v":"천지","v2":""}
+{"t":1797057656005,"type":"nation_rank","r":"CuteChiYo","na":["오스만제국"],"v":"PVP","v2":""}
