@@ -4218,3 +4218,8 @@
 {"t":1797070863291,"type":"town_leave","r":"REDAORI","tw":["빅토리아"],"from":"빅토리아"}
 {"t":1797070863291,"type":"nation_leave","r":"REDAORI","na":["오세아니아"],"from":"오세아니아"}
 {"t":1797070863291,"type":"title","r":"REDAORI","v":"","v2":""}
+{"t":1797071455684,"type":"town_join","r":"jsw101123","tw":["오로라"],"to":"오로라"}
+{"t":1797071455684,"type":"nation_join","r":"jsw101123","na":["하치노스"],"to":"하치노스"}
+{"t":1797071455684,"type":"town_join","r":"MapleRion","tw":["오로라"],"to":"오로라"}
+{"t":1797071455684,"type":"nation_join","r":"MapleRion","na":["하치노스"],"to":"하치노스"}
+{"t":1797071455684,"type":"town_rank","r":"yellow_1069","tw":["Stellive"],"v":"사무관","v2":""}
