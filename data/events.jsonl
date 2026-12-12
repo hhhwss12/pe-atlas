@@ -3658,3 +3658,5 @@
 {"t":1797047456868,"type":"town_move","r":"korealeesunjae","tw":["모스크바","연화"],"from":"모스크바","to":"연화"}
 {"t":1797047456868,"type":"nation_move","r":"korealeesunjae","na":["소비에트_주권_공화국_연방","백록제국"],"from":"소비에트_주권_공화국_연방","to":"백록제국"}
 {"t":1797048055592,"type":"title","r":"korealeesunjae","v":"띠오","v2":""}
+{"t":1797048655641,"type":"title","r":"MINGOD","v":"&#5CE9FC민갓","v2":""}
+{"t":1797048655641,"type":"nation_rank","r":"ROUN_KR","na":["Latin_American_Federation"],"v":"PVP, 군인","v2":"PVP"}
