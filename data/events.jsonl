@@ -3564,3 +3564,5 @@
 {"t":1797038684355,"type":"town_leave","r":"ZZAPI0514a","tw":["뭄바이"],"from":"뭄바이"}
 {"t":1797038684355,"type":"nation_leave","r":"ZZAPI0514a","na":["인도_제국"],"from":"인도_제국"}
 {"t":1797038684355,"type":"resident_new","r":"_Dalie"}
+{"t":1797039655732,"type":"town_join","r":"player1234765","tw":["Salva"],"to":"Salva"}
+{"t":1797039655732,"type":"nation_join","r":"player1234765","na":["Sudan_Empire"],"to":"Sudan_Empire"}
