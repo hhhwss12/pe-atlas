@@ -4264,3 +4264,8 @@
 {"t":1797076255941,"type":"title","r":"sunwoo2913","v":"&a선우&f","v2":""}
 {"t":1797076255941,"type":"nation_rank","r":"_Kkui","na":["조정"],"v":"PVP, 군인, 부관","v2":"PVP, 군인"}
 {"t":1797076868976,"type":"nation_rank","r":"ART_ROPE","na":["U.S.A"],"v":"군인, PVP, 부관, 지휘관, 보급관","v2":"군인, PVP, 부관, 지휘관"}
+{"t":1797077455971,"type":"town_new","r":"bokdog","tw":["N기숙"],"na":["시대인재"]}
+{"t":1797077455971,"type":"town_gone","tw":["N재수종합"]}
+{"t":1797077455971,"type":"town_move","r":"bokdog","tw":["N재수종합","N기숙"],"from":"N재수종합","to":"N기숙"}
+{"t":1797077455971,"type":"title","r":"OC_Coke","v":"여장남자","v2":""}
+{"t":1797077455971,"type":"town_move","r":"Yachat","tw":["N재수종합","N기숙"],"from":"N재수종합","to":"N기숙"}
