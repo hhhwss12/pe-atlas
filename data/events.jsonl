@@ -3888,3 +3888,6 @@
 {"t":1797055855640,"type":"nation_move","r":"GECKO_CHANKYO","na":["동남아시아_제국","오스만제국"],"from":"동남아시아_제국","to":"오스만제국"}
 {"t":1797055855640,"type":"title","r":"GECKO_CHANKYO","v":"","v2":""}
 {"t":1797056461824,"type":"nation_unenemy","na":["Asgard","조정"]}
+{"t":1797057055839,"type":"town_leave","r":"ttttttty1","tw":["다낭"],"from":"다낭"}
+{"t":1797057055839,"type":"nation_leave","r":"ttttttty1","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
+{"t":1797057055839,"type":"title","r":"ttttttty1","v":"","v2":""}
