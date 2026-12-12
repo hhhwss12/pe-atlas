@@ -3896,3 +3896,31 @@
 {"t":1797058255451,"type":"town_leave","r":"OC_Coke","tw":["시드니"],"from":"시드니"}
 {"t":1797058255451,"type":"nation_leave","r":"OC_Coke","na":["오세아니아"],"from":"오세아니아"}
 {"t":1797058255451,"type":"title","r":"OC_Coke","v":"","v2":""}
+{"t":1797058855863,"type":"nation_unenemy","na":["몽골제국","ONE_PIECE"]}
+{"t":1797058855863,"type":"nation_unenemy","na":["몽골제국","동로마_제국"]}
+{"t":1797058855863,"type":"nation_unenemy","na":["몽골제국","소비에트_주권_공화국_연방"]}
+{"t":1797058855863,"type":"nation_unenemy","na":["몽골제국","인도_제국"]}
+{"t":1797058855863,"type":"town_move","r":"CasotiId","tw":["Novosibirsk","Balti"],"from":"Novosibirsk","to":"Balti"}
+{"t":1797058855863,"type":"nation_move","r":"CasotiId","na":["Soviet_Union","Cupid"],"from":"Soviet_Union","to":"Cupid"}
+{"t":1797058855863,"type":"title","r":"CasotiId","v":"","v2":""}
+{"t":1797058855863,"type":"town_leave","r":"euwrioew","tw":["호치민"],"from":"호치민"}
+{"t":1797058855863,"type":"nation_leave","r":"euwrioew","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
+{"t":1797058855863,"type":"title","r":"euwrioew","v":"","v2":""}
+{"t":1797058855863,"type":"title","r":"HelloSoha","v":"","v2":"&a소하"}
+{"t":1797058855863,"type":"nation_rank","r":"Hex3unboi","na":["Soviet_Union"],"v":"PVP, 부관, 부왕","v2":"PVP, 부관"}
+{"t":1797058855863,"type":"town_leave","r":"hhoonneeyy","tw":["호치민"],"from":"호치민"}
+{"t":1797058855863,"type":"nation_leave","r":"hhoonneeyy","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
+{"t":1797058855863,"type":"town_leave","r":"MCYULSOON","tw":["호치민"],"from":"호치민"}
+{"t":1797058855863,"type":"nation_leave","r":"MCYULSOON","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
+{"t":1797058855863,"type":"title","r":"MCYULSOON","v":"","v2":""}
+{"t":1797058855863,"type":"town_leave","r":"NaNyong1","tw":["호치민"],"from":"호치민"}
+{"t":1797058855863,"type":"nation_leave","r":"NaNyong1","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
+{"t":1797058855863,"type":"town_leave","r":"No1_mother","tw":["호치민"],"from":"호치민"}
+{"t":1797058855863,"type":"nation_leave","r":"No1_mother","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
+{"t":1797058855863,"type":"title","r":"No1_mother","v":"","v2":""}
+{"t":1797058855863,"type":"title","r":"parkbaesung","v":"","v2":"&a배성"}
+{"t":1797058855863,"type":"town_leave","r":"redcfvgtxn","tw":["호치민"],"from":"호치민"}
+{"t":1797058855863,"type":"nation_leave","r":"redcfvgtxn","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
+{"t":1797058855863,"type":"town_leave","r":"S_amYuk","tw":["호치민"],"from":"호치민"}
+{"t":1797058855863,"type":"nation_leave","r":"S_amYuk","na":["빠이짜이찌엔_동남아"],"from":"빠이짜이찌엔_동남아"}
+{"t":1797058855863,"type":"nation_rank","r":"_CookieAddict","na":["U.S.A"],"v":"군인, PVP","v2":"군인"}
