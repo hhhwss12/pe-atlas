@@ -4205,3 +4205,9 @@
 {"t":1797069656155,"type":"nation_leave","r":"zpqm_6","na":["오세아니아"],"from":"오세아니아"}
 {"t":1797069656155,"type":"title","r":"zpqm_6","v":"","v2":""}
 {"t":1797069656155,"type":"town_move","r":"_EXIT___","tw":["이름추천해주세요나진짜뭘로해야할지모르겟어","NoThink"],"from":"이름추천해주세요나진짜뭘로해야할지모르겟어","to":"NoThink"}
+{"t":1797070255957,"type":"title","r":"Ag_ronnew","v":"&b&l론뉴 Ag_ Ag_","v2":"&b&l[행정부 비서실장]"}
+{"t":1797070255957,"type":"town_leave","r":"oiuesse_10","tw":["한양"],"from":"한양"}
+{"t":1797070255957,"type":"nation_leave","r":"oiuesse_10","na":["대한"],"from":"대한"}
+{"t":1797070255957,"type":"title","r":"oiuesse_10","v":"","v2":""}
+{"t":1797070255957,"type":"town_join","r":"rockugly","tw":["Katanka"],"to":"Katanka"}
+{"t":1797070255957,"type":"nation_join","r":"rockugly","na":["Soviet_Union"],"to":"Soviet_Union"}
