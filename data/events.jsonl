@@ -3651,3 +3651,7 @@
 {"t":1797045655588,"type":"town_leave","r":"Chernichy","tw":["Salekhard"],"from":"Salekhard"}
 {"t":1797045655588,"type":"nation_leave","r":"Chernichy","na":["Soviet_Union"],"from":"Soviet_Union"}
 {"t":1797045655588,"type":"title","r":"GoingAphid55674","v":"&e『 전쟁부 』 : &f","v2":"&a지훈"}
+{"t":1797046255408,"type":"nation_ally","na":["에르디아_제국","조정"]}
+{"t":1797046255408,"type":"nation_unenemy","na":["에르디아_제국","조정"]}
+{"t":1797046255408,"type":"nation_unenemy","na":["조정","에르디아_제국"]}
+{"t":1797046255408,"type":"nation_rank","r":"1O14","na":["The_Covenant"],"v":"PVP","v2":""}
