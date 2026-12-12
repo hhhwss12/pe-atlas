@@ -4276,3 +4276,7 @@
 {"t":1797079148054,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
 {"t":1797079148054,"type":"nation_unenemy","na":["프린스오브_웨일스_대공국","아우라_파밍"]}
 {"t":1797079148054,"type":"nation_rank","r":"J0k9Rz","na":["소비에트_주권_공화국_연방"],"v":"군인, 부왕, PVP","v2":"군인, 부왕"}
+{"t":1797079863273,"type":"nation_enemy","na":["ONE_PIECE","대한"]}
+{"t":1797079863273,"type":"nation_rank","r":"RF_Pumpk1n","na":["소비에트_주권_공화국_연방"],"v":"PVP, 군인, 보급관, 지휘관, 부왕","v2":"PVP, 군인, 보급관, 지휘관, 부왕, 부관"}
+{"t":1797079863273,"type":"town_leave","r":"_ManchesterIsRed","tw":["DEATH_METAL"],"from":"DEATH_METAL"}
+{"t":1797079863273,"type":"nation_leave","r":"_ManchesterIsRed","na":["ONE_PIECE"],"from":"ONE_PIECE"}
