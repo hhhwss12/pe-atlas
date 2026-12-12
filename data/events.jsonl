@@ -4064,3 +4064,8 @@
 {"t":1797061264822,"type":"town_move","r":"squidward0701","tw":["무르만스크","러시아_SFSR"],"from":"무르만스크","to":"러시아_SFSR"}
 {"t":1797061264822,"type":"nation_rank","r":"squidward0701","na":["소비에트_주권_공화국_연방"],"v":"군인","v2":"군인, PVP, 부관"}
 {"t":1797061264822,"type":"title","r":"squidward0701","v":"","v2":""}
+{"t":1797061855668,"type":"town_join","r":"kinfox3","tw":["시드니"],"to":"시드니"}
+{"t":1797061855668,"type":"nation_join","r":"kinfox3","na":["오세아니아"],"to":"오세아니아"}
+{"t":1797061855668,"type":"title","r":"kinfox3","v":"킨폭스","v2":""}
+{"t":1797061855668,"type":"town_join","r":"Melian","tw":["Texas"],"to":"Texas"}
+{"t":1797061855668,"type":"nation_join","r":"Melian","na":["U.S.A"],"to":"U.S.A"}
