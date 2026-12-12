@@ -4211,3 +4211,10 @@
 {"t":1797070255957,"type":"title","r":"oiuesse_10","v":"","v2":""}
 {"t":1797070255957,"type":"town_join","r":"rockugly","tw":["Katanka"],"to":"Katanka"}
 {"t":1797070255957,"type":"nation_join","r":"rockugly","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797070863291,"type":"nation_rank","r":"CorkShuriken","na":["유만라이칸"],"v":"PVP, 부왕","v2":"PVP"}
+{"t":1797070863291,"type":"town_leave","r":"Dogminsik","tw":["빅토리아"],"from":"빅토리아"}
+{"t":1797070863291,"type":"nation_leave","r":"Dogminsik","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797070863291,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-23","v2":""}
+{"t":1797070863291,"type":"town_leave","r":"REDAORI","tw":["빅토리아"],"from":"빅토리아"}
+{"t":1797070863291,"type":"nation_leave","r":"REDAORI","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797070863291,"type":"title","r":"REDAORI","v":"","v2":""}
