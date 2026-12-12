@@ -4157,3 +4157,16 @@
 {"t":1797064256173,"type":"town_leave","r":"Rozqn","tw":["헤자즈"],"from":"헤자즈"}
 {"t":1797064256173,"type":"nation_leave","r":"Rozqn","na":["오스만제국"],"from":"오스만제국"}
 {"t":1797064256173,"type":"title","r":"xhcl_","v":"&c❤ &6&l토치&f","v2":""}
+{"t":1797065455959,"type":"nation_enemy","na":["아우라_파밍","프린스오브_웨일스_대공국"]}
+{"t":1797065455959,"type":"nation_enemy","na":["프린스오브_웨일스_대공국","아우라_파밍"]}
+{"t":1797065455959,"type":"town_mayor","tw":["대한민국"],"from":"KR_UNDER","to":"NPC147"}
+{"t":1797065455959,"type":"nation_rank","r":"Ag_MANGO","na":["Asgard"],"v":"PVP, 군인, 부왕","v2":"부왕, PVP, 군인"}
+{"t":1797065455959,"type":"title","r":"Ag_ronnew","v":"&b&l론뉴 Ag_","v2":"&b&l[행정부 비서실장]"}
+{"t":1797065455959,"type":"title","r":"bonelaphy","v":"&a 장례희망 노무사 화준","v2":""}
+{"t":1797065455959,"type":"title","r":"gangur","v":"갱갱갱 ag_","v2":"&0갱갱갱"}
+{"t":1797065455959,"type":"title","r":"jinjin59","v":"&6&l오딘 ag_","v2":"&6&l[국왕]"}
+{"t":1797065455959,"type":"town_move","r":"KR_UNDER","tw":["대한민국","연화"],"from":"대한민국","to":"연화"}
+{"t":1797065455959,"type":"nation_join","r":"KR_UNDER","na":["백록제국"],"to":"백록제국"}
+{"t":1797065455959,"type":"resident_new","r":"NPC147","tw":["대한민국"]}
+{"t":1797065455959,"type":"title","r":"PowerSJYO","v":"","v2":"&a블루"}
+{"t":1797065455959,"type":"title","r":"StokCity","v":"&b&l우준 Ag_","v2":""}
