@@ -4605,3 +4605,6 @@
 {"t":1797124855507,"type":"town_move","r":"yoonseojun14","tw":["안티윤바보","캔버라"],"from":"안티윤바보","to":"캔버라"}
 {"t":1797124855507,"type":"town_move","r":"ytmaro","tw":["안티윤바보","캔버라"],"from":"안티윤바보","to":"캔버라"}
 {"t":1797124855507,"type":"town_move","r":"_yzyszn","tw":["안티윤바보","캔버라"],"from":"안티윤바보","to":"캔버라"}
+{"t":1797125463140,"type":"nation_leader","na":["아우라_파밍"],"from":"bonelaphy","to":"Korea_1004"}
+{"t":1797125463140,"type":"town_mayor","tw":["화준이와친구들"],"from":"bonelaphy","to":"Korea_1004"}
+{"t":1797125463140,"type":"nation_rank","r":"ShumDang","na":["소비에트_주권_공화국_연방"],"v":"PVP","v2":""}
