@@ -5351,3 +5351,5 @@
 {"t":1797161462606,"type":"title","r":"Rm_Kaya","v":"&6&L카야&R","v2":"&d깜찍이"}
 {"t":1797162055119,"type":"town_leave","r":"Miko__1","tw":["DEATH_METAL"],"from":"DEATH_METAL"}
 {"t":1797162055119,"type":"nation_leave","r":"Miko__1","na":["ONE_PIECE"],"from":"ONE_PIECE"}
+{"t":1797162655523,"type":"town_mayor","tw":["에스토니아"],"from":"J0k9Rz","to":"xeziii"}
+{"t":1797162655523,"type":"title","r":"NomarlHuman","v":"&#FF7210&l박시진","v2":"&#FF7210&l기호 4번"}
