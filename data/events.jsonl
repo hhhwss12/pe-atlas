@@ -4857,3 +4857,7 @@
 {"t":1797147655868,"type":"town_move","r":"yoonseojun14","tw":["캔버라","게사_전역은_안옴"],"from":"캔버라","to":"게사_전역은_안옴"}
 {"t":1797147655868,"type":"town_move","r":"ytmaro","tw":["캔버라","게사_전역은_안옴"],"from":"캔버라","to":"게사_전역은_안옴"}
 {"t":1797147655868,"type":"town_move","r":"_yzyszn","tw":["캔버라","게사_전역은_안옴"],"from":"캔버라","to":"게사_전역은_안옴"}
+{"t":1797148255905,"type":"town_rank","r":"Korea_1004","tw":["화준이와친구들"],"v":"","v2":"부시장"}
+{"t":1797148255905,"type":"nation_rank","r":"Oc_qerasfzx","na":["오세아니아"],"v":"군인, 부왕","v2":"군인"}
+{"t":1797148255905,"type":"resident_new","r":"Phantom67762","tw":["New_Sealand"],"na":["The_Covenant"]}
+{"t":1797148255905,"type":"nation_rank","r":"sundu_bu","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
