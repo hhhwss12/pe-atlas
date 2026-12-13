@@ -4626,3 +4626,10 @@
 {"t":1797130255575,"type":"town_move","r":"Minecraft2290","tw":["Nicosie","Θέμα_Κύπρου"],"from":"Nicosie","to":"Θέμα_Κύπρου"}
 {"t":1797130255575,"type":"town_move","r":"ssakura_yurei","tw":["Nicosie","Θέμα_Κύπρου"],"from":"Nicosie","to":"Θέμα_Κύπρου"}
 {"t":1797130856000,"type":"resident_new","r":"We01"}
+{"t":1797131456041,"type":"resident_new","r":"corn_soup_good"}
+{"t":1797131456041,"type":"town_join","r":"hana_song11","tw":["로사리오"],"to":"로사리오"}
+{"t":1797131456041,"type":"nation_join","r":"hana_song11","na":["Argentina"],"to":"Argentina"}
+{"t":1797131456041,"type":"nation_rank","r":"jiwon5726","na":["몽골제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797131456041,"type":"town_join","r":"We01","tw":["Water_Fall"],"to":"Water_Fall"}
+{"t":1797131456041,"type":"nation_join","r":"We01","na":["프린스오브_웨일스_대공국"],"to":"프린스오브_웨일스_대공국"}
+{"t":1797131456041,"type":"title","r":"We01","v":"","v2":"ㅣ 위"}
