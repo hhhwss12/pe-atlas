@@ -4773,3 +4773,7 @@
 {"t":1797143455906,"type":"town_leave","r":"wwzwz","tw":["노보로시스크"],"from":"노보로시스크"}
 {"t":1797143455906,"type":"nation_leave","r":"wwzwz","na":["오스만제국"],"from":"오스만제국"}
 {"t":1797143455906,"type":"title","r":"wwzwz","v":"","v2":""}
+{"t":1797144056179,"type":"resident_new","r":"seunim20","tw":["Magadan"],"na":["아르텔_학장국"]}
+{"t":1797144056179,"type":"title","r":"vyxze_","v":"고구마 따까리 1호","v2":""}
+{"t":1797144056179,"type":"title","r":"yongsik0225","v":"고구마 따까리 2호","v2":""}
+{"t":1797144056179,"type":"resident_new","r":"Zzen_ta"}
