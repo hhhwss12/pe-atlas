@@ -4766,3 +4766,10 @@
 {"t":1797142864224,"type":"town_leave","r":"STF_SoonToFu","tw":["러시아_SFSR"],"from":"러시아_SFSR"}
 {"t":1797142864224,"type":"nation_leave","r":"STF_SoonToFu","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
 {"t":1797142864224,"type":"nation_rank","r":"St_Taehyun","na":["로마_제국"],"v":"군인, PVP, 부왕, 보급관","v2":"군인, PVP, 부왕"}
+{"t":1797143455906,"type":"title","r":"Ac_Kannabi","v":"{FFFFFF}&l칸비","v2":""}
+{"t":1797143455906,"type":"town_move","r":"Mozi12","tw":["에스토니아","러시아_SFSR"],"from":"에스토니아","to":"러시아_SFSR"}
+{"t":1797143455906,"type":"nation_rank","r":"Mozi12","na":["소비에트_주권_공화국_연방"],"v":"군인","v2":"군인, PVP"}
+{"t":1797143455906,"type":"title","r":"teho1807","v":"{FFFFFF}&l주망지검","v2":""}
+{"t":1797143455906,"type":"town_leave","r":"wwzwz","tw":["노보로시스크"],"from":"노보로시스크"}
+{"t":1797143455906,"type":"nation_leave","r":"wwzwz","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797143455906,"type":"title","r":"wwzwz","v":"","v2":""}
