@@ -5093,3 +5093,12 @@
 {"t":1797158456240,"type":"town_join","r":"jtjlovekim","tw":["카르타고"],"to":"카르타고"}
 {"t":1797158456240,"type":"nation_join","r":"jtjlovekim","na":["오스만제국"],"to":"오스만제국"}
 {"t":1797158456240,"type":"nation_rank","r":"redgame77","na":["로마_제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1797159056114,"type":"nation_leader","na":["주호갤러리"],"from":"Miko__1","to":"wjdltnd12344"}
+{"t":1797159056114,"type":"town_mayor","tw":["주호롭게"],"from":"Miko__1","to":"wjdltnd12344"}
+{"t":1797159056114,"type":"title","r":"jtjlovekim","v":"&6&l파송송","v2":""}
+{"t":1797159056114,"type":"town_leave","r":"Miko__1","tw":["주호롭게"],"from":"주호롭게"}
+{"t":1797159056114,"type":"nation_leave","r":"Miko__1","na":["주호갤러리"],"from":"주호갤러리"}
+{"t":1797159056114,"type":"town_leave","r":"seol1","tw":["이라크"],"from":"이라크"}
+{"t":1797159056114,"type":"nation_leave","r":"seol1","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797159056114,"type":"title","r":"seol1","v":"","v2":""}
+{"t":1797159056114,"type":"title","r":"Spica_A","v":"&3&l스피카","v2":""}
