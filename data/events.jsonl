@@ -5360,3 +5360,19 @@
 {"t":1797163856005,"type":"town_move","r":"RF_Pumpk1n","tw":["러시아_SFSR","아르카나"],"from":"러시아_SFSR","to":"아르카나"}
 {"t":1797163856005,"type":"nation_move","r":"RF_Pumpk1n","na":["소비에트_주권_공화국_연방","오스만제국"],"from":"소비에트_주권_공화국_연방","to":"오스만제국"}
 {"t":1797163856005,"type":"town_rank","r":"RunamiYachiyo","tw":["예루살렘"],"v":"","v2":"부관"}
+{"t":1797164455640,"type":"nation_ally","na":["Dreamless","프린스오브_웨일스_대공국"]}
+{"t":1797164455640,"type":"nation_ally","na":["대한","프린스오브_웨일스_대공국"]}
+{"t":1797164455640,"type":"nation_ally","na":["로마_제국","프린스오브_웨일스_대공국"]}
+{"t":1797164455640,"type":"nation_ally","na":["백록제국","프린스오브_웨일스_대공국"]}
+{"t":1797164455640,"type":"nation_ally","na":["소비에트_주권_공화국_연방","프린스오브_웨일스_대공국"]}
+{"t":1797164455640,"type":"nation_ally","na":["아르카디아","프린스오브_웨일스_대공국"]}
+{"t":1797164455640,"type":"nation_ally","na":["프린스오브_웨일스_대공국","필리핀_연방"]}
+{"t":1797164455640,"type":"town_move","r":"Healia_","tw":["러시아_SFSR","New_Sealand"],"from":"러시아_SFSR","to":"New_Sealand"}
+{"t":1797164455640,"type":"nation_move","r":"Healia_","na":["소비에트_주권_공화국_연방","The_Covenant"],"from":"소비에트_주권_공화국_연방","to":"The_Covenant"}
+{"t":1797164455640,"type":"title","r":"Healia_","v":"","v2":""}
+{"t":1797164455640,"type":"town_move","r":"k1ssmES0mebOdY","tw":["Katanka","Spain"],"from":"Katanka","to":"Spain"}
+{"t":1797164455640,"type":"nation_move","r":"k1ssmES0mebOdY","na":["Soviet_Union","The_Covenant"],"from":"Soviet_Union","to":"The_Covenant"}
+{"t":1797164455640,"type":"title","r":"k1ssmES0mebOdY","v":"royal44","v2":""}
+{"t":1797164455640,"type":"town_move","r":"RF_Pumpk1n","tw":["아르카나","Spain"],"from":"아르카나","to":"Spain"}
+{"t":1797164455640,"type":"nation_move","r":"RF_Pumpk1n","na":["오스만제국","The_Covenant"],"from":"오스만제국","to":"The_Covenant"}
+{"t":1797164455640,"type":"nation_rank","r":"TownyAPI","na":["Dev"],"v":"","v2":"군인, PVP"}
