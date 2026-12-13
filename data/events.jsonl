@@ -5086,3 +5086,10 @@
 {"t":1797157863051,"type":"town_move","r":"Xyzen2yt","tw":["Mattadoran","마딱도란"],"from":"Mattadoran","to":"마딱도란"}
 {"t":1797157863051,"type":"town_move","r":"yuuclov","tw":["Mattadoran","마딱도란"],"from":"Mattadoran","to":"마딱도란"}
 {"t":1797157863051,"type":"town_move","r":"_T1COUNTER_","tw":["Mattadoran","마딱도란"],"from":"Mattadoran","to":"마딱도란"}
+{"t":1797158456240,"type":"town_join","r":"123443213261","tw":["인도네시아"],"to":"인도네시아"}
+{"t":1797158456240,"type":"nation_join","r":"123443213261","na":["오세아니아"],"to":"오세아니아"}
+{"t":1797158456240,"type":"title","r":"edbaje","v":"&l이","v2":""}
+{"t":1797158456240,"type":"title","r":"jinoo1513","v":"","v2":"ㅣ 진우"}
+{"t":1797158456240,"type":"town_join","r":"jtjlovekim","tw":["카르타고"],"to":"카르타고"}
+{"t":1797158456240,"type":"nation_join","r":"jtjlovekim","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797158456240,"type":"nation_rank","r":"redgame77","na":["로마_제국"],"v":"군인, PVP","v2":"군인"}
