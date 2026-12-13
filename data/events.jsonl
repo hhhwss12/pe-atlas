@@ -4734,3 +4734,11 @@
 {"t":1797139855850,"type":"nation_leave","r":"oiuesse_10","na":["곰국"],"from":"곰국"}
 {"t":1797139855850,"type":"town_join","r":"teho1807","tw":["백야"],"to":"백야"}
 {"t":1797139855850,"type":"nation_join","r":"teho1807","na":["대한"],"to":"대한"}
+{"t":1797140456097,"type":"nation_rank","r":"hungryYETI1","na":["Soviet_Union"],"v":"PVP, 부관","v2":"PVP"}
+{"t":1797140456097,"type":"town_join","r":"LITE_atiz_","tw":["와뉴팸"],"to":"와뉴팸"}
+{"t":1797140456097,"type":"town_join","r":"Mr_Shine_","tw":["와뉴팸"],"to":"와뉴팸"}
+{"t":1797140456097,"type":"title","r":"OC_Coke","v":"&l&e[&r &f&lN &l&e]&r &f&o꼬까&r","v2":""}
+{"t":1797140456097,"type":"nation_rank","r":"vipnoobva","na":["조정"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797140456097,"type":"title","r":"vipnoobva","v":"&#EE0008&l노바","v2":""}
+{"t":1797140456097,"type":"town_move","r":"X98ROP","tw":["Panamá","와뉴팸"],"from":"Panamá","to":"와뉴팸"}
+{"t":1797140456097,"type":"nation_leave","r":"X98ROP","na":["파나마_공화국"],"from":"파나마_공화국"}
