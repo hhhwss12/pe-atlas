@@ -5736,3 +5736,10 @@
 {"t":1797171055085,"type":"title","r":"VexM1r","v":"","v2":""}
 {"t":1797171055085,"type":"nation_rank","r":"z4ox","na":["소비에트_주권_공화국_연방"],"v":"PVP, 군인, 부왕","v2":"PVP, 군인, 부왕, 총리"}
 {"t":1797171055085,"type":"nation_rank","r":"_CAMAG","na":["아르텔_학장국"],"v":"PVP, 군인, 지휘관","v2":"PVP, 군인"}
+{"t":1797171655044,"type":"nation_enemy","na":["Dreamless","에르디아_제국"]}
+{"t":1797171655044,"type":"nation_enemy","na":["Dreamless","조정"]}
+{"t":1797171655044,"type":"nation_enemy","na":["U.S.A","Dreamless"]}
+{"t":1797171655044,"type":"nation_enemy","na":["U.S.A","로마_제국"]}
+{"t":1797171655044,"type":"nation_enemy","na":["U.S.A","오스만제국"]}
+{"t":1797171655044,"type":"nation_enemy","na":["에르디아_제국","Dreamless"]}
+{"t":1797171655044,"type":"town_rank","r":"ekftntnekf","tw":["홍콩"],"v":"부시장","v2":""}
