@@ -5797,3 +5797,6 @@
 {"t":1797173455841,"type":"nation_unenemy","na":["Dreamless","조정"]}
 {"t":1797173455841,"type":"nation_unenemy","na":["에르디아_제국","Dreamless"]}
 {"t":1797173455841,"type":"nation_rank","r":"Duck_1214","na":["Asgard"],"v":"PVP","v2":""}
+{"t":1797174055195,"type":"town_gone","tw":["N기숙"]}
+{"t":1797174055195,"type":"town_move","r":"Duck_1214","tw":["Alfheim","[홀케이크_아일랜드]"],"from":"Alfheim","to":"[홀케이크_아일랜드]"}
+{"t":1797174055195,"type":"nation_leave","r":"Duck_1214","na":["Asgard"],"from":"Asgard"}
