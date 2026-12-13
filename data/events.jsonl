@@ -4694,3 +4694,14 @@
 {"t":1797136855815,"type":"nation_rank","r":"kingstream94549","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797137455853,"type":"nation_rank","r":"Mavil_","na":["The_Covenant"],"v":"부왕, PVP","v2":"부왕"}
 {"t":1797137455853,"type":"nation_rank","r":"Mr_Shine_","na":["Iris"],"v":"PVP","v2":""}
+{"t":1797138056070,"type":"nation_new","r":"Baudouin__IV","na":["Βασιλεία_Ῥωμαίων"]}
+{"t":1797138056070,"type":"nation_gone","na":["Royaume_De_Chypre"]}
+{"t":1797138056070,"type":"town_nation","tw":["Θέμα_Κύπρου"],"na":["Royaume_De_Chypre","Βασιλεία_Ῥωμαίων"],"from":"Royaume_De_Chypre","to":"Βασιλεία_Ῥωμαίων"}
+{"t":1797138056070,"type":"nation_rank","r":"baemgin","na":["Asgard"],"v":"PVP, 군인, 부왕","v2":"PVP, 군인"}
+{"t":1797138056070,"type":"nation_rank","r":"jonjalminchan","na":["Soviet_Union"],"v":"PVP, 부왕","v2":"PVP"}
+{"t":1797138056070,"type":"town_rank","r":"minik1ng","tw":["Dream"],"v":"부관","v2":""}
+{"t":1797138056070,"type":"town_move","r":"Mr_Shine_","tw":["Dream","유실상사"],"from":"Dream","to":"유실상사"}
+{"t":1797138056070,"type":"nation_move","r":"Mr_Shine_","na":["Iris","곰국"],"from":"Iris","to":"곰국"}
+{"t":1797138056070,"type":"title","r":"Mr_Shine_","v":"","v2":""}
+{"t":1797138056070,"type":"town_join","r":"oiuesse_10","tw":["유실상사"],"to":"유실상사"}
+{"t":1797138056070,"type":"nation_join","r":"oiuesse_10","na":["곰국"],"to":"곰국"}
