@@ -5720,3 +5720,19 @@
 {"t":1797170455235,"type":"town_leave","r":"tlsgusxkr","tw":["MessiOfVillage"],"from":"MessiOfVillage"}
 {"t":1797170455235,"type":"town_leave","r":"xSlainx","tw":["Ansan"],"from":"Ansan"}
 {"t":1797170455235,"type":"town_leave","r":"YUNHO0305","tw":["Ansan"],"from":"Ansan"}
+{"t":1797171055085,"type":"town_mayor","tw":["Manaus"],"from":"VexM1r","to":"RGB2012"}
+{"t":1797171055085,"type":"town_new","r":"VexM1r","tw":["오울루"]}
+{"t":1797171055085,"type":"town_gone","tw":["정우네_마을"]}
+{"t":1797171055085,"type":"nation_rank","r":"J0k9Rz","na":["소비에트_주권_공화국_연방"],"v":"군인, 부왕, 보급관, 총리","v2":"군인, 부왕"}
+{"t":1797171055085,"type":"title","r":"kekker7","v":"{5479F4}&l劍{3A78CA}&l聖","v2":"&2&l이끾끼"}
+{"t":1797171055085,"type":"town_leave","r":"Korea_1004","tw":["화준이와친구들"],"from":"화준이와친구들"}
+{"t":1797171055085,"type":"town_move","r":"PizzaKingDoni","tw":["정우네_마을","오울루"],"from":"정우네_마을","to":"오울루"}
+{"t":1797171055085,"type":"town_move","r":"RGB2012","tw":["Brasilia","Manaus"],"from":"Brasilia","to":"Manaus"}
+{"t":1797171055085,"type":"nation_rank","r":"RGB2012","na":["Latin_American_Federation"],"v":"군인","v2":"부왕, PVP, 군인"}
+{"t":1797171055085,"type":"town_move","r":"Tokino_Mary1","tw":["Argent","[홀케이크_아일랜드]"],"from":"Argent","to":"[홀케이크_아일랜드]"}
+{"t":1797171055085,"type":"title","r":"Tokino_Mary1","v":"크래커","v2":""}
+{"t":1797171055085,"type":"town_move","r":"VexM1r","tw":["Manaus","오울루"],"from":"Manaus","to":"오울루"}
+{"t":1797171055085,"type":"nation_leave","r":"VexM1r","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1797171055085,"type":"title","r":"VexM1r","v":"","v2":""}
+{"t":1797171055085,"type":"nation_rank","r":"z4ox","na":["소비에트_주권_공화국_연방"],"v":"PVP, 군인, 부왕","v2":"PVP, 군인, 부왕, 총리"}
+{"t":1797171055085,"type":"nation_rank","r":"_CAMAG","na":["아르텔_학장국"],"v":"PVP, 군인, 지휘관","v2":"PVP, 군인"}
