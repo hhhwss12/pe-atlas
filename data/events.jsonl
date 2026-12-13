@@ -5793,3 +5793,7 @@
 {"t":1797172855417,"type":"nation_join","r":"Regulus_666","na":["Latin_American_Federation"],"to":"Latin_American_Federation"}
 {"t":1797172855417,"type":"town_join","r":"RGB2012","tw":["Brasilia"],"to":"Brasilia"}
 {"t":1797172855417,"type":"nation_join","r":"RGB2012","na":["Latin_American_Federation"],"to":"Latin_American_Federation"}
+{"t":1797173455841,"type":"nation_unenemy","na":["Dreamless","에르디아_제국"]}
+{"t":1797173455841,"type":"nation_unenemy","na":["Dreamless","조정"]}
+{"t":1797173455841,"type":"nation_unenemy","na":["에르디아_제국","Dreamless"]}
+{"t":1797173455841,"type":"nation_rank","r":"Duck_1214","na":["Asgard"],"v":"PVP","v2":""}
