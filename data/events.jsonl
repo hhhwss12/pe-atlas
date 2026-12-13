@@ -5353,3 +5353,10 @@
 {"t":1797162055119,"type":"nation_leave","r":"Miko__1","na":["ONE_PIECE"],"from":"ONE_PIECE"}
 {"t":1797162655523,"type":"town_mayor","tw":["에스토니아"],"from":"J0k9Rz","to":"xeziii"}
 {"t":1797162655523,"type":"title","r":"NomarlHuman","v":"&#FF7210&l박시진","v2":"&#FF7210&l기호 4번"}
+{"t":1797163856005,"type":"town_rank","r":"hungryYETI1","tw":["Katanka"],"v":"","v2":"부시장"}
+{"t":1797163856005,"type":"town_join","r":"k1ssmES0mebOdY","tw":["Katanka"],"to":"Katanka"}
+{"t":1797163856005,"type":"nation_join","r":"k1ssmES0mebOdY","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797163856005,"type":"title","r":"MEOWL_Rekan","v":"","v2":"&0ㅣ 레칸"}
+{"t":1797163856005,"type":"town_move","r":"RF_Pumpk1n","tw":["러시아_SFSR","아르카나"],"from":"러시아_SFSR","to":"아르카나"}
+{"t":1797163856005,"type":"nation_move","r":"RF_Pumpk1n","na":["소비에트_주권_공화국_연방","오스만제국"],"from":"소비에트_주권_공화국_연방","to":"오스만제국"}
+{"t":1797163856005,"type":"town_rank","r":"RunamiYachiyo","tw":["예루살렘"],"v":"","v2":"부관"}
