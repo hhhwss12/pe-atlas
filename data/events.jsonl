@@ -4620,3 +4620,8 @@
 {"t":1797128455547,"type":"nation_rank","r":"GangBenzamin","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1797128455547,"type":"title","r":"HexBr17","v":"바라기","v2":""}
 {"t":1797129062705,"type":"resident_new","r":"kdy1340","tw":["Argent"]}
+{"t":1797130255575,"type":"town_new","r":"Baudouin__IV","tw":["Θέμα_Κύπρου"],"na":["Royaume_De_Chypre"]}
+{"t":1797130255575,"type":"town_gone","tw":["Nicosie"]}
+{"t":1797130255575,"type":"town_move","r":"Baudouin__IV","tw":["Nicosie","Θέμα_Κύπρου"],"from":"Nicosie","to":"Θέμα_Κύπρου"}
+{"t":1797130255575,"type":"town_move","r":"Minecraft2290","tw":["Nicosie","Θέμα_Κύπρου"],"from":"Nicosie","to":"Θέμα_Κύπρου"}
+{"t":1797130255575,"type":"town_move","r":"ssakura_yurei","tw":["Nicosie","Θέμα_Κύπρου"],"from":"Nicosie","to":"Θέμα_Κύπρου"}

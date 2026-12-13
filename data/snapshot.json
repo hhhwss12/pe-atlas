@@ -21574,7 +21574,7 @@
 ""
 ],
 "Baudouin__IV":[
-"Nicosie",
+"Θέμα_Κύπρου",
 "Royaume_De_Chypre",
 "",
 "PVP, 군인",
@@ -115974,7 +115974,7 @@
 ""
 ],
 "Minecraft2290":[
-"Nicosie",
+"Θέμα_Κύπρου",
 "Royaume_De_Chypre",
 "",
 "PVP",
@@ -364470,7 +364470,7 @@
 ""
 ],
 "ssakura_yurei":[
-"Nicosie",
+"Θέμα_Κύπρου",
 "Royaume_De_Chypre",
 "",
 "PVP",
@@ -401423,10 +401423,6 @@
 "yeeyahaha1128",
 ""
 ],
-"Nicosie":[
-"Baudouin__IV",
-"Royaume_De_Chypre"
-],
 "Norilsk":[
 "CircusHime",
 "Soviet_Union"
@@ -401630,6 +401626,10 @@
 "[홀케이크_아일랜드]":[
 "BIGMOM_YONKO",
 ""
+],
+"Θέμα_Κύπρου":[
+"Baudouin__IV",
+"Royaume_De_Chypre"
 ],
 "文":[
 "TurtleFisherman",
