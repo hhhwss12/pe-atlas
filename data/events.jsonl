@@ -5694,3 +5694,29 @@
 {"t":1797169255191,"type":"title","r":"Lnoww","v":"","v2":""}
 {"t":1797169255191,"type":"town_join","r":"PINGPINGLEE","tw":["와뉴팸"],"to":"와뉴팸"}
 {"t":1797169255191,"type":"town_join","r":"PizzaKingDoni","tw":["정우네_마을"],"to":"정우네_마을"}
+{"t":1797170455235,"type":"nation_gone","na":["로스트_아일랜드"]}
+{"t":1797170455235,"type":"nation_gone","na":["아우라_파밍"]}
+{"t":1797170455235,"type":"nation_gone","na":["주호갤러리"]}
+{"t":1797170455235,"type":"town_nation","tw":["남극점"],"na":["로스트_아일랜드"],"from":"로스트_아일랜드","to":""}
+{"t":1797170455235,"type":"town_mayor","tw":["다낭"],"from":"TC_com0061","to":"NPC159"}
+{"t":1797170455235,"type":"town_nation","tw":["주호롭게"],"na":["주호갤러리"],"from":"주호갤러리","to":""}
+{"t":1797170455235,"type":"town_mayor","tw":["화준이와친구들"],"from":"Korea_1004","to":"NPC158"}
+{"t":1797170455235,"type":"town_nation","tw":["화준이와친구들"],"na":["아우라_파밍"],"from":"아우라_파밍","to":""}
+{"t":1797170455235,"type":"town_gone","tw":["Ansan"]}
+{"t":1797170455235,"type":"town_gone","tw":["MessiOfVillage"]}
+{"t":1797170455235,"type":"town_leave","r":"7BULETT","tw":["Ansan"],"from":"Ansan"}
+{"t":1797170455235,"type":"town_move","r":"COOKEE1217","tw":["Maria","RIOT"],"from":"Maria","to":"RIOT"}
+{"t":1797170455235,"type":"nation_rank","r":"COOKEE1217","na":["대한제국"],"v":"군인","v2":"PVP, 군인"}
+{"t":1797170455235,"type":"title","r":"COOKEE1217","v":"","v2":""}
+{"t":1797170455235,"type":"town_leave","r":"elleybally1121","tw":["MessiOfVillage"],"from":"MessiOfVillage"}
+{"t":1797170455235,"type":"nation_rank","r":"fallh","na":["오세아니아"],"v":"PVP, 군인, 부왕","v2":"PVP, 군인"}
+{"t":1797170455235,"type":"town_leave","r":"heggee24","tw":["RIOT"],"from":"RIOT"}
+{"t":1797170455235,"type":"nation_leave","r":"heggee24","na":["대한제국"],"from":"대한제국"}
+{"t":1797170455235,"type":"resident_new","r":"NPC158","tw":["화준이와친구들"]}
+{"t":1797170455235,"type":"resident_new","r":"NPC159","tw":["다낭"]}
+{"t":1797170455235,"type":"town_leave","r":"ollateysolok197","tw":["MessiOfVillage"],"from":"MessiOfVillage"}
+{"t":1797170455235,"type":"town_leave","r":"shpk95","tw":["MessiOfVillage"],"from":"MessiOfVillage"}
+{"t":1797170455235,"type":"town_leave","r":"TheFoolArcana_","tw":["MessiOfVillage"],"from":"MessiOfVillage"}
+{"t":1797170455235,"type":"town_leave","r":"tlsgusxkr","tw":["MessiOfVillage"],"from":"MessiOfVillage"}
+{"t":1797170455235,"type":"town_leave","r":"xSlainx","tw":["Ansan"],"from":"Ansan"}
+{"t":1797170455235,"type":"town_leave","r":"YUNHO0305","tw":["Ansan"],"from":"Ansan"}
