@@ -4891,3 +4891,9 @@
 {"t":1797150665696,"type":"nation_join","r":"TC_mandoo","na":["조정"],"to":"조정"}
 {"t":1797150665696,"type":"title","r":"TC_mandoo","v":"&3만두","v2":"&l&4[병조참판]"}
 {"t":1797151255851,"type":"town_rank","r":"0_0000034","tw":["아르카나"],"v":"부시장","v2":""}
+{"t":1797152456051,"type":"town_move","r":"PE_CH","tw":["Alfheim","Oregon"],"from":"Alfheim","to":"Oregon"}
+{"t":1797152456051,"type":"nation_move","r":"PE_CH","na":["Asgard","U.S.A"],"from":"Asgard","to":"U.S.A"}
+{"t":1797152456051,"type":"title","r":"PE_CH","v":"","v2":""}
+{"t":1797152456051,"type":"nation_rank","r":"SL_Ant","na":["대한"],"v":"PVP","v2":""}
+{"t":1797152456051,"type":"town_move","r":"_PixeI_","tw":["바이칼-호수","자카멘스크"],"from":"바이칼-호수","to":"자카멘스크"}
+{"t":1797152456051,"type":"title","r":"_PixeI_","v":"","v2":"픽셀"}
