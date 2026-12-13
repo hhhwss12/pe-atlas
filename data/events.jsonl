@@ -5452,3 +5452,6 @@
 {"t":1797165064106,"type":"nation_move","r":"TownyAPI","na":["Dev","오스만제국"],"from":"Dev","to":"오스만제국"}
 {"t":1797165655422,"type":"nation_rank","r":"TC_mandoo","na":["조정"],"v":"군인, 지휘관, 부관, PVP","v2":"군인, 지휘관, 부관"}
 {"t":1797166855535,"type":"nation_rank","r":"shy10_29","na":["소비에트_주권_공화국_연방"],"v":"PVP","v2":""}
+{"t":1797167455434,"type":"nation_rank","r":"Baeki1","na":["오세아니아"],"v":"PVP","v2":""}
+{"t":1797167455434,"type":"town_leave","r":"TownyAPI","tw":["오만"],"from":"오만"}
+{"t":1797167455434,"type":"nation_leave","r":"TownyAPI","na":["오스만제국"],"from":"오스만제국"}
