@@ -4682,3 +4682,7 @@
 {"t":1797133864492,"type":"town_leave","r":"Lacchiato","tw":["청화랑"],"from":"청화랑"}
 {"t":1797133864492,"type":"title","r":"_Kkui","v":"&#FFBC00&l꾸이","v2":"&#11806a&l[이조참의]"}
 {"t":1797134455468,"type":"resident_new","r":"lordlee9"}
+{"t":1797135055805,"type":"town_join","r":"korea_piemc","tw":["Karafuto[樺太]"],"to":"Karafuto[樺太]"}
+{"t":1797135055805,"type":"nation_join","r":"korea_piemc","na":["일본"],"to":"일본"}
+{"t":1797135055805,"type":"town_join","r":"lordlee9","tw":["Karafuto[樺太]"],"to":"Karafuto[樺太]"}
+{"t":1797135055805,"type":"nation_join","r":"lordlee9","na":["일본"],"to":"일본"}
