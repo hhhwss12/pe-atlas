@@ -4755,3 +4755,14 @@
 {"t":1797142255978,"type":"title","r":"GA_CANARY","v":"&eSTAR 🌟&#97F8B1&l","v2":""}
 {"t":1797142255978,"type":"title","r":"Ma5ae","v":"&#78FFCE&l行政長官","v2":"행정장관"}
 {"t":1797142255978,"type":"resident_new","r":"vyxze_","tw":["Germany"],"na":["The_Covenant"]}
+{"t":1797142864224,"type":"town_move","r":"AYL_5ilen","tw":["Los_Angeles","Norilsk"],"from":"Los_Angeles","to":"Norilsk"}
+{"t":1797142864224,"type":"nation_move","r":"AYL_5ilen","na":["U.S.A","Soviet_Union"],"from":"U.S.A","to":"Soviet_Union"}
+{"t":1797142864224,"type":"title","r":"AYL_5ilen","v":"","v2":""}
+{"t":1797142864224,"type":"town_rank","r":"bonelaphy","tw":["Water_Fall"],"v":"부시장","v2":""}
+{"t":1797142864224,"type":"town_move","r":"monsuhu","tw":["에스토니아","러시아_SFSR"],"from":"에스토니아","to":"러시아_SFSR"}
+{"t":1797142864224,"type":"nation_rank","r":"monsuhu","na":["소비에트_주권_공화국_연방"],"v":"","v2":"PVP"}
+{"t":1797142864224,"type":"town_leave","r":"nathanPC8601","tw":["러시아_SFSR"],"from":"러시아_SFSR"}
+{"t":1797142864224,"type":"nation_leave","r":"nathanPC8601","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
+{"t":1797142864224,"type":"town_leave","r":"STF_SoonToFu","tw":["러시아_SFSR"],"from":"러시아_SFSR"}
+{"t":1797142864224,"type":"nation_leave","r":"STF_SoonToFu","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
+{"t":1797142864224,"type":"nation_rank","r":"St_Taehyun","na":["로마_제국"],"v":"군인, PVP, 부왕, 보급관","v2":"군인, PVP, 부왕"}
