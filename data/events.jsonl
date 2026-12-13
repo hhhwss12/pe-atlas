@@ -4611,3 +4611,7 @@
 {"t":1797126055540,"type":"town_rank","r":"Hex3unboi","tw":["Novosibirsk"],"v":"","v2":"부시장"}
 {"t":1797126655407,"type":"title","r":"haminhoo","v":"","v2":"&a비누"}
 {"t":1797126655407,"type":"nation_rank","r":"mong_22","na":["대한"],"v":"PVP","v2":""}
+{"t":1797127255495,"type":"town_move","r":"bonelaphy","tw":["화준이와친구들","Water_Fall"],"from":"화준이와친구들","to":"Water_Fall"}
+{"t":1797127255495,"type":"nation_move","r":"bonelaphy","na":["아우라_파밍","프린스오브_웨일스_대공국"],"from":"아우라_파밍","to":"프린스오브_웨일스_대공국"}
+{"t":1797127255495,"type":"title","r":"bonelaphy","v":"","v2":""}
+{"t":1797127255495,"type":"town_rank","r":"Hex3unboi","tw":["Novosibirsk"],"v":"부시장","v2":""}
