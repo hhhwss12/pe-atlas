@@ -4881,3 +4881,12 @@
 {"t":1797150056585,"type":"nation_leave","r":"TC_mandoo","na":["조정"],"from":"조정"}
 {"t":1797150056585,"type":"title","r":"TC_mandoo","v":"","v2":""}
 {"t":1797150056585,"type":"nation_rank","r":"Yarrziyong","na":["Covert"],"v":"PVP","v2":""}
+{"t":1797150665696,"type":"resident_new","r":"Back_D0"}
+{"t":1797150665696,"type":"town_join","r":"bayconn","tw":["Balti"],"to":"Balti"}
+{"t":1797150665696,"type":"nation_join","r":"bayconn","na":["Cupid"],"to":"Cupid"}
+{"t":1797150665696,"type":"nation_rank","r":"ice_cream_mania","na":["아르텔_학장국"],"v":"PVP, 군인, 부왕, 보급관, 총리","v2":"PVP, 군인, 부왕, 보급관"}
+{"t":1797150665696,"type":"town_join","r":"Jiheon47","tw":["Duskfall"],"to":"Duskfall"}
+{"t":1797150665696,"type":"nation_join","r":"Jiheon47","na":["Covert"],"to":"Covert"}
+{"t":1797150665696,"type":"town_join","r":"TC_mandoo","tw":["송령직할시"],"to":"송령직할시"}
+{"t":1797150665696,"type":"nation_join","r":"TC_mandoo","na":["조정"],"to":"조정"}
+{"t":1797150665696,"type":"title","r":"TC_mandoo","v":"&3만두","v2":"&l&4[병조참판]"}
