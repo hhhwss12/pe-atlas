@@ -4861,3 +4861,6 @@
 {"t":1797148255905,"type":"nation_rank","r":"Oc_qerasfzx","na":["오세아니아"],"v":"군인, 부왕","v2":"군인"}
 {"t":1797148255905,"type":"resident_new","r":"Phantom67762","tw":["New_Sealand"],"na":["The_Covenant"]}
 {"t":1797148255905,"type":"nation_rank","r":"sundu_bu","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797148856124,"type":"nation_enemy","na":["하치노스","아우라_파밍"]}
+{"t":1797148856124,"type":"town_gone","tw":["대한민국"]}
+{"t":1797148856124,"type":"resident_new","r":"redstone777666"}
