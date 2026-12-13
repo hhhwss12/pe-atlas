@@ -4615,3 +4615,5 @@
 {"t":1797127255495,"type":"nation_move","r":"bonelaphy","na":["아우라_파밍","프린스오브_웨일스_대공국"],"from":"아우라_파밍","to":"프린스오브_웨일스_대공국"}
 {"t":1797127255495,"type":"title","r":"bonelaphy","v":"","v2":""}
 {"t":1797127255495,"type":"town_rank","r":"Hex3unboi","tw":["Novosibirsk"],"v":"부시장","v2":""}
+{"t":1797127855864,"type":"nation_unenemy","na":["Asgard","Dreamless"]}
+{"t":1797127855864,"type":"title","r":"bonelaphy","v":"","v2":"ㅣ 화준"}
