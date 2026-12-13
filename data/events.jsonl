@@ -4716,3 +4716,14 @@
 {"t":1797138666475,"type":"resident_new","r":"SoraLila"}
 {"t":1797138666475,"type":"resident_new","r":"YongJa28","tw":["Spain"],"na":["The_Covenant"]}
 {"t":1797138666475,"type":"town_rank","r":"Zaro24","tw":["Spain"],"v":"부관","v2":""}
+{"t":1797139255690,"type":"nation_enemy","na":["이스라엘","Dev"]}
+{"t":1797139255690,"type":"nation_unenemy","na":["로마_제국","Iris"]}
+{"t":1797139255690,"type":"title","r":"Iron_Miyaong","v":"{FFAA00}&l듀링","v2":""}
+{"t":1797139255690,"type":"town_move","r":"kkama_gwi","tw":["모리아","Dream"],"from":"모리아","to":"Dream"}
+{"t":1797139255690,"type":"nation_move","r":"kkama_gwi","na":["대한","Iris"],"from":"대한","to":"Iris"}
+{"t":1797139255690,"type":"title","r":"kkama_gwi","v":"","v2":""}
+{"t":1797139255690,"type":"town_join","r":"SoraLila","tw":["Spain"],"to":"Spain"}
+{"t":1797139255690,"type":"nation_join","r":"SoraLila","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1797139255690,"type":"resident_new","r":"teho1807"}
+{"t":1797139255690,"type":"town_rank","r":"Zaro24","tw":["Spain"],"v":"부관, 부시장","v2":"부관"}
+{"t":1797139255690,"type":"resident_new","r":"_Insideout","tw":["홍콩"],"na":["광동국"]}
