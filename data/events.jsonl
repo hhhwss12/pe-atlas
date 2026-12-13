@@ -4900,3 +4900,7 @@
 {"t":1797153055979,"type":"nation_unenemy","na":["아우라_파밍","하치노스"]}
 {"t":1797153055979,"type":"resident_new","r":"iiiiiiio6649"}
 {"t":1797153055979,"type":"nation_rank","r":"SL_Ant","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797153655942,"type":"town_join","r":"iiiiiiio6649","tw":["RIOT"],"to":"RIOT"}
+{"t":1797153655942,"type":"nation_join","r":"iiiiiiio6649","na":["대한제국"],"to":"대한제국"}
+{"t":1797153655942,"type":"town_leave","r":"kauusjk","tw":["RIOT"],"from":"RIOT"}
+{"t":1797153655942,"type":"nation_leave","r":"kauusjk","na":["대한제국"],"from":"대한제국"}
