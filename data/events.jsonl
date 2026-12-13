@@ -5681,3 +5681,16 @@
 {"t":1797168663755,"type":"town_move","r":"yeounyha","tw":["정우네마을","Duskfall"],"from":"정우네마을","to":"Duskfall"}
 {"t":1797168663755,"type":"title","r":"zerocline","v":"","v2":""}
 {"t":1797168663755,"type":"town_move","r":"_snack_e","tw":["정우네마을","Duskfall"],"from":"정우네마을","to":"Duskfall"}
+{"t":1797169255191,"type":"nation_gone","na":["광동국"]}
+{"t":1797169255191,"type":"town_new","r":"PizzaKingDoni","tw":["정우네_마을"]}
+{"t":1797169255191,"type":"town_mayor","tw":["홍콩"],"from":"ekftntnekf","to":"Gambas_Ajillo"}
+{"t":1797169255191,"type":"town_nation","tw":["홍콩"],"na":["광동국","동로마_제국"],"from":"광동국","to":"동로마_제국"}
+{"t":1797169255191,"type":"title","r":"ekftntnekf","v":"","v2":""}
+{"t":1797169255191,"type":"nation_rank","r":"FT_IGLOO","na":["아르텔_학장국"],"v":"PVP, 군인","v2":"부왕, PVP, 군인"}
+{"t":1797169255191,"type":"town_move","r":"Gambas_Ajillo","tw":["에소스","홍콩"],"from":"에소스","to":"홍콩"}
+{"t":1797169255191,"type":"nation_rank","r":"Gambas_Ajillo","na":["동로마_제국"],"v":"군인","v2":"PVP, 군인"}
+{"t":1797169255191,"type":"title","r":"Gambas_Ajillo","v":"","v2":""}
+{"t":1797169255191,"type":"nation_rank","r":"Korea_Pentagon","na":["아르텔_학장국"],"v":"PVP","v2":"PVP, 지휘관"}
+{"t":1797169255191,"type":"title","r":"Lnoww","v":"","v2":""}
+{"t":1797169255191,"type":"town_join","r":"PINGPINGLEE","tw":["와뉴팸"],"to":"와뉴팸"}
+{"t":1797169255191,"type":"town_join","r":"PizzaKingDoni","tw":["정우네_마을"],"to":"정우네_마을"}
