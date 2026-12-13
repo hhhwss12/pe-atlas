@@ -4727,3 +4727,10 @@
 {"t":1797139255690,"type":"resident_new","r":"teho1807"}
 {"t":1797139255690,"type":"town_rank","r":"Zaro24","tw":["Spain"],"v":"부관, 부시장","v2":"부관"}
 {"t":1797139255690,"type":"resident_new","r":"_Insideout","tw":["홍콩"],"na":["광동국"]}
+{"t":1797139855850,"type":"town_new","r":"oiuesse_10","tw":["와뉴팸"]}
+{"t":1797139855850,"type":"town_leave","r":"Mr_Shine_","tw":["유실상사"],"from":"유실상사"}
+{"t":1797139855850,"type":"nation_leave","r":"Mr_Shine_","na":["곰국"],"from":"곰국"}
+{"t":1797139855850,"type":"town_move","r":"oiuesse_10","tw":["유실상사","와뉴팸"],"from":"유실상사","to":"와뉴팸"}
+{"t":1797139855850,"type":"nation_leave","r":"oiuesse_10","na":["곰국"],"from":"곰국"}
+{"t":1797139855850,"type":"town_join","r":"teho1807","tw":["백야"],"to":"백야"}
+{"t":1797139855850,"type":"nation_join","r":"teho1807","na":["대한"],"to":"대한"}
