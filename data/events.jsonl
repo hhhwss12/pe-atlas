@@ -4547,3 +4547,4 @@
 {"t":1797117066905,"type":"nation_leave","r":"Yachat","na":["시대인재"],"from":"시대인재"}
 {"t":1797117066905,"type":"town_move","r":"yuuclov","tw":["마딱도란","수에즈"],"from":"마딱도란","to":"수에즈"}
 {"t":1797117066905,"type":"town_move","r":"_T1COUNTER_","tw":["마딱도란","수에즈"],"from":"마딱도란","to":"수에즈"}
+{"t":1797120661503,"type":"town_rank","r":"Junbang_Rotation","tw":["백운군관구"],"v":"부시장","v2":""}
