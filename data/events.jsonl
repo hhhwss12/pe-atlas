@@ -6351,3 +6351,8 @@
 {"t":1797244856433,"type":"town_move","r":"heonyjjeongi","tw":["사하라","프리토리아"],"from":"사하라","to":"프리토리아"}
 {"t":1797244856433,"type":"nation_rank","r":"heonyjjeongi","na":["로마_제국"],"v":"군인","v2":"군인, PVP"}
 {"t":1797244856433,"type":"title","r":"heonyjjeongi","v":"&6&l허니빵&f","v2":""}
+{"t":1797245463499,"type":"town_nation","tw":["Manaus"],"na":["Latin_American_Federation"],"from":"Latin_American_Federation","to":""}
+{"t":1797245463499,"type":"town_move","r":"GothsCloe2","tw":["Brasilia","오울루"],"from":"Brasilia","to":"오울루"}
+{"t":1797245463499,"type":"nation_leave","r":"GothsCloe2","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1797245463499,"type":"title","r":"GothsCloe2","v":"","v2":""}
+{"t":1797245463499,"type":"resident_new","r":"mintmintman"}
