@@ -5835,3 +5835,4 @@
 {"t":1797217856260,"type":"town_join","r":"rjqndr2","tw":["Spain"],"to":"Spain"}
 {"t":1797217856260,"type":"nation_join","r":"rjqndr2","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1797217856260,"type":"title","r":"rjqndr2","v":"거부기","v2":""}
+{"t":1797219055296,"type":"resident_new","r":"5000FC"}
