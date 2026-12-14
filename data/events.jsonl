@@ -6557,3 +6557,17 @@
 {"t":1797253256050,"type":"town_rank","r":"baemgin","tw":["Alfheim"],"v":"행정관, 사무관, 부시장","v2":"행정관, 사무관"}
 {"t":1797253256050,"type":"title","r":"Miko__1","v":"&4&lAg_","v2":"[미코]"}
 {"t":1797253256050,"type":"town_leave","r":"NPC158","tw":["화준이와친구들"],"from":"화준이와친구들"}
+{"t":1797253856372,"type":"nation_leader","na":["Latin_American_Federation"],"from":"St_SkAnsootbul92","to":"duck13241"}
+{"t":1797253856372,"type":"nation_enemy","na":["U.S.A","ONE_PIECE"]}
+{"t":1797253856372,"type":"nation_enemy","na":["U.S.A","대한제국"]}
+{"t":1797253856372,"type":"nation_enemy","na":["U.S.A","동로마_제국"]}
+{"t":1797253856372,"type":"nation_enemy","na":["U.S.A","로마_제국"]}
+{"t":1797253856372,"type":"nation_enemy","na":["U.S.A","소비에트_주권_공화국_연방"]}
+{"t":1797253856372,"type":"nation_enemy","na":["U.S.A","오세아니아"]}
+{"t":1797253856372,"type":"nation_enemy","na":["U.S.A","오스만제국"]}
+{"t":1797253856372,"type":"nation_enemy","na":["U.S.A","인도_제국"]}
+{"t":1797253856372,"type":"nation_enemy","na":["U.S.A","정우제국"]}
+{"t":1797253856372,"type":"nation_unenemy","na":["U.S.A","대한"]}
+{"t":1797253856372,"type":"nation_unenemy","na":["U.S.A","아르텔_학장국"]}
+{"t":1797253856372,"type":"town_mayor","tw":["Brasilia"],"from":"St_SkAnsootbul92","to":"duck13241"}
+{"t":1797253856372,"type":"town_gone","tw":["화준이와친구들"]}
