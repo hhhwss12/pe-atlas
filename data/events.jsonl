@@ -6529,3 +6529,22 @@
 {"t":1797250856566,"type":"town_join","r":"kogy231","tw":["France"],"to":"France"}
 {"t":1797250856566,"type":"nation_join","r":"kogy231","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1797250856566,"type":"title","r":"Siciumt777","v":"&9시슴트","v2":""}
+{"t":1797251456536,"type":"nation_enemy","na":["몽골제국","오스만제국"]}
+{"t":1797251456536,"type":"nation_rank","r":"11young11min","na":["일본"],"v":"PVP, 군인, 지휘관, 대신","v2":"PVP, 군인, 지휘관"}
+{"t":1797251456536,"type":"town_rank","r":"Aemeath_01","tw":["한양"],"v":"부시장","v2":""}
+{"t":1797251456536,"type":"nation_rank","r":"Aemeath_01","na":["대한"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
+{"t":1797251456536,"type":"town_move","r":"Arambi","tw":["사하라","스프링필드"],"from":"사하라","to":"스프링필드"}
+{"t":1797251456536,"type":"nation_move","r":"Arambi","na":["로마_제국","오세아니아"],"from":"로마_제국","to":"오세아니아"}
+{"t":1797251456536,"type":"title","r":"Arambi","v":"","v2":""}
+{"t":1797251456536,"type":"town_move","r":"duck13241","tw":["Brasilia","오울루"],"from":"Brasilia","to":"오울루"}
+{"t":1797251456536,"type":"nation_leave","r":"duck13241","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1797251456536,"type":"title","r":"duck13241","v":"","v2":""}
+{"t":1797251456536,"type":"nation_rank","r":"Gambas_Ajillo","na":["동로마_제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1797251456536,"type":"title","r":"HAHAUPJA","v":"평범한사람","v2":""}
+{"t":1797251456536,"type":"town_rank","r":"htla","tw":["한양"],"v":"","v2":"부시장"}
+{"t":1797251456536,"type":"nation_rank","r":"htla","na":["대한"],"v":"PVP, 군인","v2":"PVP, 군인, 총리"}
+{"t":1797251456536,"type":"title","r":"kevin_jihoon","v":"&x&6&9&E&F&8&8훈련병단","v2":"케빈"}
+{"t":1797251456536,"type":"town_move","r":"kogy231","tw":["France","Spain"],"from":"France","to":"Spain"}
+{"t":1797251456536,"type":"resident_new","r":"namulee"}
+{"t":1797251456536,"type":"nation_rank","r":"Us3_","na":["대한"],"v":"대신, PVP, 총리","v2":"대신, PVP"}
+{"t":1797251456536,"type":"resident_new","r":"Yunsul_0514","tw":["Brasilia"],"na":["Latin_American_Federation"]}
