@@ -6311,3 +6311,8 @@
 {"t":1797232856596,"type":"nation_join","r":"Roven7","na":["UK_Reino_Bolivar"],"to":"UK_Reino_Bolivar"}
 {"t":1797233463621,"type":"nation_enemy","na":["소비에트_주권_공화국_연방","대한"]}
 {"t":1797234056462,"type":"title","r":"Oind","v":"세형","v2":""}
+{"t":1797235856045,"type":"title","r":"hsh0918","v":"{FFFFFF}&l허쉬","v2":""}
+{"t":1797235856045,"type":"title","r":"yoo_geun_wonder","v":"&x&B&E&F&7&F&F&l『 ❤ 訓練兵団 團長 ❤ 』","v2":"공근"}
+{"t":1797235856045,"type":"town_move","r":"_fored_","tw":["백야","Dream"],"from":"백야","to":"Dream"}
+{"t":1797235856045,"type":"nation_move","r":"_fored_","na":["대한","Iris"],"from":"대한","to":"Iris"}
+{"t":1797235856045,"type":"title","r":"_fored_","v":"&4&l포드","v2":""}
