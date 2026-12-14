@@ -6331,3 +6331,7 @@
 {"t":1797237655861,"type":"town_join","r":"Shark_Joe","tw":["키프로스_군관구[테마]"],"to":"키프로스_군관구[테마]"}
 {"t":1797237655861,"type":"nation_join","r":"Shark_Joe","na":["로마제국[Βασιλεία_Ῥωμαίων]"],"to":"로마제국[Βασιλεία_Ῥωμαίων]"}
 {"t":1797238856031,"type":"town_rank","r":"baemgin","tw":["Alfheim"],"v":"행정관","v2":"부시장"}
+{"t":1797239455962,"type":"town_rank","r":"baemgin","tw":["Alfheim"],"v":"행정관, 사무관","v2":"행정관"}
+{"t":1797239455962,"type":"nation_rank","r":"H4EDAM","na":["Dreamless"],"v":"PVP, 군인, 총리","v2":"PVP, 군인"}
+{"t":1797239455962,"type":"title","r":"Monoranto","v":"&l&6모노란토","v2":"레전드ㅋ"}
+{"t":1797239455962,"type":"nation_rank","r":"RF_asin","na":["Cupid"],"v":"PVP","v2":""}
