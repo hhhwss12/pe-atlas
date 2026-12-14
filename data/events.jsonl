@@ -6571,3 +6571,17 @@
 {"t":1797253856372,"type":"nation_unenemy","na":["U.S.A","아르텔_학장국"]}
 {"t":1797253856372,"type":"town_mayor","tw":["Brasilia"],"from":"St_SkAnsootbul92","to":"duck13241"}
 {"t":1797253856372,"type":"town_gone","tw":["화준이와친구들"]}
+{"t":1797254456786,"type":"nation_enemy","na":["대한","ONE_PIECE"]}
+{"t":1797254456786,"type":"nation_enemy","na":["대한","로마_제국"]}
+{"t":1797254456786,"type":"nation_enemy","na":["대한","소비에트_주권_공화국_연방"]}
+{"t":1797254456786,"type":"nation_enemy","na":["대한","인도_제국"]}
+{"t":1797254456786,"type":"town_leave","r":"dnflqq112","tw":["연화"],"from":"연화"}
+{"t":1797254456786,"type":"nation_leave","r":"dnflqq112","na":["백록제국"],"from":"백록제국"}
+{"t":1797254456786,"type":"title","r":"dnflqq112","v":"","v2":""}
+{"t":1797254456786,"type":"town_move","r":"duck13241","tw":["오울루","Brasilia"],"from":"오울루","to":"Brasilia"}
+{"t":1797254456786,"type":"nation_join","r":"duck13241","na":["Latin_American_Federation"],"to":"Latin_American_Federation"}
+{"t":1797254456786,"type":"resident_new","r":"justne78"}
+{"t":1797254456786,"type":"town_move","r":"St_SkAnsootbul92","tw":["Brasilia","오울루"],"from":"Brasilia","to":"오울루"}
+{"t":1797254456786,"type":"nation_leave","r":"St_SkAnsootbul92","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1797254456786,"type":"title","r":"St_SkAnsootbul92","v":"","v2":""}
+{"t":1797254456786,"type":"resident_new","r":"Vt615"}
