@@ -18,7 +18,7 @@
 "Cupid":[
 "_Run2",
 "",
-"Soviet_Union,The_Covenant"
+"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국"
 ],
 "DOGE":[
 "lil0ri",
@@ -93,12 +93,12 @@
 "The_Covenant":[
 "Ludwig_H",
 "Soviet_Union,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"소비에트_주권_공화국_연방,오세아니아,오스만제국"
+"Cupid,대한,아르텔_학장국"
 ],
 "U.S.A":[
 "White_lyxxng",
 "Soviet_Union,The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"대한,아르텔_학장국"
+"Cupid,대한,아르텔_학장국"
 ],
 "UK_Canada":[
 "WFD_Leon_yumi",
@@ -149970,8 +149970,8 @@
 ""
 ],
 "SR_HwaRyeong":[
-"",
-"",
+"루에리아",
+"UK_Reino_Bolivar",
 "",
 "",
 "",
@@ -261740,7 +261740,7 @@
 "ht1a":[
 "한양",
 "대한",
-"부시장",
+"",
 "군인, PVP, 지휘관",
 "{AA0000}&l자작(子爵)",
 ""
@@ -293932,7 +293932,7 @@
 "klwjn":[
 "연화",
 "백록제국",
-"",
+"부시장",
 "군인",
 "",
 ""
