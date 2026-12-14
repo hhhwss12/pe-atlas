@@ -6346,3 +6346,8 @@
 {"t":1797243656352,"type":"town_join","r":"5000FC","tw":["코스탄티니예"],"to":"코스탄티니예"}
 {"t":1797243656352,"type":"nation_join","r":"5000FC","na":["오스만제국"],"to":"오스만제국"}
 {"t":1797244256817,"type":"nation_enemy","na":["Dreamless","아르텔_학장국"]}
+{"t":1797244856433,"type":"nation_unenemy","na":["Dreamless","아르텔_학장국"]}
+{"t":1797244856433,"type":"title","r":"5000FC","v":"&6&l오천&f","v2":""}
+{"t":1797244856433,"type":"town_move","r":"heonyjjeongi","tw":["사하라","프리토리아"],"from":"사하라","to":"프리토리아"}
+{"t":1797244856433,"type":"nation_rank","r":"heonyjjeongi","na":["로마_제국"],"v":"군인","v2":"군인, PVP"}
+{"t":1797244856433,"type":"title","r":"heonyjjeongi","v":"&6&l허니빵&f","v2":""}
