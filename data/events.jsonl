@@ -6320,3 +6320,5 @@
 {"t":1797236461861,"type":"town_move","r":"yellow_1069","tw":["Stellive","Magadan"],"from":"Stellive","to":"Magadan"}
 {"t":1797236461861,"type":"nation_rank","r":"yellow_1069","na":["아르텔_학장국"],"v":"군인","v2":"군인, PVP, 대신"}
 {"t":1797236461861,"type":"title","r":"yellow_1069","v":"","v2":""}
+{"t":1797237055978,"type":"resident_new","r":"cupramyeon0619"}
+{"t":1797237055978,"type":"resident_new","r":"Shark_Joe"}
