@@ -5829,3 +5829,9 @@
 {"t":1797213055942,"type":"resident_new","r":"Xiphias9"}
 {"t":1797214255499,"type":"resident_new","r":"rjqndr2"}
 {"t":1797217255430,"type":"town_gone","tw":["청화랑"]}
+{"t":1797217856260,"type":"town_leave","r":"Heiz","tw":["Dev_Island"],"from":"Dev_Island"}
+{"t":1797217856260,"type":"nation_leave","r":"Heiz","na":["Dev"],"from":"Dev"}
+{"t":1797217856260,"type":"town_leave","r":"NPC157","tw":["청화랑"],"from":"청화랑"}
+{"t":1797217856260,"type":"town_join","r":"rjqndr2","tw":["Spain"],"to":"Spain"}
+{"t":1797217856260,"type":"nation_join","r":"rjqndr2","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1797217856260,"type":"title","r":"rjqndr2","v":"거부기","v2":""}
