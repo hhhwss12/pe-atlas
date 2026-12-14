@@ -6330,3 +6330,4 @@
 {"t":1797237655861,"type":"nation_join","r":"Korea_1004","na":["Soviet_Union"],"to":"Soviet_Union"}
 {"t":1797237655861,"type":"town_join","r":"Shark_Joe","tw":["키프로스_군관구[테마]"],"to":"키프로스_군관구[테마]"}
 {"t":1797237655861,"type":"nation_join","r":"Shark_Joe","na":["로마제국[Βασιλεία_Ῥωμαίων]"],"to":"로마제국[Βασιλεία_Ῥωμαίων]"}
+{"t":1797238856031,"type":"town_rank","r":"baemgin","tw":["Alfheim"],"v":"행정관","v2":"부시장"}
