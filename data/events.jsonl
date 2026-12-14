@@ -6978,3 +6978,6 @@
 {"t":1797259857164,"type":"town_move","r":"yeounyha","tw":["은혁갤러리","Moonfull"],"from":"은혁갤러리","to":"Moonfull"}
 {"t":1797259857164,"type":"title","r":"youbucobob","v":"&x&F&F&F&F&F&F&l모래","v2":"&x&F&F&F&F&F&F&l건드리지말것"}
 {"t":1797259857164,"type":"town_move","r":"_snack_e","tw":["은혁갤러리","Moonfull"],"from":"은혁갤러리","to":"Moonfull"}
+{"t":1797260465260,"type":"nation_enemy","na":["The_Covenant","대한"]}
+{"t":1797260465260,"type":"nation_enemy","na":["The_Covenant","아르텔_학장국"]}
+{"t":1797260465260,"type":"title","r":"Oc_saean0131","v":"&b&l새안&f&l","v2":"&e&l고위직"}
