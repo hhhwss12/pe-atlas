@@ -6648,3 +6648,6 @@
 {"t":1797255656791,"type":"title","r":"J0k9Rz","v":"&4『 집행위원장 』 : &f","v2":"&6지잼"}
 {"t":1797255656791,"type":"resident_new","r":"SR_HwaRyeong"}
 {"t":1797255656791,"type":"nation_rank","r":"TurnThisTVoff","na":["대한"],"v":"PVP","v2":""}
+{"t":1797256265470,"type":"nation_rank","r":"Aemeath_01","na":["대한"],"v":"군인, PVP, 대신, 총리","v2":"군인, PVP, 대신"}
+{"t":1797256265470,"type":"nation_rank","r":"Us3_","na":["대한"],"v":"대신, PVP","v2":"대신, PVP, 총리"}
+{"t":1797256265470,"type":"resident_new","r":"Void_Mark"}
