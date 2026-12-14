@@ -6378,3 +6378,11 @@
 {"t":1797248456087,"type":"nation_leave","r":"Heiz","na":["Dev"],"from":"Dev"}
 {"t":1797248456087,"type":"nation_rank","r":"vincezzz","na":["대한"],"v":"군인, 대신, PVP","v2":"군인, 대신"}
 {"t":1797248456087,"type":"title","r":"zerocline","v":"","v2":"11시"}
+{"t":1797249056257,"type":"town_leave","r":"dlgusgml1212","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1797249056257,"type":"nation_leave","r":"dlgusgml1212","na":["멕시코"],"from":"멕시코"}
+{"t":1797249056257,"type":"resident_new","r":"FleekyBaxg","tw":["Germany"],"na":["The_Covenant"]}
+{"t":1797249056257,"type":"resident_new","r":"Min_Gyu05","tw":["오울루"]}
+{"t":1797249056257,"type":"resident_new","r":"snack1214","tw":["[홀케이크_아일랜드]"]}
+{"t":1797249056257,"type":"title","r":"Spica_A","v":"&3&l스피카","v2":"&8정병호소인"}
+{"t":1797249056257,"type":"title","r":"wj111333","v":"&l&5외모정병멘헤라&f","v2":""}
+{"t":1797249056257,"type":"nation_rank","r":"YiRam_","na":["오스만제국"],"v":"대신, PVP","v2":"대신"}
