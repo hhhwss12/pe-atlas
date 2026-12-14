@@ -6322,3 +6322,11 @@
 {"t":1797236461861,"type":"title","r":"yellow_1069","v":"","v2":""}
 {"t":1797237055978,"type":"resident_new","r":"cupramyeon0619"}
 {"t":1797237055978,"type":"resident_new","r":"Shark_Joe"}
+{"t":1797237655861,"type":"town_join","r":"cupramyeon0619","tw":["백하"],"to":"백하"}
+{"t":1797237655861,"type":"nation_join","r":"cupramyeon0619","na":["백록제국"],"to":"백록제국"}
+{"t":1797237655861,"type":"town_join","r":"JPEI0102","tw":["키프로스_군관구[테마]"],"to":"키프로스_군관구[테마]"}
+{"t":1797237655861,"type":"nation_join","r":"JPEI0102","na":["로마제국[Βασιλεία_Ῥωμαίων]"],"to":"로마제국[Βασιλεία_Ῥωμαίων]"}
+{"t":1797237655861,"type":"town_join","r":"Korea_1004","tw":["Katanka"],"to":"Katanka"}
+{"t":1797237655861,"type":"nation_join","r":"Korea_1004","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797237655861,"type":"town_join","r":"Shark_Joe","tw":["키프로스_군관구[테마]"],"to":"키프로스_군관구[테마]"}
+{"t":1797237655861,"type":"nation_join","r":"Shark_Joe","na":["로마제국[Βασιλεία_Ῥωμαίων]"],"to":"로마제국[Βασιλεία_Ῥωμαίων]"}
