@@ -6549,3 +6549,8 @@
 {"t":1797251456536,"type":"nation_rank","r":"Us3_","na":["대한"],"v":"대신, PVP, 총리","v2":"대신, PVP"}
 {"t":1797251456536,"type":"resident_new","r":"Yunsul_0514","tw":["Brasilia"],"na":["Latin_American_Federation"]}
 {"t":1797252056068,"type":"title","r":"kogy231","v":"플레이","v2":""}
+{"t":1797252669593,"type":"town_rank","r":"Arambi","tw":["스프링필드"],"v":"부시장","v2":""}
+{"t":1797252669593,"type":"town_rank","r":"baemgin","tw":["Alfheim"],"v":"행정관, 사무관","v2":"행정관, 사무관, 부시장"}
+{"t":1797252669593,"type":"title","r":"balckcircle","v":"kfc","v2":""}
+{"t":1797252669593,"type":"nation_rank","r":"hheeh","na":["오스만제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1797252669593,"type":"title","r":"Miko__1","v":"&6&l원숭이 Ag_","v2":""}
