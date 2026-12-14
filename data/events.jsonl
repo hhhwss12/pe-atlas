@@ -6307,3 +6307,5 @@
 {"t":1797232256553,"type":"town_join","r":"junhuck0427","tw":["시드니"],"to":"시드니"}
 {"t":1797232256553,"type":"nation_join","r":"junhuck0427","na":["오세아니아"],"to":"오세아니아"}
 {"t":1797232256553,"type":"resident_new","r":"Roven7"}
+{"t":1797232856596,"type":"town_join","r":"Roven7","tw":["Chile"],"to":"Chile"}
+{"t":1797232856596,"type":"nation_join","r":"Roven7","na":["UK_Reino_Bolivar"],"to":"UK_Reino_Bolivar"}
