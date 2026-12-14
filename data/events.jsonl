@@ -6356,3 +6356,7 @@
 {"t":1797245463499,"type":"nation_leave","r":"GothsCloe2","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
 {"t":1797245463499,"type":"title","r":"GothsCloe2","v":"","v2":""}
 {"t":1797245463499,"type":"resident_new","r":"mintmintman"}
+{"t":1797246056114,"type":"town_move","r":"ijuwon0227","tw":["Salva","Katanka"],"from":"Salva","to":"Katanka"}
+{"t":1797246056114,"type":"nation_move","r":"ijuwon0227","na":["Sudan_Empire","Soviet_Union"],"from":"Sudan_Empire","to":"Soviet_Union"}
+{"t":1797246056114,"type":"title","r":"ijuwon0227","v":"&l가출청소년","v2":""}
+{"t":1797246056114,"type":"nation_rank","r":"ohtaejun","na":["Sudan_Empire"],"v":"PVP","v2":""}
