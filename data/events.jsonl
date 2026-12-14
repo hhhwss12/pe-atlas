@@ -6316,3 +6316,7 @@
 {"t":1797235856045,"type":"town_move","r":"_fored_","tw":["백야","Dream"],"from":"백야","to":"Dream"}
 {"t":1797235856045,"type":"nation_move","r":"_fored_","na":["대한","Iris"],"from":"대한","to":"Iris"}
 {"t":1797235856045,"type":"title","r":"_fored_","v":"&4&l포드","v2":""}
+{"t":1797236461861,"type":"title","r":"GECKO_CHANKYO","v":"&6게코&r","v2":""}
+{"t":1797236461861,"type":"town_move","r":"yellow_1069","tw":["Stellive","Magadan"],"from":"Stellive","to":"Magadan"}
+{"t":1797236461861,"type":"nation_rank","r":"yellow_1069","na":["아르텔_학장국"],"v":"군인","v2":"군인, PVP, 대신"}
+{"t":1797236461861,"type":"title","r":"yellow_1069","v":"","v2":""}
