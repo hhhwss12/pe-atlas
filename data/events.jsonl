@@ -6981,3 +6981,6 @@
 {"t":1797260465260,"type":"nation_enemy","na":["The_Covenant","대한"]}
 {"t":1797260465260,"type":"nation_enemy","na":["The_Covenant","아르텔_학장국"]}
 {"t":1797260465260,"type":"title","r":"Oc_saean0131","v":"&b&l새안&f&l","v2":"&e&l고위직"}
+{"t":1797261055815,"type":"town_move","r":"fun17834","tw":["Magadan","Stellive"],"from":"Magadan","to":"Stellive"}
+{"t":1797261055815,"type":"nation_rank","r":"fun17834","na":["아르텔_학장국"],"v":"군인","v2":"PVP, 지휘관, 군인"}
+{"t":1797261055815,"type":"title","r":"fun17834","v":"","v2":""}
