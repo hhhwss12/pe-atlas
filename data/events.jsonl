@@ -6297,3 +6297,4 @@
 {"t":1797228655922,"type":"resident_new","r":"HABA1"}
 {"t":1797229255955,"type":"town_join","r":"HABA1","tw":["모리아"],"to":"모리아"}
 {"t":1797229255955,"type":"nation_join","r":"HABA1","na":["대한"],"to":"대한"}
+{"t":1797230455998,"type":"title","r":"HABA1","v":"{DCC4FF}&l하바","v2":""}
