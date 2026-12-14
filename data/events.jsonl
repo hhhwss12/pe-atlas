@@ -5838,3 +5838,4 @@
 {"t":1797219055296,"type":"resident_new","r":"5000FC"}
 {"t":1797220255462,"type":"town_join","r":"Heiz","tw":["Dev_Island"],"to":"Dev_Island"}
 {"t":1797220255462,"type":"nation_join","r":"Heiz","na":["Dev"],"to":"Dev"}
+{"t":1797222655828,"type":"resident_new","r":"Luvent"}
