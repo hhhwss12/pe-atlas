@@ -6280,3 +6280,5 @@
 {"t":1797225055919,"type":"nation_rank","r":"_THORNAPPLE","na":["Affinity"],"v":"대신, PVP, 군인","v2":"부왕, PVP, 군인"}
 {"t":1797225055919,"type":"nation_rank","r":"_zzang_","na":["김밥천국"],"v":"대신, PVP","v2":"부왕, PVP"}
 {"t":1797225055919,"type":"town_rank","r":"__murisu","tw":["코스탄티니예"],"v":"행정관","v2":"부관"}
+{"t":1797225662534,"type":"resident_new","r":"DingerBox"}
+{"t":1797225662534,"type":"nation_rank","r":"MEOWL_MysTic","na":["대한제국"],"v":"PVP, 군인","v2":"PVP, 군인, 대신"}
