@@ -6360,3 +6360,11 @@
 {"t":1797246056114,"type":"nation_move","r":"ijuwon0227","na":["Sudan_Empire","Soviet_Union"],"from":"Sudan_Empire","to":"Soviet_Union"}
 {"t":1797246056114,"type":"title","r":"ijuwon0227","v":"&l가출청소년","v2":""}
 {"t":1797246056114,"type":"nation_rank","r":"ohtaejun","na":["Sudan_Empire"],"v":"PVP","v2":""}
+{"t":1797246656629,"type":"title","r":"DANNY102846","v":"&6&l다니","v2":""}
+{"t":1797246656629,"type":"town_move","r":"GothsUmbrella","tw":["Brasilia","오울루"],"from":"Brasilia","to":"오울루"}
+{"t":1797246656629,"type":"nation_leave","r":"GothsUmbrella","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1797246656629,"type":"title","r":"GothsUmbrella","v":"","v2":""}
+{"t":1797246656629,"type":"town_rank","r":"jtjlovekim","tw":["카르타고"],"v":"행정관","v2":""}
+{"t":1797246656629,"type":"town_rank","r":"JusttPaNDa","tw":["카르타고"],"v":"행정관, 부시장","v2":"행정관"}
+{"t":1797246656629,"type":"town_leave","r":"ohtaejun","tw":["Salva"],"from":"Salva"}
+{"t":1797246656629,"type":"nation_leave","r":"ohtaejun","na":["Sudan_Empire"],"from":"Sudan_Empire"}
