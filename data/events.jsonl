@@ -6516,3 +6516,16 @@
 {"t":1797250256553,"type":"nation_leave","r":"Smallclown0320","na":["이스라엘"],"from":"이스라엘"}
 {"t":1797250256553,"type":"town_leave","r":"Sositive","tw":["알레포"],"from":"알레포"}
 {"t":1797250256553,"type":"nation_leave","r":"Sositive","na":["이스라엘"],"from":"이스라엘"}
+{"t":1797250856566,"type":"nation_leader","na":["대한"],"from":"Aemeath_01","to":"htla"}
+{"t":1797250856566,"type":"nation_enemy","na":["몽골제국","ONE_PIECE"]}
+{"t":1797250856566,"type":"nation_enemy","na":["몽골제국","대한제국"]}
+{"t":1797250856566,"type":"nation_enemy","na":["몽골제국","동로마_제국"]}
+{"t":1797250856566,"type":"nation_enemy","na":["몽골제국","로마_제국"]}
+{"t":1797250856566,"type":"nation_enemy","na":["몽골제국","소비에트_주권_공화국_연방"]}
+{"t":1797250856566,"type":"nation_enemy","na":["몽골제국","오세아니아"]}
+{"t":1797250856566,"type":"nation_enemy","na":["몽골제국","인도_제국"]}
+{"t":1797250856566,"type":"nation_enemy","na":["몽골제국","정우제국"]}
+{"t":1797250856566,"type":"town_mayor","tw":["한양"],"from":"Aemeath_01","to":"htla"}
+{"t":1797250856566,"type":"town_join","r":"kogy231","tw":["France"],"to":"France"}
+{"t":1797250856566,"type":"nation_join","r":"kogy231","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1797250856566,"type":"title","r":"Siciumt777","v":"&9시슴트","v2":""}
