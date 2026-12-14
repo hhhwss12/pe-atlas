@@ -6368,3 +6368,8 @@
 {"t":1797246656629,"type":"town_rank","r":"JusttPaNDa","tw":["카르타고"],"v":"행정관, 부시장","v2":"행정관"}
 {"t":1797246656629,"type":"town_leave","r":"ohtaejun","tw":["Salva"],"from":"Salva"}
 {"t":1797246656629,"type":"nation_leave","r":"ohtaejun","na":["Sudan_Empire"],"from":"Sudan_Empire"}
+{"t":1797247256389,"type":"title","r":"HexGy18","v":"&6&l농자허겸","v2":""}
+{"t":1797247256389,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-21","v2":""}
+{"t":1797247256389,"type":"town_move","r":"RGB2012","tw":["Brasilia","오울루"],"from":"Brasilia","to":"오울루"}
+{"t":1797247256389,"type":"nation_leave","r":"RGB2012","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
+{"t":1797247256389,"type":"title","r":"yevia","v":"비러","v2":""}
