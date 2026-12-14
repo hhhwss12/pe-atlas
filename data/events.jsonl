@@ -6373,3 +6373,4 @@
 {"t":1797247256389,"type":"town_move","r":"RGB2012","tw":["Brasilia","오울루"],"from":"Brasilia","to":"오울루"}
 {"t":1797247256389,"type":"nation_leave","r":"RGB2012","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
 {"t":1797247256389,"type":"title","r":"yevia","v":"비러","v2":""}
+{"t":1797247856641,"type":"title","r":"yevia","v":"&l비러","v2":""}
