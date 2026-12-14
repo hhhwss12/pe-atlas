@@ -6374,3 +6374,7 @@
 {"t":1797247256389,"type":"nation_leave","r":"RGB2012","na":["Latin_American_Federation"],"from":"Latin_American_Federation"}
 {"t":1797247256389,"type":"title","r":"yevia","v":"비러","v2":""}
 {"t":1797247856641,"type":"title","r":"yevia","v":"&l비러","v2":""}
+{"t":1797248456087,"type":"town_leave","r":"Heiz","tw":["Dev_Island"],"from":"Dev_Island"}
+{"t":1797248456087,"type":"nation_leave","r":"Heiz","na":["Dev"],"from":"Dev"}
+{"t":1797248456087,"type":"nation_rank","r":"vincezzz","na":["대한"],"v":"군인, 대신, PVP","v2":"군인, 대신"}
+{"t":1797248456087,"type":"title","r":"zerocline","v":"","v2":"11시"}
