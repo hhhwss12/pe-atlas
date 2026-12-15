@@ -7453,3 +7453,11 @@
 {"t":1797328855934,"type":"town_move","r":"YACHUCLUB","tw":["StokCity보유마을","Alfheim"],"from":"StokCity보유마을","to":"Alfheim"}
 {"t":1797328855934,"type":"town_move","r":"_COMMABC","tw":["StokCity보유마을","Alfheim"],"from":"StokCity보유마을","to":"Alfheim"}
 {"t":1797328855934,"type":"town_move","r":"_HAAAM_","tw":["StokCity보유마을","Alfheim"],"from":"StokCity보유마을","to":"Alfheim"}
+{"t":1797329463281,"type":"town_new","r":"jinjin59","tw":["Alfheim"],"na":["Asgard"]}
+{"t":1797329463281,"type":"town_gone","tw":["Ag_DOGE보유마을"]}
+{"t":1797329463281,"type":"nation_rank","r":"CH_minjun","na":["Argentina"],"v":"대신, 지휘관, 총리, PVP","v2":"대신, 지휘관, 총리"}
+{"t":1797329463281,"type":"title","r":"DonQuijote_Sanch","v":"&#506DAC❃중의&#4C55CD원 &#4A4ADE의원&f","v2":"&e토키치 카토쿠"}
+{"t":1797329463281,"type":"town_move","r":"shinbal4","tw":["Katanka","Salekhard"],"from":"Katanka","to":"Salekhard"}
+{"t":1797329463281,"type":"nation_rank","r":"shinbal4","na":["Soviet_Union"],"v":"군인, 대신","v2":"군인, PVP, 대신"}
+{"t":1797329463281,"type":"title","r":"shinbal4","v":"","v2":""}
+{"t":1797329463281,"type":"resident_new","r":"SIRASONI_01","tw":["모스크바"],"na":["소비에트_주권_공화국_연방"]}
