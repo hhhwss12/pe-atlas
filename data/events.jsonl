@@ -7239,3 +7239,9 @@
 {"t":1797325855807,"type":"town_join","r":"Cruzsh","tw":["백운군관구"],"to":"백운군관구"}
 {"t":1797325855807,"type":"nation_join","r":"Cruzsh","na":["조정"],"to":"조정"}
 {"t":1797325855807,"type":"title","r":"DpXp","v":"&f푸로","v2":""}
+{"t":1797326455668,"type":"town_new","r":"minimini_umini","tw":["박은혁"],"na":["남페르시아_제국"]}
+{"t":1797326455668,"type":"town_gone","tw":["페르세폴리스"]}
+{"t":1797326455668,"type":"town_join","r":"boksilboksilTimo","tw":["Oregon"],"to":"Oregon"}
+{"t":1797326455668,"type":"nation_join","r":"boksilboksilTimo","na":["U.S.A"],"to":"U.S.A"}
+{"t":1797326455668,"type":"town_leave","r":"Cruzsh","tw":["백운군관구"],"from":"백운군관구"}
+{"t":1797326455668,"type":"nation_leave","r":"Cruzsh","na":["조정"],"from":"조정"}
