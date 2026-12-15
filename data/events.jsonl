@@ -7129,3 +7129,5 @@
 {"t":1797303055749,"type":"nation_leave","r":"_h1_0","na":["대한"],"from":"대한"}
 {"t":1797305455316,"type":"town_join","r":"taco28","tw":["Katanka"],"to":"Katanka"}
 {"t":1797305455316,"type":"nation_join","r":"taco28","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797306063670,"type":"resident_new","r":"geonhu5090"}
+{"t":1797306063670,"type":"resident_new","r":"Korea_mie"}
