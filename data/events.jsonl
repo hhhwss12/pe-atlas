@@ -7794,3 +7794,9 @@
 {"t":1797341464946,"type":"town_rank","r":"gangur","tw":["Alfheim"],"v":"부시장","v2":""}
 {"t":1797341464946,"type":"town_rank","r":"Siron_","tw":["한양"],"v":"부시장","v2":""}
 {"t":1797341464946,"type":"title","r":"TC_Yustin","v":"&l&o유스틴","v2":"보라색"}
+{"t":1797342056408,"type":"nation_unenemy","na":["이스라엘","Dev"]}
+{"t":1797342056408,"type":"nation_unenemy","na":["이스라엘","러시아_제국"]}
+{"t":1797342056408,"type":"town_new","r":"cpvp_Sun","tw":["병아리_마을"]}
+{"t":1797342056408,"type":"town_gone","tw":["터진_마을"]}
+{"t":1797342056408,"type":"title","r":"Barnack_","v":"&f&l賤民","v2":"&7막스"}
+{"t":1797342056408,"type":"town_rank","r":"Junbang_Rotation","tw":["백운군관구"],"v":"","v2":"부시장"}
