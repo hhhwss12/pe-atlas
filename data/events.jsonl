@@ -7127,3 +7127,5 @@
 {"t":1797303055749,"type":"town_move","r":"ZZINGRANI","tw":["마우교_시국","인도네시아"],"from":"마우교_시국","to":"인도네시아"}
 {"t":1797303055749,"type":"town_leave","r":"_h1_0","tw":["베스타리아"],"from":"베스타리아"}
 {"t":1797303055749,"type":"nation_leave","r":"_h1_0","na":["대한"],"from":"대한"}
+{"t":1797305455316,"type":"town_join","r":"taco28","tw":["Katanka"],"to":"Katanka"}
+{"t":1797305455316,"type":"nation_join","r":"taco28","na":["Soviet_Union"],"to":"Soviet_Union"}
