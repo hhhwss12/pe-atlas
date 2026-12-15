@@ -7219,3 +7219,6 @@
 {"t":1797316862219,"type":"title","r":"_Paulus_0222","v":"{AA0000}&l파블로","v2":""}
 {"t":1797319256059,"type":"town_rank","r":"Siron_","tw":["한양"],"v":"","v2":"부시장"}
 {"t":1797319256059,"type":"title","r":"St_Rine","v":"","v2":""}
+{"t":1797319855532,"type":"town_leave","r":"Juwongwang","tw":["Spain"],"from":"Spain"}
+{"t":1797319855532,"type":"nation_leave","r":"Juwongwang","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797319855532,"type":"title","r":"Juwongwang","v":"","v2":""}
