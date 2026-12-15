@@ -34453,7 +34453,7 @@
 "루에리아",
 "UK_Reino_Bolivar",
 "",
-"PVP",
+"PVP, 군인",
 "&f크렉시안&r",
 ""
 ],
@@ -34770,11 +34770,11 @@
 ""
 ],
 "Cruzsh":[
+"New_Sealand",
+"The_Covenant",
 "",
 "",
-"",
-"",
-"",
+"&1&l시우",
 ""
 ],
 "Cry_With_You":[
@@ -131044,7 +131044,7 @@
 "PD_MINE":[
 "Katanka",
 "Soviet_Union",
-"행정관",
+"행정관, 부시장",
 "군인, PVP",
 "&2&l마인",
 ""
