@@ -7790,3 +7790,7 @@
 {"t":1797340857588,"type":"town_leave","r":"lIlIllIIOO","tw":["모스크바"],"from":"모스크바"}
 {"t":1797340857588,"type":"nation_leave","r":"lIlIllIIOO","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
 {"t":1797340857588,"type":"town_rank","r":"woojae140529","tw":["적도"],"v":"행정관, 부시장","v2":"행정관"}
+{"t":1797341464946,"type":"town_rank","r":"doumpe_JOKER","tw":["예루살렘"],"v":"행정관","v2":""}
+{"t":1797341464946,"type":"town_rank","r":"gangur","tw":["Alfheim"],"v":"부시장","v2":""}
+{"t":1797341464946,"type":"town_rank","r":"Siron_","tw":["한양"],"v":"부시장","v2":""}
+{"t":1797341464946,"type":"title","r":"TC_Yustin","v":"&l&o유스틴","v2":"보라색"}
