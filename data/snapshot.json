@@ -570,7 +570,7 @@
 ""
 ],
 "00ooooo00":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 군인",
@@ -914,7 +914,7 @@
 ""
 ],
 "0408":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -1810,7 +1810,7 @@
 ""
 ],
 "0_zooo":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -5506,6 +5506,14 @@
 ""
 ],
 "242_A":[
+"",
+"",
+"",
+"",
+"",
+""
+],
+"246437_":[
 "",
 "",
 "",
@@ -9714,7 +9722,7 @@
 ""
 ],
 "ABC156":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -12922,7 +12930,7 @@
 "&2&l[인사부 장관]"
 ],
 "Ag_Chema":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 군인",
@@ -12930,7 +12938,7 @@
 ""
 ],
 "Ag_DOGE":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장",
 "PVP, 군인, 대신",
@@ -12954,7 +12962,7 @@
 "&2&l[물자부 차관]"
 ],
 "Ag_MANGO":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장",
 "PVP, 군인, 대신",
@@ -12970,7 +12978,7 @@
 ""
 ],
 "Ag_cucu":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장",
 "대신, PVP",
@@ -12986,7 +12994,7 @@
 "&5『재정관리부』"
 ],
 "Ag_hwangbhin":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장, 행정관",
 "군인, PVP, 대신",
@@ -12994,7 +13002,7 @@
 "&b[경기 화성시 동탄구 목동 494] &e거주자 &a&l젤리빈"
 ],
 "Ag_jinho1213":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장",
 "PVP, 군인, 대신, 총리",
@@ -17386,7 +17394,7 @@
 ""
 ],
 "Avyve":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 지휘관, 대신",
@@ -21682,7 +21690,7 @@
 "&aㅣ 반짝"
 ],
 "Bbingbob":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -27706,7 +27714,7 @@
 ""
 ],
 "COMAPAN":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -28626,7 +28634,7 @@
 ""
 ],
 "Cain_iray":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -28770,7 +28778,7 @@
 ""
 ],
 "Candy1309":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -30282,7 +30290,7 @@
 ""
 ],
 "Checkmate0717":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "",
@@ -34801,14 +34809,6 @@
 "&#C796EA&l오세대표&#C1B9BA&L찐따&r",
 "&#96E7EA&l울잼&r"
 ],
-"CryingCucumber":[
-"Edo[江戸]",
-"일본",
-"행정관, 부시장",
-"군인, PVP, 대신",
-"&#506DAC❃중의&#4C55CD원 &#4A4ADE의원&f",
-"&#00E32B&l❀이치하시 고로"
-],
 "CrypticCorpse":[
 "",
 "",
@@ -36378,7 +36378,7 @@
 ""
 ],
 "DAY_camp":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "군인, PVP",
@@ -39650,7 +39650,7 @@
 ""
 ],
 "Daebyongsin":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -44257,6 +44257,14 @@
 "",
 ""
 ],
+"DonQuijote_Sanch":[
+"Edo[江戸]",
+"일본",
+"행정관, 부시장",
+"군인, PVP, 대신",
+"&#506DAC❃중의&#4C55CD원 &#4A4ADE의원&f",
+"&#00E32B&l❀이치하시 고로"
+],
 "Don_0uixote":[
 "",
 "",
@@ -44570,7 +44578,7 @@
 ""
 ],
 "Dongwook1223":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -51226,7 +51234,7 @@
 ""
 ],
 "FNC_Hy30ck":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -58954,7 +58962,7 @@
 ""
 ],
 "GessipGoa":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "행정관",
 "PVP",
@@ -71010,7 +71018,7 @@
 ""
 ],
 "Ho_bak__":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -82810,7 +82818,7 @@
 ""
 ],
 "J_film":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -105481,14 +105489,6 @@
 "",
 ""
 ],
-"Liruzs":[
-"",
-"",
-"",
-"",
-"",
-""
-],
 "Lisianthus428":[
 "",
 "",
@@ -112650,7 +112650,7 @@
 ""
 ],
 "Mannyan_31":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "군인, PVP",
@@ -114962,7 +114962,7 @@
 ""
 ],
 "Michelle_210":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -115178,7 +115178,7 @@
 ""
 ],
 "Miko__1":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "",
@@ -120306,7 +120306,7 @@
 ""
 ],
 "ND_SEAL":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -123218,7 +123218,7 @@
 ""
 ],
 "NamiDumi":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장",
 "PVP, 대신",
@@ -124266,7 +124266,7 @@
 ""
 ],
 "Neow_neow":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -135322,7 +135322,7 @@
 ""
 ],
 "Pineaple0103":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -135682,7 +135682,7 @@
 ""
 ],
 "PizzaPig71":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장",
 "PVP, 대신",
@@ -136106,7 +136106,7 @@
 ""
 ],
 "Plumsky88627119":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 군인",
@@ -150954,7 +150954,7 @@
 ""
 ],
 "SV_Grap2C":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 군인",
@@ -161586,7 +161586,7 @@
 ""
 ],
 "StokCity":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -161650,7 +161650,7 @@
 ""
 ],
 "StormChaser172":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -164082,7 +164082,7 @@
 ""
 ],
 "TEnnUCEO_":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "군인, PVP",
@@ -173122,7 +173122,7 @@
 ""
 ],
 "VictorSeol":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -173634,7 +173634,7 @@
 ""
 ],
 "Vt_junhyuk52":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 대신",
@@ -175426,7 +175426,7 @@
 ""
 ],
 "WhanChangJun":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -177578,7 +177578,7 @@
 ""
 ],
 "XPRAIN":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -178578,7 +178578,7 @@
 ""
 ],
 "YACHUCLUB":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -186146,7 +186146,7 @@
 ""
 ],
 "_COMMABC":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -187074,7 +187074,7 @@
 ""
 ],
 "_HAAAM_":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장",
 "대신, PVP",
@@ -202514,7 +202514,7 @@
 ""
 ],
 "babo_mine":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장",
 "PVP, 군인, 대신",
@@ -203338,7 +203338,7 @@
 ""
 ],
 "baemgin":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "행정관, 사무관, 부시장",
 "PVP, 군인, 대신",
@@ -207930,7 +207930,7 @@
 ""
 ],
 "bluedragon1112":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 군인",
@@ -210778,7 +210778,7 @@
 ""
 ],
 "c000000":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -223514,7 +223514,7 @@
 ""
 ],
 "daramjuian":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -224442,7 +224442,7 @@
 ""
 ],
 "dbswlck":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -230194,7 +230194,7 @@
 ""
 ],
 "dodanto_12":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 군인",
@@ -232802,7 +232802,7 @@
 ""
 ],
 "doy2013":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -239122,7 +239122,7 @@
 ""
 ],
 "exhAdc":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -243898,7 +243898,7 @@
 ""
 ],
 "gangur":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 군인",
@@ -252594,7 +252594,7 @@
 ""
 ],
 "haha_hmmph":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "부시장",
 "PVP, 지휘관, 군인, 대신",
@@ -260890,7 +260890,7 @@
 ""
 ],
 "hoppapit0908457y":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -263810,7 +263810,7 @@
 ""
 ],
 "hyeonzzangman":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -265210,7 +265210,7 @@
 ""
 ],
 "i_am_jojojojojo7":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -268594,7 +268594,7 @@
 ""
 ],
 "intelcorei2":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -275314,7 +275314,7 @@
 ""
 ],
 "jinjin59":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "대신, PVP, 군인",
@@ -276674,7 +276674,7 @@
 ""
 ],
 "jjang0000304":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -276778,7 +276778,7 @@
 ""
 ],
 "jjangtwo":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -280538,7 +280538,7 @@
 ""
 ],
 "jun111204":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -290674,7 +290674,7 @@
 ""
 ],
 "kimpopcat":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -296842,7 +296842,7 @@
 ""
 ],
 "kserhas60346034":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -298658,7 +298658,7 @@
 ""
 ],
 "l24mknk23":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -305482,7 +305482,7 @@
 ""
 ],
 "lsssliw":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -308394,7 +308394,7 @@
 ""
 ],
 "manseunge":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -315442,7 +315442,7 @@
 ""
 ],
 "mmmvvvds":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -318034,7 +318034,7 @@
 ""
 ],
 "mubing12":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -320626,7 +320626,7 @@
 ""
 ],
 "nangman1117":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -323354,7 +323354,7 @@
 ""
 ],
 "nohminzizon":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -335226,7 +335226,7 @@
 ""
 ],
 "ppctown":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -339194,7 +339194,7 @@
 ""
 ],
 "qwqwqpwofs":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -367666,7 +367666,7 @@
 ""
 ],
 "suk_61":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -369922,7 +369922,7 @@
 ""
 ],
 "swaiden13":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -371042,7 +371042,7 @@
 ""
 ],
 "tacojun14":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -374117,7 +374117,7 @@
 "유실상사",
 "곰국",
 "",
-"",
+"PVP",
 "",
 ""
 ],
@@ -376050,7 +376050,7 @@
 ""
 ],
 "toster111226":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP, 군인",
@@ -376506,7 +376506,7 @@
 ""
 ],
 "tree_13":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "군인, PVP",
@@ -377034,7 +377034,7 @@
 ""
 ],
 "ttyt0910":[
-"Alfheim",
+"StokCity보유마을",
 "Asgard",
 "",
 "PVP",
@@ -401495,10 +401495,6 @@
 "LBJ1016",
 ""
 ],
-"Alfheim":[
-"jinjin59",
-"Asgard"
-],
 "Arena":[
 "NPC58",
 ""
@@ -401762,6 +401758,10 @@
 "Stellive":[
 "tabi_bbudae",
 "아르텔_학장국"
+],
+"StokCity보유마을":[
+"jinjin59",
+"Asgard"
 ],
 "Taiga":[
 "Jaewon_Ea",
