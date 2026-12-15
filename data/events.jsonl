@@ -7769,3 +7769,15 @@
 {"t":1797339655943,"type":"nation_rank","r":"Oind","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1797339655943,"type":"title","r":"TC_Yustin","v":"보라색 유스틴","v2":""}
 {"t":1797339655943,"type":"nation_rank","r":"zpqm_6","na":["하치노스"],"v":"PVP","v2":""}
+{"t":1797340256094,"type":"nation_leader","na":["Asgard"],"from":"jinjin59","to":"Ag_jinjin"}
+{"t":1797340256094,"type":"town_mayor","tw":["Alfheim"],"from":"jinjin59","to":"Ag_jinjin"}
+{"t":1797340256094,"type":"resident_new","r":"Ag_jinjin","tw":["Alfheim"],"na":["Asgard"]}
+{"t":1797340256094,"type":"nation_rank","r":"J0k9Rz","na":["소비에트_주권_공화국_연방"],"v":"군인, 대신, 보급관","v2":"군인, 대신, 보급관, 총리"}
+{"t":1797340256094,"type":"nation_rank","r":"jyoma_","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1797340256094,"type":"town_join","r":"seung12347","tw":["Oregon"],"to":"Oregon"}
+{"t":1797340256094,"type":"nation_join","r":"seung12347","na":["U.S.A"],"to":"U.S.A"}
+{"t":1797340256094,"type":"town_join","r":"Suify","tw":["New_Sealand"],"to":"New_Sealand"}
+{"t":1797340256094,"type":"nation_join","r":"Suify","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1797340256094,"type":"title","r":"Suify","v":"","v2":"승혁"}
+{"t":1797340256094,"type":"title","r":"TC_Yustin","v":"&l&o유스틴","v2":""}
+{"t":1797340256094,"type":"nation_rank","r":"z4ox","na":["소비에트_주권_공화국_연방"],"v":"PVP, 군인, 대신, 총리","v2":"PVP, 군인, 대신"}
