@@ -7762,3 +7762,10 @@
 {"t":1797339055723,"type":"title","r":"TC_Yustin","v":"","v2":""}
 {"t":1797339055723,"type":"town_leave","r":"Tungtung0819","tw":["Magadan"],"from":"Magadan"}
 {"t":1797339055723,"type":"nation_leave","r":"Tungtung0819","na":["아르텔_학장국"],"from":"아르텔_학장국"}
+{"t":1797339655943,"type":"title","r":"Aemeath_01","v":"{AA0000}&l황제(皇帝)","v2":""}
+{"t":1797339655943,"type":"title","r":"Hanbora","v":"{DCC4FF}&l후작(侯爵)","v2":""}
+{"t":1797339655943,"type":"title","r":"htla","v":"{AA0000}&l총리대신(總理大臣)","v2":""}
+{"t":1797339655943,"type":"nation_rank","r":"IM_SO_CUTY","na":["하치노스"],"v":"PVP","v2":""}
+{"t":1797339655943,"type":"nation_rank","r":"Oind","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1797339655943,"type":"title","r":"TC_Yustin","v":"보라색 유스틴","v2":""}
+{"t":1797339655943,"type":"nation_rank","r":"zpqm_6","na":["하치노스"],"v":"PVP","v2":""}
