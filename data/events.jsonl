@@ -7223,3 +7223,5 @@
 {"t":1797319855532,"type":"nation_leave","r":"Juwongwang","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1797319855532,"type":"title","r":"Juwongwang","v":"","v2":""}
 {"t":1797321064296,"type":"nation_rank","r":"GECKO_CHANKYO","na":["오스만제국"],"v":"PVP","v2":""}
+{"t":1797321656081,"type":"title","r":"lordlee9","v":"","v2":"히리모리 치하세"}
+{"t":1797321656081,"type":"town_rank","r":"Siron_","tw":["한양"],"v":"부시장","v2":""}
