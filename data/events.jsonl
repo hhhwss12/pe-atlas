@@ -7617,3 +7617,12 @@
 {"t":1797334855740,"type":"nation_leave","r":"_korea_","na":["아르텔_학장국"],"from":"아르텔_학장국"}
 {"t":1797334855740,"type":"town_leave","r":"___Dawn","tw":["Magadan"],"from":"Magadan"}
 {"t":1797334855740,"type":"nation_leave","r":"___Dawn","na":["아르텔_학장국"],"from":"아르텔_학장국"}
+{"t":1797335455913,"type":"title","r":"dylan4088","v":"&x&F&F&C&7&6&D&l딜런","v2":""}
+{"t":1797335455913,"type":"town_rank","r":"Enoch_98","tw":["Magadan"],"v":"","v2":"부시장"}
+{"t":1797335455913,"type":"title","r":"fal1h","v":"<#F54A4A>치밀이","v2":"치밀이"}
+{"t":1797335455913,"type":"town_rank","r":"ice_cream_mania","tw":["Magadan"],"v":"","v2":"부시장"}
+{"t":1797335455913,"type":"town_join","r":"Ju_mong","tw":["헤자즈"],"to":"헤자즈"}
+{"t":1797335455913,"type":"nation_join","r":"Ju_mong","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797335455913,"type":"town_rank","r":"MF_MNT","tw":["Magadan"],"v":"","v2":"부시장"}
+{"t":1797335455913,"type":"town_rank","r":"MF_Quckoobird","tw":["Magadan"],"v":"","v2":"부시장"}
+{"t":1797335455913,"type":"town_rank","r":"yellow_1069","tw":["Magadan"],"v":"부시장","v2":"부시장, 사무관"}
