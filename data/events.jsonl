@@ -7479,3 +7479,39 @@
 {"t":1797333656403,"type":"title","r":"fal1h","v":"&c&l 치밀이","v2":"&x&F&F&F&F&F&F&l&nRICE"}
 {"t":1797333656403,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-20","v2":""}
 {"t":1797333656403,"type":"town_rank","r":"Noqux_R","tw":["알제리"],"v":"","v2":"부시장"}
+{"t":1797334263708,"type":"town_leave","r":"2_haeng","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"2_haeng","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"title","r":"2_haeng","v":"","v2":""}
+{"t":1797334263708,"type":"town_leave","r":"BUTTER_77","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"BUTTER_77","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"title","r":"BUTTER_77","v":"","v2":""}
+{"t":1797334263708,"type":"town_leave","r":"daram2702","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"daram2702","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"title","r":"daram2702","v":"","v2":""}
+{"t":1797334263708,"type":"town_leave","r":"DDUKKONG","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"DDUKKONG","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"title","r":"DDUKKONG","v":"","v2":""}
+{"t":1797334263708,"type":"title","r":"DuelSol_U","v":"&5&l 솔유","v2":""}
+{"t":1797334263708,"type":"title","r":"fal1h","v":"&x&F&F&F&F&F&F&l&nR&l&nI&l&nC&l&nE","v2":"치밀이"}
+{"t":1797334263708,"type":"town_leave","r":"fwada123","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"fwada123","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"title","r":"fwada123","v":"","v2":""}
+{"t":1797334263708,"type":"town_leave","r":"han20010","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"han20010","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"title","r":"han20010","v":"","v2":""}
+{"t":1797334263708,"type":"town_leave","r":"HARA_0102","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"HARA_0102","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"title","r":"HARA_0102","v":"","v2":""}
+{"t":1797334263708,"type":"town_leave","r":"hoonaboy","tw":["헤자즈"],"from":"헤자즈"}
+{"t":1797334263708,"type":"nation_leave","r":"hoonaboy","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"town_leave","r":"jjamwow","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"jjamwow","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"town_leave","r":"nareun007","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"nareun007","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"title","r":"nareun007","v":"","v2":""}
+{"t":1797334263708,"type":"town_leave","r":"PISKYO_E","tw":["크림"],"from":"크림"}
+{"t":1797334263708,"type":"nation_leave","r":"PISKYO_E","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797334263708,"type":"title","r":"PISKYO_E","v":"","v2":""}
+{"t":1797334263708,"type":"town_move","r":"StokCity","tw":["Alfheim","비키니시티"],"from":"Alfheim","to":"비키니시티"}
+{"t":1797334263708,"type":"nation_move","r":"StokCity","na":["Asgard","사나이클럽"],"from":"Asgard","to":"사나이클럽"}
+{"t":1797334263708,"type":"title","r":"StokCity","v":"","v2":""}
