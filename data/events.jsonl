@@ -7752,3 +7752,13 @@
 {"t":1797338465440,"type":"title","r":"jana6066","v":"&6&l자나&f","v2":"&4&l반포티 D-17"}
 {"t":1797338465440,"type":"title","r":"The_wild_NaYoOn","v":"&4&l나윤","v2":"&4&l반포티 D-17"}
 {"t":1797338465440,"type":"title","r":"Void_Mark","v":"&#DCC4FF&l보이드","v2":""}
+{"t":1797339055723,"type":"town_mayor","tw":["백운군관구"],"from":"TC_Yustin","to":"Junbang_Rotation"}
+{"t":1797339055723,"type":"title","r":"Aemeath_01","v":"{AA0000}&l황제(皇帝)","v2":"병신"}
+{"t":1797339055723,"type":"title","r":"htla","v":"{AA0000}&l총리대신(總理大臣)","v2":"병신"}
+{"t":1797339055723,"type":"resident_new","r":"kkwak_kkwak"}
+{"t":1797339055723,"type":"town_rank","r":"MF_MNT","tw":["Magadan"],"v":"부시장","v2":""}
+{"t":1797339055723,"type":"town_move","r":"TC_Yustin","tw":["백운군관구","뉴질랜드"],"from":"백운군관구","to":"뉴질랜드"}
+{"t":1797339055723,"type":"nation_move","r":"TC_Yustin","na":["조정","오세아니아"],"from":"조정","to":"오세아니아"}
+{"t":1797339055723,"type":"title","r":"TC_Yustin","v":"","v2":""}
+{"t":1797339055723,"type":"town_leave","r":"Tungtung0819","tw":["Magadan"],"from":"Magadan"}
+{"t":1797339055723,"type":"nation_leave","r":"Tungtung0819","na":["아르텔_학장국"],"from":"아르텔_학장국"}
