@@ -7131,3 +7131,5 @@
 {"t":1797305455316,"type":"nation_join","r":"taco28","na":["Soviet_Union"],"to":"Soviet_Union"}
 {"t":1797306063670,"type":"resident_new","r":"geonhu5090"}
 {"t":1797306063670,"type":"resident_new","r":"Korea_mie"}
+{"t":1797308455732,"type":"town_join","r":"Korea_mie","tw":["Katanka"],"to":"Katanka"}
+{"t":1797308455732,"type":"nation_join","r":"Korea_mie","na":["Soviet_Union"],"to":"Soviet_Union"}
