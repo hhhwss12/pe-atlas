@@ -7234,3 +7234,8 @@
 {"t":1797323456763,"type":"title","r":"Siron_","v":"{AA0000}&l백작(伯爵)","v2":""}
 {"t":1797324655844,"type":"resident_new","r":"DpXp","tw":["Oregon"],"na":["U.S.A"]}
 {"t":1797325263631,"type":"nation_rank","r":"DpXp","na":["U.S.A"],"v":"PVP","v2":""}
+{"t":1797325855807,"type":"resident_new","r":"arzartakarcan","tw":["Spain"],"na":["The_Covenant"]}
+{"t":1797325855807,"type":"resident_new","r":"boksilboksilTimo"}
+{"t":1797325855807,"type":"town_join","r":"Cruzsh","tw":["백운군관구"],"to":"백운군관구"}
+{"t":1797325855807,"type":"nation_join","r":"Cruzsh","na":["조정"],"to":"조정"}
+{"t":1797325855807,"type":"title","r":"DpXp","v":"&f푸로","v2":""}
