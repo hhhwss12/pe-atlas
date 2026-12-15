@@ -7285,3 +7285,6 @@
 {"t":1797327055688,"type":"town_move","r":"yeounyha","tw":["페르세폴리스","박은혁"],"from":"페르세폴리스","to":"박은혁"}
 {"t":1797327055688,"type":"town_rank","r":"YoRuha_","tw":["New_Sealand"],"v":"행정관","v2":""}
 {"t":1797327055688,"type":"town_move","r":"_snack_e","tw":["페르세폴리스","박은혁"],"from":"페르세폴리스","to":"박은혁"}
+{"t":1797327656424,"type":"town_leave","r":"Cruzsh","tw":["Poland"],"from":"Poland"}
+{"t":1797327656424,"type":"nation_leave","r":"Cruzsh","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797327656424,"type":"resident_new","r":"GessapGoa","tw":["마딱도란"],"na":["오스만제국"]}
