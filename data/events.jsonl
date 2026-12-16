@@ -8698,3 +8698,11 @@
 {"t":1797421256113,"type":"town_move","r":"TC_Yustin","tw":["뉴질랜드","백운군관구"],"from":"뉴질랜드","to":"백운군관구"}
 {"t":1797421256113,"type":"nation_move","r":"TC_Yustin","na":["오세아니아","조정"],"from":"오세아니아","to":"조정"}
 {"t":1797421256113,"type":"title","r":"TC_Yustin","v":"","v2":""}
+{"t":1797421855586,"type":"nation_enemy","na":["Soviet_Union","ONE_PIECE"]}
+{"t":1797421855586,"type":"nation_enemy","na":["Soviet_Union","남페르시아_제국"]}
+{"t":1797421855586,"type":"nation_enemy","na":["Soviet_Union","대한제국"]}
+{"t":1797421855586,"type":"nation_enemy","na":["Soviet_Union","인도_제국"]}
+{"t":1797421855586,"type":"town_join","r":"firerise202","tw":["캔버라"],"to":"캔버라"}
+{"t":1797421855586,"type":"nation_join","r":"firerise202","na":["오세아니아"],"to":"오세아니아"}
+{"t":1797421855586,"type":"title","r":"PL_gamja","v":"&6오늘생일","v2":"&6감자"}
+{"t":1797421855586,"type":"title","r":"skybee407","v":"{DCC4FF}&l공작(公爵)","v2":"&l&e꺄륵노예"}
