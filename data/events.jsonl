@@ -8836,3 +8836,28 @@
 {"t":1797426655786,"type":"nation_unenemy","na":["Soviet_Union","소비에트_주권_공화국_연방"]}
 {"t":1797426655786,"type":"title","r":"MF_yata","v":"","v2":"야랄타"}
 {"t":1797426655786,"type":"nation_rank","r":"rew195","na":["아르텔_학장국"],"v":"군인, 대신","v2":"군인"}
+{"t":1797427255414,"type":"nation_enemy","na":["Soviet_Union","소비에트_주권_공화국_연방"]}
+{"t":1797427255414,"type":"nation_enemy","na":["대영제국","ONE_PIECE"]}
+{"t":1797427255414,"type":"nation_enemy","na":["대영제국","남페르시아_제국"]}
+{"t":1797427255414,"type":"nation_enemy","na":["대영제국","대한제국"]}
+{"t":1797427255414,"type":"nation_enemy","na":["대영제국","동로마_제국"]}
+{"t":1797427255414,"type":"nation_enemy","na":["대영제국","로마_제국"]}
+{"t":1797427255414,"type":"nation_enemy","na":["대영제국","소비에트_주권_공화국_연방"]}
+{"t":1797427255414,"type":"nation_enemy","na":["대영제국","오세아니아"]}
+{"t":1797427255414,"type":"nation_enemy","na":["대영제국","오스만제국"]}
+{"t":1797427255414,"type":"nation_enemy","na":["대영제국","인도_제국"]}
+{"t":1797427255414,"type":"nation_enemy","na":["아르텔_학장국","로마_제국"]}
+{"t":1797427255414,"type":"nation_unenemy","na":["대영제국","대한"]}
+{"t":1797427255414,"type":"nation_unenemy","na":["대영제국","아르텔_학장국"]}
+{"t":1797427255414,"type":"title","r":"alk_woser","v":"&4『 포병 사령관 』 : &f","v2":"&6물빗"}
+{"t":1797427255414,"type":"title","r":"duck13241","v":"&f&l덕","v2":""}
+{"t":1797427255414,"type":"title","r":"GothsCloe2","v":"&#FCD05C&l의&#FFFFFF&l회","v2":"&f&l클로이"}
+{"t":1797427255414,"type":"title","r":"GothsUmbrella","v":"&#5FE2C5&l대&#FFFFFF&l신","v2":"&f&l우산"}
+{"t":1797427255414,"type":"title","r":"JAMACK_sSR","v":"&f&l자막","v2":""}
+{"t":1797427255414,"type":"resident_new","r":"kkamanpanda","tw":["헤자즈"],"na":["오스만제국"]}
+{"t":1797427255414,"type":"title","r":"Min_Gyu05","v":"&f&l타르","v2":""}
+{"t":1797427255414,"type":"title","r":"Regulus_Right","v":"&#5FE2C5&l대&#FFFFFF&l신","v2":"&f&l사턴"}
+{"t":1797427255414,"type":"title","r":"RGB2012","v":"&#5FE2C5&l대&#FFFFFF&l신","v2":"&f&l비둘기"}
+{"t":1797427255414,"type":"town_rank","r":"squidward0701","tw":["모스크바"],"v":"행정관, 부시장","v2":"행정관"}
+{"t":1797427255414,"type":"title","r":"U_Turtle","v":"&f&l꺼북이","v2":""}
+{"t":1797427255414,"type":"title","r":"VexM1r","v":"&#E43A96&l원로&#FFFFFF&l원","v2":"&f&l미르"}
