@@ -8938,3 +8938,12 @@
 {"t":1797430255608,"type":"town_rank","r":"GessapGoa","tw":["메롱시티"],"v":"부시장","v2":""}
 {"t":1797430255608,"type":"nation_join","r":"StokCity","na":["사나이클럽"],"to":"사나이클럽"}
 {"t":1797430855425,"type":"resident_new","r":"injeulmi_dducl","tw":["Novosibirsk"],"na":["Soviet_Union"]}
+{"t":1797431455624,"type":"resident_new","r":"geun73478"}
+{"t":1797431455624,"type":"town_move","r":"h1nax","tw":["Germany","Balti"],"from":"Germany","to":"Balti"}
+{"t":1797431455624,"type":"nation_move","r":"h1nax","na":["The_Covenant","The_Arkelia"],"from":"The_Covenant","to":"The_Arkelia"}
+{"t":1797431455624,"type":"title","r":"h1nax","v":"","v2":""}
+{"t":1797431455624,"type":"town_move","r":"LastHD","tw":["Spain","Balti"],"from":"Spain","to":"Balti"}
+{"t":1797431455624,"type":"nation_move","r":"LastHD","na":["The_Covenant","The_Arkelia"],"from":"The_Covenant","to":"The_Arkelia"}
+{"t":1797431455624,"type":"title","r":"LastHD","v":"","v2":""}
+{"t":1797431455624,"type":"title","r":"MINGOD","v":"&#5CE9FC민갓","v2":"하마"}
+{"t":1797431455624,"type":"resident_new","r":"_NxuiKz"}
