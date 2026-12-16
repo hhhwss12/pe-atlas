@@ -8529,3 +8529,6 @@
 {"t":1797409255514,"type":"town_join","r":"wkdgurwls123","tw":["RIOT"],"to":"RIOT"}
 {"t":1797409255514,"type":"nation_join","r":"wkdgurwls123","na":["대한제국"],"to":"대한제국"}
 {"t":1797409255514,"type":"town_move","r":"zomsin","tw":["인도네시야르","카라타"],"from":"인도네시야르","to":"카라타"}
+{"t":1797410455121,"type":"nation_rank","r":"Min_2min1","na":["소비에트_주권_공화국_연방"],"v":"PVP","v2":""}
+{"t":1797410455121,"type":"town_join","r":"Mondrian_","tw":["사하라"],"to":"사하라"}
+{"t":1797410455121,"type":"nation_join","r":"Mondrian_","na":["로마_제국"],"to":"로마_제국"}
