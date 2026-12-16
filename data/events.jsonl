@@ -8952,3 +8952,15 @@
 {"t":1797432056078,"type":"nation_join","r":"geun73478","na":["사나이클럽"],"to":"사나이클럽"}
 {"t":1797432056078,"type":"town_join","r":"_NxuiKz","tw":["Balti"],"to":"Balti"}
 {"t":1797432056078,"type":"nation_join","r":"_NxuiKz","na":["The_Arkelia"],"to":"The_Arkelia"}
+{"t":1797432662756,"type":"nation_rank","r":"0OO0OO000O","na":["The_Arkelia"],"v":"PVP","v2":""}
+{"t":1797432662756,"type":"town_leave","r":"Beavirrr22","tw":["바이칼-호수"],"from":"바이칼-호수"}
+{"t":1797432662756,"type":"nation_leave","r":"Beavirrr22","na":["몽골제국"],"from":"몽골제국"}
+{"t":1797432662756,"type":"title","r":"Beavirrr22","v":"","v2":""}
+{"t":1797432662756,"type":"nation_rank","r":"Black_c4t_NeRo","na":["The_Arkelia"],"v":"PVP","v2":""}
+{"t":1797432662756,"type":"town_leave","r":"iamreal1203","tw":["바이칼-호수"],"from":"바이칼-호수"}
+{"t":1797432662756,"type":"nation_leave","r":"iamreal1203","na":["몽골제국"],"from":"몽골제국"}
+{"t":1797432662756,"type":"title","r":"iamreal1203","v":"","v2":""}
+{"t":1797432662756,"type":"town_leave","r":"JJangdo_","tw":["바이칼-호수"],"from":"바이칼-호수"}
+{"t":1797432662756,"type":"nation_leave","r":"JJangdo_","na":["몽골제국"],"from":"몽골제국"}
+{"t":1797432662756,"type":"town_leave","r":"space_099","tw":["Dream"],"from":"Dream"}
+{"t":1797432662756,"type":"nation_leave","r":"space_099","na":["Iris"],"from":"Iris"}
