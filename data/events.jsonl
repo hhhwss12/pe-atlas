@@ -7909,3 +7909,4 @@
 {"t":1797398456420,"type":"title","r":"Oc_qerasfzx","v":"","v2":""}
 {"t":1797399656073,"type":"town_leave","r":"dibreadYal","tw":["카르타고"],"from":"카르타고"}
 {"t":1797399656073,"type":"nation_leave","r":"dibreadYal","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797400266719,"type":"town_move","r":"REDAORI","tw":["다윈","빅토리아"],"from":"다윈","to":"빅토리아"}
