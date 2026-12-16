@@ -8872,3 +8872,11 @@
 {"t":1797428455521,"type":"town_join","r":"D_BamTi","tw":["와뉴팸"],"to":"와뉴팸"}
 {"t":1797428455521,"type":"resident_new","r":"Max_Dex"}
 {"t":1797428455521,"type":"title","r":"SYSTEMKIWI","v":"","v2":"12년생 막내 키위"}
+{"t":1797429064171,"type":"town_move","r":"GessapGoa","tw":["마딱도란","메롱시티"],"from":"마딱도란","to":"메롱시티"}
+{"t":1797429064171,"type":"nation_move","r":"GessapGoa","na":["오스만제국","사나이클럽"],"from":"오스만제국","to":"사나이클럽"}
+{"t":1797429064171,"type":"title","r":"GessapGoa","v":"","v2":""}
+{"t":1797429064171,"type":"town_rank","r":"Kihe","tw":["New_Sealand"],"v":"사무관","v2":""}
+{"t":1797429064171,"type":"town_move","r":"Narshy00","tw":["Texas","Ohio"],"from":"Texas","to":"Ohio"}
+{"t":1797429064171,"type":"nation_rank","r":"Narshy00","na":["U.S.A"],"v":"군인, PVP","v2":"PVP"}
+{"t":1797429064171,"type":"title","r":"Narshy00","v":"","v2":""}
+{"t":1797429064171,"type":"title","r":"zerocline","v":"","v2":""}
