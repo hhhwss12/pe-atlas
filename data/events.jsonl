@@ -8562,3 +8562,14 @@
 {"t":1797416464173,"type":"title","r":"Lemon221","v":"","v2":"&a레몬"}
 {"t":1797416464173,"type":"town_rank","r":"St_SkAnsootbul92","tw":["오울루"],"v":"","v2":"부시장"}
 {"t":1797416464173,"type":"title","r":"zerocline","v":"","v2":"9시반"}
+{"t":1797417055339,"type":"nation_enemy","na":["Soviet_Union","오세아니아"]}
+{"t":1797417055339,"type":"nation_enemy","na":["Soviet_Union","오스만제국"]}
+{"t":1797417055339,"type":"nation_enemy","na":["The_Covenant","로마_제국"]}
+{"t":1797417055339,"type":"nation_enemy","na":["The_Covenant","오세아니아"]}
+{"t":1797417055339,"type":"nation_enemy","na":["The_Covenant","오스만제국"]}
+{"t":1797417055339,"type":"nation_unenemy","na":["Soviet_Union","대한"]}
+{"t":1797417055339,"type":"nation_unenemy","na":["Soviet_Union","아르텔_학장국"]}
+{"t":1797417055339,"type":"nation_unenemy","na":["The_Covenant","대한"]}
+{"t":1797417055339,"type":"nation_unenemy","na":["The_Covenant","아르텔_학장국"]}
+{"t":1797417055339,"type":"nation_rank","r":"CasotiId","na":["Cupid"],"v":"PVP","v2":""}
+{"t":1797417055339,"type":"town_rank","r":"squidward0701","tw":["모스크바"],"v":"행정관","v2":""}

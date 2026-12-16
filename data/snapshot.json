@@ -78,7 +78,7 @@
 "Soviet_Union":[
 "HexWrx2",
 "The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"대한,아르텔_학장국"
+"오세아니아,오스만제국"
 ],
 "Sudan_Empire":[
 "changminCK1234",
@@ -88,7 +88,7 @@
 "The_Covenant":[
 "Ludwig_H",
 "Soviet_Union,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"대한,아르텔_학장국"
+"로마_제국,오세아니아,오스만제국"
 ],
 "U.S.A":[
 "White_lyxxng",
@@ -29173,7 +29173,7 @@
 "Balti",
 "Cupid",
 "",
-"",
+"PVP",
 "",
 ""
 ],
@@ -364572,7 +364572,7 @@
 "squidward0701":[
 "모스크바",
 "소비에트_주권_공화국_연방",
-"",
+"행정관",
 "군인, PVP",
 "&e『 국토건설부 』 : &f",
 "&a오징어"
