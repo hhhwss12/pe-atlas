@@ -61319,7 +61319,7 @@
 ""
 ],
 "GothsCloe2":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "",
 "",
@@ -61343,7 +61343,7 @@
 ""
 ],
 "GothsUmbrella":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "부시장",
 "대신",
@@ -79407,7 +79407,7 @@
 ""
 ],
 "JAMACK_sSR":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "",
 "",
@@ -94647,10 +94647,10 @@
 ""
 ],
 "Kevisi_":[
+"카르타고",
+"오스만제국",
 "",
-"",
-"",
-"",
+"군인, PVP",
 "",
 ""
 ],
@@ -115703,7 +115703,7 @@
 ""
 ],
 "Min_Gyu05":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "",
 "군인",
@@ -135695,7 +135695,7 @@
 ""
 ],
 "PizzaKingDoni":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "",
 "",
@@ -139831,7 +139831,7 @@
 ""
 ],
 "RGB2012":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "부시장",
 "대신",
@@ -143319,7 +143319,7 @@
 ""
 ],
 "Regulus_Right":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "부시장",
 "대신",
@@ -160795,8 +160795,8 @@
 "오스만제국",
 "",
 "PVP, 부관, 군인",
-"",
-""
+"<#FF5A9D>카<#FFC5E6>링&r",
+"&e🪙"
 ],
 "St_Laster":[
 "마딱도란",
@@ -160847,7 +160847,7 @@
 ""
 ],
 "St_SkAnsootbul92":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "",
 "",
@@ -170703,7 +170703,7 @@
 ""
 ],
 "U_Turtle":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "",
 "",
@@ -173039,7 +173039,7 @@
 ""
 ],
 "VexM1r":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "부시장",
 "대신",
@@ -233783,7 +233783,7 @@
 ""
 ],
 "duck13241":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "",
 "",
@@ -381719,7 +381719,7 @@
 ""
 ],
 "wasd_200":[
-"Oulu",
+"Helsinki",
 "Finland_Kingdom",
 "",
 "",
@@ -401656,6 +401656,10 @@
 "GaulBalm",
 "하와이_제국"
 ],
+"Helsinki":[
+"St_SkAnsootbul92",
+"Finland_Kingdom"
+],
 "Hokkaido[北海道]":[
 "eintergen",
 "일본"
@@ -401755,10 +401759,6 @@
 "Ottawa":[
 "Upbok",
 "UK_Canada"
-],
-"Oulu":[
-"St_SkAnsootbul92",
-"Finland_Kingdom"
 ],
 "Panamá":[
 "solationmaster",
