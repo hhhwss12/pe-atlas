@@ -7911,3 +7911,4 @@
 {"t":1797399656073,"type":"nation_leave","r":"dibreadYal","na":["오스만제국"],"from":"오스만제국"}
 {"t":1797400266719,"type":"town_move","r":"REDAORI","tw":["다윈","빅토리아"],"from":"다윈","to":"빅토리아"}
 {"t":1797403256088,"type":"nation_rank","r":"bonelaphy","na":["프린스오브_웨일스_대공국"],"v":"PVP","v2":""}
+{"t":1797405056084,"type":"resident_new","r":"wkdgurwls123"}
