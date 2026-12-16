@@ -8937,3 +8937,4 @@
 {"t":1797430255608,"type":"nation_join","r":"GessapGoa","na":["사나이클럽"],"to":"사나이클럽"}
 {"t":1797430255608,"type":"town_rank","r":"GessapGoa","tw":["메롱시티"],"v":"부시장","v2":""}
 {"t":1797430255608,"type":"nation_join","r":"StokCity","na":["사나이클럽"],"to":"사나이클럽"}
+{"t":1797430855425,"type":"resident_new","r":"injeulmi_dducl","tw":["Novosibirsk"],"na":["Soviet_Union"]}
