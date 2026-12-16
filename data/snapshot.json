@@ -283,7 +283,7 @@
 "오스만제국":[
 "GamePlay1004",
 "로마_제국,오세아니아",
-"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,대한,몽골제국"
+"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국"
 ],
 "운하":[
 "NPC73",
@@ -70018,10 +70018,10 @@
 ""
 ],
 "HerrscherElysia_":[
+"Germany",
+"The_Covenant",
 "",
-"",
-"",
-"",
+"군인, PVP",
 "",
 ""
 ],
@@ -402512,7 +402512,7 @@
 "오세아니아"
 ],
 "오울루":[
-"VexM1r",
+"St_SkAnsootbul92",
 ""
 ],
 "오울루_항구":[

@@ -8544,3 +8544,7 @@
 {"t":1797413455089,"type":"nation_unenemy","na":["오스만제국","아르텔_학장국"]}
 {"t":1797413455089,"type":"town_join","r":"xlli_illx","tw":["Quebec"],"to":"Quebec"}
 {"t":1797413455089,"type":"nation_join","r":"xlli_illx","na":["UK_Canada"],"to":"UK_Canada"}
+{"t":1797414055171,"type":"nation_enemy","na":["오스만제국","아르텔_학장국"]}
+{"t":1797414055171,"type":"town_mayor","tw":["오울루"],"from":"VexM1r","to":"St_SkAnsootbul92"}
+{"t":1797414055171,"type":"town_join","r":"HerrscherElysia_","tw":["Germany"],"to":"Germany"}
+{"t":1797414055171,"type":"nation_join","r":"HerrscherElysia_","na":["The_Covenant"],"to":"The_Covenant"}
