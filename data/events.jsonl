@@ -8692,3 +8692,9 @@
 {"t":1797420663197,"type":"town_move","r":"U_Turtle","tw":["Oulu","Helsinki"],"from":"Oulu","to":"Helsinki"}
 {"t":1797420663197,"type":"town_move","r":"VexM1r","tw":["Oulu","Helsinki"],"from":"Oulu","to":"Helsinki"}
 {"t":1797420663197,"type":"town_move","r":"wasd_200","tw":["Oulu","Helsinki"],"from":"Oulu","to":"Helsinki"}
+{"t":1797421256113,"type":"town_mayor","tw":["백운군관구"],"from":"Junbang_Rotation","to":"TC_Yustin"}
+{"t":1797421256113,"type":"resident_new","r":"firerise202"}
+{"t":1797421256113,"type":"title","r":"Kevisi_","v":"&6&l배추","v2":""}
+{"t":1797421256113,"type":"town_move","r":"TC_Yustin","tw":["뉴질랜드","백운군관구"],"from":"뉴질랜드","to":"백운군관구"}
+{"t":1797421256113,"type":"nation_move","r":"TC_Yustin","na":["오세아니아","조정"],"from":"오세아니아","to":"조정"}
+{"t":1797421256113,"type":"title","r":"TC_Yustin","v":"","v2":""}
