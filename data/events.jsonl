@@ -8724,3 +8724,6 @@
 {"t":1797423055826,"type":"resident_new","r":"Chocolat_kato"}
 {"t":1797423055826,"type":"resident_new","r":"HyunHee24"}
 {"t":1797423055826,"type":"nation_rank","r":"Piccabu","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1797423655370,"type":"nation_enemy","na":["아르텔_학장국","남페르시아_제국"]}
+{"t":1797423655370,"type":"nation_enemy","na":["아르텔_학장국","대한제국"]}
+{"t":1797423655370,"type":"title","r":"adfjxm","v":"미쿠","v2":""}
