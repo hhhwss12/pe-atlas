@@ -8541,3 +8541,6 @@
 {"t":1797412855229,"type":"nation_join","r":"happycat7885","na":["Soviet_Union"],"to":"Soviet_Union"}
 {"t":1797412855229,"type":"town_leave","r":"Swarp","tw":["Balti"],"from":"Balti"}
 {"t":1797412855229,"type":"nation_leave","r":"Swarp","na":["Cupid"],"from":"Cupid"}
+{"t":1797413455089,"type":"nation_unenemy","na":["오스만제국","아르텔_학장국"]}
+{"t":1797413455089,"type":"town_join","r":"xlli_illx","tw":["Quebec"],"to":"Quebec"}
+{"t":1797413455089,"type":"nation_join","r":"xlli_illx","na":["UK_Canada"],"to":"UK_Canada"}
