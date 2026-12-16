@@ -8923,3 +8923,17 @@
 {"t":1797429655483,"type":"town_leave","r":"wjdltnd12344","tw":["주호롭게"],"from":"주호롭게"}
 {"t":1797429655483,"type":"nation_move","r":"zerocline","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
 {"t":1797429655483,"type":"nation_move","r":"_Run2","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
+{"t":1797430255608,"type":"town_nation","tw":["Balti"],"na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
+{"t":1797430255608,"type":"town_mayor","tw":["Puerto_Madryn"],"from":"lkidaki","to":"NPC155"}
+{"t":1797430255608,"type":"town_mayor","tw":["Tyumen"],"from":"SNgengs24","to":"NPC147"}
+{"t":1797430255608,"type":"town_mayor","tw":["체르스키"],"from":"Jinhwan918","to":"NPC144"}
+{"t":1797430255608,"type":"town_nation","tw":["체르스키"],"na":["극동연방공화국"],"from":"극동연방공화국","to":""}
+{"t":1797430255608,"type":"town_gone","tw":["Consi"]}
+{"t":1797430255608,"type":"town_gone","tw":["Manaus"]}
+{"t":1797430255608,"type":"town_gone","tw":["주호롭게"]}
+{"t":1797430255608,"type":"town_move","r":"320kg","tw":["Spain","Balti"],"from":"Spain","to":"Balti"}
+{"t":1797430255608,"type":"nation_move","r":"320kg","na":["The_Covenant","The_Arkelia"],"from":"The_Covenant","to":"The_Arkelia"}
+{"t":1797430255608,"type":"nation_rank","r":"COOKEE1217","na":["대한제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1797430255608,"type":"nation_join","r":"GessapGoa","na":["사나이클럽"],"to":"사나이클럽"}
+{"t":1797430255608,"type":"town_rank","r":"GessapGoa","tw":["메롱시티"],"v":"부시장","v2":""}
+{"t":1797430255608,"type":"nation_join","r":"StokCity","na":["사나이클럽"],"to":"사나이클럽"}
