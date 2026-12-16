@@ -8657,3 +8657,6 @@
 {"t":1797418855348,"type":"nation_rank","r":"VexM1r","na":["Finland_Kingdom"],"v":"대신","v2":""}
 {"t":1797418855348,"type":"title","r":"wasd_200","v":"&f&lwasd","v2":""}
 {"t":1797418855348,"type":"resident_new","r":"Xinaboi","tw":["Germany"],"na":["The_Covenant"]}
+{"t":1797419455328,"type":"nation_enemy","na":["Asgard","에르디아_제국"]}
+{"t":1797419455328,"type":"nation_enemy","na":["Asgard","조정"]}
+{"t":1797419455328,"type":"nation_enemy","na":["에르디아_제국","Asgard"]}
