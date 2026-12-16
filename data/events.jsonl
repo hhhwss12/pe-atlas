@@ -7895,3 +7895,7 @@
 {"t":1797387668125,"type":"resident_new","r":"_FemmeSoule","tw":["Maria"],"na":["대한제국"]}
 {"t":1797388256758,"type":"resident_new","r":"juram258","tw":["한양"],"na":["대한"]}
 {"t":1797390055790,"type":"nation_rank","r":"HanSeR1m","na":["대한"],"v":"PVP","v2":""}
+{"t":1797390655542,"type":"town_mayor","tw":["아르카나"],"from":"St_Rine","to":"St_Totamo"}
+{"t":1797390655542,"type":"town_leave","r":"juram258","tw":["한양"],"from":"한양"}
+{"t":1797390655542,"type":"nation_leave","r":"juram258","na":["대한"],"from":"대한"}
+{"t":1797390655542,"type":"resident_new","r":"St_Kaling","tw":["아르카나"],"na":["오스만제국"]}
