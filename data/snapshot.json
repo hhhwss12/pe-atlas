@@ -263,7 +263,7 @@
 "아르텔_학장국":[
 "FT_IGLOO",
 "대한",
-"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국"
+"Soviet_Union,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국"
 ],
 "에르디아_제국":[
 "EL_sann55",
@@ -5134,8 +5134,8 @@
 "The_Covenant",
 "",
 "군인, PVP, 부관",
-"",
-""
+"<#A42424>おかしい&f",
+"뚱이"
 ],
 "20220205_":[
 "",
@@ -246793,6 +246793,14 @@
 "&#0000CD&l소암&r",
 ""
 ],
+"gjwlsdn":[
+"",
+"",
+"",
+"",
+"",
+""
+],
 "gkalclrpTek":[
 "",
 "",
@@ -310854,6 +310862,14 @@
 "",
 "",
 "",
+"",
+""
+],
+"midnightb1ue":[
+"로사리오",
+"Argentina",
+"",
+"군인, PVP",
 "",
 ""
 ],

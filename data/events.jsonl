@@ -8548,3 +8548,7 @@
 {"t":1797414055171,"type":"town_mayor","tw":["오울루"],"from":"VexM1r","to":"St_SkAnsootbul92"}
 {"t":1797414055171,"type":"town_join","r":"HerrscherElysia_","tw":["Germany"],"to":"Germany"}
 {"t":1797414055171,"type":"nation_join","r":"HerrscherElysia_","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1797414655192,"type":"nation_unenemy","na":["아르텔_학장국","The_Covenant"]}
+{"t":1797414655192,"type":"title","r":"20170","v":"<#A42424>おかしい&f","v2":"뚱이"}
+{"t":1797414655192,"type":"resident_new","r":"gjwlsdn"}
+{"t":1797414655192,"type":"resident_new","r":"midnightb1ue","tw":["로사리오"],"na":["Argentina"]}
