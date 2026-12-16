@@ -7878,3 +7878,18 @@
 {"t":1797346255759,"type":"town_rank","r":"KR_UNDER","tw":["연화"],"v":"부시장","v2":""}
 {"t":1797347455862,"type":"title","r":"diqocowqs2","v":"&6&l하라&f","v2":"&6&l망구 제자"}
 {"t":1797347455862,"type":"nation_rank","r":"GyeoulBalm","na":["하와이_제국"],"v":"대신, PVP","v2":"대신"}
+{"t":1797387668125,"type":"resident_new","r":"bback2233","tw":["Katanka"],"na":["Soviet_Union"]}
+{"t":1797387668125,"type":"town_rank","r":"Cla_77","tw":["연의"],"v":"부시장","v2":""}
+{"t":1797387668125,"type":"nation_rank","r":"DANNY102846","na":["오스만제국"],"v":"PVP","v2":""}
+{"t":1797387668125,"type":"town_rank","r":"DuelSol_U","tw":["Katanka"],"v":"부시장","v2":""}
+{"t":1797387668125,"type":"title","r":"fal1h","v":"<#F54A4A>치밀이","v2":""}
+{"t":1797387668125,"type":"town_join","r":"omegi_dduck","tw":["Novosibirsk"],"to":"Novosibirsk"}
+{"t":1797387668125,"type":"nation_join","r":"omegi_dduck","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797387668125,"type":"town_leave","r":"poolmoo","tw":["마고특별시"],"from":"마고특별시"}
+{"t":1797387668125,"type":"nation_leave","r":"poolmoo","na":["조정"],"from":"조정"}
+{"t":1797387668125,"type":"title","r":"RaeAter","v":"{DCC4FF}&l레애터","v2":""}
+{"t":1797387668125,"type":"title","r":"rktqhdrn","v":"&#DCC4FF&l갓봉구","v2":""}
+{"t":1797387668125,"type":"town_join","r":"saio09","tw":["Washington_D.C."],"to":"Washington_D.C."}
+{"t":1797387668125,"type":"nation_join","r":"saio09","na":["U.S.A"],"to":"U.S.A"}
+{"t":1797387668125,"type":"title","r":"saio09","v":"","v2":"&6&l사이오"}
+{"t":1797387668125,"type":"resident_new","r":"_FemmeSoule","tw":["Maria"],"na":["대한제국"]}
