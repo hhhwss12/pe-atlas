@@ -8964,3 +8964,4 @@
 {"t":1797432662756,"type":"nation_leave","r":"JJangdo_","na":["몽골제국"],"from":"몽골제국"}
 {"t":1797432662756,"type":"town_leave","r":"space_099","tw":["Dream"],"from":"Dream"}
 {"t":1797432662756,"type":"nation_leave","r":"space_099","na":["Iris"],"from":"Iris"}
+{"t":1797433255442,"type":"town_rank","r":"lottttteee","tw":["바이칼-호수"],"v":"행정관, 부시장","v2":"행정관"}
