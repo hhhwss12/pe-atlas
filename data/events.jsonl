@@ -9049,3 +9049,6 @@
 {"t":1797503456048,"type":"nation_leave","r":"Heiz","na":["Dev"],"from":"Dev"}
 {"t":1797503456048,"type":"nation_rank","r":"WealthyKebab","na":["동로마_제국"],"v":"PVP","v2":""}
 {"t":1797503456048,"type":"nation_rank","r":"_Insideout","na":["동로마_제국"],"v":"PVP","v2":""}
+{"t":1797504056676,"type":"town_new","r":"burgunkingg","tw":["버건"]}
+{"t":1797504056676,"type":"nation_rank","r":"5000FC","na":["오스만제국"],"v":"PVP","v2":""}
+{"t":1797504056676,"type":"town_join","r":"burgunkingg","tw":["버건"],"to":"버건"}
