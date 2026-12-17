@@ -8965,3 +8965,23 @@
 {"t":1797432662756,"type":"town_leave","r":"space_099","tw":["Dream"],"from":"Dream"}
 {"t":1797432662756,"type":"nation_leave","r":"space_099","na":["Iris"],"from":"Iris"}
 {"t":1797433255442,"type":"town_rank","r":"lottttteee","tw":["바이칼-호수"],"v":"행정관, 부시장","v2":"행정관"}
+{"t":1797474055805,"type":"town_join","r":"246437_","tw":["Balti"],"to":"Balti"}
+{"t":1797474055805,"type":"nation_join","r":"246437_","na":["The_Arkelia"],"to":"The_Arkelia"}
+{"t":1797474055805,"type":"resident_new","r":"CoCo_Pam_","tw":["와뉴팸"]}
+{"t":1797474055805,"type":"title","r":"diqocowqs2","v":"&6&l하라&f","v2":"&6&l화저 여자"}
+{"t":1797474055805,"type":"title","r":"D_BamTi","v":"&x&C&6&9&F&F&F&l개밤티","v2":""}
+{"t":1797474055805,"type":"town_rank","r":"hanlimI","tw":["Ohio"],"v":"","v2":"부시장"}
+{"t":1797474055805,"type":"nation_rank","r":"Ludwig_H","na":["The_Covenant"],"v":"PVP, 군인, 대신","v2":"PVP, 군인"}
+{"t":1797474055805,"type":"title","r":"Mr_Shine_","v":"&x&F&F&E&7&A&7&l샤인","v2":""}
+{"t":1797474055805,"type":"resident_new","r":"nyongmi","tw":["Argent"]}
+{"t":1797474055805,"type":"nation_rank","r":"OC_Coke","na":["DOGE"],"v":"PVP","v2":""}
+{"t":1797474055805,"type":"title","r":"oiuesse_10","v":"&x&A&9&F&8&F&F&l와뉴","v2":""}
+{"t":1797474055805,"type":"resident_new","r":"ScoopWorrier","tw":["바이칼-호수"],"na":["몽골제국"]}
+{"t":1797474055805,"type":"resident_new","r":"seoO3O8","tw":["Argent"]}
+{"t":1797474055805,"type":"resident_new","r":"sexy_junwoo523","tw":["Eloa"],"na":["Affinity"]}
+{"t":1797474055805,"type":"town_join","r":"space_099","tw":["오로라"],"to":"오로라"}
+{"t":1797474055805,"type":"nation_join","r":"space_099","na":["하치노스"],"to":"하치노스"}
+{"t":1797474055805,"type":"title","r":"TC_Yustin","v":"&#DD9C86&l유스틴","v2":"&#900d0f&l[이조판서]"}
+{"t":1797474055805,"type":"nation_rank","r":"Ushil","na":["곰국"],"v":"PVP, 군인","v2":"대신, PVP, 군인"}
+{"t":1797474055805,"type":"title","r":"X98ROP","v":"&8&l캐이","v2":""}
+{"t":1797474055805,"type":"resident_new","r":"yjihoo7524","tw":["Eloa"],"na":["Affinity"]}
