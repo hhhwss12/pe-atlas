@@ -9024,3 +9024,7 @@
 {"t":1797500455962,"type":"nation_rank","r":"yellow_1069","na":["아르텔_학장국"],"v":"군인, PVP","v2":"군인"}
 {"t":1797501055797,"type":"nation_rank","r":"TC_Yustin","na":["조정"],"v":"대신","v2":""}
 {"t":1797501055797,"type":"title","r":"zerocline","v":"","v2":""}
+{"t":1797501655900,"type":"town_rank","r":"iuge2222","tw":["백운군관구"],"v":"","v2":"부시장"}
+{"t":1797501655900,"type":"town_rank","r":"Junbang_Rotation","tw":["백운군관구"],"v":"부시장","v2":""}
+{"t":1797501655900,"type":"title","r":"Junbang_Rotation","v":"&#2C5CDE&l준방","v2":"&#900d0f&l[공조판서]"}
+{"t":1797501655900,"type":"town_rank","r":"TC_Garnet","tw":["백운군관구"],"v":"","v2":"부시장"}
