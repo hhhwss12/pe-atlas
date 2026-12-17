@@ -9068,3 +9068,7 @@
 {"t":1797507666727,"type":"nation_unenemy","na":["아르텔_학장국","DOGE"]}
 {"t":1797507666727,"type":"town_rank","r":"mashimaro_rabbit","tw":["브리즈번"],"v":"부시장","v2":"행정관"}
 {"t":1797507666727,"type":"nation_rank","r":"PE_CH","na":["U.S.A"],"v":"PVP","v2":""}
+{"t":1797508856183,"type":"resident_new","r":"9446_Re4pxr","tw":["California"],"na":["U.S.A"]}
+{"t":1797508856183,"type":"town_move","r":"T_REX_9t","tw":["다윈","Dream"],"from":"다윈","to":"Dream"}
+{"t":1797508856183,"type":"nation_move","r":"T_REX_9t","na":["오세아니아","Iris"],"from":"오세아니아","to":"Iris"}
+{"t":1797508856183,"type":"title","r":"T_REX_9t","v":"&b&l두콩","v2":""}
