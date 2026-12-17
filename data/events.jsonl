@@ -9222,3 +9222,15 @@
 {"t":1797512456262,"type":"town_move","r":"yunteve","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
 {"t":1797512456262,"type":"town_move","r":"_Hanbe2","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
 {"t":1797512456262,"type":"town_move","r":"_woooow_","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
+{"t":1797513656102,"type":"nation_enemy","na":["인도_제국","Soviet_Union"]}
+{"t":1797513656102,"type":"nation_enemy","na":["인도_제국","U.S.A"]}
+{"t":1797513656102,"type":"nation_enemy","na":["인도_제국","대영제국"]}
+{"t":1797513656102,"type":"nation_enemy","na":["인도_제국","대한"]}
+{"t":1797513656102,"type":"nation_enemy","na":["인도_제국","몽골제국"]}
+{"t":1797513656102,"type":"nation_enemy","na":["인도_제국","아르텔_학장국"]}
+{"t":1797513656102,"type":"town_leave","r":"cipher_May","tw":["롱위에아르뷔엔"],"from":"롱위에아르뷔엔"}
+{"t":1797513656102,"type":"town_leave","r":"CL8OP","tw":["롱위에아르뷔엔"],"from":"롱위에아르뷔엔"}
+{"t":1797513656102,"type":"town_leave","r":"Gyunghumi","tw":["롱위에아르뷔엔"],"from":"롱위에아르뷔엔"}
+{"t":1797513656102,"type":"town_leave","r":"hatmddnjs","tw":["롱위에아르뷔엔"],"from":"롱위에아르뷔엔"}
+{"t":1797513656102,"type":"town_leave","r":"JKY777","tw":["롱위에아르뷔엔"],"from":"롱위에아르뷔엔"}
+{"t":1797513656102,"type":"nation_rank","r":"_KSMARTBOI","na":["The_Covenant"],"v":"PVP","v2":""}
