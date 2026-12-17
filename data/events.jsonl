@@ -9065,3 +9065,6 @@
 {"t":1797507056426,"type":"town_leave","r":"_FemmeSoule","tw":["Maria"],"from":"Maria"}
 {"t":1797507056426,"type":"nation_leave","r":"_FemmeSoule","na":["대한제국"],"from":"대한제국"}
 {"t":1797507056426,"type":"title","r":"_FemmeSoule","v":"","v2":""}
+{"t":1797507666727,"type":"nation_unenemy","na":["아르텔_학장국","DOGE"]}
+{"t":1797507666727,"type":"town_rank","r":"mashimaro_rabbit","tw":["브리즈번"],"v":"부시장","v2":"행정관"}
+{"t":1797507666727,"type":"nation_rank","r":"PE_CH","na":["U.S.A"],"v":"PVP","v2":""}
