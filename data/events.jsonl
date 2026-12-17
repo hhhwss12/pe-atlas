@@ -8987,3 +8987,5 @@
 {"t":1797474055805,"type":"resident_new","r":"yjihoo7524","tw":["Eloa"],"na":["Affinity"]}
 {"t":1797474655685,"type":"nation_leader","na":["Dev"],"from":"Oneper34_","to":"Heiz"}
 {"t":1797474655685,"type":"town_mayor","tw":["Dev_Island"],"from":"Oneper34_","to":"Heiz"}
+{"t":1797475255672,"type":"town_join","r":"Heiz","tw":["Dev_Island"],"to":"Dev_Island"}
+{"t":1797475255672,"type":"nation_join","r":"Heiz","na":["Dev"],"to":"Dev"}
