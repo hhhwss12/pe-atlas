@@ -9072,3 +9072,11 @@
 {"t":1797508856183,"type":"town_move","r":"T_REX_9t","tw":["다윈","Dream"],"from":"다윈","to":"Dream"}
 {"t":1797508856183,"type":"nation_move","r":"T_REX_9t","na":["오세아니아","Iris"],"from":"오세아니아","to":"Iris"}
 {"t":1797508856183,"type":"title","r":"T_REX_9t","v":"&b&l두콩","v2":""}
+{"t":1797509456000,"type":"resident_new","r":"dgbl776611"}
+{"t":1797509456000,"type":"nation_rank","r":"ijuwon0227","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1797509456000,"type":"nation_rank","r":"injeulmi_dducl","na":["Soviet_Union"],"v":"부관","v2":""}
+{"t":1797509456000,"type":"title","r":"injeulmi_dducl","v":"&6&l인절미","v2":""}
+{"t":1797509456000,"type":"resident_new","r":"maneul2"}
+{"t":1797509456000,"type":"town_leave","r":"Naeis","tw":["Balti"],"from":"Balti"}
+{"t":1797509456000,"type":"nation_leave","r":"Naeis","na":["The_Arkelia"],"from":"The_Arkelia"}
+{"t":1797509456000,"type":"title","r":"WhaCo1230","v":"&#DCC4FF&l화코","v2":""}
