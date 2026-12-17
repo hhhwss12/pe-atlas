@@ -8993,3 +8993,5 @@
 {"t":1797479455605,"type":"resident_new","r":"Captain_JJack"}
 {"t":1797481855374,"type":"title","r":"zerocline","v":"","v2":"4시"}
 {"t":1797483655640,"type":"nation_rank","r":"Klyczk","na":["소비에트_주권_공화국_연방"],"v":"군인, PVP","v2":"군인"}
+{"t":1797486055830,"type":"town_move","r":"VL_Rooxy","tw":["콜로네스","홍콩"],"from":"콜로네스","to":"홍콩"}
+{"t":1797486055830,"type":"nation_rank","r":"VL_Rooxy","na":["동로마_제국"],"v":"","v2":"PVP"}
