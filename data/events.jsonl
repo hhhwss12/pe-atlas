@@ -9086,3 +9086,7 @@
 {"t":1797510056260,"type":"nation_join","r":"maneul2","na":["오스만제국"],"to":"오스만제국"}
 {"t":1797510056260,"type":"title","r":"PL_gamja","v":"&6감자","v2":"&6감자"}
 {"t":1797510056260,"type":"town_rank","r":"TC_mandoo","tw":["송령직할시"],"v":"","v2":"부시장"}
+{"t":1797510656089,"type":"resident_new","r":"nungniner"}
+{"t":1797510656089,"type":"town_leave","r":"TC_mandoo","tw":["송령직할시"],"from":"송령직할시"}
+{"t":1797510656089,"type":"nation_leave","r":"TC_mandoo","na":["조정"],"from":"조정"}
+{"t":1797510656089,"type":"title","r":"TC_mandoo","v":"","v2":""}
