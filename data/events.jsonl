@@ -9016,3 +9016,9 @@
 {"t":1797498655896,"type":"nation_unenemy","na":["로마_제국","남페르시아_제국"]}
 {"t":1797499856007,"type":"resident_new","r":"JINHWAN81"}
 {"t":1797499856007,"type":"title","r":"TC_mandoo","v":"&3&l만두","v2":"&l&4[병조참판]"}
+{"t":1797500455962,"type":"town_join","r":"JINHWAN81","tw":["Karafuto[樺太]"],"to":"Karafuto[樺太]"}
+{"t":1797500455962,"type":"nation_join","r":"JINHWAN81","na":["일본"],"to":"일본"}
+{"t":1797500455962,"type":"nation_rank","r":"Kelk340","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797500455962,"type":"nation_rank","r":"Klyczk","na":["소비에트_주권_공화국_연방"],"v":"군인, PVP, 부관","v2":"군인, PVP"}
+{"t":1797500455962,"type":"title","r":"TC_mandoo","v":"&3&l만두","v2":"&#EE1518&l[병조참판]"}
+{"t":1797500455962,"type":"nation_rank","r":"yellow_1069","na":["아르텔_학장국"],"v":"군인, PVP","v2":"군인"}
