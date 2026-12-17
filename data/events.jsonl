@@ -9513,3 +9513,21 @@
 {"t":1797520265157,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-17","v2":""}
 {"t":1797520265157,"type":"town_join","r":"wertkf16","tw":["빅토리아"],"to":"빅토리아"}
 {"t":1797520265157,"type":"nation_join","r":"wertkf16","na":["오세아니아"],"to":"오세아니아"}
+{"t":1797520855109,"type":"town_new","r":"eintergen","tw":["라만차랜드"],"na":["일본"]}
+{"t":1797520855109,"type":"town_gone","tw":["Hokkaido[北海道]"]}
+{"t":1797520855109,"type":"town_move","r":"eintergen","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"title","r":"FOCJET","v":"다이후쿠","v2":""}
+{"t":1797520855109,"type":"town_move","r":"HgHatguy","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"HQ_insung","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"hyeon__10","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"JamMarch","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"kimsionly","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"MA5O","tw":["Dev_Island","보물사냥꾼"],"from":"Dev_Island","to":"보물사냥꾼"}
+{"t":1797520855109,"type":"nation_leave","r":"MA5O","na":["Dev"],"from":"Dev"}
+{"t":1797520855109,"type":"town_move","r":"MugunghwaTrain","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"Myosotis_1748","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"nicebeen88","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"simsimhang1","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"teemo_g00d","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"wig_theif","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
+{"t":1797520855109,"type":"town_move","r":"_j_xhx_","tw":["Hokkaido[北海道]","라만차랜드"],"from":"Hokkaido[北海道]","to":"라만차랜드"}
