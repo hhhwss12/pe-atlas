@@ -9036,3 +9036,12 @@
 {"t":1797502264893,"type":"nation_enemy","na":["UK_Canada","오세아니아"]}
 {"t":1797502264893,"type":"nation_enemy","na":["UK_Canada","인도_제국"]}
 {"t":1797502264893,"type":"nation_unenemy","na":["UK_Canada","조정"]}
+{"t":1797502855972,"type":"nation_leader","na":["Dev"],"from":"Heiz","to":"aceda8"}
+{"t":1797502855972,"type":"nation_enemy","na":["오세아니아","Soviet_Union"]}
+{"t":1797502855972,"type":"nation_enemy","na":["오세아니아","UK_Canada"]}
+{"t":1797502855972,"type":"nation_enemy","na":["오세아니아","UK_Reino_Bolivar"]}
+{"t":1797502855972,"type":"nation_enemy","na":["오세아니아","대영제국"]}
+{"t":1797502855972,"type":"nation_enemy","na":["오세아니아","대한"]}
+{"t":1797502855972,"type":"nation_enemy","na":["오세아니아","몽골제국"]}
+{"t":1797502855972,"type":"nation_enemy","na":["오세아니아","아르텔_학장국"]}
+{"t":1797502855972,"type":"town_mayor","tw":["Dev_Island"],"from":"Heiz","to":"aceda8"}
