@@ -8985,3 +8985,5 @@
 {"t":1797474055805,"type":"nation_rank","r":"Ushil","na":["곰국"],"v":"PVP, 군인","v2":"대신, PVP, 군인"}
 {"t":1797474055805,"type":"title","r":"X98ROP","v":"&8&l캐이","v2":""}
 {"t":1797474055805,"type":"resident_new","r":"yjihoo7524","tw":["Eloa"],"na":["Affinity"]}
+{"t":1797474655685,"type":"nation_leader","na":["Dev"],"from":"Oneper34_","to":"Heiz"}
+{"t":1797474655685,"type":"town_mayor","tw":["Dev_Island"],"from":"Oneper34_","to":"Heiz"}
