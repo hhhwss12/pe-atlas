@@ -9053,3 +9053,8 @@
 {"t":1797504056676,"type":"nation_rank","r":"5000FC","na":["오스만제국"],"v":"PVP","v2":""}
 {"t":1797504056676,"type":"town_join","r":"burgunkingg","tw":["버건"],"to":"버건"}
 {"t":1797504656612,"type":"nation_rank","r":"_fored_","na":["Iris"],"v":"PVP","v2":""}
+{"t":1797505256391,"type":"town_join","r":"fwada123","tw":["크림"],"to":"크림"}
+{"t":1797505256391,"type":"nation_join","r":"fwada123","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797505256391,"type":"town_leave","r":"Kh4xl","tw":["백야"],"from":"백야"}
+{"t":1797505256391,"type":"nation_leave","r":"Kh4xl","na":["대한"],"from":"대한"}
+{"t":1797505256391,"type":"town_rank","r":"Siciumt777","tw":["세베라보스토크"],"v":"부시장","v2":""}
