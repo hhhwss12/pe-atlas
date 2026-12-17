@@ -9011,3 +9011,6 @@
 {"t":1797497462478,"type":"nation_enemy","na":["로마_제국","ONE_PIECE"]}
 {"t":1797497462478,"type":"nation_enemy","na":["로마_제국","남페르시아_제국"]}
 {"t":1797497462478,"type":"nation_rank","r":"Korea_1004","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1797498655896,"type":"nation_unenemy","na":["남페르시아_제국","로마_제국"]}
+{"t":1797498655896,"type":"nation_unenemy","na":["로마_제국","ONE_PIECE"]}
+{"t":1797498655896,"type":"nation_unenemy","na":["로마_제국","남페르시아_제국"]}
