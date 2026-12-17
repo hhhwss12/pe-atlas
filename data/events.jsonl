@@ -9090,3 +9090,7 @@
 {"t":1797510656089,"type":"town_leave","r":"TC_mandoo","tw":["송령직할시"],"from":"송령직할시"}
 {"t":1797510656089,"type":"nation_leave","r":"TC_mandoo","na":["조정"],"from":"조정"}
 {"t":1797510656089,"type":"title","r":"TC_mandoo","v":"","v2":""}
+{"t":1797511262866,"type":"town_join","r":"bxoe","tw":["에세키보"],"to":"에세키보"}
+{"t":1797511262866,"type":"nation_join","r":"bxoe","na":["아르카디아"],"to":"아르카디아"}
+{"t":1797511262866,"type":"town_join","r":"nungniner","tw":["DEATH_METAL"],"to":"DEATH_METAL"}
+{"t":1797511262866,"type":"nation_join","r":"nungniner","na":["ONE_PIECE"],"to":"ONE_PIECE"}
