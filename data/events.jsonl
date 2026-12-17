@@ -9238,3 +9238,15 @@
 {"t":1797514257451,"type":"title","r":"SYSTEMKIWI","v":"","v2":"키위"}
 {"t":1797514257451,"type":"town_join","r":"Touka1_ys","tw":["오세아니아령_동인도"],"to":"오세아니아령_동인도"}
 {"t":1797514257451,"type":"nation_join","r":"Touka1_ys","na":["오세아니아"],"to":"오세아니아"}
+{"t":1797514856114,"type":"nation_unenemy","na":["인도_제국","Soviet_Union"]}
+{"t":1797514856114,"type":"nation_unenemy","na":["인도_제국","U.S.A"]}
+{"t":1797514856114,"type":"nation_unenemy","na":["인도_제국","대영제국"]}
+{"t":1797514856114,"type":"nation_unenemy","na":["인도_제국","대한"]}
+{"t":1797514856114,"type":"nation_unenemy","na":["인도_제국","몽골제국"]}
+{"t":1797514856114,"type":"nation_unenemy","na":["인도_제국","아르텔_학장국"]}
+{"t":1797514856114,"type":"town_new","r":"unisland","tw":["쌀숭이_치밀제이"],"na":["오세아니아"]}
+{"t":1797514856114,"type":"town_gone","tw":["Honeyj0301"]}
+{"t":1797514856114,"type":"resident_new","r":"BrainFullAccel_","tw":["그린란드"],"na":["대영제국"]}
+{"t":1797514856114,"type":"resident_new","r":"cjh1313"}
+{"t":1797514856114,"type":"town_join","r":"TC_mandoo","tw":["Chile"],"to":"Chile"}
+{"t":1797514856114,"type":"nation_join","r":"TC_mandoo","na":["UK_Reino_Bolivar"],"to":"UK_Reino_Bolivar"}
