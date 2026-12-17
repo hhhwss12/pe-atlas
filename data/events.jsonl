@@ -9080,3 +9080,9 @@
 {"t":1797509456000,"type":"town_leave","r":"Naeis","tw":["Balti"],"from":"Balti"}
 {"t":1797509456000,"type":"nation_leave","r":"Naeis","na":["The_Arkelia"],"from":"The_Arkelia"}
 {"t":1797509456000,"type":"title","r":"WhaCo1230","v":"&#DCC4FF&l화코","v2":""}
+{"t":1797510056260,"type":"town_join","r":"dgbl776611","tw":["헤자즈"],"to":"헤자즈"}
+{"t":1797510056260,"type":"nation_join","r":"dgbl776611","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797510056260,"type":"town_join","r":"maneul2","tw":["헤자즈"],"to":"헤자즈"}
+{"t":1797510056260,"type":"nation_join","r":"maneul2","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797510056260,"type":"title","r":"PL_gamja","v":"&6감자","v2":"&6감자"}
+{"t":1797510056260,"type":"town_rank","r":"TC_mandoo","tw":["송령직할시"],"v":"","v2":"부시장"}
