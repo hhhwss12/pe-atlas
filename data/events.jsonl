@@ -9028,3 +9028,11 @@
 {"t":1797501655900,"type":"town_rank","r":"Junbang_Rotation","tw":["백운군관구"],"v":"부시장","v2":""}
 {"t":1797501655900,"type":"title","r":"Junbang_Rotation","v":"&#2C5CDE&l준방","v2":"&#900d0f&l[공조판서]"}
 {"t":1797501655900,"type":"town_rank","r":"TC_Garnet","tw":["백운군관구"],"v":"","v2":"부시장"}
+{"t":1797502264893,"type":"nation_enemy","na":["UK_Canada","ONE_PIECE"]}
+{"t":1797502264893,"type":"nation_enemy","na":["UK_Canada","남페르시아_제국"]}
+{"t":1797502264893,"type":"nation_enemy","na":["UK_Canada","대한제국"]}
+{"t":1797502264893,"type":"nation_enemy","na":["UK_Canada","동로마_제국"]}
+{"t":1797502264893,"type":"nation_enemy","na":["UK_Canada","소비에트_주권_공화국_연방"]}
+{"t":1797502264893,"type":"nation_enemy","na":["UK_Canada","오세아니아"]}
+{"t":1797502264893,"type":"nation_enemy","na":["UK_Canada","인도_제국"]}
+{"t":1797502264893,"type":"nation_unenemy","na":["UK_Canada","조정"]}
