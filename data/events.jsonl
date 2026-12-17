@@ -9045,3 +9045,7 @@
 {"t":1797502855972,"type":"nation_enemy","na":["오세아니아","몽골제국"]}
 {"t":1797502855972,"type":"nation_enemy","na":["오세아니아","아르텔_학장국"]}
 {"t":1797502855972,"type":"town_mayor","tw":["Dev_Island"],"from":"Heiz","to":"aceda8"}
+{"t":1797503456048,"type":"town_leave","r":"Heiz","tw":["Dev_Island"],"from":"Dev_Island"}
+{"t":1797503456048,"type":"nation_leave","r":"Heiz","na":["Dev"],"from":"Dev"}
+{"t":1797503456048,"type":"nation_rank","r":"WealthyKebab","na":["동로마_제국"],"v":"PVP","v2":""}
+{"t":1797503456048,"type":"nation_rank","r":"_Insideout","na":["동로마_제국"],"v":"PVP","v2":""}
