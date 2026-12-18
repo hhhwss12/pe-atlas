@@ -10005,3 +10005,7 @@
 {"t":1797604255567,"type":"nation_rank","r":"Szoboszlaii","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797604255567,"type":"title","r":"_Heyste_","v":"","v2":"뽀뇨"}
 {"t":1797604255567,"type":"resident_new","r":"__Yuumi","tw":["Spain"],"na":["The_Covenant"]}
+{"t":1797604855041,"type":"town_join","r":"bom1ng","tw":["모스크바"],"to":"모스크바"}
+{"t":1797604855041,"type":"nation_join","r":"bom1ng","na":["소비에트_주권_공화국_연방"],"to":"소비에트_주권_공화국_연방"}
+{"t":1797604855041,"type":"town_move","r":"bxoe","tw":["에세키보","Azure_Dem"],"from":"에세키보","to":"Azure_Dem"}
+{"t":1797604855041,"type":"title","r":"EL_sann33","v":"&x&5&1&F&8&2&E조사병단","v2":"포포"}
