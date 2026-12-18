@@ -67,7 +67,7 @@
 ],
 "ONE_PIECE":[
 "alskapdiakd",
-"대한제국,동로마_제국,인도_제국,정우와친구들",
+"Persian_Empire,대한제국,동로마_제국,인도_제국",
 ""
 ],
 "PSA":[
@@ -83,7 +83,7 @@
 "Soviet_Union":[
 "HexWrx2",
 "The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"ONE_PIECE,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국,정우와친구들"
+"ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
 ],
 "The_Arkelia":[
 "gimbu618",
@@ -98,12 +98,12 @@
 "U.S.A":[
 "White_lyxxng",
 "Soviet_Union,The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"ONE_PIECE,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국,정우와친구들"
+"ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
 ],
 "UK_Canada":[
 "WFD_Leon_yumi",
 "Soviet_Union,The_Covenant,U.S.A,UK_Reino_Bolivar,대영제국,몽골제국",
-"ONE_PIECE,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국,정우와친구들"
+"ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
 ],
 "UK_Reino_Bolivar":[
 "inteca2020",
@@ -153,21 +153,21 @@
 "대영제국":[
 "LeoShossa",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,몽골제국",
-"ONE_PIECE,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국,정우와친구들"
+"ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
 ],
 "대한":[
 "htla",
 "아르텔_학장국",
-"ONE_PIECE,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국,정우와친구들"
+"ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
 ],
 "대한제국":[
 "_KIUU",
-"ONE_PIECE,동로마_제국,인도_제국,정우와친구들",
+"ONE_PIECE,Persian_Empire,동로마_제국,인도_제국",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,곰국,대영제국,대한,몽골제국,아르텔_학장국"
 ],
 "동로마_제국":[
 "Mgong0212",
-"ONE_PIECE,대한제국,인도_제국,정우와친구들",
+"ONE_PIECE,Persian_Empire,대한제국,인도_제국",
 ""
 ],
 "동유랑제국":[
@@ -203,7 +203,7 @@
 "몽골제국":[
 "ME_hillgeem",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국",
-"ONE_PIECE,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국,정우와친구들"
+"ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
 ],
 "무역":[
 "NPC143",
@@ -263,7 +263,7 @@
 "아르텔_학장국":[
 "FT_IGLOO",
 "대한",
-"대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국,정우와친구들"
+"Persian_Empire,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
 ],
 "에르디아_제국":[
 "EL_sann55",
@@ -302,7 +302,7 @@
 ],
 "인도_제국":[
 "you_to7777",
-"ONE_PIECE,대한제국,동로마_제국,정우와친구들",
+"ONE_PIECE,Persian_Empire,대한제국,동로마_제국",
 ""
 ],
 "일본":[
@@ -189508,8 +189508,8 @@
 "_Run2":[
 "Balti",
 "The_Arkelia",
-"",
-"PVP",
+"부시장",
+"PVP, 대신",
 "",
 "<#FCD05C>&l마하다"
 ],
@@ -209854,7 +209854,7 @@
 "에르디아_제국",
 "",
 "군인, PVP",
-"&x&9&2&D&1&E&F주둔병단",
+"&x&4&4&C&0&E&0주둔병단 부단장",
 "형"
 ],
 "broadestcake976":[
@@ -246557,7 +246557,7 @@
 "Balti",
 "The_Arkelia",
 "",
-"대신, PVP",
+"PVP",
 "",
 ""
 ],

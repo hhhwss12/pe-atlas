@@ -9915,3 +9915,14 @@
 {"t":1797599455207,"type":"nation_join","r":"jay2016oliver","na":["오스만제국"],"to":"오스만제국"}
 {"t":1797599455207,"type":"town_move","r":"PizzaKingDoni","tw":["Helsinki","페르세폴리스"],"from":"Helsinki","to":"페르세폴리스"}
 {"t":1797599455207,"type":"nation_move","r":"PizzaKingDoni","na":["Finland_Kingdom","Persian_Empire"],"from":"Finland_Kingdom","to":"Persian_Empire"}
+{"t":1797600055035,"type":"nation_enemy","na":["Soviet_Union","Persian_Empire"]}
+{"t":1797600055035,"type":"nation_enemy","na":["U.S.A","Persian_Empire"]}
+{"t":1797600055035,"type":"nation_enemy","na":["UK_Canada","Persian_Empire"]}
+{"t":1797600055035,"type":"nation_enemy","na":["대영제국","Persian_Empire"]}
+{"t":1797600055035,"type":"nation_enemy","na":["대한","Persian_Empire"]}
+{"t":1797600055035,"type":"nation_enemy","na":["몽골제국","Persian_Empire"]}
+{"t":1797600055035,"type":"nation_enemy","na":["아르텔_학장국","Persian_Empire"]}
+{"t":1797600055035,"type":"title","r":"bro1118","v":"&x&4&4&C&0&E&0주둔병단 부단장","v2":"형"}
+{"t":1797600055035,"type":"nation_rank","r":"gimbu618","na":["The_Arkelia"],"v":"PVP","v2":"대신, PVP"}
+{"t":1797600055035,"type":"town_rank","r":"_Run2","tw":["Balti"],"v":"부시장","v2":""}
+{"t":1797600055035,"type":"nation_rank","r":"_Run2","na":["The_Arkelia"],"v":"PVP, 대신","v2":"PVP"}
