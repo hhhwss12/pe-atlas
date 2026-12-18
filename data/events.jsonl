@@ -9692,3 +9692,5 @@
 {"t":1797582055994,"type":"town_leave","r":"ZonMaTang","tw":["France"],"from":"France"}
 {"t":1797582055994,"type":"nation_leave","r":"ZonMaTang","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1797582055994,"type":"title","r":"ZonMaTang","v":"","v2":""}
+{"t":1797582656311,"type":"resident_new","r":"enterike"}
+{"t":1797582656311,"type":"title","r":"gajiman23","v":"가지맨","v2":""}
