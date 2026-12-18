@@ -9686,3 +9686,5 @@
 {"t":1797580255951,"type":"town_mayor","tw":["아르카나"],"from":"St_Totamo","to":"St_Kaling"}
 {"t":1797580255951,"type":"town_rank","r":"St_Kaling","tw":["아르카나"],"v":"","v2":"부시장"}
 {"t":1797580855848,"type":"nation_rank","r":"HexNw0","na":["Soviet_Union"],"v":"군인, PVP, 대신, 보급관","v2":"군인, PVP, 대신"}
+{"t":1797581456072,"type":"town_mayor","tw":["아르카나"],"from":"St_Kaling","to":"St_Totamo"}
+{"t":1797581456072,"type":"resident_new","r":"Droar"}
