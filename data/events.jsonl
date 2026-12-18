@@ -9683,3 +9683,5 @@
 {"t":1797577256043,"type":"title","r":"Muse_486","v":"<#B07EF0>테<#D7BEF7>레<#FDFDFD>사&r","v2":""}
 {"t":1797577256043,"type":"resident_new","r":"zelda_bara","tw":["The_Citadel"],"na":["The_Covenant"]}
 {"t":1797577855705,"type":"town_rank","r":"St_Totamo","tw":["아르카나"],"v":"","v2":"부시장"}
+{"t":1797580255951,"type":"town_mayor","tw":["아르카나"],"from":"St_Totamo","to":"St_Kaling"}
+{"t":1797580255951,"type":"town_rank","r":"St_Kaling","tw":["아르카나"],"v":"","v2":"부시장"}
