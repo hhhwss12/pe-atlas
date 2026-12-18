@@ -9806,3 +9806,27 @@
 {"t":1797593465165,"type":"town_join","r":"_FemmeSoule","tw":["Katanka"],"to":"Katanka"}
 {"t":1797593465165,"type":"nation_join","r":"_FemmeSoule","na":["Soviet_Union"],"to":"Soviet_Union"}
 {"t":1797593465165,"type":"title","r":"_XIAvix","v":"{AA0000}&l바쿠","v2":""}
+{"t":1797594056904,"type":"nation_gone","na":["슬라임왕국"]}
+{"t":1797594056904,"type":"town_mayor","tw":["두쫀쿠마을"],"from":"hyeontae12","to":"dalruna"}
+{"t":1797594056904,"type":"town_nation","tw":["두쫀쿠마을"],"na":["슬라임왕국"],"from":"슬라임왕국","to":""}
+{"t":1797594056904,"type":"nation_rank","r":"1zkh","na":["Iris"],"v":"PVP","v2":""}
+{"t":1797594056904,"type":"title","r":"cold_turtle","v":"","v2":""}
+{"t":1797594056904,"type":"nation_rank","r":"Cruzsh","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1797594056904,"type":"title","r":"GGM_Kimb0","v":"{FFFFFF}&l테드","v2":""}
+{"t":1797594056904,"type":"town_leave","r":"He2f","tw":["두쫀쿠마을"],"from":"두쫀쿠마을"}
+{"t":1797594056904,"type":"nation_leave","r":"He2f","na":["슬라임왕국"],"from":"슬라임왕국"}
+{"t":1797594056904,"type":"title","r":"He2f","v":"","v2":""}
+{"t":1797594056904,"type":"town_move","r":"hyeontae12","tw":["두쫀쿠마을","Oregon"],"from":"두쫀쿠마을","to":"Oregon"}
+{"t":1797594056904,"type":"nation_move","r":"hyeontae12","na":["슬라임왕국","U.S.A"],"from":"슬라임왕국","to":"U.S.A"}
+{"t":1797594056904,"type":"title","r":"hyeontae12","v":"","v2":""}
+{"t":1797594056904,"type":"title","r":"jiwoo_0224","v":"&#83542E카스","v2":"노동자"}
+{"t":1797594056904,"type":"town_rank","r":"lottttteee","tw":["바이칼-호수"],"v":"부시장","v2":"행정관, 부시장"}
+{"t":1797594056904,"type":"title","r":"Poquuin","v":"","v2":""}
+{"t":1797594056904,"type":"town_move","r":"Qxh7","tw":["헤자즈","메롱시티"],"from":"헤자즈","to":"메롱시티"}
+{"t":1797594056904,"type":"nation_move","r":"Qxh7","na":["오스만제국","사나이클럽"],"from":"오스만제국","to":"사나이클럽"}
+{"t":1797594056904,"type":"title","r":"Qxh7","v":"","v2":""}
+{"t":1797594056904,"type":"title","r":"Seyexn","v":"","v2":""}
+{"t":1797594056904,"type":"town_join","r":"WorKer__","tw":["Norilsk"],"to":"Norilsk"}
+{"t":1797594056904,"type":"nation_join","r":"WorKer__","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797594056904,"type":"town_move","r":"_FemmeSoule","tw":["Katanka","Norilsk"],"from":"Katanka","to":"Norilsk"}
+{"t":1797594056904,"type":"title","r":"_FemmeSoule","v":"&l가출청소부","v2":""}
