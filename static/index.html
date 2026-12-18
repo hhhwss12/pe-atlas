@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050713">
+<title>PE Atlas</title>
+<meta name="description" content="PE Atlas — PlanetEarth 서버의 주민, 마을, 국가, 경제 지표를 한눈에 보는 지도책">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b7bff'/%3E%3Cstop offset='1' stop-color='%234fd1ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ccircle cx='16' cy='16' r='7' fill='white'/%3E%3Cellipse cx='16' cy='16' rx='13' ry='4.5' fill='none' stroke='white' stroke-width='2' stroke-opacity='.8' transform='rotate(-22 16 16)'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="static/icon-192.png">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#/" class="brand" aria-label="대시보드로 이동">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="8" fill="#fff" fill-opacity=".95"/><ellipse cx="16" cy="16" rx="14" ry="5" fill="none" stroke="#fff" stroke-width="2" stroke-opacity=".75" transform="rotate(-22 16 16)"/></svg></span>
+      <span class="brand-name">PE <b>Atlas</b></span>
+    </a>
+    <div class="search" id="search">
+      <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search-input" type="search" placeholder="검색 (플레이어, 마을, 국가)..." autocomplete="off" spellcheck="false" aria-label="검색">
+      <div class="search-results" id="search-results" role="listbox" hidden></div>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#/" data-nav="/">대시보드</a>
+      <a href="#/rankings" data-nav="/rankings">순위</a>
+      <a href="#/online" data-nav="/online">접속자</a>
+      <a href="#/activity" data-nav="/activity">활동 기록</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="app" class="container"></main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span class="footer-brand">PE Atlas</span>
+    <span id="footer-status" class="muted"></span>
+    <span class="muted">Powered by PlanetEarth API · <a class="footer-admin" href="#/admin">관리자</a></span>
+  </div>
+</footer>
+
+<div id="chart-tip" class="chart-tip" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="static/app.js"></script>
+</body>
+</html>
