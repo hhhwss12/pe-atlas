@@ -9948,3 +9948,49 @@
 {"t":1797601855491,"type":"nation_join","r":"_Heyste_","na":["아르카디아"],"to":"아르카디아"}
 {"t":1797602455213,"type":"nation_rank","r":"dto3","na":["The_Arkelia"],"v":"PVP, 대신","v2":"PVP"}
 {"t":1797602455213,"type":"title","r":"The_wild_NaYoOn","v":"&3&l나윤 공주&f","v2":"&4 반포티 D-16"}
+{"t":1797603055211,"type":"nation_gone","na":["춘예"]}
+{"t":1797603055211,"type":"town_mayor","tw":["Island"],"from":"Nidzilo","to":"NPC157"}
+{"t":1797603055211,"type":"town_mayor","tw":["Salva"],"from":"changminCK1234","to":"NPC156"}
+{"t":1797603055211,"type":"town_mayor","tw":["미정"],"from":"thdwldbs","to":"NPC154"}
+{"t":1797603055211,"type":"town_mayor","tw":["버건"],"from":"burgunkingg","to":"NPC153"}
+{"t":1797603055211,"type":"town_mayor","tw":["앙카라"],"from":"GULITV1","to":"NPC150"}
+{"t":1797603055211,"type":"town_mayor","tw":["조선민주주의인민공화국"],"from":"Fogfogtyyy","to":"NPC155"}
+{"t":1797603055211,"type":"town_nation","tw":["춘가네"],"na":["춘예"],"from":"춘예","to":""}
+{"t":1797603055211,"type":"town_leave","r":"changminCK1234","tw":["Salva"],"from":"Salva"}
+{"t":1797603055211,"type":"title","r":"changminCK1234","v":"","v2":""}
+{"t":1797603055211,"type":"town_leave","r":"cocacola_bJH","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"cocacola_bJH","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"nation_rank","r":"cpvp_Sun","na":["동로마_제국"],"v":"PVP","v2":""}
+{"t":1797603055211,"type":"town_leave","r":"eogns","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"eogns","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"town_join","r":"HyunHee24","tw":["모스크바"],"to":"모스크바"}
+{"t":1797603055211,"type":"nation_join","r":"HyunHee24","na":["소비에트_주권_공화국_연방"],"to":"소비에트_주권_공화국_연방"}
+{"t":1797603055211,"type":"nation_rank","r":"JAMACK_sSR","na":["Finland_Kingdom"],"v":"PVP","v2":""}
+{"t":1797603055211,"type":"town_leave","r":"joonjo","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"joonjo","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"town_leave","r":"JungHyxn","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"JungHyxn","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"title","r":"JungHyxn","v":"","v2":""}
+{"t":1797603055211,"type":"town_leave","r":"KaiYoon_","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"KaiYoon_","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"town_leave","r":"kure11","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"kure11","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"town_leave","r":"kyma_thegoat","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"kyma_thegoat","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"town_leave","r":"Ne_ro__","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"Ne_ro__","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"resident_new","r":"NPC150","tw":["앙카라"]}
+{"t":1797603055211,"type":"resident_new","r":"NPC153","tw":["버건"]}
+{"t":1797603055211,"type":"resident_new","r":"NPC154","tw":["미정"]}
+{"t":1797603055211,"type":"resident_new","r":"NPC155","tw":["조선민주주의인민공화국"]}
+{"t":1797603055211,"type":"resident_new","r":"NPC156","tw":["Salva"]}
+{"t":1797603055211,"type":"resident_new","r":"NPC157","tw":["Island"]}
+{"t":1797603055211,"type":"town_leave","r":"SeolDaBi_","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"SeolDaBi_","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"title","r":"The_wild_NaYoOn","v":"","v2":"&4 반포티 D-16"}
+{"t":1797603055211,"type":"town_leave","r":"tlsdbcks0912","tw":["France"],"from":"France"}
+{"t":1797603055211,"type":"nation_leave","r":"tlsdbcks0912","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797603055211,"type":"title","r":"tlsdbcks0912","v":"","v2":""}
+{"t":1797603055211,"type":"town_move","r":"VVEDD","tw":["The_Citadel","Spain"],"from":"The_Citadel","to":"Spain"}
+{"t":1797603055211,"type":"nation_rank","r":"VVEDD","na":["The_Covenant"],"v":"군인","v2":"PVP, 군인"}
+{"t":1797603055211,"type":"title","r":"VVEDD","v":"","v2":""}
