@@ -9688,3 +9688,7 @@
 {"t":1797580855848,"type":"nation_rank","r":"HexNw0","na":["Soviet_Union"],"v":"군인, PVP, 대신, 보급관","v2":"군인, PVP, 대신"}
 {"t":1797581456072,"type":"town_mayor","tw":["아르카나"],"from":"St_Kaling","to":"St_Totamo"}
 {"t":1797581456072,"type":"resident_new","r":"Droar"}
+{"t":1797582055994,"type":"title","r":"won_1234","v":"","v2":"야르"}
+{"t":1797582055994,"type":"town_leave","r":"ZonMaTang","tw":["France"],"from":"France"}
+{"t":1797582055994,"type":"nation_leave","r":"ZonMaTang","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797582055994,"type":"title","r":"ZonMaTang","v":"","v2":""}
