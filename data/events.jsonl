@@ -9898,3 +9898,20 @@
 {"t":1797598855235,"type":"nation_join","r":"ksc0418","na":["Asgard"],"to":"Asgard"}
 {"t":1797598855235,"type":"title","r":"lnpg","v":"치순","v2":"카와"}
 {"t":1797598855235,"type":"nation_rank","r":"RTZ_Dangerous","na":["오스만제국"],"v":"PVP, 부관","v2":"PVP"}
+{"t":1797599455207,"type":"nation_new","r":"minimini_umini","na":["Persian_Empire"]}
+{"t":1797599455207,"type":"nation_leader","na":["The_Arkelia"],"from":"_Run2","to":"gimbu618"}
+{"t":1797599455207,"type":"nation_gone","na":["정우와친구들"]}
+{"t":1797599455207,"type":"nation_ally","na":["ONE_PIECE","Persian_Empire"]}
+{"t":1797599455207,"type":"nation_ally","na":["Persian_Empire","대한제국"]}
+{"t":1797599455207,"type":"nation_ally","na":["Persian_Empire","동로마_제국"]}
+{"t":1797599455207,"type":"nation_ally","na":["Persian_Empire","인도_제국"]}
+{"t":1797599455207,"type":"nation_unenemy","na":["이스라엘","오스만제국"]}
+{"t":1797599455207,"type":"nation_unenemy","na":["인도_제국","오스만제국"]}
+{"t":1797599455207,"type":"town_mayor","tw":["Balti"],"from":"_Run2","to":"gimbu618"}
+{"t":1797599455207,"type":"town_nation","tw":["페르세폴리스"],"na":["정우와친구들","Persian_Empire"],"from":"정우와친구들","to":"Persian_Empire"}
+{"t":1797599455207,"type":"town_nation","tw":["한옥마을"],"na":["정우와친구들","Persian_Empire"],"from":"정우와친구들","to":"Persian_Empire"}
+{"t":1797599455207,"type":"resident_new","r":"J1TZ7"}
+{"t":1797599455207,"type":"town_join","r":"jay2016oliver","tw":["헤자즈"],"to":"헤자즈"}
+{"t":1797599455207,"type":"nation_join","r":"jay2016oliver","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797599455207,"type":"town_move","r":"PizzaKingDoni","tw":["Helsinki","페르세폴리스"],"from":"Helsinki","to":"페르세폴리스"}
+{"t":1797599455207,"type":"nation_move","r":"PizzaKingDoni","na":["Finland_Kingdom","Persian_Empire"],"from":"Finland_Kingdom","to":"Persian_Empire"}
