@@ -9588,3 +9588,5 @@
 {"t":1797556864488,"type":"nation_move","r":"TEnnUCEO_","na":["Asgard","U.S.A"],"from":"Asgard","to":"U.S.A"}
 {"t":1797556864488,"type":"nation_rank","r":"VexM1r","na":["Finland_Kingdom"],"v":"대신, PVP","v2":"대신"}
 {"t":1797557455744,"type":"resident_new","r":"Muse_486"}
+{"t":1797558655352,"type":"title","r":"Park3r___","v":"<#A42424>おかしい&f","v2":"파커"}
+{"t":1797558655352,"type":"resident_new","r":"RED_AORI","tw":["빅토리아"],"na":["오세아니아"]}
