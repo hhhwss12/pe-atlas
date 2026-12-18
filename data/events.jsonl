@@ -10085,3 +10085,22 @@
 {"t":1797607855375,"type":"town_move","r":"ZRminecraft0308","tw":["Azure_Dem","Brasília"],"from":"Azure_Dem","to":"Brasília"}
 {"t":1797607855375,"type":"town_move","r":"_Heyste_","tw":["Azure_Dem","Brasília"],"from":"Azure_Dem","to":"Brasília"}
 {"t":1797607855375,"type":"town_move","r":"___komq","tw":["Azure_Dem","Brasília"],"from":"Azure_Dem","to":"Brasília"}
+{"t":1797608455272,"type":"town_leave","r":"Guardian_Fire","tw":["Salva"],"from":"Salva"}
+{"t":1797608455272,"type":"title","r":"Guardian_Fire","v":"","v2":""}
+{"t":1797608455272,"type":"town_leave","r":"idontknowthats","tw":["Spain"],"from":"Spain"}
+{"t":1797608455272,"type":"nation_leave","r":"idontknowthats","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797608455272,"type":"title","r":"idontknowthats","v":"","v2":""}
+{"t":1797608455272,"type":"resident_new","r":"imhungry1130","tw":["이라크"],"na":["오스만제국"]}
+{"t":1797608455272,"type":"town_leave","r":"J1TZ7","tw":["Spain"],"from":"Spain"}
+{"t":1797608455272,"type":"nation_leave","r":"J1TZ7","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797608455272,"type":"town_leave","r":"Name__Name","tw":["Salva"],"from":"Salva"}
+{"t":1797608455272,"type":"title","r":"Name__Name","v":"","v2":""}
+{"t":1797608455272,"type":"nation_rank","r":"sunymax12","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797608455272,"type":"town_leave","r":"Szoboszlaii","tw":["Spain"],"from":"Spain"}
+{"t":1797608455272,"type":"nation_leave","r":"Szoboszlaii","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797608455272,"type":"town_leave","r":"Zaro24","tw":["Spain"],"from":"Spain"}
+{"t":1797608455272,"type":"nation_leave","r":"Zaro24","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797608455272,"type":"title","r":"Zaro24","v":"","v2":""}
+{"t":1797608455272,"type":"nation_rank","r":"z_____________","na":["이스라엘"],"v":"군인, PVP, 대신, 총리","v2":"군인, PVP, 대신"}
+{"t":1797608455272,"type":"town_join","r":"__Baekho","tw":["New_Sealand"],"to":"New_Sealand"}
+{"t":1797608455272,"type":"nation_join","r":"__Baekho","na":["The_Covenant"],"to":"The_Covenant"}
