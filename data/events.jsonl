@@ -9550,3 +9550,40 @@
 {"t":1797521455220,"type":"town_move","r":"wig_theif","tw":["라만차랜드","Hokkaido[北海道]"],"from":"라만차랜드","to":"Hokkaido[北海道]"}
 {"t":1797521455220,"type":"town_move","r":"_j_xhx_","tw":["라만차랜드","Hokkaido[北海道]"],"from":"라만차랜드","to":"Hokkaido[北海道]"}
 {"t":1797522655329,"type":"nation_rank","r":"White_Water982","na":["U.S.A"],"v":"군인, PVP","v2":"군인"}
+{"t":1797556864488,"type":"nation_new","r":"NPC144","na":["보물사냥꾼"]}
+{"t":1797556864488,"type":"town_new","r":"SKT1324","tw":["SKT"]}
+{"t":1797556864488,"type":"town_new","r":"NPC148","tw":["마추픽추"],"na":["보물사냥꾼"]}
+{"t":1797556864488,"type":"town_new","r":"NPC147","tw":["포탈라"],"na":["보물사냥꾼"]}
+{"t":1797556864488,"type":"town_new","r":"NPC144","tw":["피라미드"],"na":["보물사냥꾼"]}
+{"t":1797556864488,"type":"town_gone","tw":["보물사냥꾼"]}
+{"t":1797556864488,"type":"town_leave","r":"Cane2p","tw":["스프링필드령_시칠리아_식민지"],"from":"스프링필드령_시칠리아_식민지"}
+{"t":1797556864488,"type":"nation_leave","r":"Cane2p","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797556864488,"type":"title","r":"Cane2p","v":"","v2":""}
+{"t":1797556864488,"type":"town_leave","r":"CCronaldo8","tw":["Taiga"],"from":"Taiga"}
+{"t":1797556864488,"type":"nation_leave","r":"CCronaldo8","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1797556864488,"type":"title","r":"CCronaldo8","v":"","v2":""}
+{"t":1797556864488,"type":"resident_new","r":"choiyoul1"}
+{"t":1797556864488,"type":"town_leave","r":"daon4294","tw":["스프링필드령_시칠리아_식민지"],"from":"스프링필드령_시칠리아_식민지"}
+{"t":1797556864488,"type":"nation_leave","r":"daon4294","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797556864488,"type":"nation_rank","r":"Eric_Jp","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797556864488,"type":"nation_rank","r":"fun17834","na":["아르텔_학장국"],"v":"군인, PVP","v2":"군인"}
+{"t":1797556864488,"type":"town_leave","r":"GuakChunShik","tw":["스프링필드령_시칠리아_식민지"],"from":"스프링필드령_시칠리아_식민지"}
+{"t":1797556864488,"type":"nation_leave","r":"GuakChunShik","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797556864488,"type":"town_leave","r":"KimYangD","tw":["스프링필드령_시칠리아_식민지"],"from":"스프링필드령_시칠리아_식민지"}
+{"t":1797556864488,"type":"nation_leave","r":"KimYangD","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797556864488,"type":"resident_new","r":"kmkmkmk0212"}
+{"t":1797556864488,"type":"town_leave","r":"kro_timop","tw":["스프링필드령_시칠리아_식민지"],"from":"스프링필드령_시칠리아_식민지"}
+{"t":1797556864488,"type":"nation_leave","r":"kro_timop","na":["오스만제국"],"from":"오스만제국"}
+{"t":1797556864488,"type":"town_move","r":"MA5O","tw":["보물사냥꾼","피라미드"],"from":"보물사냥꾼","to":"피라미드"}
+{"t":1797556864488,"type":"nation_join","r":"MA5O","na":["보물사냥꾼"],"to":"보물사냥꾼"}
+{"t":1797556864488,"type":"resident_new","r":"MINT_PoTaTo"}
+{"t":1797556864488,"type":"nation_rank","r":"NnomC_","na":["Soviet_Union"],"v":"PVP, 부관, 군인, 대신","v2":"PVP, 부관, 군인"}
+{"t":1797556864488,"type":"resident_new","r":"NPC144","tw":["피라미드"],"na":["보물사냥꾼"]}
+{"t":1797556864488,"type":"resident_new","r":"NPC147","tw":["포탈라"],"na":["보물사냥꾼"]}
+{"t":1797556864488,"type":"resident_new","r":"NPC148","tw":["마추픽추"],"na":["보물사냥꾼"]}
+{"t":1797556864488,"type":"resident_new","r":"SKT1324","tw":["SKT"]}
+{"t":1797556864488,"type":"nation_rank","r":"Smile_Q","na":["백록제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1797556864488,"type":"title","r":"SR_HwaRyeong","v":"&f화령&r","v2":""}
+{"t":1797556864488,"type":"town_move","r":"TEnnUCEO_","tw":["Alfheim","Los_Angeles"],"from":"Alfheim","to":"Los_Angeles"}
+{"t":1797556864488,"type":"nation_move","r":"TEnnUCEO_","na":["Asgard","U.S.A"],"from":"Asgard","to":"U.S.A"}
+{"t":1797556864488,"type":"nation_rank","r":"VexM1r","na":["Finland_Kingdom"],"v":"대신, PVP","v2":"대신"}
