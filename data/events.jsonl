@@ -9830,3 +9830,10 @@
 {"t":1797594056904,"type":"nation_join","r":"WorKer__","na":["Soviet_Union"],"to":"Soviet_Union"}
 {"t":1797594056904,"type":"town_move","r":"_FemmeSoule","tw":["Katanka","Norilsk"],"from":"Katanka","to":"Norilsk"}
 {"t":1797594056904,"type":"title","r":"_FemmeSoule","v":"&l가출청소부","v2":""}
+{"t":1797594656178,"type":"town_join","r":"GJ_504B","tw":["에세키보"],"to":"에세키보"}
+{"t":1797594656178,"type":"nation_join","r":"GJ_504B","na":["아르카디아"],"to":"아르카디아"}
+{"t":1797594656178,"type":"town_leave","r":"kmj05160516","tw":["바이칼-호수"],"from":"바이칼-호수"}
+{"t":1797594656178,"type":"nation_leave","r":"kmj05160516","na":["몽골제국"],"from":"몽골제국"}
+{"t":1797594656178,"type":"title","r":"kmj05160516","v":"","v2":""}
+{"t":1797594656178,"type":"town_leave","r":"WorKer__","tw":["Norilsk"],"from":"Norilsk"}
+{"t":1797594656178,"type":"nation_leave","r":"WorKer__","na":["Soviet_Union"],"from":"Soviet_Union"}
