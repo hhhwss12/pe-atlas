@@ -9846,3 +9846,8 @@
 {"t":1797595255904,"type":"town_rank","r":"Qxh7","tw":["메롱시티"],"v":"행정관","v2":""}
 {"t":1797595255904,"type":"title","r":"Strawbemin","v":"&x&F&F&0&0&0&0&l베리","v2":""}
 {"t":1797595255904,"type":"town_move","r":"ttttttty1","tw":["남극점","나는_거지야"],"from":"남극점","to":"나는_거지야"}
+{"t":1797595855502,"type":"nation_enemy","na":["DOGE","Asgard"]}
+{"t":1797595855502,"type":"town_new","r":"ttttttty1","tw":["남극점"]}
+{"t":1797595855502,"type":"town_gone","tw":["나는_거지야"]}
+{"t":1797595855502,"type":"town_move","r":"ttttttty1","tw":["나는_거지야","남극점"],"from":"나는_거지야","to":"남극점"}
+{"t":1797595855502,"type":"nation_rank","r":"_FemmeSoule","na":["Soviet_Union"],"v":"부관","v2":""}
