@@ -9994,3 +9994,7 @@
 {"t":1797603055211,"type":"town_move","r":"VVEDD","tw":["The_Citadel","Spain"],"from":"The_Citadel","to":"Spain"}
 {"t":1797603055211,"type":"nation_rank","r":"VVEDD","na":["The_Covenant"],"v":"군인","v2":"PVP, 군인"}
 {"t":1797603055211,"type":"title","r":"VVEDD","v":"","v2":""}
+{"t":1797603655835,"type":"town_move","r":"GJ_504B","tw":["에세키보","Azure_Dem"],"from":"에세키보","to":"Azure_Dem"}
+{"t":1797603655835,"type":"title","r":"HyunHee24","v":"","v2":"&a현희"}
+{"t":1797603655835,"type":"title","r":"shinbal4","v":"&2&l신발","v2":""}
+{"t":1797603655835,"type":"resident_new","r":"_Fobi_","tw":["France"],"na":["The_Covenant"]}
