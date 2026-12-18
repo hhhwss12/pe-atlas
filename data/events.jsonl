@@ -9946,3 +9946,5 @@
 {"t":1797601855491,"type":"nation_move","r":"tjfxd","na":["곰국","The_Covenant"],"from":"곰국","to":"The_Covenant"}
 {"t":1797601855491,"type":"town_join","r":"_Heyste_","tw":["Azure_Dem"],"to":"Azure_Dem"}
 {"t":1797601855491,"type":"nation_join","r":"_Heyste_","na":["아르카디아"],"to":"아르카디아"}
+{"t":1797602455213,"type":"nation_rank","r":"dto3","na":["The_Arkelia"],"v":"PVP, 대신","v2":"PVP"}
+{"t":1797602455213,"type":"title","r":"The_wild_NaYoOn","v":"&3&l나윤 공주&f","v2":"&4 반포티 D-16"}
