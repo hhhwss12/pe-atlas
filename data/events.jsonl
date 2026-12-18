@@ -9697,3 +9697,8 @@
 {"t":1797583856001,"type":"title","r":"baemgin","v":"&#A0A9E2D&#A7CDF0E&#ADF1FEV","v2":"멍청이"}
 {"t":1797583856001,"type":"town_join","r":"enterike","tw":["DEATH_METAL"],"to":"DEATH_METAL"}
 {"t":1797583856001,"type":"nation_join","r":"enterike","na":["ONE_PIECE"],"to":"ONE_PIECE"}
+{"t":1797589255758,"type":"title","r":"Ag_DOGE","v":"&x&9&2&D&0&5&0&l도&x&D&9&E&B&3&7&l지","v2":"&a&l[시설 관리부]"}
+{"t":1797589255758,"type":"nation_rank","r":"gimbu618","na":["The_Arkelia"],"v":"대신, PVP","v2":"대신"}
+{"t":1797589255758,"type":"nation_rank","r":"jtjlovekim","na":["오스만제국"],"v":"PVP","v2":""}
+{"t":1797589255758,"type":"resident_new","r":"Oliver_010"}
+{"t":1797589255758,"type":"nation_rank","r":"shinbal4","na":["Soviet_Union"],"v":"군인, 대신, PVP","v2":"군인, 대신"}
