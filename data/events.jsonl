@@ -9888,3 +9888,13 @@
 {"t":1797598255066,"type":"nation_unenemy","na":["Argentina","하치노스"]}
 {"t":1797598255066,"type":"nation_rank","r":"Klyckz","na":["오스만제국"],"v":"PVP, 부관","v2":"PVP"}
 {"t":1797598255066,"type":"resident_new","r":"ksc0418"}
+{"t":1797598855235,"type":"nation_unenemy","na":["Affinity","에르디아_제국"]}
+{"t":1797598855235,"type":"nation_unenemy","na":["Affinity","조정"]}
+{"t":1797598855235,"type":"nation_unenemy","na":["곰국","대한"]}
+{"t":1797598855235,"type":"nation_unenemy","na":["대한","곰국"]}
+{"t":1797598855235,"type":"nation_unenemy","na":["에르디아_제국","Affinity"]}
+{"t":1797598855235,"type":"resident_new","r":"jay2016oliver"}
+{"t":1797598855235,"type":"town_join","r":"ksc0418","tw":["Vardheim"],"to":"Vardheim"}
+{"t":1797598855235,"type":"nation_join","r":"ksc0418","na":["Asgard"],"to":"Asgard"}
+{"t":1797598855235,"type":"title","r":"lnpg","v":"치순","v2":"카와"}
+{"t":1797598855235,"type":"nation_rank","r":"RTZ_Dangerous","na":["오스만제국"],"v":"PVP, 부관","v2":"PVP"}
