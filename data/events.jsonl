@@ -9856,3 +9856,9 @@
 {"t":1797596455029,"type":"town_rank","r":"R3xls","tw":["연의"],"v":"부시장","v2":""}
 {"t":1797596455029,"type":"title","r":"StokCity","v":"","v2":"&l우준"}
 {"t":1797596455029,"type":"resident_new","r":"SWZ1357"}
+{"t":1797597062500,"type":"nation_enemy","na":["Affinity","에르디아_제국"]}
+{"t":1797597062500,"type":"nation_enemy","na":["Affinity","조정"]}
+{"t":1797597062500,"type":"nation_enemy","na":["에르디아_제국","Affinity"]}
+{"t":1797597062500,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
+{"t":1797597062500,"type":"nation_enemy","na":["조정","Affinity"]}
+{"t":1797597062500,"type":"nation_rank","r":"TC_PAZ","na":["조정"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
