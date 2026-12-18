@@ -70196,6 +70196,14 @@
 "",
 ""
 ],
+"HexJx12":[
+"Novosibirsk",
+"Soviet_Union",
+"",
+"군인, PVP, 지휘관",
+"서준",
+""
+],
 "HexKa4":[
 "Salekhard",
 "Soviet_Union",
@@ -97293,11 +97301,11 @@
 ""
 ],
 "Klyckz":[
-"스프링필드령_시칠리아_식민지",
-"오스만제국",
+"모스크바",
+"소비에트_주권_공화국_연방",
 "",
-"PVP, 부관",
-"&6&l깔쌈한",
+"",
+"",
 ""
 ],
 "Klyczk":[
@@ -393588,14 +393596,6 @@
 "",
 ""
 ],
-"yevia":[
-"Novosibirsk",
-"Soviet_Union",
-"",
-"군인, PVP, 지휘관",
-"서준",
-""
-],
 "yewon__":[
 "",
 "",
@@ -402055,7 +402055,7 @@
 "Soviet_Union"
 ],
 "Novosibirsk":[
-"yevia",
+"HexJx12",
 "Soviet_Union"
 ],
 "Ohio":[

@@ -10022,3 +10022,8 @@
 {"t":1797606064964,"type":"town_join","r":"_h8_sk","tw":["메롱시티"],"to":"메롱시티"}
 {"t":1797606064964,"type":"nation_join","r":"_h8_sk","na":["사나이클럽"],"to":"사나이클럽"}
 {"t":1797606064964,"type":"title","r":"_h8_sk","v":"","v2":"&l현석"}
+{"t":1797606655250,"type":"town_mayor","tw":["Novosibirsk"],"from":"yevia","to":"HexJx12"}
+{"t":1797606655250,"type":"resident_new","r":"HexJx12","tw":["Novosibirsk"],"na":["Soviet_Union"]}
+{"t":1797606655250,"type":"town_move","r":"Klyckz","tw":["스프링필드령_시칠리아_식민지","모스크바"],"from":"스프링필드령_시칠리아_식민지","to":"모스크바"}
+{"t":1797606655250,"type":"nation_move","r":"Klyckz","na":["오스만제국","소비에트_주권_공화국_연방"],"from":"오스만제국","to":"소비에트_주권_공화국_연방"}
+{"t":1797606655250,"type":"title","r":"Klyckz","v":"","v2":""}
