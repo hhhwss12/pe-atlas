@@ -9587,3 +9587,4 @@
 {"t":1797556864488,"type":"town_move","r":"TEnnUCEO_","tw":["Alfheim","Los_Angeles"],"from":"Alfheim","to":"Los_Angeles"}
 {"t":1797556864488,"type":"nation_move","r":"TEnnUCEO_","na":["Asgard","U.S.A"],"from":"Asgard","to":"U.S.A"}
 {"t":1797556864488,"type":"nation_rank","r":"VexM1r","na":["Finland_Kingdom"],"v":"대신, PVP","v2":"대신"}
+{"t":1797557455744,"type":"resident_new","r":"Muse_486"}
