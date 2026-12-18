@@ -283,7 +283,7 @@
 "오스만제국":[
 "GamePlay1004",
 "로마_제국,오세아니아",
-"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국"
+"Soviet_Union,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국"
 ],
 "운하":[
 "NPC73",
@@ -20396,6 +20396,14 @@
 "",
 ""
 ],
+"BackGimchi":[
+"Cult",
+"아르카디아",
+"",
+"PVP",
+"",
+"오브"
+],
 "BackHo10":[
 "Salekhard",
 "Soviet_Union",
@@ -20451,14 +20459,6 @@
 "",
 "",
 ""
-],
-"Backinfame":[
-"Cult",
-"아르카디아",
-"",
-"PVP",
-"",
-"오브"
 ],
 "Backsansu12":[
 "",
@@ -70125,10 +70125,10 @@
 ""
 ],
 "Hex3unboi":[
-"Novosibirsk",
-"Soviet_Union",
-"부시장",
-"PVP, 부관",
+"에소스",
+"동로마_제국",
+"",
+"",
 "",
 ""
 ],

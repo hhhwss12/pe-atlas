@@ -10009,3 +10009,7 @@
 {"t":1797604855041,"type":"nation_join","r":"bom1ng","na":["소비에트_주권_공화국_연방"],"to":"소비에트_주권_공화국_연방"}
 {"t":1797604855041,"type":"town_move","r":"bxoe","tw":["에세키보","Azure_Dem"],"from":"에세키보","to":"Azure_Dem"}
 {"t":1797604855041,"type":"title","r":"EL_sann33","v":"&x&5&1&F&8&2&E조사병단","v2":"포포"}
+{"t":1797605455240,"type":"nation_unenemy","na":["오스만제국","The_Covenant"]}
+{"t":1797605455240,"type":"resident_new","r":"BackGimchi","tw":["Cult"],"na":["아르카디아"]}
+{"t":1797605455240,"type":"town_move","r":"Hex3unboi","tw":["Novosibirsk","에소스"],"from":"Novosibirsk","to":"에소스"}
+{"t":1797605455240,"type":"nation_move","r":"Hex3unboi","na":["Soviet_Union","동로마_제국"],"from":"Soviet_Union","to":"동로마_제국"}
