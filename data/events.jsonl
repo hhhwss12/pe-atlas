@@ -9837,3 +9837,12 @@
 {"t":1797594656178,"type":"title","r":"kmj05160516","v":"","v2":""}
 {"t":1797594656178,"type":"town_leave","r":"WorKer__","tw":["Norilsk"],"from":"Norilsk"}
 {"t":1797594656178,"type":"nation_leave","r":"WorKer__","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1797595255904,"type":"nation_enemy","na":["Argentina","하치노스"]}
+{"t":1797595255904,"type":"nation_enemy","na":["하치노스","Argentina"]}
+{"t":1797595255904,"type":"town_new","r":"ttttttty1","tw":["나는_거지야"]}
+{"t":1797595255904,"type":"town_gone","tw":["남극점"]}
+{"t":1797595255904,"type":"title","r":"55SS5_55S5S","v":"&5파브","v2":""}
+{"t":1797595255904,"type":"title","r":"BrainFullAccel_","v":"&#B1FFF6&l副總理","v2":"부총리"}
+{"t":1797595255904,"type":"town_rank","r":"Qxh7","tw":["메롱시티"],"v":"행정관","v2":""}
+{"t":1797595255904,"type":"title","r":"Strawbemin","v":"&x&F&F&0&0&0&0&l베리","v2":""}
+{"t":1797595255904,"type":"town_move","r":"ttttttty1","tw":["남극점","나는_거지야"],"from":"남극점","to":"나는_거지야"}
