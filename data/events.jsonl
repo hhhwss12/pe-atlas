@@ -10013,3 +10013,12 @@
 {"t":1797605455240,"type":"resident_new","r":"BackGimchi","tw":["Cult"],"na":["아르카디아"]}
 {"t":1797605455240,"type":"town_move","r":"Hex3unboi","tw":["Novosibirsk","에소스"],"from":"Novosibirsk","to":"에소스"}
 {"t":1797605455240,"type":"nation_move","r":"Hex3unboi","na":["Soviet_Union","동로마_제국"],"from":"Soviet_Union","to":"동로마_제국"}
+{"t":1797606064964,"type":"town_mayor","tw":["레벨리오"],"from":"EL_coco_Lover","to":"WTP_SSUN"}
+{"t":1797606064964,"type":"town_leave","r":"burgunkingg","tw":["버건"],"from":"버건"}
+{"t":1797606064964,"type":"town_join","r":"changminCK1234","tw":["Katanka"],"to":"Katanka"}
+{"t":1797606064964,"type":"nation_join","r":"changminCK1234","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797606064964,"type":"title","r":"HexKa4","v":"&x&5&F&0&0&0&0&l부총수","v2":""}
+{"t":1797606064964,"type":"town_rank","r":"WTP_SSUN","tw":["레벨리오"],"v":"","v2":"부시장"}
+{"t":1797606064964,"type":"town_join","r":"_h8_sk","tw":["메롱시티"],"to":"메롱시티"}
+{"t":1797606064964,"type":"nation_join","r":"_h8_sk","na":["사나이클럽"],"to":"사나이클럽"}
+{"t":1797606064964,"type":"title","r":"_h8_sk","v":"","v2":"&l현석"}
