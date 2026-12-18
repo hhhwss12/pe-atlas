@@ -9935,3 +9935,14 @@
 {"t":1797601264031,"type":"town_join","r":"SWZ1357","tw":["도서관"],"to":"도서관"}
 {"t":1797601264031,"type":"resident_new","r":"_Heyste_"}
 {"t":1797601264031,"type":"title","r":"__SHIFTAP","v":"포비","v2":""}
+{"t":1797601855491,"type":"town_move","r":"ASNR903","tw":["France","Spain"],"from":"France","to":"Spain"}
+{"t":1797601855491,"type":"nation_rank","r":"ASNR903","na":["The_Covenant"],"v":"","v2":"PVP"}
+{"t":1797601855491,"type":"town_move","r":"HexNw0","tw":["Norilsk","Katanka"],"from":"Norilsk","to":"Katanka"}
+{"t":1797601855491,"type":"nation_rank","r":"HexNw0","na":["Soviet_Union"],"v":"군인","v2":"군인, PVP, 대신, 보급관"}
+{"t":1797601855491,"type":"title","r":"HexNw0","v":"","v2":""}
+{"t":1797601855491,"type":"town_join","r":"I_love_youHeyste","tw":["Azure_Dem"],"to":"Azure_Dem"}
+{"t":1797601855491,"type":"nation_join","r":"I_love_youHeyste","na":["아르카디아"],"to":"아르카디아"}
+{"t":1797601855491,"type":"town_move","r":"tjfxd","tw":["유실상사","Spain"],"from":"유실상사","to":"Spain"}
+{"t":1797601855491,"type":"nation_move","r":"tjfxd","na":["곰국","The_Covenant"],"from":"곰국","to":"The_Covenant"}
+{"t":1797601855491,"type":"town_join","r":"_Heyste_","tw":["Azure_Dem"],"to":"Azure_Dem"}
+{"t":1797601855491,"type":"nation_join","r":"_Heyste_","na":["아르카디아"],"to":"아르카디아"}
