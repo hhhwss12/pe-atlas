@@ -9926,3 +9926,5 @@
 {"t":1797600055035,"type":"nation_rank","r":"gimbu618","na":["The_Arkelia"],"v":"PVP","v2":"대신, PVP"}
 {"t":1797600055035,"type":"town_rank","r":"_Run2","tw":["Balti"],"v":"부시장","v2":""}
 {"t":1797600055035,"type":"nation_rank","r":"_Run2","na":["The_Arkelia"],"v":"PVP, 대신","v2":"PVP"}
+{"t":1797600655226,"type":"nation_unenemy","na":["DOGE","Asgard"]}
+{"t":1797600655226,"type":"town_new","r":"SWZ1357","tw":["도서관"]}
