@@ -9694,3 +9694,6 @@
 {"t":1797582055994,"type":"title","r":"ZonMaTang","v":"","v2":""}
 {"t":1797582656311,"type":"resident_new","r":"enterike"}
 {"t":1797582656311,"type":"title","r":"gajiman23","v":"가지맨","v2":""}
+{"t":1797583856001,"type":"title","r":"baemgin","v":"&#A0A9E2D&#A7CDF0E&#ADF1FEV","v2":"멍청이"}
+{"t":1797583856001,"type":"town_join","r":"enterike","tw":["DEATH_METAL"],"to":"DEATH_METAL"}
+{"t":1797583856001,"type":"nation_join","r":"enterike","na":["ONE_PIECE"],"to":"ONE_PIECE"}
