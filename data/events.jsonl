@@ -9593,3 +9593,6 @@
 {"t":1797565255516,"type":"title","r":"Hang05121451","v":"<#A42424>おかしい&f","v2":"&2상병 6호봉"}
 {"t":1797565855708,"type":"nation_rank","r":"KR_UNDER","na":["백록제국"],"v":"PVP","v2":""}
 {"t":1797570656141,"type":"resident_new","r":"ppap_1299"}
+{"t":1797571864575,"type":"nation_rank","r":"eunhaso","na":["Affinity"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797571864575,"type":"town_join","r":"ppap_1299","tw":["알제리"],"to":"알제리"}
+{"t":1797571864575,"type":"nation_join","r":"ppap_1299","na":["로마_제국"],"to":"로마_제국"}
