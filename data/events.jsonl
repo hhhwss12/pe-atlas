@@ -9851,3 +9851,8 @@
 {"t":1797595855502,"type":"town_gone","tw":["나는_거지야"]}
 {"t":1797595855502,"type":"town_move","r":"ttttttty1","tw":["나는_거지야","남극점"],"from":"나는_거지야","to":"남극점"}
 {"t":1797595855502,"type":"nation_rank","r":"_FemmeSoule","na":["Soviet_Union"],"v":"부관","v2":""}
+{"t":1797596455029,"type":"nation_rank","r":"ohgame8521","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797596455029,"type":"title","r":"Qxh7","v":"","v2":"&l건우"}
+{"t":1797596455029,"type":"town_rank","r":"R3xls","tw":["연의"],"v":"부시장","v2":""}
+{"t":1797596455029,"type":"title","r":"StokCity","v":"","v2":"&l우준"}
+{"t":1797596455029,"type":"resident_new","r":"SWZ1357"}
