@@ -9797,3 +9797,12 @@
 {"t":1797591056154,"type":"town_join","r":"55SS5_55S5S","tw":["시드니"],"to":"시드니"}
 {"t":1797591056154,"type":"nation_join","r":"55SS5_55S5S","na":["오세아니아"],"to":"오세아니아"}
 {"t":1797591656277,"type":"nation_rank","r":"ruis09","na":["Iris"],"v":"PVP","v2":""}
+{"t":1797593465165,"type":"town_leave","r":"castella_era","tw":["Maria"],"from":"Maria"}
+{"t":1797593465165,"type":"nation_leave","r":"castella_era","na":["대한제국"],"from":"대한제국"}
+{"t":1797593465165,"type":"title","r":"castella_era","v":"","v2":""}
+{"t":1797593465165,"type":"resident_new","r":"GJ_504B"}
+{"t":1797593465165,"type":"town_leave","r":"WorKer__","tw":["마고특별시"],"from":"마고특별시"}
+{"t":1797593465165,"type":"nation_leave","r":"WorKer__","na":["조정"],"from":"조정"}
+{"t":1797593465165,"type":"town_join","r":"_FemmeSoule","tw":["Katanka"],"to":"Katanka"}
+{"t":1797593465165,"type":"nation_join","r":"_FemmeSoule","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797593465165,"type":"title","r":"_XIAvix","v":"{AA0000}&l바쿠","v2":""}
