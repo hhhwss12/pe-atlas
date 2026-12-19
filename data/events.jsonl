@@ -10435,3 +10435,15 @@
 {"t":1797680455415,"type":"nation_rank","r":"TC_Yustin","na":["조정"],"v":"대신, PVP","v2":"대신"}
 {"t":1797681055696,"type":"town_join","r":"dyddnr21","tw":["Alfheim"],"to":"Alfheim"}
 {"t":1797681055696,"type":"nation_join","r":"dyddnr21","na":["Asgard"],"to":"Asgard"}
+{"t":1797681655617,"type":"nation_enemy","na":["Argentina","하치노스"]}
+{"t":1797681655617,"type":"nation_enemy","na":["Asgard","백록제국"]}
+{"t":1797681655617,"type":"nation_enemy","na":["백록제국","Asgard"]}
+{"t":1797681655617,"type":"nation_enemy","na":["백록제국","DOGE"]}
+{"t":1797681655617,"type":"town_rank","r":"GodDaiwoong","tw":["Spain"],"v":"","v2":"부시장"}
+{"t":1797681655617,"type":"title","r":"Jdoldol","v":"","v2":"밥풀"}
+{"t":1797681655617,"type":"town_move","r":"LuS2","tw":["Spain","펭귄마을"],"from":"Spain","to":"펭귄마을"}
+{"t":1797681655617,"type":"nation_move","r":"LuS2","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
+{"t":1797681655617,"type":"title","r":"rhkgkrcnd","v":"&6&l과학충&f","v2":""}
+{"t":1797681655617,"type":"title","r":"TC_Yustin","v":"&#FFE023&l유스틴","v2":"&#900d0f&l[이조판서]"}
+{"t":1797681655617,"type":"nation_rank","r":"U_Turtle","na":["Finland_Kingdom"],"v":"PVP","v2":""}
+{"t":1797681655617,"type":"town_rank","r":"zupasusleep","tw":["Spain"],"v":"","v2":"부시장"}
