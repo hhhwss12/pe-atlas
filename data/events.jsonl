@@ -10286,3 +10286,7 @@
 {"t":1797660055311,"type":"resident_new","r":"1oveizblue"}
 {"t":1797660055311,"type":"nation_rank","r":"gaonkwon","na":["Asgard"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797660055311,"type":"resident_new","r":"nellasia"}
+{"t":1797660655290,"type":"town_join","r":"1oveizblue","tw":["Eloa"],"to":"Eloa"}
+{"t":1797660655290,"type":"nation_join","r":"1oveizblue","na":["Affinity"],"to":"Affinity"}
+{"t":1797660655290,"type":"town_join","r":"nellasia","tw":["Eloa"],"to":"Eloa"}
+{"t":1797660655290,"type":"nation_join","r":"nellasia","na":["Affinity"],"to":"Affinity"}
