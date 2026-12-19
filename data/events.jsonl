@@ -10290,3 +10290,5 @@
 {"t":1797660655290,"type":"nation_join","r":"1oveizblue","na":["Affinity"],"to":"Affinity"}
 {"t":1797660655290,"type":"town_join","r":"nellasia","tw":["Eloa"],"to":"Eloa"}
 {"t":1797660655290,"type":"nation_join","r":"nellasia","na":["Affinity"],"to":"Affinity"}
+{"t":1797661265071,"type":"title","r":"1oveizblue","v":"","v2":"파란"}
+{"t":1797661265071,"type":"title","r":"nellasia","v":"","v2":"넬라"}
