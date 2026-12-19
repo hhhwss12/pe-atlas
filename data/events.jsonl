@@ -10177,3 +10177,5 @@
 {"t":1797642062778,"type":"town_move","r":"_quao_","tw":["Spain","펭귄마을"],"from":"Spain","to":"펭귄마을"}
 {"t":1797642062778,"type":"nation_move","r":"_quao_","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
 {"t":1797642062778,"type":"title","r":"_quao_","v":"티라노","v2":""}
+{"t":1797642654862,"type":"title","r":"castella_era","v":"&8&l하루","v2":""}
+{"t":1797642654862,"type":"resident_new","r":"NyxA72"}
