@@ -10310,3 +10310,14 @@
 {"t":1797663055406,"type":"nation_leave","r":"TrRtaF","na":["오스만제국"],"from":"오스만제국"}
 {"t":1797663055406,"type":"title","r":"TrRtaF","v":"","v2":""}
 {"t":1797663055406,"type":"title","r":"z_____________","v":"zㅞzㅞ이~야","v2":""}
+{"t":1797663655207,"type":"town_leave","r":"Chengee","tw":["마왕성"],"from":"마왕성"}
+{"t":1797663655207,"type":"nation_leave","r":"Chengee","na":["몽골제국"],"from":"몽골제국"}
+{"t":1797663655207,"type":"title","r":"Chengee","v":"","v2":""}
+{"t":1797663655207,"type":"title","r":"Klyczk","v":"&c『 소련 장관회의 』 : &f","v2":"&a서누"}
+{"t":1797663655207,"type":"town_leave","r":"laspaopda","tw":["마왕성"],"from":"마왕성"}
+{"t":1797663655207,"type":"nation_leave","r":"laspaopda","na":["몽골제국"],"from":"몽골제국"}
+{"t":1797663655207,"type":"town_join","r":"mn55","tw":["Poland"],"to":"Poland"}
+{"t":1797663655207,"type":"nation_join","r":"mn55","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1797663655207,"type":"town_leave","r":"pandamusic0831","tw":["마왕성"],"from":"마왕성"}
+{"t":1797663655207,"type":"nation_leave","r":"pandamusic0831","na":["몽골제국"],"from":"몽골제국"}
+{"t":1797663655207,"type":"title","r":"pandamusic0831","v":"","v2":""}
