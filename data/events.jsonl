@@ -10279,3 +10279,7 @@
 {"t":1797658255428,"type":"town_leave","r":"remine_","tw":["모스크바"],"from":"모스크바"}
 {"t":1797658255428,"type":"nation_leave","r":"remine_","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
 {"t":1797658255428,"type":"title","r":"remine_","v":"","v2":""}
+{"t":1797659455145,"type":"town_leave","r":"StevenJinLee","tw":["Brasilia"],"from":"Brasilia"}
+{"t":1797659455145,"type":"nation_leave","r":"StevenJinLee","na":["아르카디아"],"from":"아르카디아"}
+{"t":1797659455145,"type":"title","r":"StevenJinLee","v":"","v2":""}
+{"t":1797659455145,"type":"title","r":"_KIUU","v":"&4&l국회의장","v2":""}
