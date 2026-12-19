@@ -10258,3 +10258,8 @@
 {"t":1797654655172,"type":"resident_new","r":"cho_siyun"}
 {"t":1797654655172,"type":"title","r":"KOAS2","v":"&x&1&E&2&3&9&F&l아&x&3&9&3&1&C&D&l스","v2":"&5&l앙카라망령"}
 {"t":1797654655172,"type":"title","r":"_Uracil","v":"<#A42424>おかしい&f","v2":"김김진진우우"}
+{"t":1797655255382,"type":"town_join","r":"cho_siyun","tw":["헤자즈"],"to":"헤자즈"}
+{"t":1797655255382,"type":"nation_join","r":"cho_siyun","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797655255382,"type":"title","r":"cho_siyun","v":"&f&l리키","v2":""}
+{"t":1797655255382,"type":"town_join","r":"SNgengs24","tw":["마을"],"to":"마을"}
+{"t":1797655255382,"type":"nation_join","r":"SNgengs24","na":["국가"],"to":"국가"}
