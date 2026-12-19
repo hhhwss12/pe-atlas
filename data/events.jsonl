@@ -10352,3 +10352,6 @@
 {"t":1797669655519,"type":"nation_leave","r":"ansorely","na":["하치노스"],"from":"하치노스"}
 {"t":1797669655519,"type":"title","r":"ansorely","v":"","v2":""}
 {"t":1797670255238,"type":"resident_new","r":"ESC_DRG","tw":["Stellive"],"na":["아르텔_학장국"]}
+{"t":1797670855724,"type":"town_move","r":"rhkgkrcnd","tw":["Panamá","사하라"],"from":"Panamá","to":"사하라"}
+{"t":1797670855724,"type":"nation_move","r":"rhkgkrcnd","na":["파나마_공화국","로마_제국"],"from":"파나마_공화국","to":"로마_제국"}
+{"t":1797670855724,"type":"title","r":"rhkgkrcnd","v":"","v2":""}
