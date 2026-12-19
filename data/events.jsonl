@@ -10368,3 +10368,10 @@
 {"t":1797672655573,"type":"nation_leave","r":"wwithh","na":["몽골제국"],"from":"몽골제국"}
 {"t":1797672655573,"type":"title","r":"wwithh","v":"","v2":""}
 {"t":1797674455672,"type":"resident_new","r":"Mealhpe"}
+{"t":1797675655635,"type":"nation_enemy","na":["로마_제국","에르디아_제국"]}
+{"t":1797675655635,"type":"nation_enemy","na":["로마_제국","조정"]}
+{"t":1797675655635,"type":"nation_enemy","na":["에르디아_제국","로마_제국"]}
+{"t":1797675655635,"type":"nation_enemy","na":["조정","로마_제국"]}
+{"t":1797675655635,"type":"nation_enemy","na":["조정","오스만제국"]}
+{"t":1797675655635,"type":"resident_new","r":"shimyejoon"}
+{"t":1797675655635,"type":"resident_new","r":"Us0u_0311"}
