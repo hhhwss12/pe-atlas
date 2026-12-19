@@ -10184,3 +10184,9 @@
 {"t":1797644455467,"type":"nation_join","r":"Imgay_han","na":["Asgard"],"to":"Asgard"}
 {"t":1797644455467,"type":"town_join","r":"NyxA72","tw":["Alfheim"],"to":"Alfheim"}
 {"t":1797644455467,"type":"nation_join","r":"NyxA72","na":["Asgard"],"to":"Asgard"}
+{"t":1797645055370,"type":"town_move","r":"Korea_1004","tw":["Katanka","Novosibirsk"],"from":"Katanka","to":"Novosibirsk"}
+{"t":1797645055370,"type":"nation_rank","r":"Korea_1004","na":["Soviet_Union"],"v":"","v2":"PVP"}
+{"t":1797645055370,"type":"title","r":"Korea_1004","v":"","v2":""}
+{"t":1797645055370,"type":"town_leave","r":"sunhappy1313","tw":["COIN"],"from":"COIN"}
+{"t":1797645055370,"type":"nation_leave","r":"sunhappy1313","na":["DOGE"],"from":"DOGE"}
+{"t":1797645055370,"type":"title","r":"sunhappy1313","v":"","v2":""}
