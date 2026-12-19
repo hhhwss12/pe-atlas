@@ -93,7 +93,7 @@
 "Soviet_Union":[
 "HexWrx2",
 "The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"대한"
+"ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국"
 ],
 "The_Arkelia":[
 "gimbu618",
@@ -103,7 +103,7 @@
 "The_Covenant":[
 "Ludwig_H",
 "Soviet_Union,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"대한,대한제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국"
+"대한제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국"
 ],
 "U.S.A":[
 "White_lyxxng",
@@ -173,7 +173,7 @@
 "대한":[
 "htla",
 "아르텔_학장국",
-"ONE_PIECE,Persian_Empire,The_Covenant,대한제국,로마_제국,몽골제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
+"ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
 ],
 "대한제국":[
 "_KIUU",
@@ -213,7 +213,7 @@
 "몽골제국":[
 "ME_hillgeem",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국",
-"대한,아르텔_학장국"
+""
 ],
 "무역":[
 "NPC143",
@@ -38655,7 +38655,7 @@
 ""
 ],
 "DRDRAG007":[
-"",
+"설월촌",
 "",
 "",
 "",
@@ -402751,6 +402751,10 @@
 "상해":[
 "vincezzz",
 "대한"
+],
+"설월촌":[
+"DRDRAG007",
+""
 ],
 "성우라이칸":[
 "CorkShuriken",
