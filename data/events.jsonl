@@ -10180,3 +10180,7 @@
 {"t":1797642654862,"type":"title","r":"castella_era","v":"&8&l하루","v2":""}
 {"t":1797642654862,"type":"resident_new","r":"NyxA72"}
 {"t":1797643855014,"type":"resident_new","r":"Imgay_han"}
+{"t":1797644455467,"type":"town_join","r":"Imgay_han","tw":["Alfheim"],"to":"Alfheim"}
+{"t":1797644455467,"type":"nation_join","r":"Imgay_han","na":["Asgard"],"to":"Asgard"}
+{"t":1797644455467,"type":"town_join","r":"NyxA72","tw":["Alfheim"],"to":"Alfheim"}
+{"t":1797644455467,"type":"nation_join","r":"NyxA72","na":["Asgard"],"to":"Asgard"}
