@@ -10321,3 +10321,8 @@
 {"t":1797663655207,"type":"town_leave","r":"pandamusic0831","tw":["마왕성"],"from":"마왕성"}
 {"t":1797663655207,"type":"nation_leave","r":"pandamusic0831","na":["몽골제국"],"from":"몽골제국"}
 {"t":1797663655207,"type":"title","r":"pandamusic0831","v":"","v2":""}
+{"t":1797664255845,"type":"town_rank","r":"IskraXin","tw":["Poland"],"v":"사무관, 부시장","v2":"사무관"}
+{"t":1797664255845,"type":"town_join","r":"Kh4xl","tw":["노보로시스크"],"to":"노보로시스크"}
+{"t":1797664255845,"type":"nation_join","r":"Kh4xl","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797664255845,"type":"resident_new","r":"pctic"}
+{"t":1797664255845,"type":"nation_rank","r":"Roland_00","na":["파나마_공화국"],"v":"PVP","v2":""}
