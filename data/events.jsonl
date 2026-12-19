@@ -10475,3 +10475,8 @@
 {"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","몽골제국"]}
 {"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","아르텔_학장국"]}
 {"t":1797683463393,"type":"resident_new","r":"TenuousBowl6988"}
+{"t":1797684055409,"type":"nation_enemy","na":["U.S.A","백록제국"]}
+{"t":1797684055409,"type":"nation_enemy","na":["아르텔_학장국","백록제국"]}
+{"t":1797684055409,"type":"nation_unenemy","na":["로마_제국","소비에트_주권_공화국_연방"]}
+{"t":1797684055409,"type":"resident_new","r":"BumperBobcat685"}
+{"t":1797684055409,"type":"nation_rank","r":"Healia_","na":["The_Covenant"],"v":"PVP, 부관","v2":"PVP"}
