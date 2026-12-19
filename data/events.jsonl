@@ -10715,3 +10715,10 @@
 {"t":1797692456041,"type":"town_move","r":"ybxn2","tw":["리비아","프리토리아"],"from":"리비아","to":"프리토리아"}
 {"t":1797692456041,"type":"nation_rank","r":"ybxn2","na":["로마_제국"],"v":"군인","v2":"군인, PVP"}
 {"t":1797692456041,"type":"title","r":"ybxn2","v":"","v2":""}
+{"t":1797693055671,"type":"town_mayor","tw":["백운군관구"],"from":"TC_Yustin","to":"Junbang_Rotation"}
+{"t":1797693055671,"type":"town_move","r":"HexKa4","tw":["Salekhard","Dream"],"from":"Salekhard","to":"Dream"}
+{"t":1797693055671,"type":"nation_move","r":"HexKa4","na":["Soviet_Union","Iris"],"from":"Soviet_Union","to":"Iris"}
+{"t":1797693055671,"type":"title","r":"HexKa4","v":"","v2":""}
+{"t":1797693055671,"type":"town_move","r":"TC_Yustin","tw":["백운군관구","오로라"],"from":"백운군관구","to":"오로라"}
+{"t":1797693055671,"type":"nation_move","r":"TC_Yustin","na":["조정","하치노스"],"from":"조정","to":"하치노스"}
+{"t":1797693055671,"type":"title","r":"TC_Yustin","v":"","v2":""}
