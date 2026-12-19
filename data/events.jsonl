@@ -10512,3 +10512,10 @@
 {"t":1797685255817,"type":"title","r":"StevenJinLee","v":"&f&l진","v2":""}
 {"t":1797685255817,"type":"nation_rank","r":"St_SkAnsootbul92","na":["Finland_Kingdom"],"v":"PVP","v2":""}
 {"t":1797685255817,"type":"title","r":"Yunsul_0514","v":"&f&l스톤","v2":""}
+{"t":1797685855486,"type":"nation_unenemy","na":["인도_제국","오스만제국"]}
+{"t":1797685855486,"type":"title","r":"Ag_ronnew","v":"&x&b&1&d&6&f&f&l론&x&8&5&c&4&f&f&l뉴","v2":"[행정부 비서실장]"}
+{"t":1797685855486,"type":"title","r":"Hanbora","v":"{DCC4FF}&l후작(侯爵)","v2":"&x5&F&6&B&9&F&lAJin"}
+{"t":1797685855486,"type":"town_leave","r":"NomarlHuman","tw":["마고특별시"],"from":"마고특별시"}
+{"t":1797685855486,"type":"nation_leave","r":"NomarlHuman","na":["조정"],"from":"조정"}
+{"t":1797685855486,"type":"title","r":"NomarlHuman","v":"","v2":""}
+{"t":1797685855486,"type":"title","r":"oumin0011","v":"오페라","v2":""}
