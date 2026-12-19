@@ -10355,3 +10355,6 @@
 {"t":1797670855724,"type":"town_move","r":"rhkgkrcnd","tw":["Panamá","사하라"],"from":"Panamá","to":"사하라"}
 {"t":1797670855724,"type":"nation_move","r":"rhkgkrcnd","na":["파나마_공화국","로마_제국"],"from":"파나마_공화국","to":"로마_제국"}
 {"t":1797670855724,"type":"title","r":"rhkgkrcnd","v":"","v2":""}
+{"t":1797671455370,"type":"nation_unenemy","na":["ONE_PIECE","소비에트_주권_공화국_연방"]}
+{"t":1797671455370,"type":"nation_unenemy","na":["ONE_PIECE","오세아니아"]}
+{"t":1797671455370,"type":"nation_rank","r":"HexJx12","na":["Soviet_Union"],"v":"군인, PVP, 지휘관, 부관","v2":"군인, PVP, 지휘관"}
