@@ -10344,3 +10344,5 @@
 {"t":1797667855324,"type":"nation_enemy","na":["ONE_PIECE","소비에트_주권_공화국_연방"]}
 {"t":1797667855324,"type":"nation_enemy","na":["ONE_PIECE","오세아니아"]}
 {"t":1797667855324,"type":"title","r":"TC_dlsuddn","v":"&#3D1FA4&l티루","v2":""}
+{"t":1797668455296,"type":"nation_rank","r":"hylyn0","na":["조정"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797668455296,"type":"town_rank","r":"Us3_","tw":["백야"],"v":"부시장","v2":""}
