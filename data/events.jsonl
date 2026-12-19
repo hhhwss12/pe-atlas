@@ -10194,3 +10194,6 @@
 {"t":1797645655152,"type":"town_join","r":"sunhappy1313","tw":["Spain"],"to":"Spain"}
 {"t":1797645655152,"type":"nation_join","r":"sunhappy1313","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1797646255354,"type":"town_rank","r":"Us3_","tw":["백야"],"v":"","v2":"부시장"}
+{"t":1797646855043,"type":"title","r":"Happydragon777","v":"&l행드&r","v2":""}
+{"t":1797646855043,"type":"town_rank","r":"Muse_486","tw":["헤자즈"],"v":"행정관","v2":""}
+{"t":1797646855043,"type":"resident_new","r":"oxen0"}
