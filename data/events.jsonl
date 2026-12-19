@@ -10190,3 +10190,6 @@
 {"t":1797645055370,"type":"town_leave","r":"sunhappy1313","tw":["COIN"],"from":"COIN"}
 {"t":1797645055370,"type":"nation_leave","r":"sunhappy1313","na":["DOGE"],"from":"DOGE"}
 {"t":1797645055370,"type":"title","r":"sunhappy1313","v":"","v2":""}
+{"t":1797645655152,"type":"nation_rank","r":"Happydragon777","na":["오세아니아"],"v":"군인, PVP","v2":""}
+{"t":1797645655152,"type":"town_join","r":"sunhappy1313","tw":["Spain"],"to":"Spain"}
+{"t":1797645655152,"type":"nation_join","r":"sunhappy1313","na":["The_Covenant"],"to":"The_Covenant"}
