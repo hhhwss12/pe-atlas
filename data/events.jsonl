@@ -10247,3 +10247,7 @@
 {"t":1797650455252,"type":"nation_rank","r":"mangsick","na":["소비에트_주권_공화국_연방"],"v":"PVP","v2":""}
 {"t":1797652855293,"type":"town_join","r":"_Uracil","tw":["Spain"],"to":"Spain"}
 {"t":1797652855293,"type":"nation_join","r":"_Uracil","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1797653455267,"type":"nation_unenemy","na":["조정","Affinity"]}
+{"t":1797653455267,"type":"title","r":"FiveSign2009603","v":"&6&l우니터&f","v2":"&5&l모모팬클럽"}
+{"t":1797653455267,"type":"title","r":"St_Taehyun","v":"&#DCF7FF&l함&#A1E4FF&l태&#6BCCF3&l현","v2":""}
+{"t":1797653455267,"type":"title","r":"The_wild_NaYoOn","v":"&#8BC2FF&l김&#6891FF&l나&#8078FF&l윤","v2":"&#FF0000&l반포티 D-13"}
