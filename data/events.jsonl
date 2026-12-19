@@ -10265,3 +10265,9 @@
 {"t":1797655255382,"type":"nation_join","r":"SNgengs24","na":["국가"],"to":"국가"}
 {"t":1797655862362,"type":"title","r":"Glo_T","v":"잘 생긴 유대 남자","v2":"&2&l새마을"}
 {"t":1797655862362,"type":"nation_rank","r":"Klyckz","na":["소비에트_주권_공화국_연방"],"v":"대신","v2":""}
+{"t":1797657655157,"type":"nation_leader","na":["Dev"],"from":"aceda8","to":"Oneper34_"}
+{"t":1797657655157,"type":"town_mayor","tw":["Dev_Island"],"from":"aceda8","to":"Oneper34_"}
+{"t":1797657655157,"type":"nation_rank","r":"0Violetwizard0","na":["멕시코"],"v":"PVP, 군인","v2":"PVP, 군인, 대신"}
+{"t":1797657655157,"type":"nation_rank","r":"gam_gual","na":["멕시코"],"v":"PVP","v2":"PVP, 대신"}
+{"t":1797657655157,"type":"nation_rank","r":"J00B1","na":["멕시코"],"v":"","v2":"PVP, 군인"}
+{"t":1797657655157,"type":"resident_new","r":"remine_","tw":["모스크바"],"na":["소비에트_주권_공화국_연방"]}
