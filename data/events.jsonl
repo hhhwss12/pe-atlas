@@ -10341,3 +10341,6 @@
 {"t":1797666655968,"type":"title","r":"Korea_1004","v":"러비","v2":""}
 {"t":1797666655968,"type":"nation_rank","r":"Szoboszlaii","na":["고독한_황제펭귄왕국"],"v":"군인, PVP","v2":"군인"}
 {"t":1797667255361,"type":"nation_rank","r":"Safe_of_PJH","na":["파나마_공화국"],"v":"PVP","v2":""}
+{"t":1797667855324,"type":"nation_enemy","na":["ONE_PIECE","소비에트_주권_공화국_연방"]}
+{"t":1797667855324,"type":"nation_enemy","na":["ONE_PIECE","오세아니아"]}
+{"t":1797667855324,"type":"title","r":"TC_dlsuddn","v":"&#3D1FA4&l티루","v2":""}
