@@ -10333,3 +10333,7 @@
 {"t":1797664855520,"type":"town_move","r":"_h8_sk","tw":["메롱시티","TT"],"from":"메롱시티","to":"TT"}
 {"t":1797664855520,"type":"nation_leave","r":"_h8_sk","na":["사나이클럽"],"from":"사나이클럽"}
 {"t":1797664855520,"type":"title","r":"_h8_sk","v":"","v2":""}
+{"t":1797666055887,"type":"town_rank","r":"Nayoontree","tw":["사하라"],"v":"행정관","v2":""}
+{"t":1797666055887,"type":"town_join","r":"ZonMaTang","tw":["Oregon"],"to":"Oregon"}
+{"t":1797666055887,"type":"nation_join","r":"ZonMaTang","na":["U.S.A"],"to":"U.S.A"}
+{"t":1797666055887,"type":"title","r":"ZonMaTang","v":"&7칠공","v2":""}
