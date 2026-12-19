@@ -10242,3 +10242,5 @@
 {"t":1797647455217,"type":"town_move","r":"_woooow_","tw":["쌀숭이_치밀제이","필리핀"],"from":"쌀숭이_치밀제이","to":"필리핀"}
 {"t":1797648064675,"type":"resident_new","r":"Spear_Master_"}
 {"t":1797649255213,"type":"resident_new","r":"RusichSKY"}
+{"t":1797649855797,"type":"town_rank","r":"cpvp_Sun","tw":["홍콩"],"v":"부시장","v2":""}
+{"t":1797649855797,"type":"title","r":"Hex3unboi","v":"","v2":"훈이"}
