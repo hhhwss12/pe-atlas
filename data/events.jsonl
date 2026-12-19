@@ -10413,3 +10413,6 @@
 {"t":1797678055552,"type":"nation_rank","r":"Swarp","na":["아르카디아"],"v":"PVP","v2":""}
 {"t":1797678055552,"type":"town_join","r":"Yunsul_0514","tw":["Helsinki"],"to":"Helsinki"}
 {"t":1797678055552,"type":"nation_join","r":"Yunsul_0514","na":["Finland_Kingdom"],"to":"Finland_Kingdom"}
+{"t":1797678655340,"type":"town_leave","r":"gosox","tw":["Edo[江戸]"],"from":"Edo[江戸]"}
+{"t":1797678655340,"type":"nation_leave","r":"gosox","na":["일본"],"from":"일본"}
+{"t":1797678655340,"type":"title","r":"gosox","v":"","v2":""}
