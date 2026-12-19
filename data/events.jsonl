@@ -10283,3 +10283,6 @@
 {"t":1797659455145,"type":"nation_leave","r":"StevenJinLee","na":["아르카디아"],"from":"아르카디아"}
 {"t":1797659455145,"type":"title","r":"StevenJinLee","v":"","v2":""}
 {"t":1797659455145,"type":"title","r":"_KIUU","v":"&4&l국회의장","v2":""}
+{"t":1797660055311,"type":"resident_new","r":"1oveizblue"}
+{"t":1797660055311,"type":"nation_rank","r":"gaonkwon","na":["Asgard"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797660055311,"type":"resident_new","r":"nellasia"}
