@@ -10462,3 +10462,16 @@
 {"t":1797682855514,"type":"nation_enemy","na":["아르텔_학장국","DOGE"]}
 {"t":1797682855514,"type":"nation_unenemy","na":["로마_제국","Soviet_Union"]}
 {"t":1797682855514,"type":"nation_unenemy","na":["로마_제국","대영제국"]}
+{"t":1797683463393,"type":"nation_enemy","na":["U.S.A","DOGE"]}
+{"t":1797683463393,"type":"nation_enemy","na":["소비에트_주권_공화국_연방","로마_제국"]}
+{"t":1797683463393,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
+{"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","Soviet_Union"]}
+{"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","The_Covenant"]}
+{"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","U.S.A"]}
+{"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","UK_Canada"]}
+{"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","UK_Reino_Bolivar"]}
+{"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","대영제국"]}
+{"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","대한"]}
+{"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","몽골제국"]}
+{"t":1797683463393,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","아르텔_학장국"]}
+{"t":1797683463393,"type":"resident_new","r":"TenuousBowl6988"}
