@@ -10427,3 +10427,9 @@
 {"t":1797679265315,"type":"resident_new","r":"Yxlwn","tw":["France"],"na":["The_Covenant"]}
 {"t":1797679855694,"type":"town_join","r":"Kimjihoo2","tw":["Chile"],"to":"Chile"}
 {"t":1797679855694,"type":"nation_join","r":"Kimjihoo2","na":["UK_Reino_Bolivar"],"to":"UK_Reino_Bolivar"}
+{"t":1797680455415,"type":"nation_rank","r":"Dragon_GaRi","na":["UK_Reino_Bolivar"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797680455415,"type":"town_leave","r":"dyddnr21","tw":["아이슬란드"],"from":"아이슬란드"}
+{"t":1797680455415,"type":"nation_leave","r":"dyddnr21","na":["대영제국"],"from":"대영제국"}
+{"t":1797680455415,"type":"title","r":"dyddnr21","v":"","v2":""}
+{"t":1797680455415,"type":"nation_rank","r":"NL_Ahnadle0401","na":["New_London"],"v":"PVP","v2":""}
+{"t":1797680455415,"type":"nation_rank","r":"TC_Yustin","na":["조정"],"v":"대신, PVP","v2":"대신"}
