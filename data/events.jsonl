@@ -10404,3 +10404,12 @@
 {"t":1797677455332,"type":"town_leave","r":"Yunsul_0514","tw":["Brasilia"],"from":"Brasilia"}
 {"t":1797677455332,"type":"nation_leave","r":"Yunsul_0514","na":["아르카디아"],"from":"아르카디아"}
 {"t":1797677455332,"type":"title","r":"Yunsul_0514","v":"","v2":""}
+{"t":1797678055552,"type":"title","r":"brxvccxv","v":"&3&l공소권","v2":""}
+{"t":1797678055552,"type":"nation_rank","r":"Geno_sans2","na":["New_London"],"v":"PVP","v2":""}
+{"t":1797678055552,"type":"title","r":"Glo_T","v":"&6&l근로티","v2":"&2&l새마을"}
+{"t":1797678055552,"type":"nation_rank","r":"NL_Aiden1o28","na":["New_London"],"v":"PVP","v2":""}
+{"t":1797678055552,"type":"title","r":"PizzaKingDoni","v":"&3 도니","v2":"&3 피자3판먹음"}
+{"t":1797678055552,"type":"resident_new","r":"snoopy6788"}
+{"t":1797678055552,"type":"nation_rank","r":"Swarp","na":["아르카디아"],"v":"PVP","v2":""}
+{"t":1797678055552,"type":"town_join","r":"Yunsul_0514","tw":["Helsinki"],"to":"Helsinki"}
+{"t":1797678055552,"type":"nation_join","r":"Yunsul_0514","na":["Finland_Kingdom"],"to":"Finland_Kingdom"}
