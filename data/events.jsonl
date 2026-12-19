@@ -10337,3 +10337,6 @@
 {"t":1797666055887,"type":"town_join","r":"ZonMaTang","tw":["Oregon"],"to":"Oregon"}
 {"t":1797666055887,"type":"nation_join","r":"ZonMaTang","na":["U.S.A"],"to":"U.S.A"}
 {"t":1797666055887,"type":"title","r":"ZonMaTang","v":"&7칠공","v2":""}
+{"t":1797666655968,"type":"title","r":"hyeontae12","v":"&b현태","v2":""}
+{"t":1797666655968,"type":"title","r":"Korea_1004","v":"러비","v2":""}
+{"t":1797666655968,"type":"nation_rank","r":"Szoboszlaii","na":["고독한_황제펭귄왕국"],"v":"군인, PVP","v2":"군인"}
