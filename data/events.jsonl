@@ -10348,3 +10348,6 @@
 {"t":1797668455296,"type":"town_rank","r":"Us3_","tw":["백야"],"v":"부시장","v2":""}
 {"t":1797669080837,"type":"town_rank","r":"rkfl88","tw":["부에노스아이레스"],"v":"부시장","v2":""}
 {"t":1797669080837,"type":"nation_rank","r":"rkfl88","na":["UK_Reino_Bolivar"],"v":"PVP","v2":""}
+{"t":1797669655519,"type":"town_leave","r":"ansorely","tw":["오로라"],"from":"오로라"}
+{"t":1797669655519,"type":"nation_leave","r":"ansorely","na":["하치노스"],"from":"하치노스"}
+{"t":1797669655519,"type":"title","r":"ansorely","v":"","v2":""}
