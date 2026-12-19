@@ -10433,3 +10433,5 @@
 {"t":1797680455415,"type":"title","r":"dyddnr21","v":"","v2":""}
 {"t":1797680455415,"type":"nation_rank","r":"NL_Ahnadle0401","na":["New_London"],"v":"PVP","v2":""}
 {"t":1797680455415,"type":"nation_rank","r":"TC_Yustin","na":["조정"],"v":"대신, PVP","v2":"대신"}
+{"t":1797681055696,"type":"town_join","r":"dyddnr21","tw":["Alfheim"],"to":"Alfheim"}
+{"t":1797681055696,"type":"nation_join","r":"dyddnr21","na":["Asgard"],"to":"Asgard"}
