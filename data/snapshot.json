@@ -103,7 +103,7 @@
 "U.S.A":[
 "White_lyxxng",
 "Soviet_Union,The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
+"Asgard,ONE_PIECE,Persian_Empire,대한제국,동로마_제국,로마_제국,소비에트_주권_공화국_연방,오세아니아,오스만제국,인도_제국"
 ],
 "UK_Canada":[
 "WFD_Leon_yumi",
@@ -188,12 +188,12 @@
 "러시아_제국":[
 "22ow",
 "이스라엘",
-""
+"오스만제국"
 ],
 "로마_제국":[
 "RM_dugary",
 "오세아니아,오스만제국",
-"Soviet_Union,The_Covenant,U.S.A,대영제국"
+"The_Covenant,U.S.A,소비에트_주권_공화국_연방"
 ],
 "로마제국[Βασιλεία_Ῥωμαίων]":[
 "Baudouin__IV",
@@ -268,7 +268,7 @@
 "아르텔_학장국":[
 "FT_IGLOO",
 "대한",
-"Persian_Empire,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
+"Asgard,DOGE,Persian_Empire,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
 ],
 "에르디아_제국":[
 "EL_sann55",
