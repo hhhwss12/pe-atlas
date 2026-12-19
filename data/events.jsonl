@@ -10519,3 +10519,6 @@
 {"t":1797685855486,"type":"nation_leave","r":"NomarlHuman","na":["조정"],"from":"조정"}
 {"t":1797685855486,"type":"title","r":"NomarlHuman","v":"","v2":""}
 {"t":1797685855486,"type":"title","r":"oumin0011","v":"오페라","v2":""}
+{"t":1797686455794,"type":"nation_rank","r":"CasotiId","na":["The_Arkelia"],"v":"PVP, 부관","v2":"PVP"}
+{"t":1797686455794,"type":"nation_rank","r":"dto3","na":["The_Arkelia"],"v":"PVP, 대신, 부관","v2":"PVP, 대신"}
+{"t":1797686455794,"type":"nation_rank","r":"vdg230","na":["Iris"],"v":"PVP, 군인, 대신","v2":"PVP, 군인"}
