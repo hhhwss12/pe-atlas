@@ -10104,3 +10104,76 @@
 {"t":1797608455272,"type":"nation_rank","r":"z_____________","na":["이스라엘"],"v":"군인, PVP, 대신, 총리","v2":"군인, PVP, 대신"}
 {"t":1797608455272,"type":"town_join","r":"__Baekho","tw":["New_Sealand"],"to":"New_Sealand"}
 {"t":1797608455272,"type":"nation_join","r":"__Baekho","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1797642062778,"type":"nation_new","r":"idontknowthats","na":["고독한_황제펭귄왕국"]}
+{"t":1797642062778,"type":"nation_leader","na":["이스라엘"],"from":"Glo_T","to":"kimdongja"}
+{"t":1797642062778,"type":"nation_ally","na":["러시아_제국","이스라엘"]}
+{"t":1797642062778,"type":"nation_enemy","na":["오스만제국","The_Covenant"]}
+{"t":1797642062778,"type":"town_new","tw":["."]}
+{"t":1797642062778,"type":"town_new","r":"NPC160","tw":["보급소"],"na":["무역"]}
+{"t":1797642062778,"type":"town_new","r":"idontknowthats","tw":["펭귄마을"],"na":["고독한_황제펭귄왕국"]}
+{"t":1797642062778,"type":"town_mayor","tw":["한옥마을"],"from":"Corocok","to":"Jisungping11"}
+{"t":1797642062778,"type":"town_move","r":"1Drox","tw":["Spain","펭귄마을"],"from":"Spain","to":"펭귄마을"}
+{"t":1797642062778,"type":"nation_move","r":"1Drox","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
+{"t":1797642062778,"type":"title","r":"1Drox","v":"뽀득뽀득","v2":""}
+{"t":1797642062778,"type":"resident_new","r":"aS2o","tw":["펭귄마을"],"na":["고독한_황제펭귄왕국"]}
+{"t":1797642062778,"type":"town_move","r":"bariwanda07","tw":["Spain","펭귄마을"],"from":"Spain","to":"펭귄마을"}
+{"t":1797642062778,"type":"nation_move","r":"bariwanda07","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
+{"t":1797642062778,"type":"title","r":"bariwanda07","v":"쌀숭이","v2":""}
+{"t":1797642062778,"type":"title","r":"bom1ng","v":"","v2":"&a보밍"}
+{"t":1797642062778,"type":"town_join","r":"castella_era","tw":["Norilsk"],"to":"Norilsk"}
+{"t":1797642062778,"type":"nation_join","r":"castella_era","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797642062778,"type":"town_move","r":"changminCK1234","tw":["Katanka","Chile"],"from":"Katanka","to":"Chile"}
+{"t":1797642062778,"type":"nation_move","r":"changminCK1234","na":["Soviet_Union","UK_Reino_Bolivar"],"from":"Soviet_Union","to":"UK_Reino_Bolivar"}
+{"t":1797642062778,"type":"title","r":"changminCK1234","v":"","v2":"창문"}
+{"t":1797642062778,"type":"title","r":"Cla_77","v":"{DCC4FF}&l클라","v2":"&l복실이"}
+{"t":1797642062778,"type":"nation_rank","r":"dnflqq112","na":["백록제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1797642062778,"type":"nation_rank","r":"GamePlay1004","na":["오스만제국"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
+{"t":1797642062778,"type":"nation_rank","r":"Glo_T","na":["이스라엘"],"v":"PVP, 대신","v2":"대신, PVP"}
+{"t":1797642062778,"type":"nation_rank","r":"GothsUmbrella","na":["Finland_Kingdom"],"v":"대신, PVP","v2":"대신"}
+{"t":1797642062778,"type":"town_join","r":"Guardian_Fire","tw":["Chile"],"to":"Chile"}
+{"t":1797642062778,"type":"nation_join","r":"Guardian_Fire","na":["UK_Reino_Bolivar"],"to":"UK_Reino_Bolivar"}
+{"t":1797642062778,"type":"title","r":"Guardian_Fire","v":"","v2":"이기화"}
+{"t":1797642062778,"type":"resident_new","r":"hathenyk","tw":["Balti"],"na":["The_Arkelia"]}
+{"t":1797642062778,"type":"resident_new","r":"HexPb10","tw":["Norilsk"],"na":["Soviet_Union"]}
+{"t":1797642062778,"type":"town_join","r":"idontknowthats","tw":["펭귄마을"],"to":"펭귄마을"}
+{"t":1797642062778,"type":"nation_join","r":"idontknowthats","na":["고독한_황제펭귄왕국"],"to":"고독한_황제펭귄왕국"}
+{"t":1797642062778,"type":"title","r":"idontknowthats","v":"고황펭","v2":""}
+{"t":1797642062778,"type":"town_join","r":"J1TZ7","tw":["펭귄마을"],"to":"펭귄마을"}
+{"t":1797642062778,"type":"nation_join","r":"J1TZ7","na":["고독한_황제펭귄왕국"],"to":"고독한_황제펭귄왕국"}
+{"t":1797642062778,"type":"title","r":"J1TZ7","v":"짙","v2":""}
+{"t":1797642062778,"type":"town_rank","r":"Kihe","tw":["New_Sealand"],"v":"사무관, 부시장","v2":"사무관"}
+{"t":1797642062778,"type":"nation_rank","r":"kimdongja","na":["이스라엘"],"v":"PVP, 군인","v2":"대신, PVP, 군인"}
+{"t":1797642062778,"type":"title","r":"Klyckz","v":"&4『 소련군 원수 』 : &f","v2":"&6김종원"}
+{"t":1797642062778,"type":"town_join","r":"Name__Name","tw":["Chile"],"to":"Chile"}
+{"t":1797642062778,"type":"nation_join","r":"Name__Name","na":["UK_Reino_Bolivar"],"to":"UK_Reino_Bolivar"}
+{"t":1797642062778,"type":"title","r":"Name__Name","v":"","v2":"모찌"}
+{"t":1797642062778,"type":"resident_new","r":"NPC158"}
+{"t":1797642062778,"type":"resident_new","r":"NPC159"}
+{"t":1797642062778,"type":"resident_new","r":"NPC160","tw":["보급소"],"na":["무역"]}
+{"t":1797642062778,"type":"resident_new","r":"PICO_ianLover","tw":["California"],"na":["U.S.A"]}
+{"t":1797642062778,"type":"nation_rank","r":"rew195","na":["아르텔_학장국"],"v":"군인, 대신, PVP","v2":"군인, 대신"}
+{"t":1797642062778,"type":"town_rank","r":"RF_Star","tw":["모스크바"],"v":"행정관, 부시장","v2":"행정관"}
+{"t":1797642062778,"type":"title","r":"shy10_29","v":"&e『 특수작전대 』 : &f","v2":"&a리퍼냥"}
+{"t":1797642062778,"type":"town_rank","r":"Siciumt777","tw":["세베라보스토크"],"v":"","v2":"부시장"}
+{"t":1797642062778,"type":"town_join","r":"Szoboszlaii","tw":["펭귄마을"],"to":"펭귄마을"}
+{"t":1797642062778,"type":"nation_join","r":"Szoboszlaii","na":["고독한_황제펭귄왕국"],"to":"고독한_황제펭귄왕국"}
+{"t":1797642062778,"type":"title","r":"Szoboszlaii","v":"거지","v2":""}
+{"t":1797642062778,"type":"town_move","r":"TC_dlsuddn","tw":["백운군관구","마고특별시"],"from":"백운군관구","to":"마고특별시"}
+{"t":1797642062778,"type":"nation_rank","r":"TC_dlsuddn","na":["조정"],"v":"군인","v2":"군인, PVP"}
+{"t":1797642062778,"type":"town_move","r":"tjfxd","tw":["Spain","펭귄마을"],"from":"Spain","to":"펭귄마을"}
+{"t":1797642062778,"type":"nation_move","r":"tjfxd","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
+{"t":1797642062778,"type":"title","r":"tjfxd","v":"각설탕","v2":""}
+{"t":1797642062778,"type":"town_join","r":"TownyAPI","tw":["Dev_Island"],"to":"Dev_Island"}
+{"t":1797642062778,"type":"nation_join","r":"TownyAPI","na":["Dev"],"to":"Dev"}
+{"t":1797642062778,"type":"town_join","r":"Zaro24","tw":["펭귄마을"],"to":"펭귄마을"}
+{"t":1797642062778,"type":"nation_join","r":"Zaro24","na":["고독한_황제펭귄왕국"],"to":"고독한_황제펭귄왕국"}
+{"t":1797642062778,"type":"title","r":"Zaro24","v":"gs25","v2":""}
+{"t":1797642062778,"type":"title","r":"zelda_bara","v":"젤다","v2":"젤다"}
+{"t":1797642062778,"type":"title","r":"zerocline","v":"","v2":"3시"}
+{"t":1797642062778,"type":"town_move","r":"z_____________","tw":["예루살렘","알레포"],"from":"예루살렘","to":"알레포"}
+{"t":1797642062778,"type":"nation_rank","r":"z_____________","na":["이스라엘"],"v":"군인, 대신","v2":"군인, PVP, 대신, 총리"}
+{"t":1797642062778,"type":"title","r":"z_____________","v":"","v2":""}
+{"t":1797642062778,"type":"town_rank","r":"_CAMAG","tw":["Stellive"],"v":"사무관, 부시장","v2":"사무관"}
+{"t":1797642062778,"type":"town_move","r":"_quao_","tw":["Spain","펭귄마을"],"from":"Spain","to":"펭귄마을"}
+{"t":1797642062778,"type":"nation_move","r":"_quao_","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
+{"t":1797642062778,"type":"title","r":"_quao_","v":"티라노","v2":""}
