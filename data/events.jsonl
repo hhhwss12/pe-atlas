@@ -10522,3 +10522,20 @@
 {"t":1797686455794,"type":"nation_rank","r":"CasotiId","na":["The_Arkelia"],"v":"PVP, 부관","v2":"PVP"}
 {"t":1797686455794,"type":"nation_rank","r":"dto3","na":["The_Arkelia"],"v":"PVP, 대신, 부관","v2":"PVP, 대신"}
 {"t":1797686455794,"type":"nation_rank","r":"vdg230","na":["Iris"],"v":"PVP, 군인, 대신","v2":"PVP, 군인"}
+{"t":1797687056355,"type":"nation_unenemy","na":["Argentina","하치노스"]}
+{"t":1797687056355,"type":"nation_unenemy","na":["로마_제국","U.S.A"]}
+{"t":1797687056355,"type":"town_move","r":"111_aaaaa","tw":["사하라","알제리"],"from":"사하라","to":"알제리"}
+{"t":1797687056355,"type":"nation_rank","r":"111_aaaaa","na":["로마_제국"],"v":"군인","v2":"군인, PVP"}
+{"t":1797687056355,"type":"title","r":"111_aaaaa","v":"&6&l건전지&f","v2":""}
+{"t":1797687056355,"type":"title","r":"djsjnddkkzk","v":"샬롯 카타쿠리","v2":""}
+{"t":1797687056355,"type":"town_move","r":"dkjs","tw":["리비아","프리토리아"],"from":"리비아","to":"프리토리아"}
+{"t":1797687056355,"type":"nation_rank","r":"dkjs","na":["로마_제국"],"v":"군인","v2":"PVP, 군인"}
+{"t":1797687056355,"type":"title","r":"dkjs","v":"&6&l블루&f","v2":""}
+{"t":1797687056355,"type":"title","r":"FOCJET","v":"샬롯 다이후쿠","v2":""}
+{"t":1797687056355,"type":"title","r":"gaechuchu","v":"몽브","v2":""}
+{"t":1797687056355,"type":"title","r":"pctic","v":"&b치즈","v2":""}
+{"t":1797687056355,"type":"title","r":"snack1214","v":"샬롯 스낵","v2":""}
+{"t":1797687056355,"type":"title","r":"walnut_0923","v":"&x&C&1&8&D&3&C&l호두","v2":""}
+{"t":1797687056355,"type":"title","r":"WhatWhy_0126","v":"샬롯 페로스페로","v2":""}
+{"t":1797687056355,"type":"resident_new","r":"wvcf","tw":["예루살렘"],"na":["이스라엘"]}
+{"t":1797687056355,"type":"title","r":"yty0328","v":"&x&8&8&8&8&8&8&l유탱","v2":""}
