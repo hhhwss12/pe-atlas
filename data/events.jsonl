@@ -10480,3 +10480,13 @@
 {"t":1797684055409,"type":"nation_unenemy","na":["로마_제국","소비에트_주권_공화국_연방"]}
 {"t":1797684055409,"type":"resident_new","r":"BumperBobcat685"}
 {"t":1797684055409,"type":"nation_rank","r":"Healia_","na":["The_Covenant"],"v":"PVP, 부관","v2":"PVP"}
+{"t":1797684655828,"type":"nation_rank","r":"bread_man25","na":["동로마_제국"],"v":"PVP","v2":""}
+{"t":1797684655828,"type":"town_join","r":"BumperBobcat685","tw":["RIOT"],"to":"RIOT"}
+{"t":1797684655828,"type":"nation_join","r":"BumperBobcat685","na":["대한제국"],"to":"대한제국"}
+{"t":1797684655828,"type":"nation_rank","r":"Jiheon47","na":["Persian_Empire"],"v":"PVP","v2":""}
+{"t":1797684655828,"type":"nation_rank","r":"ruis09","na":["Iris"],"v":"PVP, 지휘관","v2":"PVP"}
+{"t":1797684655828,"type":"town_join","r":"StevenJinLee","tw":["Helsinki"],"to":"Helsinki"}
+{"t":1797684655828,"type":"nation_join","r":"StevenJinLee","na":["Finland_Kingdom"],"to":"Finland_Kingdom"}
+{"t":1797684655828,"type":"town_leave","r":"_HaruX","tw":["RIOT"],"from":"RIOT"}
+{"t":1797684655828,"type":"nation_leave","r":"_HaruX","na":["대한제국"],"from":"대한제국"}
+{"t":1797684655828,"type":"title","r":"_HaruX","v":"","v2":""}
