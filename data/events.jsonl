@@ -11241,3 +11241,11 @@
 {"t":1797756056178,"type":"resident_new","r":"Rekan4920","tw":["코러산트"],"na":["대한제국"]}
 {"t":1797756056178,"type":"town_join","r":"ryuhohoho","tw":["시간시나"],"to":"시간시나"}
 {"t":1797756056178,"type":"nation_join","r":"ryuhohoho","na":["에르디아_제국"],"to":"에르디아_제국"}
+{"t":1797756656302,"type":"town_leave","r":"castella_era","tw":["Norilsk"],"from":"Norilsk"}
+{"t":1797756656302,"type":"nation_leave","r":"castella_era","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1797756656302,"type":"title","r":"castella_era","v":"","v2":""}
+{"t":1797756656302,"type":"town_rank","r":"GessapGoa","tw":["Alberta"],"v":"부시장","v2":""}
+{"t":1797756656302,"type":"town_leave","r":"KimJW1208","tw":["경성"],"from":"경성"}
+{"t":1797756656302,"type":"nation_leave","r":"KimJW1208","na":["대한"],"from":"대한"}
+{"t":1797756656302,"type":"title","r":"KimJW1208","v":"","v2":""}
+{"t":1797756656302,"type":"title","r":"ryuhohoho","v":"&x&6&9&E&F&8&8훈련병단","v2":"러브"}
