@@ -10991,3 +10991,6 @@
 {"t":1797736255568,"type":"town_join","r":"ONYOUJ","tw":["RIOT"],"to":"RIOT"}
 {"t":1797736255568,"type":"nation_join","r":"ONYOUJ","na":["대한제국"],"to":"대한제국"}
 {"t":1797736255568,"type":"town_rank","r":"SIC_Lide","tw":["Port_Moresby"],"v":"","v2":"부시장"}
+{"t":1797736855901,"type":"town_rank","r":"harry1250","tw":["Port_Moresby"],"v":"","v2":"부시장"}
+{"t":1797736855901,"type":"town_rank","r":"laosd","tw":["Port_Moresby"],"v":"","v2":"부시장"}
+{"t":1797736855901,"type":"town_rank","r":"Oc_person","tw":["Port_Moresby"],"v":"","v2":"부시장"}
