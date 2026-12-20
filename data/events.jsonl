@@ -11227,3 +11227,17 @@
 {"t":1797755456029,"type":"town_join","r":"named22233","tw":["모스크바"],"to":"모스크바"}
 {"t":1797755456029,"type":"nation_join","r":"named22233","na":["소비에트_주권_공화국_연방"],"to":"소비에트_주권_공화국_연방"}
 {"t":1797755456029,"type":"resident_new","r":"ryuhohoho"}
+{"t":1797756056178,"type":"town_mayor","tw":["메롱시티"],"from":"GessapGoa","to":"Qxh7"}
+{"t":1797756056178,"type":"town_nation","tw":["메롱시티"],"na":["사나이클럽"],"from":"사나이클럽","to":""}
+{"t":1797756056178,"type":"town_mayor","tw":["코러산트"],"from":"MEOWL_Rekan","to":"Rekan4920"}
+{"t":1797756056178,"type":"title","r":"donggun202503","v":"{AA0000}&l시로","v2":""}
+{"t":1797756056178,"type":"town_move","r":"GessapGoa","tw":["메롱시티","Alberta"],"from":"메롱시티","to":"Alberta"}
+{"t":1797756056178,"type":"nation_leave","r":"GessapGoa","na":["사나이클럽"],"from":"사나이클럽"}
+{"t":1797756056178,"type":"nation_rank","r":"Healia_","na":["The_Covenant"],"v":"PVP, 부관, 지휘관","v2":"PVP, 부관"}
+{"t":1797756056178,"type":"title","r":"MunekPoTripie","v":"","v2":"&a노준"}
+{"t":1797756056178,"type":"title","r":"named22233","v":"","v2":"&a김유빈"}
+{"t":1797756056178,"type":"town_rank","r":"Qxh7","tw":["메롱시티"],"v":"","v2":"행정관"}
+{"t":1797756056178,"type":"title","r":"Qxh7","v":"","v2":""}
+{"t":1797756056178,"type":"resident_new","r":"Rekan4920","tw":["코러산트"],"na":["대한제국"]}
+{"t":1797756056178,"type":"town_join","r":"ryuhohoho","tw":["시간시나"],"to":"시간시나"}
+{"t":1797756056178,"type":"nation_join","r":"ryuhohoho","na":["에르디아_제국"],"to":"에르디아_제국"}
