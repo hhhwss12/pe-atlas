@@ -11185,3 +11185,8 @@
 {"t":1797750655915,"type":"town_move","r":"_kkamja","tw":["Port_Douglas","Port_Moresby"],"from":"Port_Douglas","to":"Port_Moresby"}
 {"t":1797750655915,"type":"town_move","r":"_Mars_Alien_","tw":["Port_Douglas","Port_Moresby"],"from":"Port_Douglas","to":"Port_Moresby"}
 {"t":1797750655915,"type":"town_move","r":"__GGuk","tw":["Port_Douglas","Port_Moresby"],"from":"Port_Douglas","to":"Port_Moresby"}
+{"t":1797751856366,"type":"resident_new","r":"Comet_01302"}
+{"t":1797751856366,"type":"title","r":"Cos_susi","v":"","v2":"여너초밥"}
+{"t":1797751856366,"type":"title","r":"JW0315","v":"&6&l공삼","v2":""}
+{"t":1797751856366,"type":"resident_new","r":"snsks_"}
+{"t":1797751856366,"type":"resident_new","r":"yoonjae0207","tw":["Norilsk"],"na":["Soviet_Union"]}
