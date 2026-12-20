@@ -10966,3 +10966,6 @@
 {"t":1797733856213,"type":"town_move","r":"__GGuk","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
 {"t":1797733856213,"type":"town_move","r":"___Mashiro","tw":["France","Taiga"],"from":"France","to":"Taiga"}
 {"t":1797733856213,"type":"nation_move","r":"___Mashiro","na":["The_Covenant","Soviet_Union"],"from":"The_Covenant","to":"Soviet_Union"}
+{"t":1797734456446,"type":"town_move","r":"QWER12CNNA12","tw":["NDK_영구동토","Stellive"],"from":"NDK_영구동토","to":"Stellive"}
+{"t":1797734456446,"type":"nation_rank","r":"QWER12CNNA12","na":["아르텔_학장국"],"v":"군인","v2":"PVP, 군인"}
+{"t":1797734456446,"type":"title","r":"QWER12CNNA12","v":"","v2":""}
