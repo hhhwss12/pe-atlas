@@ -10984,3 +10984,10 @@
 {"t":1797735655774,"type":"town_move","r":"kyo_ckeh","tw":["The_Citadel","Spain"],"from":"The_Citadel","to":"Spain"}
 {"t":1797735655774,"type":"nation_rank","r":"kyo_ckeh","na":["The_Covenant"],"v":"","v2":"PVP"}
 {"t":1797735655774,"type":"resident_new","r":"ONYOUJ"}
+{"t":1797736255568,"type":"town_mayor","tw":["Port_Moresby"],"from":"hajun82","to":"SIC_Lide"}
+{"t":1797736255568,"type":"town_leave","r":"banana754","tw":["RIOT"],"from":"RIOT"}
+{"t":1797736255568,"type":"nation_leave","r":"banana754","na":["대한제국"],"from":"대한제국"}
+{"t":1797736255568,"type":"title","r":"kyo_ckeh","v":"교촌레드콤보","v2":""}
+{"t":1797736255568,"type":"town_join","r":"ONYOUJ","tw":["RIOT"],"to":"RIOT"}
+{"t":1797736255568,"type":"nation_join","r":"ONYOUJ","na":["대한제국"],"to":"대한제국"}
+{"t":1797736255568,"type":"town_rank","r":"SIC_Lide","tw":["Port_Moresby"],"v":"","v2":"부시장"}
