@@ -11018,3 +11018,5 @@
 {"t":1797744065263,"type":"nation_rank","r":"Traily_","na":["대영제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797745256040,"type":"nation_rank","r":"MINGOD","na":["The_Covenant"],"v":"군인, PVP, 부관","v2":"군인"}
 {"t":1797745256040,"type":"nation_rank","r":"QWER12CNNA12","na":["아르텔_학장국"],"v":"군인, PVP","v2":"군인"}
+{"t":1797745855775,"type":"resident_new","r":"acwtool","tw":["사하라"],"na":["로마_제국"]}
+{"t":1797745855775,"type":"resident_new","r":"Noble92866","tw":["사하라"],"na":["로마_제국"]}
