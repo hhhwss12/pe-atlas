@@ -11202,3 +11202,10 @@
 {"t":1797753055956,"type":"town_rank","r":"GessapGoa","tw":["메롱시티"],"v":"","v2":"부시장"}
 {"t":1797753055956,"type":"title","r":"snsks_","v":"","v2":"&aSNS"}
 {"t":1797753655910,"type":"nation_rank","r":"GessapGoa","na":["사나이클럽"],"v":"PVP","v2":""}
+{"t":1797754256270,"type":"nation_enemy","na":["소비에트_주권_공화국_연방","Persian_Empire"]}
+{"t":1797754256270,"type":"town_mayor","tw":["경성"],"from":"CandyLizard","to":"Plus_plz"}
+{"t":1797754256270,"type":"resident_new","r":"KINGS00"}
+{"t":1797754256270,"type":"resident_new","r":"named22233"}
+{"t":1797754256270,"type":"town_move","r":"StokCity","tw":["메롱시티","Alberta"],"from":"메롱시티","to":"Alberta"}
+{"t":1797754256270,"type":"nation_leave","r":"StokCity","na":["사나이클럽"],"from":"사나이클럽"}
+{"t":1797754256270,"type":"title","r":"StokCity","v":"","v2":""}
