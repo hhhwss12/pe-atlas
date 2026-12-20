@@ -10969,3 +10969,11 @@
 {"t":1797734456446,"type":"town_move","r":"QWER12CNNA12","tw":["NDK_영구동토","Stellive"],"from":"NDK_영구동토","to":"Stellive"}
 {"t":1797734456446,"type":"nation_rank","r":"QWER12CNNA12","na":["아르텔_학장국"],"v":"군인","v2":"PVP, 군인"}
 {"t":1797734456446,"type":"title","r":"QWER12CNNA12","v":"","v2":""}
+{"t":1797735063895,"type":"title","r":"2do_degree","v":"","v2":"&a이도"}
+{"t":1797735063895,"type":"town_rank","r":"Craft_CSAM","tw":["모스크바"],"v":"","v2":"행정관"}
+{"t":1797735063895,"type":"resident_new","r":"FgExn"}
+{"t":1797735063895,"type":"title","r":"Galicien_4ever","v":"","v2":"&a갈리치엔"}
+{"t":1797735063895,"type":"town_rank","r":"HexNw0","tw":["Katanka"],"v":"부시장","v2":""}
+{"t":1797735063895,"type":"town_rank","r":"RF_Star","tw":["모스크바"],"v":"부시장","v2":"행정관, 부시장"}
+{"t":1797735063895,"type":"title","r":"ruffle_matggal","v":"","v2":"&a러플"}
+{"t":1797735063895,"type":"title","r":"yiancha","v":"","v2":"&a이안"}
