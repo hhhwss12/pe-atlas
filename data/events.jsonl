@@ -10977,3 +10977,10 @@
 {"t":1797735063895,"type":"town_rank","r":"RF_Star","tw":["모스크바"],"v":"부시장","v2":"행정관, 부시장"}
 {"t":1797735063895,"type":"title","r":"ruffle_matggal","v":"","v2":"&a러플"}
 {"t":1797735063895,"type":"title","r":"yiancha","v":"","v2":"&a이안"}
+{"t":1797735655774,"type":"town_move","r":"ASNR903","tw":["Spain","France"],"from":"Spain","to":"France"}
+{"t":1797735655774,"type":"title","r":"ASNR903","v":"<#A42424>おかしい&f","v2":""}
+{"t":1797735655774,"type":"town_join","r":"FgExn","tw":["Norilsk"],"to":"Norilsk"}
+{"t":1797735655774,"type":"nation_join","r":"FgExn","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797735655774,"type":"town_move","r":"kyo_ckeh","tw":["The_Citadel","Spain"],"from":"The_Citadel","to":"Spain"}
+{"t":1797735655774,"type":"nation_rank","r":"kyo_ckeh","na":["The_Covenant"],"v":"","v2":"PVP"}
+{"t":1797735655774,"type":"resident_new","r":"ONYOUJ"}
