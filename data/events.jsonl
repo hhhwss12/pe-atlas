@@ -11257,3 +11257,17 @@
 {"t":1797757855978,"type":"town_join","r":"castella_era","tw":["Kardel"],"to":"Kardel"}
 {"t":1797757855978,"type":"nation_join","r":"castella_era","na":["Valkyria"],"to":"Valkyria"}
 {"t":1797757855978,"type":"title","r":"sungi0902","v":"선지&l&c","v2":""}
+{"t":1797758456008,"type":"title","r":"castella_era","v":"&2[군인] 카스테라","v2":""}
+{"t":1797758456008,"type":"title","r":"ehowl99","v":"{DCC4FF}&l찔찔이","v2":""}
+{"t":1797758456008,"type":"town_leave","r":"hayeeon","tw":["RIOT"],"from":"RIOT"}
+{"t":1797758456008,"type":"nation_leave","r":"hayeeon","na":["대한제국"],"from":"대한제국"}
+{"t":1797758456008,"type":"town_join","r":"LUCKYBIKI","tw":["RIOT"],"to":"RIOT"}
+{"t":1797758456008,"type":"nation_join","r":"LUCKYBIKI","na":["대한제국"],"to":"대한제국"}
+{"t":1797758456008,"type":"town_leave","r":"RunamiYachiyo","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1797758456008,"type":"nation_leave","r":"RunamiYachiyo","na":["이스라엘"],"from":"이스라엘"}
+{"t":1797758456008,"type":"town_leave","r":"startjun1129","tw":["Salekhard"],"from":"Salekhard"}
+{"t":1797758456008,"type":"nation_leave","r":"startjun1129","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1797758456008,"type":"resident_new","r":"wahy8673"}
+{"t":1797758456008,"type":"town_leave","r":"yamyam138333","tw":["이엔의마왕성"],"from":"이엔의마왕성"}
+{"t":1797758456008,"type":"nation_leave","r":"yamyam138333","na":["만두찐빵대마왕국"],"from":"만두찐빵대마왕국"}
+{"t":1797758456008,"type":"title","r":"yamyam138333","v":"","v2":""}
