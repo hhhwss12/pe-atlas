@@ -10997,3 +10997,5 @@
 {"t":1797737456058,"type":"nation_rank","r":"hungryYETI1","na":["Soviet_Union"],"v":"PVP","v2":"PVP, 부관"}
 {"t":1797738055827,"type":"resident_new","r":"eorror8128"}
 {"t":1797738055827,"type":"town_join","r":"YJKIM1","tw":["[홀케이크_아일랜드]"],"to":"[홀케이크_아일랜드]"}
+{"t":1797739263713,"type":"town_move","r":"VVEDD","tw":["Spain","The_Citadel"],"from":"Spain","to":"The_Citadel"}
+{"t":1797739263713,"type":"title","r":"YJKIM1","v":"샬롯 오페라","v2":""}
