@@ -11007,3 +11007,12 @@
 {"t":1797742856134,"type":"resident_new","r":"PQ_Aven0909","tw":["Oregon"],"na":["U.S.A"]}
 {"t":1797742856134,"type":"town_rank","r":"Tultle","tw":["오세아니아령_동인도"],"v":"행정관","v2":"행정관, 부시장"}
 {"t":1797743455955,"type":"nation_enemy","na":["ONE_PIECE","로마_제국"]}
+{"t":1797744065263,"type":"town_rank","r":"bonelaphy","tw":["Water_Fall"],"v":"","v2":"부시장"}
+{"t":1797744065263,"type":"nation_rank","r":"bonelaphy","na":["프린스오브_웨일스_대공국"],"v":"","v2":"PVP"}
+{"t":1797744065263,"type":"title","r":"bonelaphy","v":"","v2":""}
+{"t":1797744065263,"type":"town_move","r":"dyddnr21","tw":["Alfheim","France"],"from":"Alfheim","to":"France"}
+{"t":1797744065263,"type":"nation_move","r":"dyddnr21","na":["Asgard","The_Covenant"],"from":"Asgard","to":"The_Covenant"}
+{"t":1797744065263,"type":"nation_rank","r":"EOVND","na":["일본"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797744065263,"type":"nation_rank","r":"J00B1","na":["파나마_공화국"],"v":"대신, 총리, PVP","v2":"대신, 총리"}
+{"t":1797744065263,"type":"nation_rank","r":"Jabutikaba","na":["파나마_공화국"],"v":"PVP","v2":""}
+{"t":1797744065263,"type":"nation_rank","r":"Traily_","na":["대영제국"],"v":"PVP, 군인","v2":"PVP"}
