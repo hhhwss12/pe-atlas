@@ -11195,3 +11195,9 @@
 {"t":1797752462633,"type":"nation_join","r":"snsks_","na":["소비에트_주권_공화국_연방"],"to":"소비에트_주권_공화국_연방"}
 {"t":1797752462633,"type":"title","r":"TC_Yustin","v":"&#14DCB4&l유스틴","v2":"&#DC3545&l[제국총리]"}
 {"t":1797752462633,"type":"nation_rank","r":"Yongsan2","na":["ONE_PIECE"],"v":"PVP","v2":""}
+{"t":1797753055956,"type":"town_mayor","tw":["메롱시티"],"from":"StokCity","to":"GessapGoa"}
+{"t":1797753055956,"type":"town_join","r":"Comet_01302","tw":["페르세폴리스"],"to":"페르세폴리스"}
+{"t":1797753055956,"type":"nation_join","r":"Comet_01302","na":["Persian_Empire"],"to":"Persian_Empire"}
+{"t":1797753055956,"type":"title","r":"Comet_01302","v":"&3팬텀","v2":""}
+{"t":1797753055956,"type":"town_rank","r":"GessapGoa","tw":["메롱시티"],"v":"","v2":"부시장"}
+{"t":1797753055956,"type":"title","r":"snsks_","v":"","v2":"&aSNS"}
