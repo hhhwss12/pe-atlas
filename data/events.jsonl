@@ -11209,3 +11209,12 @@
 {"t":1797754256270,"type":"town_move","r":"StokCity","tw":["메롱시티","Alberta"],"from":"메롱시티","to":"Alberta"}
 {"t":1797754256270,"type":"nation_leave","r":"StokCity","na":["사나이클럽"],"from":"사나이클럽"}
 {"t":1797754256270,"type":"title","r":"StokCity","v":"","v2":""}
+{"t":1797754856403,"type":"nation_unenemy","na":["소비에트_주권_공화국_연방","The_Covenant"]}
+{"t":1797754856403,"type":"nation_rank","r":"donggun202503","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797754856403,"type":"town_join","r":"KINGS00","tw":["마고특별시"],"to":"마고특별시"}
+{"t":1797754856403,"type":"nation_join","r":"KINGS00","na":["조정"],"to":"조정"}
+{"t":1797754856403,"type":"title","r":"MEOWL_Rekan","v":"&0","v2":"&0ㅣ 레칸"}
+{"t":1797754856403,"type":"nation_rank","r":"qweas1335","na":["대한제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797754856403,"type":"town_rank","r":"StokCity","tw":["Alberta"],"v":"부시장","v2":""}
+{"t":1797754856403,"type":"town_join","r":"sungi0902","tw":["크림"],"to":"크림"}
+{"t":1797754856403,"type":"nation_join","r":"sungi0902","na":["오스만제국"],"to":"오스만제국"}
