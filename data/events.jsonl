@@ -11282,3 +11282,8 @@
 {"t":1797759656031,"type":"resident_new","r":"lamon321"}
 {"t":1797759656031,"type":"town_leave","r":"yamyam138333","tw":["시드니"],"from":"시드니"}
 {"t":1797759656031,"type":"nation_leave","r":"yamyam138333","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797760255970,"type":"town_leave","r":"charlesbronxs","tw":["Magadan"],"from":"Magadan"}
+{"t":1797760255970,"type":"nation_leave","r":"charlesbronxs","na":["아르텔_학장국"],"from":"아르텔_학장국"}
+{"t":1797760255970,"type":"town_join","r":"lamon321","tw":["뮌헨"],"to":"뮌헨"}
+{"t":1797760255970,"type":"nation_join","r":"lamon321","na":["신성로마제국"],"to":"신성로마제국"}
+{"t":1797760255970,"type":"title","r":"poeticelm92","v":"","v2":"포에딧"}
