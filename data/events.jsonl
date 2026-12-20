@@ -11254,3 +11254,6 @@
 {"t":1797757265031,"type":"title","r":"donggun202503","v":"","v2":""}
 {"t":1797757265031,"type":"title","r":"KINGS00","v":"","v2":"&a킹스"}
 {"t":1797757265031,"type":"title","r":"sungi0902","v":"&l선지&c","v2":""}
+{"t":1797757855978,"type":"town_join","r":"castella_era","tw":["Kardel"],"to":"Kardel"}
+{"t":1797757855978,"type":"nation_join","r":"castella_era","na":["Valkyria"],"to":"Valkyria"}
+{"t":1797757855978,"type":"title","r":"sungi0902","v":"선지&l&c","v2":""}
