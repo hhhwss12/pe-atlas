@@ -11049,3 +11049,6 @@
 {"t":1797746456054,"type":"title","r":"SUNyCho","v":"","v2":""}
 {"t":1797746456054,"type":"town_leave","r":"wonee1014","tw":["Port_Moresby"],"from":"Port_Moresby"}
 {"t":1797746456054,"type":"nation_leave","r":"wonee1014","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797747066627,"type":"nation_enemy","na":["Persian_Empire","소비에트_주권_공화국_연방"]}
+{"t":1797747066627,"type":"nation_enemy","na":["소비에트_주권_공화국_연방","Persian_Empire"]}
+{"t":1797747066627,"type":"nation_enemy","na":["소비에트_주권_공화국_연방","로마_제국"]}
