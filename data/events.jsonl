@@ -11271,3 +11271,7 @@
 {"t":1797758456008,"type":"town_leave","r":"yamyam138333","tw":["이엔의마왕성"],"from":"이엔의마왕성"}
 {"t":1797758456008,"type":"nation_leave","r":"yamyam138333","na":["만두찐빵대마왕국"],"from":"만두찐빵대마왕국"}
 {"t":1797758456008,"type":"title","r":"yamyam138333","v":"","v2":""}
+{"t":1797759056142,"type":"town_join","r":"startjun1129","tw":["Balti"],"to":"Balti"}
+{"t":1797759056142,"type":"nation_join","r":"startjun1129","na":["The_Arkelia"],"to":"The_Arkelia"}
+{"t":1797759056142,"type":"town_join","r":"yamyam138333","tw":["시드니"],"to":"시드니"}
+{"t":1797759056142,"type":"nation_join","r":"yamyam138333","na":["오세아니아"],"to":"오세아니아"}
