@@ -11692,3 +11692,8 @@
 {"t":1797850893908,"type":"town_leave","r":"NPC150","tw":["버뮤다"],"from":"버뮤다"}
 {"t":1797851491624,"type":"nation_rank","r":"GC_gorgeous0622","na":["오세아니아"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797852091750,"type":"resident_new","r":"ktj110520","tw":["뉴올리언스"],"na":["UK_Canada"]}
+{"t":1797852692241,"type":"town_leave","r":"castella_era","tw":["Kardel"],"from":"Kardel"}
+{"t":1797852692241,"type":"nation_leave","r":"castella_era","na":["Valkyria"],"from":"Valkyria"}
+{"t":1797852692241,"type":"title","r":"castella_era","v":"","v2":""}
+{"t":1797852692241,"type":"title","r":"ktj110520","v":"스위트 홈","v2":"따듯한 집"}
+{"t":1797852692241,"type":"town_rank","r":"lnlp","tw":["한양"],"v":"부시장","v2":""}
