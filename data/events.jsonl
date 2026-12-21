@@ -11555,3 +11555,5 @@
 {"t":1797822075951,"type":"nation_rank","r":"lettics","na":["이스라엘"],"v":"PVP","v2":""}
 {"t":1797823275435,"type":"town_join","r":"doderge","tw":["뮌헨"],"to":"뮌헨"}
 {"t":1797823275435,"type":"nation_join","r":"doderge","na":["신성로마제국"],"to":"신성로마제국"}
+{"t":1797830500132,"type":"resident_new","r":"lagend0809"}
+{"t":1797830500132,"type":"resident_new","r":"wj0820","tw":["시드니"],"na":["오세아니아"]}
