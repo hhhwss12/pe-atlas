@@ -11697,3 +11697,14 @@
 {"t":1797852692241,"type":"title","r":"castella_era","v":"","v2":""}
 {"t":1797852692241,"type":"title","r":"ktj110520","v":"스위트 홈","v2":"따듯한 집"}
 {"t":1797852692241,"type":"town_rank","r":"lnlp","tw":["한양"],"v":"부시장","v2":""}
+{"t":1797853886876,"type":"title","r":"Cho_dan0","v":"&x&F&F&C&4&2&8&l『총리』","v2":"쵸단"}
+{"t":1797853886876,"type":"town_leave","r":"jihochun1112","tw":["브리즈번"],"from":"브리즈번"}
+{"t":1797853886876,"type":"nation_leave","r":"jihochun1112","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797853886876,"type":"title","r":"jihochun1112","v":"","v2":""}
+{"t":1797853886876,"type":"nation_rank","r":"Kaiser_Caffeine","na":["아르텔_학장국"],"v":"PVP, 대신","v2":"PVP"}
+{"t":1797853886876,"type":"town_leave","r":"KANGHAERIN06","tw":["브리즈번"],"from":"브리즈번"}
+{"t":1797853886876,"type":"nation_leave","r":"KANGHAERIN06","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797853886876,"type":"town_leave","r":"KIM___CREAM","tw":["브리즈번"],"from":"브리즈번"}
+{"t":1797853886876,"type":"nation_leave","r":"KIM___CREAM","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797853886876,"type":"title","r":"KIM___CREAM","v":"","v2":""}
+{"t":1797853886876,"type":"resident_new","r":"youaresorude","tw":["로마"],"na":["오스만제국"]}
