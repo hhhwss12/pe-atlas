@@ -11563,3 +11563,6 @@
 {"t":1797834688161,"type":"nation_rank","r":"IN5PIT","na":["이스라엘"],"v":"PVP","v2":""}
 {"t":1797835287543,"type":"title","r":"fal1h","v":"치밀j","v2":"특산품을먹는자"}
 {"t":1797835287543,"type":"title","r":"IN5PIT","v":"&3&l제노","v2":""}
+{"t":1797836489528,"type":"town_leave","r":"miniverseMine","tw":["Los_Angeles"],"from":"Los_Angeles"}
+{"t":1797836489528,"type":"nation_leave","r":"miniverseMine","na":["U.S.A"],"from":"U.S.A"}
+{"t":1797836489528,"type":"title","r":"miniverseMine","v":"","v2":""}
