@@ -11584,3 +11584,7 @@
 {"t":1797843090387,"type":"town_join","r":"Tr83","tw":["Cult"],"to":"Cult"}
 {"t":1797843090387,"type":"nation_join","r":"Tr83","na":["아르카디아"],"to":"아르카디아"}
 {"t":1797844276911,"type":"resident_new","r":"boocahae"}
+{"t":1797844894425,"type":"title","r":"2doong2","v":"&9&l잼잼이","v2":""}
+{"t":1797844894425,"type":"resident_new","r":"PL_LuckyParrot"}
+{"t":1797844894425,"type":"title","r":"RooPer0316","v":"{00AAAA}&l루퍼","v2":""}
+{"t":1797844894425,"type":"title","r":"Sp_NU_NU","v":"&l누누","v2":"미쳤음 청년"}
