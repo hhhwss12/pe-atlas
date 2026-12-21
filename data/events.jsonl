@@ -11686,3 +11686,7 @@
 {"t":1797850286668,"type":"nation_rank","r":"GothsCloe2","na":["Finland_Kingdom"],"v":"PVP, 대신","v2":"PVP"}
 {"t":1797850286668,"type":"town_rank","r":"StevenJinLee","tw":["Helsinki"],"v":"부시장","v2":""}
 {"t":1797850286668,"type":"nation_rank","r":"StevenJinLee","na":["Finland_Kingdom"],"v":"대신","v2":""}
+{"t":1797850893908,"type":"town_gone","tw":["버뮤다"]}
+{"t":1797850893908,"type":"town_join","r":"kyk1228","tw":["Dream"],"to":"Dream"}
+{"t":1797850893908,"type":"nation_join","r":"kyk1228","na":["Iris"],"to":"Iris"}
+{"t":1797850893908,"type":"town_leave","r":"NPC150","tw":["버뮤다"],"from":"버뮤다"}
