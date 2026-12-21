@@ -11678,3 +11678,6 @@
 {"t":1797848748213,"type":"town_move","r":"_Mars_Alien_","tw":["Mount_Hagen","포트모르즈비"],"from":"Mount_Hagen","to":"포트모르즈비"}
 {"t":1797848748213,"type":"nation_rank","r":"_Seia","na":["이스라엘"],"v":"대신","v2":""}
 {"t":1797848748213,"type":"town_move","r":"__GGuk","tw":["Mount_Hagen","포트모르즈비"],"from":"Mount_Hagen","to":"포트모르즈비"}
+{"t":1797849618155,"type":"town_move","r":"Justai","tw":["페르세폴리스","예루살렘"],"from":"페르세폴리스","to":"예루살렘"}
+{"t":1797849618155,"type":"nation_move","r":"Justai","na":["Persian_Empire","이스라엘"],"from":"Persian_Empire","to":"이스라엘"}
+{"t":1797849618155,"type":"title","r":"Justai","v":"","v2":""}
