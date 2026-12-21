@@ -28,7 +28,9 @@ PRIVATE_FILES = ["alliances.json", "admin-history.jsonl", "admin-spend.jsonl", "
                  "admin-trades.jsonl"]
 STAMP_FILE = ROOT / ".private-stamp"  # 이 PC 가 마지막으로 맞춘(받거나 올린) 시각
 FORCE_FILE = ROOT / ".force-run"  # update-now.py 가 만든다: 지금 업데이트 버튼
-BUSY_MS = 8 * 60 * 1000 + 30_000  # 다른 PC 가 이 시간 안에 올렸으면 자동 수집은 건너뜀
+# 다른 PC 가 이 시간 안에 올렸으면 자동 수집은 건너뜀. 수집 간격(10분)보다 길어야 두 PC 가 같은 분에
+# 동시에 수집하지 않고, 수집하던 PC 가 계속 맡다가 멈췄을 때만 넘어간다.
+BUSY_MS = 15 * 60 * 1000
 BUSY_FORCE_MS = 60_000  # 버튼으로 실행하면 1분만 기다림
 
 

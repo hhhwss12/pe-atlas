@@ -43,7 +43,7 @@ powershell -ExecutionPolicy Bypass -File .\setup-pc.ps1   # 관리자 비밀번�
 
 - 동맹체 목록과 추적 기록은 관리자 비밀번호로 암호화해 `private` 브랜치에 한 커밋으로 덮어써 둡니다(`sync.py`). 비밀번호가 없으면 풀 수 없습니다.
 - 수집할 때마다 다른 PC 가 더 최근에 올린 기록이 있으면 먼저 받습니다.
-- 다른 PC 가 8분 30초 안에 수집했으면 자동 수집은 건너뜁니다. "지금 업데이트" 버튼은 1분만 기다립니다.
+- 다른 PC 가 15분 안에 수집했으면 자동 수집은 건너뜁니다. 그래서 수집하던 PC 가 계속 맡고, 멈추면 15~25분 안에 다른 PC 가 넘겨받습니다. "지금 업데이트" 버튼은 1분만 기다립니다.
 - 동맹체 목록(`alliances.json`)은 한 PC 에서만 고치세요. 다음 수집 때 다른 PC 로 퍼집니다.
 - PC 이름은 컴퓨터 이름을 씁니다(바꾸려면 환경 변수 `PE_MACHINE`). 공개 저장소에는 이름 대신 해시만 남습니다.
 
@@ -93,6 +93,7 @@ http://127.0.0.1:8000 을 엽니다. Python 3.9 이상이면 되고 설치할 �
 | `collect.py` | 한 번 수집하고 `site/` 를 만듦 |
 | `static/` | 화면 (프레임워크 없는 단일 페이지 앱, `#/town/이름` 형태 주소) |
 | `publish.py` | 수집 후 `data/` 는 main, `site/` 는 gh-pages 로 올림 |
+| `datasync.py` | 여러 PC 의 누적 기록(`data/`)이 충돌하면 합치기 |
 | `update-now.py`, `progress.py` | 지금 업데이트 버튼과 진행 화면, 수집 단계 기록(`progress.json`) |
 | `install-task.ps1` | 10분마다 `publish.py` 를 실행하는 예약 작업 등록/해제 |
 | `data/` | 누적 기록 (`history.jsonl`, `events.jsonl`, `snapshot.json`) |

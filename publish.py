@@ -56,14 +56,12 @@ def push(refspec: str) -> None:
 
 
 def save_history(stamp: str) -> None:
+    import datasync
     import progress
 
-    git("add", "data")
-    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+    if not datasync.commit_data(git, f"data: {stamp}"):
         progress.note("history", "바뀐 것 없음")
-        return
-    git("commit", "--quiet", "-m", f"data: {stamp}")
-    push("main")
+    datasync.push(git, log)
 
 
 def publish_site(stamp: str) -> bool:
@@ -99,9 +97,14 @@ def main() -> int:
     progress.start()
     progress.step("pull")
     # 다른 곳에서 올린 코드 수정을 먼저 받는다. 실패해도 수집은 계속한다.
-    r = git("pull", "--rebase", "--autostash", "--quiet", "origin", "main", check=False)
-    if r.returncode != 0:
-        log(f"pull 실패: {(r.stderr or r.stdout).strip()[:200]}")
+    import datasync
+
+    try:
+        pulled = datasync.pull(git, log)
+    except Exception as e:
+        pulled = False
+        log(f"pull 실패: {e}")
+    if not pulled:
         progress.note("pull", "실패했지만 계속합니다")
     import collect
     import sync
@@ -137,7 +140,11 @@ def main() -> int:
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     try:
         progress.step("history")
-        save_history(stamp)
+        try:
+            save_history(stamp)
+        except Exception as e:  # 누적 기록을 못 올려도 사이트는 올린다. 다음 회차에 합쳐서 다시 올린다.
+            log(f"누적 기록 올리기 실패(다음 회차에 다시 시도): {e}")
+            progress.note("history", "못 올림, 다음 회차에 다시 시도")
         progress.step("pages")
         if not publish_site(stamp):
             progress.note("pages", "바뀐 것이 없어 올리지 않음")
