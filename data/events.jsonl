@@ -11557,3 +11557,5 @@
 {"t":1797823275435,"type":"nation_join","r":"doderge","na":["신성로마제국"],"to":"신성로마제국"}
 {"t":1797830500132,"type":"resident_new","r":"lagend0809"}
 {"t":1797830500132,"type":"resident_new","r":"wj0820","tw":["시드니"],"na":["오세아니아"]}
+{"t":1797831694057,"type":"title","r":"CircusHime","v":"&l&f","v2":""}
+{"t":1797831694057,"type":"resident_new","r":"WASD47471","tw":["연의"],"na":["대한"]}
