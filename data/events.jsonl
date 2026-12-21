@@ -11681,3 +11681,8 @@
 {"t":1797849618155,"type":"town_move","r":"Justai","tw":["페르세폴리스","예루살렘"],"from":"페르세폴리스","to":"예루살렘"}
 {"t":1797849618155,"type":"nation_move","r":"Justai","na":["Persian_Empire","이스라엘"],"from":"Persian_Empire","to":"이스라엘"}
 {"t":1797849618155,"type":"title","r":"Justai","v":"","v2":""}
+{"t":1797850286668,"type":"title","r":"fal1h","v":"&#FDE8AD&l쌀떡&r","v2":"&#FDE8AD&l🌾"}
+{"t":1797850286668,"type":"town_rank","r":"GothsCloe2","tw":["Helsinki"],"v":"부시장","v2":""}
+{"t":1797850286668,"type":"nation_rank","r":"GothsCloe2","na":["Finland_Kingdom"],"v":"PVP, 대신","v2":"PVP"}
+{"t":1797850286668,"type":"town_rank","r":"StevenJinLee","tw":["Helsinki"],"v":"부시장","v2":""}
+{"t":1797850286668,"type":"nation_rank","r":"StevenJinLee","na":["Finland_Kingdom"],"v":"대신","v2":""}
