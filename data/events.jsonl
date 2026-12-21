@@ -11294,3 +11294,264 @@
 {"t":1797761456295,"type":"nation_rank","r":"snwb_99","na":["UK_Canada"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797761456295,"type":"town_join","r":"yamyam138333","tw":["Alpha"],"to":"Alpha"}
 {"t":1797761456295,"type":"title","r":"yoo_geun_wonder","v":"&x&B&E&F&7&F&F&l『 ❤ 訓練兵団 團長 ❤ 』","v2":"예스예스 형님"}
+{"t":1797815158366,"type":"nation_new","r":"_h8_sk","na":["North_American_Union"]}
+{"t":1797815158366,"type":"nation_unenemy","na":["Asgard","DOGE"]}
+{"t":1797815158366,"type":"town_new","r":"yamyam138333","tw":["Alpha"]}
+{"t":1797815158366,"type":"town_new","r":"chhsma11","tw":["Astana"]}
+{"t":1797815158366,"type":"town_new","r":"SIC_Lide","tw":["Mount_Hagen"],"na":["오세아니아"]}
+{"t":1797815158366,"type":"town_new","r":"_h8_sk","tw":["Wrigley"],"na":["North_American_Union"]}
+{"t":1797815158366,"type":"town_new","r":"burgunkingg","tw":["미소녀들"]}
+{"t":1797815158366,"type":"town_mayor","tw":["백야"],"from":"0wn0","to":"Us3_"}
+{"t":1797815158366,"type":"town_new","r":"NPC150","tw":["버뮤다"]}
+{"t":1797815158366,"type":"town_gone","tw":["."]}
+{"t":1797815158366,"type":"town_gone","tw":["Alberta"]}
+{"t":1797815158366,"type":"town_gone","tw":["Port_Moresby"]}
+{"t":1797815158366,"type":"town_gone","tw":["춘천역"]}
+{"t":1797815158366,"type":"town_rank","r":"0wn0","tw":["백야"],"v":"부시장","v2":""}
+{"t":1797815158366,"type":"resident_new","r":"29MIN"}
+{"t":1797815158366,"type":"town_move","r":"2Omin_","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"Aconisbest","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"adfjxm","na":["오스만제국"],"v":"PVP","v2":""}
+{"t":1797815158366,"type":"town_move","r":"aeweeee","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_rank","r":"angngreindeer","tw":["유실상사"],"v":"부시장","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"angngreindeer","na":["곰국"],"v":"PVP, 대신","v2":"PVP"}
+{"t":1797815158366,"type":"town_move","r":"Arambi","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"arzartakarcan","v":"<#A42424>おかしい&f","v2":"&f칼센"}
+{"t":1797815158366,"type":"nation_rank","r":"AYL_5ilen","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"big_Luck777","na":["에르디아_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"big_Luck777","v":"&x&9&2&D&1&E&F주둔병단","v2":"깡통"}
+{"t":1797815158366,"type":"town_join","r":"BLACKSUGAR_","tw":["Alfheim"],"to":"Alfheim"}
+{"t":1797815158366,"type":"nation_join","r":"BLACKSUGAR_","na":["Asgard"],"to":"Asgard"}
+{"t":1797815158366,"type":"resident_new","r":"bobo33ff","tw":["미소녀들"]}
+{"t":1797815158366,"type":"nation_rank","r":"bonelaphy","na":["프린스오브_웨일스_대공국"],"v":"PVP","v2":""}
+{"t":1797815158366,"type":"town_move","r":"bottlegod0","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"bouncyball0000","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"nation_rank","r":"bsh5140","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_join","r":"burgunkingg","tw":["미소녀들"],"to":"미소녀들"}
+{"t":1797815158366,"type":"town_move","r":"chaheon","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"changminCK1234","v":"창문","v2":""}
+{"t":1797815158366,"type":"town_join","r":"charlesbronxs","tw":["Katanka"],"to":"Katanka"}
+{"t":1797815158366,"type":"nation_join","r":"charlesbronxs","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797815158366,"type":"town_join","r":"chhsma11","tw":["Astana"],"to":"Astana"}
+{"t":1797815158366,"type":"nation_rank","r":"choigaon14","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_move","r":"Cirno_9999","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"resident_new","r":"cookies1016","tw":["Novosibirsk"],"na":["Soviet_Union"]}
+{"t":1797815158366,"type":"town_move","r":"Cos_realfeya","tw":["에소스","시드니"],"from":"에소스","to":"시드니"}
+{"t":1797815158366,"type":"nation_move","r":"Cos_realfeya","na":["동로마_제국","오세아니아"],"from":"동로마_제국","to":"오세아니아"}
+{"t":1797815158366,"type":"title","r":"Cos_realfeya","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"cx196sh","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"cx196sh","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"dajkfaw","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"dajkfaw","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"day_Legon","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"day_skygo0405","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"dbehdbs12","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_move","r":"deadman1218","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"DemonKingJungwoo","na":["Persian_Empire"],"v":"군인, 대신, PVP","v2":"PVP, 군인, 대신"}
+{"t":1797815158366,"type":"title","r":"DemonKingJungwoo","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"DigDug101k","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_join","r":"Dimo77","tw":["Eloa"],"to":"Eloa"}
+{"t":1797815158366,"type":"nation_join","r":"Dimo77","na":["Affinity"],"to":"Affinity"}
+{"t":1797815158366,"type":"title","r":"Dimo77","v":"&#0337F7&l[🔰국민]","v2":"레터"}
+{"t":1797815158366,"type":"nation_rank","r":"dlyjwls","na":["대영제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797815158366,"type":"town_move","r":"dmsgur11","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"dodam0405","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"doumpe_JOKER","na":["이스라엘"],"v":"PVP","v2":"대신, PVP, 군인"}
+{"t":1797815158366,"type":"title","r":"doumpe_JOKER","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"doyuun7","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"nation_rank","r":"DuelSol_U","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1797815158366,"type":"town_move","r":"edbaje","tw":["Taiga","Katanka"],"from":"Taiga","to":"Katanka"}
+{"t":1797815158366,"type":"nation_rank","r":"edbaje","na":["Soviet_Union"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"edbaje","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"ehdtksdnjswns","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"ereroqu","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"error_255","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"error_255","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"eunseo2303","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"eunseo2303","v":"","v2":""}
+{"t":1797815158366,"type":"town_leave","r":"eunu4743","tw":["에소스"],"from":"에소스"}
+{"t":1797815158366,"type":"nation_leave","r":"eunu4743","na":["동로마_제국"],"from":"동로마_제국"}
+{"t":1797815158366,"type":"title","r":"eunu4743","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"fallh","na":["오세아니아"],"v":"PVP, 군인, 부관","v2":"PVP, 군인, 대신"}
+{"t":1797815158366,"type":"town_move","r":"FangLas","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"fire_dol","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"resident_new","r":"Flowerhang","tw":["히말라야"],"na":["인도_제국"]}
+{"t":1797815158366,"type":"town_move","r":"GessapGoa","tw":["Alberta","Wrigley"],"from":"Alberta","to":"Wrigley"}
+{"t":1797815158366,"type":"nation_join","r":"GessapGoa","na":["North_American_Union"],"to":"North_American_Union"}
+{"t":1797815158366,"type":"title","r":"GessapGoa","v":"","v2":"&l재연"}
+{"t":1797815158366,"type":"nation_rank","r":"ggot_you","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"gimbu618","v":"&x&F&D&B&6&F&0&l김부","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"Glo_T","na":["이스라엘"],"v":"대신, PVP","v2":"PVP, 대신"}
+{"t":1797815158366,"type":"title","r":"Glo_T","v":"잘 생긴 유대 남자","v2":""}
+{"t":1797815158366,"type":"title","r":"Guardian_Fire","v":"이기화","v2":""}
+{"t":1797815158366,"type":"town_move","r":"hajun82","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"hama8563","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"harry1250","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"Havard1dongchang","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"Healia_","v":"&b&l방울이","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"hippo8831","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_move","r":"HP_489","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"hum523","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"nation_rank","r":"IN5PIT","na":["이스라엘"],"v":"","v2":"군인, PVP"}
+{"t":1797815158366,"type":"title","r":"IN5PIT","v":"","v2":""}
+{"t":1797815158366,"type":"resident_new","r":"J4Y5","tw":["알레포"],"na":["이스라엘"]}
+{"t":1797815158366,"type":"nation_rank","r":"jader1234","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"jader1234","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"jamesflog","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"janghwowon","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"JAYDEN789","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"JAYDEN789","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"jchanhwii","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"Jesus_Is_Messiah","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_move","r":"jihye_q","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"Jinboiiiii","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_leave","r":"JK_elbowno5","tw":["편자백월_[片白紫月]"],"from":"편자백월_[片白紫月]"}
+{"t":1797815158366,"type":"nation_leave","r":"JK_elbowno5","na":["백자월향"],"from":"백자월향"}
+{"t":1797815158366,"type":"town_rank","r":"Juhoping","tw":["페르세폴리스"],"v":"사무관, 행정관","v2":"행정관"}
+{"t":1797815158366,"type":"town_move","r":"Junseok85","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"Just_skill_issue","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"jyoma_","tw":["Salekhard","Spain"],"from":"Salekhard","to":"Spain"}
+{"t":1797815158366,"type":"nation_move","r":"jyoma_","na":["Soviet_Union","The_Covenant"],"from":"Soviet_Union","to":"The_Covenant"}
+{"t":1797815158366,"type":"title","r":"jyoma_","v":"<#A42424>おかしい&f","v2":"죠마"}
+{"t":1797815158366,"type":"nation_rank","r":"kaeteu_","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"kaeteu_","v":"","v2":""}
+{"t":1797815158366,"type":"town_leave","r":"kiback0314","tw":["다윈"],"from":"다윈"}
+{"t":1797815158366,"type":"nation_leave","r":"kiback0314","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797815158366,"type":"title","r":"Kimjihoo2","v":"핵초보","v2":""}
+{"t":1797815158366,"type":"town_move","r":"kimwater","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"kki1213","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"laosd","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-15","v2":""}
+{"t":1797815158366,"type":"town_move","r":"LayvenXY","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"lettics","na":["이스라엘"],"v":"","v2":"군인, PVP, 대신"}
+{"t":1797815158366,"type":"title","r":"lettics","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"LoveInClover","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_join","r":"lunshine","tw":["코스탄티니예"],"to":"코스탄티니예"}
+{"t":1797815158366,"type":"nation_join","r":"lunshine","na":["오스만제국"],"to":"오스만제국"}
+{"t":1797815158366,"type":"title","r":"lunshine","v":"&e&l샤인&f","v2":""}
+{"t":1797815158366,"type":"title","r":"mashimaro_rabbit","v":"&b 쌀토","v2":"국가공인산업역군"}
+{"t":1797815158366,"type":"title","r":"master10408","v":"&a차무식 ㅣ","v2":"&eㅣ 마스터"}
+{"t":1797815158366,"type":"town_move","r":"MINECRAFT677","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"minecraft_0312","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"minesexxxyyyy","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"mingming321","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_join","r":"miniverseMine","tw":["Los_Angeles"],"to":"Los_Angeles"}
+{"t":1797815158366,"type":"nation_join","r":"miniverseMine","na":["U.S.A"],"to":"U.S.A"}
+{"t":1797815158366,"type":"title","r":"miniverseMine","v":"","v2":"&1&l디엘"}
+{"t":1797815158366,"type":"town_join","r":"mintchoco1130","tw":["상해"],"to":"상해"}
+{"t":1797815158366,"type":"nation_join","r":"mintchoco1130","na":["대한"],"to":"대한"}
+{"t":1797815158366,"type":"town_move","r":"molla0226","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"moonk1","na":["이스라엘"],"v":"","v2":"PVP, 군인, 대신"}
+{"t":1797815158366,"type":"title","r":"moonk1","v":"","v2":""}
+{"t":1797815158366,"type":"resident_new","r":"Moonlight313"}
+{"t":1797815158366,"type":"resident_new","r":"MyLif2"}
+{"t":1797815158366,"type":"town_move","r":"Myungchan15","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"Name__Name","v":"모찌","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"Neong2","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"Neong2","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"Netherite_sword_","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_move","r":"nextday8","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"resident_new","r":"NPC150","tw":["버뮤다"]}
+{"t":1797815158366,"type":"town_move","r":"Oc_person","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"Only_on_me","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"Physics0","v":"","v2":""}
+{"t":1797815158366,"type":"title","r":"Piccabu","v":"&6&l피카부&f&l","v2":"&6&l아라타"}
+{"t":1797815158366,"type":"title","r":"plus_snld","v":"&4&l각료회의 의장","v2":""}
+{"t":1797815158366,"type":"resident_new","r":"PMKJun","tw":["California"],"na":["U.S.A"]}
+{"t":1797815158366,"type":"nation_rank","r":"QREAWA","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_move","r":"qwerzima","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"RedHairYeongSik","v":"&3&l잉크","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"regun2506","na":["이스라엘"],"v":"","v2":"군인, PVP"}
+{"t":1797815158366,"type":"town_move","r":"rjrjqafg","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_leave","r":"rollinYee","tw":["다윈"],"from":"다윈"}
+{"t":1797815158366,"type":"nation_leave","r":"rollinYee","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797815158366,"type":"title","r":"rollinYee","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"RUK_baby_shark","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_join","r":"RunamiYachiyo","tw":["예루살렘"],"to":"예루살렘"}
+{"t":1797815158366,"type":"nation_join","r":"RunamiYachiyo","na":["이스라엘"],"to":"이스라엘"}
+{"t":1797815158366,"type":"town_leave","r":"S2U_","tw":["다윈"],"from":"다윈"}
+{"t":1797815158366,"type":"nation_leave","r":"S2U_","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797815158366,"type":"title","r":"S2U_","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"San5k","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"San5k","v":"","v2":""}
+{"t":1797815158366,"type":"resident_new","r":"SChan_O","tw":["세베라보스토크"],"na":["러시아_제국"]}
+{"t":1797815158366,"type":"town_move","r":"seonmi333","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"seonwoo13","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"seon_woo_","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"seon_woo_","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"seoO3O8","tw":["Argent","[홀케이크_아일랜드]"],"from":"Argent","to":"[홀케이크_아일랜드]"}
+{"t":1797815158366,"type":"title","r":"seoO3O8","v":"샬롯 몬데","v2":""}
+{"t":1797815158366,"type":"town_move","r":"SIC_Lide","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"SIC_Lustitia","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"SIC_Lustitia","v":"&#87FFF0&l유스&r","v2":""}
+{"t":1797815158366,"type":"resident_new","r":"SMJ_1221","tw":["Novosibirsk"],"na":["Soviet_Union"]}
+{"t":1797815158366,"type":"nation_rank","r":"Snorlax215","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"Snorlax215","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"snuuy_","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"snuuy_","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"snwb_99","na":["UK_Canada"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797815158366,"type":"nation_rank","r":"soma4a","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"soma4a","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"soon_sal","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"Spica_A","v":"&3&l스피카","v2":"&8알츠하이머"}
+{"t":1797815158366,"type":"town_move","r":"Sp_NU_NU","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"StevenJinLee","v":"&#FCD05C&l의&#FFFFFF&l회","v2":"&f&l진"}
+{"t":1797815158366,"type":"town_move","r":"StokCity","tw":["Alberta","Wrigley"],"from":"Alberta","to":"Wrigley"}
+{"t":1797815158366,"type":"nation_join","r":"StokCity","na":["North_American_Union"],"to":"North_American_Union"}
+{"t":1797815158366,"type":"title","r":"StokCity","v":"","v2":"&l우준"}
+{"t":1797815158366,"type":"title","r":"St_Firepotion","v":"&6&l화저&f","v2":"&d&L생일"}
+{"t":1797815158366,"type":"nation_rank","r":"Suify","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1797815158366,"type":"town_move","r":"S_Min_02","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"resident_new","r":"taehoindaeyo","tw":["Wrigley"],"na":["North_American_Union"]}
+{"t":1797815158366,"type":"nation_rank","r":"TC_mandoo","na":["동로마_제국"],"v":"PVP","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"TETOMA12","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"TETOMA12","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"thomasflog","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"tjdeorla","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_move","r":"tnfudsuryoung","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"TNT_THT","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_leave","r":"uchan10","tw":["에소스"],"from":"에소스"}
+{"t":1797815158366,"type":"nation_leave","r":"uchan10","na":["동로마_제국"],"from":"동로마_제국"}
+{"t":1797815158366,"type":"title","r":"uchan10","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"Uno_JoyGo","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_leave","r":"VaelionAster","tw":["에소스"],"from":"에소스"}
+{"t":1797815158366,"type":"nation_leave","r":"VaelionAster","na":["동로마_제국"],"from":"동로마_제국"}
+{"t":1797815158366,"type":"title","r":"VaelionAster","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"vincezzz","na":["대한"],"v":"군인, 대신, PVP, 외교관","v2":"군인, 대신, PVP"}
+{"t":1797815158366,"type":"town_join","r":"wahy8673","tw":["Helsinki"],"to":"Helsinki"}
+{"t":1797815158366,"type":"nation_join","r":"wahy8673","na":["Finland_Kingdom"],"to":"Finland_Kingdom"}
+{"t":1797815158366,"type":"nation_rank","r":"White_lyxxng","na":["U.S.A"],"v":"PVP, 군인, 보급관","v2":"PVP, 군인"}
+{"t":1797815158366,"type":"nation_rank","r":"wnstjd4","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"woojae140529","v":"부시장","v2":"바카"}
+{"t":1797815158366,"type":"nation_rank","r":"wvcf","na":["이스라엘"],"v":"","v2":"군인, PVP"}
+{"t":1797815158366,"type":"title","r":"wvcf","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"x_tremerhan","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"town_join","r":"yamyam138333","tw":["Alpha"],"to":"Alpha"}
+{"t":1797815158366,"type":"resident_new","r":"yasbrain","tw":["COIN"],"na":["DOGE"]}
+{"t":1797815158366,"type":"town_move","r":"yeon_so1","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"yizoo","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"yizoo","v":"","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"yoedl","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"title","r":"yoedl","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"yonghwa11","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"yoo_geun_wonder","v":"&x&B&E&F&7&F&F&l『 ❤ 訓練兵団 團長 ❤ 』","v2":"예스예스 형님"}
+{"t":1797815158366,"type":"town_move","r":"Zero0110","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"title","r":"zerocline","v":"","v2":"11시"}
+{"t":1797815158366,"type":"town_move","r":"z_____________","tw":["알레포","예루살렘"],"from":"알레포","to":"예루살렘"}
+{"t":1797815158366,"type":"title","r":"z_____________","v":"","v2":""}
+{"t":1797815158366,"type":"town_move","r":"_h8_sk","tw":["Alberta","Wrigley"],"from":"Alberta","to":"Wrigley"}
+{"t":1797815158366,"type":"nation_join","r":"_h8_sk","na":["North_American_Union"],"to":"North_American_Union"}
+{"t":1797815158366,"type":"title","r":"_h8_sk","v":"","v2":"&l현석"}
+{"t":1797815158366,"type":"town_move","r":"_kkamja","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"_Main","na":["이스라엘"],"v":"","v2":"PVP"}
+{"t":1797815158366,"type":"town_move","r":"_Mars_Alien_","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797815158366,"type":"nation_rank","r":"_Seia","na":["이스라엘"],"v":"","v2":"PVP, 대신"}
+{"t":1797815158366,"type":"title","r":"_Seia","v":"","v2":""}
+{"t":1797815158366,"type":"town_leave","r":"_zzang_","tw":["마데이라"],"from":"마데이라"}
+{"t":1797815158366,"type":"nation_leave","r":"_zzang_","na":["김밥천국"],"from":"김밥천국"}
+{"t":1797815158366,"type":"town_move","r":"__GGuk","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
+{"t":1797817875554,"type":"town_rank","r":"whofffox9711","tw":["백야"],"v":"부시장","v2":""}
+{"t":1797821475701,"type":"resident_new","r":"doderge"}
+{"t":1797822075951,"type":"nation_rank","r":"lettics","na":["이스라엘"],"v":"PVP","v2":""}
+{"t":1797823275435,"type":"town_join","r":"doderge","tw":["뮌헨"],"to":"뮌헨"}
+{"t":1797823275435,"type":"nation_join","r":"doderge","na":["신성로마제국"],"to":"신성로마제국"}
