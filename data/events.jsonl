@@ -11576,3 +11576,7 @@
 {"t":1797841892417,"type":"resident_new","r":"2doong2","tw":["카르타고"],"na":["오스만제국"]}
 {"t":1797841892417,"type":"resident_new","r":"Tr83"}
 {"t":1797841892417,"type":"resident_new","r":"walker0430"}
+{"t":1797842493403,"type":"town_join","r":"RooPer0316","tw":["경성"],"to":"경성"}
+{"t":1797842493403,"type":"nation_join","r":"RooPer0316","na":["대한"],"to":"대한"}
+{"t":1797842493403,"type":"town_join","r":"walker0430","tw":["Cult"],"to":"Cult"}
+{"t":1797842493403,"type":"nation_join","r":"walker0430","na":["아르카디아"],"to":"아르카디아"}
