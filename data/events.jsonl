@@ -11566,3 +11566,4 @@
 {"t":1797836489528,"type":"town_leave","r":"miniverseMine","tw":["Los_Angeles"],"from":"Los_Angeles"}
 {"t":1797836489528,"type":"nation_leave","r":"miniverseMine","na":["U.S.A"],"from":"U.S.A"}
 {"t":1797836489528,"type":"title","r":"miniverseMine","v":"","v2":""}
+{"t":1797837100184,"type":"nation_rank","r":"wongwongi","na":["파나마_공화국"],"v":"군인, PVP","v2":""}
