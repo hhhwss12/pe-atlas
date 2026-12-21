@@ -11691,3 +11691,4 @@
 {"t":1797850893908,"type":"nation_join","r":"kyk1228","na":["Iris"],"to":"Iris"}
 {"t":1797850893908,"type":"town_leave","r":"NPC150","tw":["버뮤다"],"from":"버뮤다"}
 {"t":1797851491624,"type":"nation_rank","r":"GC_gorgeous0622","na":["오세아니아"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1797852091750,"type":"resident_new","r":"ktj110520","tw":["뉴올리언스"],"na":["UK_Canada"]}
