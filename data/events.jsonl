@@ -11807,3 +11807,6 @@
 {"t":1797928890878,"type":"town_leave","r":"Eat_Pork_Belly","tw":["Germany"],"from":"Germany"}
 {"t":1797928890878,"type":"nation_leave","r":"Eat_Pork_Belly","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1797928890878,"type":"title","r":"Eat_Pork_Belly","v":"","v2":""}
+{"t":1797930687485,"type":"title","r":"COOKEE1217","v":"&4&l공산 대주주","v2":""}
+{"t":1797930687485,"type":"resident_new","r":"Napol1","tw":["D.U._시라토리구"]}
+{"t":1797930687485,"type":"title","r":"zerocline","v":"","v2":""}
