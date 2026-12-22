@@ -11893,3 +11893,6 @@
 {"t":1797932488220,"type":"town_move","r":"zombie173","tw":["오세아니아령_동인도","인도네시아"],"from":"오세아니아령_동인도","to":"인도네시아"}
 {"t":1797932488220,"type":"town_move","r":"Zqvion","tw":["오세아니아령_동인도","인도네시아"],"from":"오세아니아령_동인도","to":"인도네시아"}
 {"t":1797932488220,"type":"town_move","r":"ZZINGRANI","tw":["오세아니아령_동인도","인도네시아"],"from":"오세아니아령_동인도","to":"인도네시아"}
+{"t":1797933687092,"type":"town_join","r":"RunamiYachiyo","tw":["유실상사"],"to":"유실상사"}
+{"t":1797933687092,"type":"nation_join","r":"RunamiYachiyo","na":["곰국"],"to":"곰국"}
+{"t":1797933687092,"type":"nation_rank","r":"Serensil","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
