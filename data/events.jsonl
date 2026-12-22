@@ -11923,3 +11923,9 @@
 {"t":1797938488681,"type":"town_move","r":"EL_coco_Lover","tw":["레벨리오","시드니"],"from":"레벨리오","to":"시드니"}
 {"t":1797938488681,"type":"nation_move","r":"EL_coco_Lover","na":["에르디아_제국","오세아니아"],"from":"에르디아_제국","to":"오세아니아"}
 {"t":1797938488681,"type":"title","r":"EL_coco_Lover","v":"","v2":""}
+{"t":1797939093077,"type":"resident_new","r":"BUGO_NAMU","tw":["NDK_영구동토"],"na":["아르텔_학장국"]}
+{"t":1797939093077,"type":"title","r":"EL_coco_Lover","v":"","v2":"호철이"}
+{"t":1797939093077,"type":"nation_rank","r":"hyeontae12","na":["U.S.A"],"v":"PVP","v2":""}
+{"t":1797939093077,"type":"town_move","r":"YiRam_","tw":["노보로시스크","시드니"],"from":"노보로시스크","to":"시드니"}
+{"t":1797939093077,"type":"nation_move","r":"YiRam_","na":["오스만제국","오세아니아"],"from":"오스만제국","to":"오세아니아"}
+{"t":1797939093077,"type":"title","r":"YiRam_","v":"","v2":""}
