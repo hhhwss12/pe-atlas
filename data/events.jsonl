@@ -11804,3 +11804,6 @@
 {"t":1797924690270,"type":"town_rank","r":"TC_PAZ","tw":["송령직할시"],"v":"행정관, 사무관, 부시장","v2":"행정관, 사무관"}
 {"t":1797924690270,"type":"town_rank","r":"Tc_pvper","tw":["송령직할시"],"v":"행정관, 사무관","v2":"행정관, 사무관, 부시장"}
 {"t":1797926492490,"type":"resident_new","r":"_Satoo","tw":["콜로네스"],"na":["동로마_제국"]}
+{"t":1797928890878,"type":"town_leave","r":"Eat_Pork_Belly","tw":["Germany"],"from":"Germany"}
+{"t":1797928890878,"type":"nation_leave","r":"Eat_Pork_Belly","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1797928890878,"type":"title","r":"Eat_Pork_Belly","v":"","v2":""}
