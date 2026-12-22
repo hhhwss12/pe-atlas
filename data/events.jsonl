@@ -11929,3 +11929,7 @@
 {"t":1797939093077,"type":"town_move","r":"YiRam_","tw":["노보로시스크","시드니"],"from":"노보로시스크","to":"시드니"}
 {"t":1797939093077,"type":"nation_move","r":"YiRam_","na":["오스만제국","오세아니아"],"from":"오스만제국","to":"오세아니아"}
 {"t":1797939093077,"type":"title","r":"YiRam_","v":"","v2":""}
+{"t":1797939704330,"type":"town_mayor","tw":["Taiga"],"from":"Jaewon_Ea","to":"Hongeonam"}
+{"t":1797939704330,"type":"title","r":"HexNw0","v":".","v2":""}
+{"t":1797939704330,"type":"resident_new","r":"Hongeonam","tw":["Taiga"],"na":["Soviet_Union"]}
+{"t":1797939704330,"type":"town_rank","r":"Ongoingjuni13","tw":["Maria"],"v":"부시장","v2":""}
