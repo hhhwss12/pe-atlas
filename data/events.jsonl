@@ -11909,3 +11909,9 @@
 {"t":1797936687813,"type":"title","r":"mn55","v":"&6&l풉엣지","v2":""}
 {"t":1797936687813,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"부관","v2":""}
 {"t":1797937289175,"type":"nation_rank","r":"HexNw0","na":["Soviet_Union"],"v":"군인, 부관, 대신, PVP","v2":"군인, 부관, 대신"}
+{"t":1797937898053,"type":"town_join","r":"henry__2","tw":["Norilsk"],"to":"Norilsk"}
+{"t":1797937898053,"type":"nation_join","r":"henry__2","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1797937898053,"type":"title","r":"henry__2","v":"&6&l고향형제","v2":""}
+{"t":1797937898053,"type":"town_leave","r":"yasbrain","tw":["COIN"],"from":"COIN"}
+{"t":1797937898053,"type":"nation_leave","r":"yasbrain","na":["DOGE"],"from":"DOGE"}
+{"t":1797937898053,"type":"title","r":"yasbrain","v":"","v2":""}
