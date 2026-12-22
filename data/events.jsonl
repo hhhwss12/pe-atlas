@@ -11933,3 +11933,8 @@
 {"t":1797939704330,"type":"title","r":"HexNw0","v":".","v2":""}
 {"t":1797939704330,"type":"resident_new","r":"Hongeonam","tw":["Taiga"],"na":["Soviet_Union"]}
 {"t":1797939704330,"type":"town_rank","r":"Ongoingjuni13","tw":["Maria"],"v":"부시장","v2":""}
+{"t":1797940293063,"type":"resident_new","r":"mu_gae","tw":["Washington_D.C."],"na":["U.S.A"]}
+{"t":1797940293063,"type":"town_join","r":"yasbrain","tw":["시드니"],"to":"시드니"}
+{"t":1797940293063,"type":"nation_join","r":"yasbrain","na":["오세아니아"],"to":"오세아니아"}
+{"t":1797940293063,"type":"title","r":"yasbrain","v":"연후","v2":"짭천재"}
+{"t":1797940293063,"type":"town_rank","r":"YiRam_","tw":["시드니"],"v":"부시장","v2":""}
