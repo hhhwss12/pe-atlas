@@ -12275,3 +12275,7 @@
 {"t":1798017692347,"type":"nation_leave","r":"qkrwndud7","na":["대한제국"],"from":"대한제국"}
 {"t":1798017692347,"type":"resident_new","r":"SneakyFlea5937","tw":["RIOT"],"na":["대한제국"]}
 {"t":1798018290402,"type":"title","r":"_Run2","v":"<#A42424>おかしい&f","v2":"마 하다"}
+{"t":1798018902207,"type":"town_move","r":"JUNGMOJUNG","tw":["코스탄티니예","사하라"],"from":"코스탄티니예","to":"사하라"}
+{"t":1798018902207,"type":"nation_move","r":"JUNGMOJUNG","na":["오스만제국","로마_제국"],"from":"오스만제국","to":"로마_제국"}
+{"t":1798018902207,"type":"title","r":"JUNGMOJUNG","v":"","v2":""}
+{"t":1798018902207,"type":"title","r":"RooPer0316","v":"&c&l루퍼","v2":""}
