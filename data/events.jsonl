@@ -12267,3 +12267,6 @@
 {"t":1798015892578,"type":"nation_leader","na":["로마제국[Βασιλεία_Ῥωμαίων]"],"from":"Baudouin__IV","to":"Napoleon__I"}
 {"t":1798015892578,"type":"town_mayor","tw":["키프로스_군관구[테마]"],"from":"Baudouin__IV","to":"Napoleon__I"}
 {"t":1798015892578,"type":"resident_new","r":"Napoleon__I","tw":["키프로스_군관구[테마]"],"na":["로마제국[Βασιλεία_Ῥωμαίων]"]}
+{"t":1798017098848,"type":"town_move","r":"RunamiYachiyo","tw":["유실상사","예루살렘"],"from":"유실상사","to":"예루살렘"}
+{"t":1798017098848,"type":"nation_move","r":"RunamiYachiyo","na":["곰국","이스라엘"],"from":"곰국","to":"이스라엘"}
+{"t":1798017098848,"type":"title","r":"TC_Yustin","v":"&#FFE33B&l유스틴","v2":"&#ffcc20&l[황제]"}
