@@ -12270,3 +12270,7 @@
 {"t":1798017098848,"type":"town_move","r":"RunamiYachiyo","tw":["유실상사","예루살렘"],"from":"유실상사","to":"예루살렘"}
 {"t":1798017098848,"type":"nation_move","r":"RunamiYachiyo","na":["곰국","이스라엘"],"from":"곰국","to":"이스라엘"}
 {"t":1798017098848,"type":"title","r":"TC_Yustin","v":"&#FFE33B&l유스틴","v2":"&#ffcc20&l[황제]"}
+{"t":1798017692347,"type":"nation_rank","r":"h1nax","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1798017692347,"type":"town_leave","r":"qkrwndud7","tw":["RIOT"],"from":"RIOT"}
+{"t":1798017692347,"type":"nation_leave","r":"qkrwndud7","na":["대한제국"],"from":"대한제국"}
+{"t":1798017692347,"type":"resident_new","r":"SneakyFlea5937","tw":["RIOT"],"na":["대한제국"]}
