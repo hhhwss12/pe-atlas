@@ -12316,3 +12316,7 @@
 {"t":1798024887141,"type":"town_leave","r":"v_velu_v","tw":["멸공"],"from":"멸공"}
 {"t":1798024887141,"type":"nation_leave","r":"v_velu_v","na":["몽골제국"],"from":"몽골제국"}
 {"t":1798024887141,"type":"title","r":"v_velu_v","v":"","v2":""}
+{"t":1798026089684,"type":"nation_rank","r":"hanyeetjun","na":["파나마_공화국"],"v":"군인, PVP","v2":""}
+{"t":1798026089684,"type":"nation_rank","r":"Regulus_Right","na":["Finland_Kingdom"],"v":"대신, PVP, 총리","v2":"대신, PVP"}
+{"t":1798026089684,"type":"title","r":"Regulus_Right","v":"&#555555&l총&#FFFFFF&l리","v2":"&f&l사턴"}
+{"t":1798026089684,"type":"nation_rank","r":"StevenJinLee","na":["Finland_Kingdom"],"v":"대신, PVP","v2":"대신"}
