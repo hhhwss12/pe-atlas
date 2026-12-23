@@ -12264,3 +12264,6 @@
 {"t":1798014693919,"type":"nation_rank","r":"Gracid","na":["The_Covenant"],"v":"PVP, 부관","v2":"PVP"}
 {"t":1798015287081,"type":"nation_rank","r":"320kg","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1798015287081,"type":"resident_new","r":"HAHAHAHSS"}
+{"t":1798015892578,"type":"nation_leader","na":["로마제국[Βασιλεία_Ῥωμαίων]"],"from":"Baudouin__IV","to":"Napoleon__I"}
+{"t":1798015892578,"type":"town_mayor","tw":["키프로스_군관구[테마]"],"from":"Baudouin__IV","to":"Napoleon__I"}
+{"t":1798015892578,"type":"resident_new","r":"Napoleon__I","tw":["키프로스_군관구[테마]"],"na":["로마제국[Βασιλεία_Ῥωμαίων]"]}
