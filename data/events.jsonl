@@ -12261,3 +12261,4 @@
 {"t":1798014091775,"type":"nation_move","r":"_sullyoon","na":["소비에트_주권_공화국_연방","Soviets"],"from":"소비에트_주권_공화국_연방","to":"Soviets"}
 {"t":1798014091775,"type":"town_move","r":"_Woody1_","tw":["모스크바","Moscow"],"from":"모스크바","to":"Moscow"}
 {"t":1798014091775,"type":"nation_move","r":"_Woody1_","na":["소비에트_주권_공화국_연방","Soviets"],"from":"소비에트_주권_공화국_연방","to":"Soviets"}
+{"t":1798014693919,"type":"nation_rank","r":"Gracid","na":["The_Covenant"],"v":"PVP, 부관","v2":"PVP"}
