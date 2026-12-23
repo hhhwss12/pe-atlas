@@ -75,11 +75,6 @@
 "",
 ""
 ],
-"ONE_PIECE":[
-"alskapdiakd",
-"Persian_Empire,대한제국,동로마_제국,인도_제국",
-""
-],
 "PSA":[
 "NPC30",
 "",
@@ -87,13 +82,13 @@
 ],
 "Persian_Empire":[
 "minimini_umini",
-"ONE_PIECE,대한제국,동로마_제국,인도_제국",
+"Victoria,대한제국,동로마_제국,인도_제국",
 ""
 ],
 "Soviet_Union":[
 "HexWrx2",
 "The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"ONE_PIECE,Persian_Empire,Soviets,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국"
+"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국"
 ],
 "Soviets":[
 "RF_June",
@@ -103,17 +98,17 @@
 "The_Covenant":[
 "Ludwig_H",
 "Soviet_Union,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"Soviets,대한제국,로마_제국,오세아니아,오스만제국"
+"Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국"
 ],
 "U.S.A":[
 "White_lyxxng",
 "Soviet_Union,The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"ONE_PIECE,Persian_Empire,Soviets,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
+"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
 ],
 "UK_Canada":[
 "WFD_Leon_yumi",
 "Soviet_Union,The_Covenant,U.S.A,UK_Reino_Bolivar,대영제국,몽골제국",
-"ONE_PIECE,Persian_Empire,Soviets,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
+"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
 ],
 "UK_Reino_Bolivar":[
 "inteca2020",
@@ -123,6 +118,11 @@
 "Valkyria":[
 "Impaping",
 "극동연방공화국",
+""
+],
+"Victoria":[
+"alskapdiakd",
+"Persian_Empire,대한제국,동로마_제국,인도_제국",
 ""
 ],
 "文":[
@@ -168,21 +168,21 @@
 "대영제국":[
 "LeoShossa",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,몽골제국",
-"ONE_PIECE,Persian_Empire,Soviets,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
+"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
 ],
 "대한":[
 "RIfmr111",
 "아르텔_학장국",
-"ONE_PIECE,Persian_Empire,Soviets,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
+"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
 ],
 "대한제국":[
 "_KIUU",
-"ONE_PIECE,Persian_Empire,동로마_제국,인도_제국",
+"Persian_Empire,Victoria,동로마_제국,인도_제국",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,곰국,대영제국,대한,몽골제국,아르텔_학장국"
 ],
 "동로마_제국":[
 "Mgong0212",
-"ONE_PIECE,Persian_Empire,대한제국,인도_제국",
+"Persian_Empire,Victoria,대한제국,인도_제국",
 ""
 ],
 "동유랑제국":[
@@ -213,7 +213,7 @@
 "몽골제국":[
 "ME_hillgeem",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국",
-""
+"Soviets"
 ],
 "무역":[
 "NPC143",
@@ -317,7 +317,7 @@
 ],
 "인도_제국":[
 "you_to7777",
-"ONE_PIECE,Persian_Empire,대한제국,동로마_제국",
+"Persian_Empire,Victoria,대한제국,동로마_제국",
 ""
 ],
 "일본":[
@@ -1127,8 +1127,8 @@
 ""
 ],
 "0820_siyun":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "시윤",
@@ -1890,7 +1890,7 @@
 "Spain",
 "The_Covenant",
 "",
-"",
+"PVP",
 "<#A42424>おかしい&f",
 ""
 ],
@@ -8111,8 +8111,8 @@
 ""
 ],
 "5t_geonjae":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -12995,8 +12995,8 @@
 "Asgard",
 "부시장",
 "PVP, 군인, 대신, 총리",
-"&3&l진호",
-"&3&l[국무총리]"
+"&c&l진호",
+"&c&l[특수전 사령관]"
 ],
 "Ag_jinjin":[
 "Alfheim",
@@ -14975,8 +14975,8 @@
 ""
 ],
 "Andrew_2011":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -16042,7 +16042,7 @@
 "포트모르즈비",
 "오세아니아",
 "부시장",
-"",
+"PVP",
 "",
 ""
 ],
@@ -16871,8 +16871,8 @@
 ""
 ],
 "AspenKR":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "&x&B&3&A&3&9&F&l아스펜",
@@ -17039,8 +17039,8 @@
 ""
 ],
 "Athena______":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -23623,8 +23623,8 @@
 ""
 ],
 "Blacker_x":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "&x&1&A&1&7&1&7블랙",
@@ -27223,8 +27223,8 @@
 ""
 ],
 "CHUINGDARAMG":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -29194,7 +29194,7 @@
 "Balti",
 "The_Covenant",
 "",
-"",
+"PVP",
 "",
 ""
 ],
@@ -30223,8 +30223,8 @@
 ""
 ],
 "Charmna2":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "부시장",
 "PVP, 군인, 대신",
 "&x&F&F&0&0&B&A참나",
@@ -33490,7 +33490,7 @@
 "시드니",
 "오세아니아",
 "",
-"",
+"PVP",
 "",
 ""
 ],
@@ -33879,8 +33879,8 @@
 ""
 ],
 "Craft_Jiyunping":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "리진",
@@ -33951,8 +33951,8 @@
 ""
 ],
 "Craft_Ricemonkey":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "쌀숭",
@@ -34119,8 +34119,8 @@
 ""
 ],
 "Craft_kuni":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -34815,12 +34815,12 @@
 ""
 ],
 "Cruzsh":[
-"New_Sealand",
-"The_Covenant",
+"Moscow",
+"Soviets",
 "",
-"PVP",
-"<#A42424>おかしい&f",
-"&l시우"
+"",
+"&e『 전쟁부 』 : &f",
+"&a시우"
 ],
 "Cry_With_You":[
 "",
@@ -35579,7 +35579,7 @@
 "오스만제국",
 "부시장",
 "PVP, 군인",
-"&6&l럽싸",
+"&6&l파슬리",
 ""
 ],
 "Cybermazi":[
@@ -38967,8 +38967,8 @@
 ""
 ],
 "DUDI_Y":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -46143,8 +46143,8 @@
 ""
 ],
 "Dudeoji0403":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -48839,8 +48839,8 @@
 ""
 ],
 "Ele_nar":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -50263,8 +50263,8 @@
 ""
 ],
 "EumBae":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "엄배",
@@ -55559,8 +55559,8 @@
 "&7claim"
 ],
 "GH_2010":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -61423,12 +61423,12 @@
 "&f&l클로이"
 ],
 "GothsElby":[
-"Brasilia",
-"아르카디아",
+"Helsinki",
+"Finland_Kingdom",
 "",
 "",
-"&f&l추밀원",
-"&f&l엘비"
+"&f&l엘비",
+""
 ],
 "GothsStick":[
 "에소스",
@@ -61546,7 +61546,7 @@
 "Balti",
 "The_Covenant",
 "부시장",
-"PVP, 부관",
+"PVP, 부관, 지휘관",
 "",
 ""
 ],
@@ -61727,6 +61727,14 @@
 ""
 ],
 "GreatyMightyPoo":[
+"",
+"",
+"",
+"",
+"",
+""
+],
+"Greedsoul":[
 "",
 "",
 "",
@@ -73775,8 +73783,8 @@
 ""
 ],
 "HyeongJong":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -73839,8 +73847,8 @@
 ""
 ],
 "HyeonsuJangx2Man":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "부시장",
 "PVP, 군인, 대신",
 "현수짱짱맨",
@@ -80615,8 +80623,8 @@
 ""
 ],
 "JIJIPA":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "로튼",
@@ -81628,7 +81636,7 @@
 "",
 "",
 "",
-""
+"엘보우"
 ],
 "JK_yunjae":[
 "",
@@ -82063,8 +82071,8 @@
 ""
 ],
 "JSJ0408":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -88175,10 +88183,10 @@
 ""
 ],
 "Junseok85":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -88935,8 +88943,8 @@
 ""
 ],
 "K4mj4":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "감자",
@@ -90703,8 +90711,8 @@
 ""
 ],
 "KKYU55":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "뀨",
@@ -95035,7 +95043,7 @@
 "대한제국",
 "사무관, 부시장",
 "PVP, 지휘관, 군인",
-"&4&l대천황제",
+"&b&l뿡빵띠",
 ""
 ],
 "KiD_o_":[
@@ -95199,8 +95207,8 @@
 ""
 ],
 "Kiku_v":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -101515,7 +101523,7 @@
 "대한제국",
 "",
 "군인, PVP",
-"",
+"&6&l럭키",
 ""
 ],
 "LUCY_1325":[
@@ -103351,8 +103359,8 @@
 ""
 ],
 "Lee_Jun1":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -103903,10 +103911,10 @@
 ""
 ],
 "Legendplayr":[
+"브라자빌",
 "",
 "",
-"",
-"",
+"군인",
 "",
 ""
 ],
@@ -109951,11 +109959,11 @@
 ""
 ],
 "MINECRAFT677":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"사 람",
+"",
+"",
+"",
+"",
 ""
 ],
 "MINECRAFTKING11y":[
@@ -110081,7 +110089,7 @@
 "MINGOD":[
 "Spain",
 "The_Covenant",
-"",
+"행정관",
 "군인, PVP, 부관, 지휘관",
 "<#A42424>おかしい&f",
 ""
@@ -115102,6 +115110,14 @@
 "",
 ""
 ],
+"Mi_n1__":[
+"연의",
+"대한",
+"",
+"군인, PVP",
+"",
+""
+],
 "Mi_ro120":[
 "",
 "",
@@ -115359,8 +115375,8 @@
 ""
 ],
 "Miko__1":[
-"페르세폴리스",
-"Persian_Empire",
+"Vardheim",
+"Asgard",
 "",
 "",
 "",
@@ -115895,8 +115911,8 @@
 ""
 ],
 "Min_Seoul":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "부시장",
 "PVP, 군인, 대신",
 "&x&4&4&9&8&D&B&l페이퍼",
@@ -120007,10 +120023,10 @@
 ""
 ],
 "Myungchan15":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -121790,14 +121806,6 @@
 "",
 ""
 ],
-"NPC150":[
-"메롱시티",
-"",
-"",
-"",
-"",
-""
-],
 "NPC151":[
 "Route_M5_3",
 "",
@@ -122758,6 +122766,14 @@
 "",
 ""
 ],
+"NVIDA_GREATAGAIN":[
+"Taiga",
+"Soviet_Union",
+"",
+"군인, PVP",
+"",
+""
+],
 "NVN10101":[
 "",
 "",
@@ -122851,6 +122867,14 @@
 "",
 "",
 "",
+"",
+""
+],
+"N_Light1":[
+"콜로네스",
+"동로마_제국",
+"",
+"군인, PVP",
 "",
 ""
 ],
@@ -126226,7 +126250,7 @@
 "뮌헨",
 "신성로마제국",
 "",
-"",
+"PVP",
 "&#E61E2B&l시진",
 ""
 ],
@@ -129103,8 +129127,8 @@
 ""
 ],
 "Ohbro3":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "상한 아구찜",
@@ -131159,8 +131183,8 @@
 ""
 ],
 "PARKEUNBINLove":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "",
@@ -135487,8 +135511,8 @@
 ""
 ],
 "Pig12344":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -139383,7 +139407,7 @@
 ""
 ],
 "Qxh7":[
-"메롱시티",
+"",
 "",
 "",
 "",
@@ -140348,7 +140372,7 @@
 "",
 "PVP, 군인, 대신",
 "{DCC4FF}&l공작(公爵)",
-"&e&l꺄륵노예"
+""
 ],
 "RIwne":[
 "",
@@ -141110,6 +141134,14 @@
 "",
 ""
 ],
+"RTZ_AquaShow":[
+"",
+"",
+"",
+"",
+"",
+""
+],
 "RTZ_BOXNL4":[
 "",
 "",
@@ -141359,10 +141391,10 @@
 ""
 ],
 "RUK_baby_shark":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -157543,8 +157575,8 @@
 ""
 ],
 "Siro0o":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -161140,7 +161172,7 @@
 "",
 "군인, 대신, PVP, 보급관, 총리",
 "&6&l화저&f",
-"&6&l프리토리아 노예"
+"&6&l사하라 나무서리꾼"
 ],
 "St_GBing":[
 "",
@@ -161986,7 +162018,7 @@
 "Wrigley",
 "North_American_Union",
 "부시장",
-"대신",
+"대신, PVP",
 "",
 "&l우준"
 ],
@@ -165919,8 +165951,8 @@
 ""
 ],
 "TaeHyun01":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "태현",
@@ -168634,9 +168666,9 @@
 "트로스트",
 "에르디아_제국",
 "부시장",
+"PVP",
 "",
-"",
-""
+"티엔"
 ],
 "TnTsorry":[
 "",
@@ -169148,7 +169180,7 @@
 "",
 "군인, PVP, 대신, 보급관",
 "&6&l무먕&f",
-""
+"&#FF0000&l반포티 D-9"
 ],
 "Torrrrrrrri0307":[
 "",
@@ -172103,8 +172135,8 @@
 ""
 ],
 "Uranium_235_123":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -172719,8 +172751,8 @@
 ""
 ],
 "VIP_S":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -174023,8 +174055,8 @@
 ""
 ],
 "Vt_Chavi20":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -174543,8 +174575,8 @@
 ""
 ],
 "WINSOMERIO":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -176267,7 +176299,7 @@
 "U.S.A",
 "",
 "부관",
-"",
+"&a&l민서",
 ""
 ],
 "White_painting":[
@@ -176351,8 +176383,8 @@
 ""
 ],
 "Whiter_x":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -179487,8 +179519,8 @@
 ""
 ],
 "YJ_BRO":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -182383,8 +182415,8 @@
 ""
 ],
 "Yongsan2":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "&x&9&8&6&3&E&7용산",
@@ -188655,8 +188687,8 @@
 ""
 ],
 "_ManchesterIsRed":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "부시장",
 "군인, 대신, PVP",
 "",
@@ -189802,7 +189834,7 @@
 "Balti",
 "The_Covenant",
 "부시장",
-"PVP",
+"PVP, 부관, 지휘관",
 "<#A42424>おかしい&f",
 "마 하다"
 ],
@@ -193735,10 +193767,10 @@
 ""
 ],
 "_kkamja":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -196338,7 +196370,7 @@
 "The_Citadel",
 "The_Covenant",
 "",
-"PVP",
+"PVP, 군인",
 "",
 ""
 ],
@@ -196799,10 +196831,10 @@
 ""
 ],
 "aeweeee":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -198663,8 +198695,8 @@
 ""
 ],
 "alskapdiakd":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "&x&F&F&C&C&2&3&l도윤",
@@ -198879,8 +198911,8 @@
 ""
 ],
 "alwatbil":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -198911,8 +198943,8 @@
 ""
 ],
 "alwm":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -206239,8 +206271,8 @@
 ""
 ],
 "bengklell":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -206359,8 +206391,8 @@
 ""
 ],
 "beomgyu5546":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "&x&3&3&2&7&F&F범규",
@@ -209251,7 +209283,7 @@
 "대한제국",
 "",
 "",
-"",
+"&a&l화준",
 ""
 ],
 "bongbongcraft":[
@@ -209503,8 +209535,8 @@
 ""
 ],
 "bookljh":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -209887,11 +209919,11 @@
 ""
 ],
 "bottlegod0":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"강민철",
+"",
+"",
+"",
+"",
 ""
 ],
 "bouffallant":[
@@ -212199,10 +212231,10 @@
 ""
 ],
 "carsser0381":[
+"사하라",
+"로마_제국",
 "",
-"",
-"",
-"",
+"군인, PVP",
 "",
 ""
 ],
@@ -213311,11 +213343,11 @@
 ""
 ],
 "chaheon":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"차헌",
+"",
+"",
+"",
+"",
 ""
 ],
 "chahoya":[
@@ -214311,8 +214343,8 @@
 ""
 ],
 "chaxeing":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "책싱",
@@ -219719,8 +219751,8 @@
 ""
 ],
 "cookiekae145":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -220503,8 +220535,8 @@
 ""
 ],
 "craft_rich_50":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "&x&1&A&4&E&F&D&l리치",
@@ -222671,8 +222703,8 @@
 ""
 ],
 "dabinham":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "다빈",
@@ -224471,11 +224503,11 @@
 ""
 ],
 "day_Legon":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"레곤",
+"",
+"",
+"",
+"",
 ""
 ],
 "day_funju":[
@@ -224487,11 +224519,11 @@
 ""
 ],
 "day_skygo0405":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"하늘",
+"",
+"",
+"",
+"",
 ""
 ],
 "day_to_day1":[
@@ -230103,11 +230135,11 @@
 ""
 ],
 "dmsgur11":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"은혁",
+"",
+"",
+"",
+"",
 ""
 ],
 "dmsgusdnr":[
@@ -230719,10 +230751,10 @@
 ""
 ],
 "dodam0405":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -231063,8 +231095,8 @@
 ""
 ],
 "doer0425":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "읁애",
@@ -235210,7 +235242,7 @@
 "France",
 "The_Covenant",
 "",
-"",
+"PVP",
 "",
 ""
 ],
@@ -235711,16 +235743,16 @@
 ""
 ],
 "easytry":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "행정관, 부시장",
 "PVP, 군인, 대신",
 "&x&F&F&F&9&2&7&l이지트라이",
 ""
 ],
 "easytry_":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "",
@@ -235898,7 +235930,7 @@
 "Katanka",
 "Soviet_Union",
 "",
-"",
+"PVP",
 "",
 ""
 ],
@@ -236599,11 +236631,11 @@
 ""
 ],
 "ehdtksdnjswns":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"&9&l준형",
+"",
+"",
+"",
+"",
 ""
 ],
 "ehdud120404":[
@@ -237959,8 +237991,8 @@
 ""
 ],
 "enterike":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "",
@@ -240379,8 +240411,8 @@
 "오세아니아",
 "행정관, 부시장",
 "PVP, 군인, 부관",
-"&#FDE8AD&l쌀떡&r",
-"&#FDE8AD&l🌾"
+"쌀먹",
+"호철 짝사랑녀"
 ],
 "faleopox":[
 "",
@@ -245047,8 +245079,8 @@
 ""
 ],
 "geleo1":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "",
@@ -246930,7 +246962,7 @@
 "Balti",
 "The_Covenant",
 "",
-"",
+"지휘관, 부관",
 "",
 ""
 ],
@@ -249271,8 +249303,8 @@
 ""
 ],
 "gomyjun":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "조셉",
@@ -251695,8 +251727,8 @@
 ""
 ],
 "gwangmini338":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -253863,8 +253895,8 @@
 ""
 ],
 "hamemr":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -253967,8 +253999,8 @@
 ""
 ],
 "hammee0123":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -262999,8 +263031,8 @@
 ""
 ],
 "huntedwatermelon":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "수박",
@@ -263383,8 +263415,8 @@
 ""
 ],
 "hwangtae04":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -263399,8 +263431,8 @@
 ""
 ],
 "hwanheegod":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "환희",
@@ -269639,8 +269671,8 @@
 ""
 ],
 "iseonu1213":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "이감전",
@@ -271599,11 +271631,11 @@
 ""
 ],
 "jamesflog":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"기유",
+"",
+"",
+"",
+"",
 ""
 ],
 "jamesgim":[
@@ -271991,8 +272023,8 @@
 ""
 ],
 "janggun140320":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -272015,10 +272047,10 @@
 ""
 ],
 "janghwowon":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -272839,10 +272871,10 @@
 ""
 ],
 "jchanhwii":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -273503,8 +273535,8 @@
 ""
 ],
 "jeongdoyun":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "정도윤",
@@ -275119,11 +275151,11 @@
 ""
 ],
 "jihye_q":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"지안",
+"",
+"",
+"",
+"",
 ""
 ],
 "jihyeoning":[
@@ -277127,8 +277159,8 @@
 ""
 ],
 "jjaannee0708":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -277823,8 +277855,8 @@
 ""
 ],
 "jjoljjoleepig":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -279455,8 +279487,8 @@
 ""
 ],
 "jonjal_thswlgh":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "",
 "",
@@ -281927,8 +281959,8 @@
 ""
 ],
 "jungmin10":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "큰정",
@@ -287111,8 +287143,8 @@
 ""
 ],
 "kes0414":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "부시장",
 "PVP, 군인, 대신",
 "&x&F&F&7&2&B&F&l키스",
@@ -289738,7 +289770,7 @@
 "알레포",
 "이스라엘",
 "",
-"PVP, 군인",
+"PVP, 군인, 대신",
 "&6&l계엄사령관",
 "&2&l새마을"
 ],
@@ -289951,8 +289983,8 @@
 ""
 ],
 "kimgb0921":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "",
 "",
@@ -290207,8 +290239,8 @@
 ""
 ],
 "kimho_":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -301495,8 +301527,8 @@
 ""
 ],
 "leejooheon1223":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "상한 알고니찜",
@@ -304975,8 +305007,8 @@
 ""
 ],
 "lmins_water":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "워터",
@@ -310007,8 +310039,8 @@
 ""
 ],
 "matsa14":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "",
@@ -310343,8 +310375,8 @@
 ""
 ],
 "mchyunjae1":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "상한 초코구찜",
@@ -313287,10 +313319,10 @@
 ""
 ],
 "mingming321":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -314463,8 +314495,8 @@
 ""
 ],
 "minseo120809":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -316415,8 +316447,8 @@
 ""
 ],
 "mochajk":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "모카",
@@ -319615,8 +319647,8 @@
 ""
 ],
 "my_friend_jinsuk":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "부시장",
 "군인, 대신, PVP",
 "",
@@ -320135,8 +320167,8 @@
 ""
 ],
 "n151110":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -324375,8 +324407,8 @@
 ""
 ],
 "noneunge":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "행정관, 부시장",
 "PVP, 군인, 대신, 총리",
 "&x&6&D&4&F&0&0노네기",
@@ -325367,8 +325399,8 @@
 ""
 ],
 "nungniner":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "군인, PVP",
 "",
@@ -327543,8 +327575,8 @@
 ""
 ],
 "onecom":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "원콤",
@@ -339935,11 +339967,11 @@
 ""
 ],
 "qwerzima":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"지마",
+"",
+"",
+"",
+"",
 ""
 ],
 "qwerzxc_7890":[
@@ -340263,8 +340295,8 @@
 ""
 ],
 "radian_kr":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -343183,11 +343215,11 @@
 ""
 ],
 "rjrjqafg":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"은우",
+"",
+"",
+"",
+"",
 ""
 ],
 "rjsdn27843":[
@@ -349327,8 +349359,8 @@
 ""
 ],
 "sangwoo201304":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "상우",
@@ -351975,8 +352007,8 @@
 ""
 ],
 "seojun1608":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "스펜",
@@ -356911,8 +356943,8 @@
 ""
 ],
 "sihwan6277":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -357626,7 +357658,7 @@
 "마딱도란",
 "오스만제국",
 "",
-"PVP",
+"PVP, 군인",
 "",
 ""
 ],
@@ -358799,8 +358831,8 @@
 ""
 ],
 "siyul_E":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "",
 "시율",
@@ -359183,8 +359215,8 @@
 ""
 ],
 "sjsiwjsi2":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "L",
@@ -360287,8 +360319,8 @@
 ""
 ],
 "sla0430":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "",
@@ -374231,11 +374263,11 @@
 ""
 ],
 "thomasflog":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"기칸",
+"",
+"",
+"",
+"",
 ""
 ],
 "thoratica":[
@@ -374823,10 +374855,10 @@
 ""
 ],
 "tjdeorla":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -383791,8 +383823,8 @@
 ""
 ],
 "whgusqls2":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "현빈",
@@ -388343,8 +388375,8 @@
 ""
 ],
 "wooju0528":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "",
@@ -390183,10 +390215,10 @@
 ""
 ],
 "x_tremerhan":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
+"",
+"",
+"",
 "",
 ""
 ],
@@ -391548,7 +391580,7 @@
 "부시장",
 "군인, PVP, 대신",
 "&#8BC2FF&l김&#6891FF&l나&#8078FF&l윤",
-"&#FF0000&l 반포티 D-11"
+"&#FF0000&l반포티 D-9"
 ],
 "xxxviin0115":[
 "Edo[江戸]",
@@ -392919,8 +392951,8 @@
 ""
 ],
 "yeeyee0904":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "작정",
@@ -394015,8 +394047,8 @@
 ""
 ],
 "yesIam_1_1_1_1":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP",
 "예스",
@@ -395351,11 +395383,11 @@
 ""
 ],
 "yonghwa11":[
-"포트모르즈비",
-"오세아니아",
 "",
-"PVP",
-"용화",
+"",
+"",
+"",
+"",
 ""
 ],
 "yongil_":[
@@ -398551,8 +398583,8 @@
 ""
 ],
 "yumin2015":[
-"DEATH_METAL",
-"ONE_PIECE",
+"Luca",
+"Victoria",
 "",
 "PVP, 군인",
 "",
@@ -399906,7 +399938,7 @@
 "예루살렘",
 "이스라엘",
 "부시장",
-"군인, 대신",
+"군인, 대신, PVP, 총리",
 "",
 ""
 ],
@@ -400394,7 +400426,7 @@
 "Balti",
 "The_Covenant",
 "부시장",
-"PVP",
+"PVP, 지휘관, 부관",
 "",
 ""
 ],
@@ -402540,10 +402572,6 @@
 "castella_era",
 ""
 ],
-"DEATH_METAL":[
-"alskapdiakd",
-"ONE_PIECE"
-],
 "Dev_Island":[
 "Oneper34_",
 "Dev"
@@ -402595,6 +402623,10 @@
 "Los_Angeles":[
 "White_ru",
 "U.S.A"
+],
+"Luca":[
+"alskapdiakd",
+"Victoria"
 ],
 "Lunar":[
 "Packed_Stone",
@@ -403070,10 +403102,6 @@
 ],
 "마추픽추_3번포탈":[
 "NPC77",
-""
-],
-"메롱시티":[
-"NPC150",
 ""
 ],
 "멸공":[
