@@ -12297,3 +12297,8 @@
 {"t":1798023089413,"type":"town_join","r":"Lsw0405_","tw":["Los_Angeles"],"to":"Los_Angeles"}
 {"t":1798023089413,"type":"nation_join","r":"Lsw0405_","na":["U.S.A"],"to":"U.S.A"}
 {"t":1798023089413,"type":"town_rank","r":"_Injik_","tw":["레벨리오"],"v":"부시장","v2":""}
+{"t":1798023692067,"type":"town_join","r":"J0k9Rz","tw":["Balti"],"to":"Balti"}
+{"t":1798023692067,"type":"nation_join","r":"J0k9Rz","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798023692067,"type":"town_join","r":"JK_elbowno5","tw":["레벨리오"],"to":"레벨리오"}
+{"t":1798023692067,"type":"nation_join","r":"JK_elbowno5","na":["에르디아_제국"],"to":"에르디아_제국"}
+{"t":1798023692067,"type":"resident_new","r":"N_Rio1"}
