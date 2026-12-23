@@ -12035,3 +12035,5 @@
 {"t":1797983457756,"type":"resident_new","r":"_unxho"}
 {"t":1797987092000,"type":"resident_new","r":"woongs0"}
 {"t":1797991888597,"type":"nation_rank","r":"duck13241","na":["Finland_Kingdom"],"v":"PVP","v2":""}
+{"t":1797998485734,"type":"town_leave","r":"GangBenzamin","tw":["Poland"],"from":"Poland"}
+{"t":1797998485734,"type":"nation_leave","r":"GangBenzamin","na":["The_Covenant"],"from":"The_Covenant"}
