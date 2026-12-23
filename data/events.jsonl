@@ -12038,3 +12038,6 @@
 {"t":1797998485734,"type":"town_leave","r":"GangBenzamin","tw":["Poland"],"from":"Poland"}
 {"t":1797998485734,"type":"nation_leave","r":"GangBenzamin","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1797999078857,"type":"title","r":"vonbroun0813","v":"&x&4&c&b&4&f&0&l브라운이&x&b&0&d&a&e&c","v2":"&x&4&c&b&4&f&0시나모롤&r"}
+{"t":1798003891917,"type":"nation_rank","r":"111_aaaaa","na":["로마_제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1798003891917,"type":"nation_rank","r":"hathenyk","na":["The_Covenant"],"v":"군인, PVP","v2":""}
+{"t":1798003891917,"type":"nation_rank","r":"Sp_NU_NU","na":["오세아니아"],"v":"PVP, 군인, 부관, 보급관, 지휘관, 대신","v2":"PVP, 군인, 부관, 보급관, 지휘관"}
