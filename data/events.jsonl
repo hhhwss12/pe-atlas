@@ -12279,3 +12279,5 @@
 {"t":1798018902207,"type":"nation_move","r":"JUNGMOJUNG","na":["오스만제국","로마_제국"],"from":"오스만제국","to":"로마_제국"}
 {"t":1798018902207,"type":"title","r":"JUNGMOJUNG","v":"","v2":""}
 {"t":1798018902207,"type":"title","r":"RooPer0316","v":"&c&l루퍼","v2":""}
+{"t":1798019490100,"type":"nation_rank","r":"ekftntnekf","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798019490100,"type":"title","r":"JUNGMOJUNG","v":"&6&l통깡&f","v2":""}
