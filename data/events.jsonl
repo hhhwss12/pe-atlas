@@ -12306,3 +12306,13 @@
 {"t":1798024293814,"type":"nation_join","r":"N_Rio1","na":["동로마_제국"],"to":"동로마_제국"}
 {"t":1798024293814,"type":"title","r":"RIfmr112","v":"{DCC4FF}&l공작(公爵)","v2":"&e&l꿀벌주인"}
 {"t":1798024293814,"type":"title","r":"RIfmr123","v":"{DCC4FF}&l공작(公爵)","v2":"&e&l꺄륵노예"}
+{"t":1798024887141,"type":"nation_enemy","na":["Soviets","UK_Reino_Bolivar"]}
+{"t":1798024887141,"type":"town_leave","r":"MIBAN_","tw":["멸공"],"from":"멸공"}
+{"t":1798024887141,"type":"nation_leave","r":"MIBAN_","na":["몽골제국"],"from":"몽골제국"}
+{"t":1798024887141,"type":"title","r":"MIBAN_","v":"","v2":""}
+{"t":1798024887141,"type":"town_leave","r":"Myosookun","tw":["멸공"],"from":"멸공"}
+{"t":1798024887141,"type":"nation_leave","r":"Myosookun","na":["몽골제국"],"from":"몽골제국"}
+{"t":1798024887141,"type":"title","r":"Myosookun","v":"","v2":""}
+{"t":1798024887141,"type":"town_leave","r":"v_velu_v","tw":["멸공"],"from":"멸공"}
+{"t":1798024887141,"type":"nation_leave","r":"v_velu_v","na":["몽골제국"],"from":"몽골제국"}
+{"t":1798024887141,"type":"title","r":"v_velu_v","v":"","v2":""}
