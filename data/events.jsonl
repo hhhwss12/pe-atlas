@@ -12697,3 +12697,9 @@
 {"t":1798105160887,"type":"title","r":"Playboiwooki","v":"<#A42424>おかしい&f","v2":""}
 {"t":1798105160887,"type":"nation_rank","r":"VVEDD","na":["The_Covenant"],"v":"군인, PVP","v2":"군인"}
 {"t":1798106510938,"type":"resident_new","r":"Ag_baemgin","tw":["Alfheim"],"na":["Asgard"]}
+{"t":1798107211296,"type":"nation_enemy","na":["로마_제국","U.S.A"]}
+{"t":1798107211296,"type":"town_mayor","tw":["Norilsk"],"from":"CircusHime","to":"HexPb10"}
+{"t":1798107211296,"type":"town_join","r":"ChunsikAmi","tw":["Alfheim"],"to":"Alfheim"}
+{"t":1798107211296,"type":"nation_join","r":"ChunsikAmi","na":["Asgard"],"to":"Asgard"}
+{"t":1798107211296,"type":"town_rank","r":"HexPb10","tw":["Norilsk"],"v":"","v2":"부시장"}
+{"t":1798107211296,"type":"nation_rank","r":"lmMaYo","na":["오스만제국"],"v":"PVP","v2":""}

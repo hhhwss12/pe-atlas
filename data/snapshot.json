@@ -198,7 +198,7 @@
 "로마_제국":[
 "RM_dugary",
 "오세아니아,오스만제국",
-"Soviet_Union,The_Covenant"
+"Soviet_Union,The_Covenant,U.S.A"
 ],
 "로마제국[Βασιλεία_Ῥωμαίων]":[
 "Napoleon__I",
@@ -31895,8 +31895,8 @@
 ""
 ],
 "ChunsikAmi":[
-"",
-"",
+"Alfheim",
+"Asgard",
 "",
 "",
 "",
@@ -70337,7 +70337,7 @@
 "HexPb10":[
 "Norilsk",
 "Soviet_Union",
-"부시장",
+"",
 "PVP, 대신",
 "&l플래닛",
 ""
@@ -305026,7 +305026,7 @@
 "카르타고",
 "오스만제국",
 "",
-"",
+"PVP",
 "",
 ""
 ],
@@ -402749,7 +402749,7 @@
 ""
 ],
 "Norilsk":[
-"CircusHime",
+"HexPb10",
 "Soviet_Union"
 ],
 "Novosibirsk":[
