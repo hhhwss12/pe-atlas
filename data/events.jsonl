@@ -12680,3 +12680,4 @@
 {"t":1798099256180,"type":"town_join","r":"No1_Benn_Beckman","tw":["New_Sealand"],"to":"New_Sealand"}
 {"t":1798099256180,"type":"nation_join","r":"No1_Benn_Beckman","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1798099256180,"type":"title","r":"n__ame","v":"{FFFFFF}&l제이엠","v2":""}
+{"t":1798099865785,"type":"nation_rank","r":"HyunHee24","na":["Soviets"],"v":"PVP","v2":""}
