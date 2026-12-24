@@ -12693,3 +12693,6 @@
 {"t":1798104656054,"type":"nation_join","r":"bluefoungs","na":["고독한_황제펭귄왕국"],"to":"고독한_황제펭귄왕국"}
 {"t":1798104656054,"type":"town_join","r":"OPRANS","tw":["펭귄마을"],"to":"펭귄마을"}
 {"t":1798104656054,"type":"nation_join","r":"OPRANS","na":["고독한_황제펭귄왕국"],"to":"고독한_황제펭귄왕국"}
+{"t":1798105160887,"type":"nation_rank","r":"Min_Gyu05","na":["Finland_Kingdom"],"v":"군인, PVP","v2":"군인"}
+{"t":1798105160887,"type":"title","r":"Playboiwooki","v":"<#A42424>おかしい&f","v2":""}
+{"t":1798105160887,"type":"nation_rank","r":"VVEDD","na":["The_Covenant"],"v":"군인, PVP","v2":"군인"}
