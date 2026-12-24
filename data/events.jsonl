@@ -13082,3 +13082,8 @@
 {"t":1798126857263,"type":"nation_move","r":"Wafri","na":["대영제국","The_Covenant"],"from":"대영제국","to":"The_Covenant"}
 {"t":1798126857263,"type":"town_leave","r":"__AkaneLIZE","tw":["RIOT"],"from":"RIOT"}
 {"t":1798126857263,"type":"nation_leave","r":"__AkaneLIZE","na":["대한제국"],"from":"대한제국"}
+{"t":1798127458450,"type":"town_join","r":"ajw126","tw":["연의"],"to":"연의"}
+{"t":1798127458450,"type":"nation_join","r":"ajw126","na":["대한"],"to":"대한"}
+{"t":1798127458450,"type":"town_join","r":"chopae","tw":["연의"],"to":"연의"}
+{"t":1798127458450,"type":"nation_join","r":"chopae","na":["대한"],"to":"대한"}
+{"t":1798127458450,"type":"title","r":"chopae","v":"&#DCC4FF&l쵸페","v2":""}
