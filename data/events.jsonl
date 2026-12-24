@@ -12946,3 +12946,12 @@
 {"t":1798120286857,"type":"town_move","r":"youbucobob","tw":["Kalymar","Taiga"],"from":"Kalymar","to":"Taiga"}
 {"t":1798120286857,"type":"town_move","r":"_sleep1","tw":["Kalymar","Taiga"],"from":"Kalymar","to":"Taiga"}
 {"t":1798120286857,"type":"town_move","r":"___Mashiro","tw":["Kalymar","Taiga"],"from":"Kalymar","to":"Taiga"}
+{"t":1798120887853,"type":"nation_enemy","na":["로마_제국","대한"]}
+{"t":1798120887853,"type":"town_mayor","tw":["SKT"],"from":"SKT1324","to":"NPC153"}
+{"t":1798120887853,"type":"town_mayor","tw":["병아리_마을"],"from":"sxhhyun","to":"NPC150"}
+{"t":1798120887853,"type":"town_leave","r":"ChunsikAmi","tw":["솔로모임"],"from":"솔로모임"}
+{"t":1798120887853,"type":"nation_leave","r":"ChunsikAmi","na":["Asgard"],"from":"Asgard"}
+{"t":1798120887853,"type":"nation_rank","r":"HexKa4","na":["Soviets"],"v":"PVP, 부관","v2":"PVP"}
+{"t":1798120887853,"type":"title","r":"hyeontae12","v":"&f&l&o현태&f&l","v2":""}
+{"t":1798120887853,"type":"resident_new","r":"NPC150","tw":["병아리_마을"]}
+{"t":1798120887853,"type":"resident_new","r":"NPC153","tw":["SKT"]}
