@@ -12811,3 +12811,6 @@
 {"t":1798110088300,"type":"nation_join","r":"FURSSY","na":["미크로네시아_연방"],"to":"미크로네시아_연방"}
 {"t":1798110690889,"type":"nation_enemy","na":["Persian_Empire","로마_제국"]}
 {"t":1798110690889,"type":"nation_enemy","na":["Victoria","로마_제국"]}
+{"t":1798111285016,"type":"nation_unenemy","na":["Persian_Empire","로마_제국"]}
+{"t":1798111285016,"type":"resident_new","r":"yunho4718"}
+{"t":1798111285016,"type":"town_move","r":"zpqm_6","tw":["마고특별시","송령직할시"],"from":"마고특별시","to":"송령직할시"}
