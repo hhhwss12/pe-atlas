@@ -12827,3 +12827,7 @@
 {"t":1798113686016,"type":"resident_new","r":"Nebdusgevs","tw":["Hokkaido[北海道]"],"na":["일본"]}
 {"t":1798113686016,"type":"town_join","r":"Rabbeinu","tw":["알레포"],"to":"알레포"}
 {"t":1798113686016,"type":"nation_join","r":"Rabbeinu","na":["이스라엘"],"to":"이스라엘"}
+{"t":1798114288741,"type":"town_rank","r":"diqocowqs2","tw":["알제리"],"v":"부시장","v2":""}
+{"t":1798114288741,"type":"title","r":"jonjalminchan","v":"&3&l섭마린","v2":""}
+{"t":1798114288741,"type":"resident_new","r":"TC_BluEsiS","tw":["마고특별시"],"na":["조정"]}
+{"t":1798114288741,"type":"nation_rank","r":"TC_dlsuddn","na":["조정"],"v":"군인, PVP","v2":"군인"}
