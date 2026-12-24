@@ -13073,3 +13073,4 @@
 {"t":1798125657347,"type":"nation_join","r":"AllRight_mind","na":["오세아니아"],"to":"오세아니아"}
 {"t":1798125657347,"type":"town_join","r":"helloguysmyname","tw":["헤자즈"],"to":"헤자즈"}
 {"t":1798125657347,"type":"nation_join","r":"helloguysmyname","na":["오스만제국"],"to":"오스만제국"}
+{"t":1798126257755,"type":"resident_new","r":"Wafri","tw":["그린란드"],"na":["대영제국"]}
