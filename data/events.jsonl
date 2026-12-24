@@ -12895,3 +12895,20 @@
 {"t":1798118488428,"type":"nation_leave","r":"secu_134","na":["오스만제국"],"from":"오스만제국"}
 {"t":1798118488428,"type":"title","r":"secu_134","v":"","v2":""}
 {"t":1798118488428,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"부관, PVP","v2":"부관"}
+{"t":1798119086799,"type":"nation_unenemy","na":["인도_제국","Soviet_Union"]}
+{"t":1798119086799,"type":"nation_unenemy","na":["인도_제국","The_Covenant"]}
+{"t":1798119086799,"type":"nation_unenemy","na":["인도_제국","U.S.A"]}
+{"t":1798119086799,"type":"nation_unenemy","na":["인도_제국","UK_Canada"]}
+{"t":1798119086799,"type":"nation_unenemy","na":["인도_제국","UK_Reino_Bolivar"]}
+{"t":1798119086799,"type":"nation_unenemy","na":["인도_제국","대영제국"]}
+{"t":1798119086799,"type":"nation_unenemy","na":["인도_제국","대한"]}
+{"t":1798119086799,"type":"nation_unenemy","na":["인도_제국","몽골제국"]}
+{"t":1798119086799,"type":"nation_unenemy","na":["인도_제국","아르텔_학장국"]}
+{"t":1798119086799,"type":"town_move","r":"Arambi","tw":["포트모르즈비","사하라"],"from":"포트모르즈비","to":"사하라"}
+{"t":1798119086799,"type":"nation_move","r":"Arambi","na":["오세아니아","로마_제국"],"from":"오세아니아","to":"로마_제국"}
+{"t":1798119086799,"type":"town_move","r":"Arin7413","tw":["Eloa","Spain"],"from":"Eloa","to":"Spain"}
+{"t":1798119086799,"type":"nation_move","r":"Arin7413","na":["Affinity","The_Covenant"],"from":"Affinity","to":"The_Covenant"}
+{"t":1798119086799,"type":"title","r":"Arin7413","v":"","v2":""}
+{"t":1798119086799,"type":"nation_rank","r":"Auanz","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1798119086799,"type":"nation_rank","r":"siyun0313","na":["불가리아_차르국"],"v":"PVP","v2":""}
+{"t":1798119086799,"type":"town_move","r":"TC_Yustin","tw":["마고특별시","백운군관구"],"from":"마고특별시","to":"백운군관구"}
