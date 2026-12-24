@@ -12669,3 +12669,7 @@
 {"t":1798098056029,"type":"title","r":"gksxkrrb7","v":"&#23DAFF&l핫도그","v2":"[병조참판]"}
 {"t":1798098056029,"type":"title","r":"HexPb10","v":"&l플래닛","v2":""}
 {"t":1798098056029,"type":"title","r":"hyeontae12","v":"&f&l&o해태","v2":""}
+{"t":1798098655938,"type":"title","r":"ht1a","v":"{AA0000}&l도돌","v2":"&l노예"}
+{"t":1798098655938,"type":"nation_rank","r":"jyoma_","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1798098655938,"type":"town_leave","r":"No1_Benn_Beckman","tw":["비키니시티"],"from":"비키니시티"}
+{"t":1798098655938,"type":"nation_leave","r":"No1_Benn_Beckman","na":["사나이클럽"],"from":"사나이클럽"}
