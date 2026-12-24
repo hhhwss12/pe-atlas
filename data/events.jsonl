@@ -12666,3 +12666,6 @@
 {"t":1798096264739,"type":"nation_move","r":"SoraLila","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
 {"t":1798096264739,"type":"town_leave","r":"_j_xhx_","tw":["Hokkaido[北海道]"],"from":"Hokkaido[北海道]"}
 {"t":1798096264739,"type":"nation_leave","r":"_j_xhx_","na":["일본"],"from":"일본"}
+{"t":1798098056029,"type":"title","r":"gksxkrrb7","v":"&#23DAFF&l핫도그","v2":"[병조참판]"}
+{"t":1798098056029,"type":"title","r":"HexPb10","v":"&l플래닛","v2":""}
+{"t":1798098056029,"type":"title","r":"hyeontae12","v":"&f&l&o해태","v2":""}
