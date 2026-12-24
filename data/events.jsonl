@@ -12823,3 +12823,7 @@
 {"t":1798112485050,"type":"title","r":"zerocline","v":"","v2":""}
 {"t":1798113088887,"type":"title","r":"Ma9_","v":"&#C9FF04&l망구장군","v2":"&#FF0000&lET5"}
 {"t":1798113088887,"type":"nation_rank","r":"taehoindaeyo","na":["North_American_Union"],"v":"대신, PVP","v2":"대신"}
+{"t":1798113686016,"type":"resident_new","r":"k_human"}
+{"t":1798113686016,"type":"resident_new","r":"Nebdusgevs","tw":["Hokkaido[北海道]"],"na":["일본"]}
+{"t":1798113686016,"type":"town_join","r":"Rabbeinu","tw":["알레포"],"to":"알레포"}
+{"t":1798113686016,"type":"nation_join","r":"Rabbeinu","na":["이스라엘"],"to":"이스라엘"}
