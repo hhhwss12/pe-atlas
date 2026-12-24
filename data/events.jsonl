@@ -12871,3 +12871,18 @@
 {"t":1798116752167,"type":"nation_rank","r":"Glo_T","na":["이스라엘"],"v":"PVP","v2":"대신, PVP"}
 {"t":1798116752167,"type":"resident_new","r":"jtchop"}
 {"t":1798116752167,"type":"title","r":"Rm_Kaya","v":"&6&L카야&R","v2":"&4반란군"}
+{"t":1798117286577,"type":"nation_enemy","na":["인도_제국","Soviet_Union"]}
+{"t":1798117286577,"type":"nation_enemy","na":["인도_제국","The_Covenant"]}
+{"t":1798117286577,"type":"nation_enemy","na":["인도_제국","U.S.A"]}
+{"t":1798117286577,"type":"nation_enemy","na":["인도_제국","UK_Canada"]}
+{"t":1798117286577,"type":"nation_enemy","na":["인도_제국","UK_Reino_Bolivar"]}
+{"t":1798117286577,"type":"nation_enemy","na":["인도_제국","대영제국"]}
+{"t":1798117286577,"type":"nation_enemy","na":["인도_제국","대한"]}
+{"t":1798117286577,"type":"nation_enemy","na":["인도_제국","몽골제국"]}
+{"t":1798117286577,"type":"nation_enemy","na":["인도_제국","아르텔_학장국"]}
+{"t":1798117286577,"type":"nation_rank","r":"Jinboiiiii","na":["오세아니아"],"v":"PVP","v2":""}
+{"t":1798117286577,"type":"town_leave","r":"JK_elbowno5","tw":["레벨리오"],"from":"레벨리오"}
+{"t":1798117286577,"type":"nation_leave","r":"JK_elbowno5","na":["에르디아_제국"],"from":"에르디아_제국"}
+{"t":1798117286577,"type":"title","r":"JK_elbowno5","v":"","v2":""}
+{"t":1798117286577,"type":"resident_new","r":"mingming0103","tw":["시드니"],"na":["오세아니아"]}
+{"t":1798117286577,"type":"town_rank","r":"Us3_","tw":["백야"],"v":"","v2":"부시장"}
