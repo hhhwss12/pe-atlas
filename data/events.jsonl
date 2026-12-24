@@ -12868,3 +12868,6 @@
 {"t":1798116086209,"type":"town_move","r":"youbucobob","tw":["Taiga","Kalymar"],"from":"Taiga","to":"Kalymar"}
 {"t":1798116086209,"type":"town_move","r":"_sleep1","tw":["Taiga","Kalymar"],"from":"Taiga","to":"Kalymar"}
 {"t":1798116086209,"type":"town_move","r":"___Mashiro","tw":["Taiga","Kalymar"],"from":"Taiga","to":"Kalymar"}
+{"t":1798116752167,"type":"nation_rank","r":"Glo_T","na":["이스라엘"],"v":"PVP","v2":"대신, PVP"}
+{"t":1798116752167,"type":"resident_new","r":"jtchop"}
+{"t":1798116752167,"type":"title","r":"Rm_Kaya","v":"&6&L카야&R","v2":"&4반란군"}
