@@ -12833,3 +12833,8 @@
 {"t":1798114288741,"type":"nation_rank","r":"TC_dlsuddn","na":["조정"],"v":"군인, PVP","v2":"군인"}
 {"t":1798114888393,"type":"resident_new","r":"KyBells","tw":["Magadan"],"na":["아르텔_학장국"]}
 {"t":1798114888393,"type":"town_join","r":"k_human","tw":["D.U._시라토리구"],"to":"D.U._시라토리구"}
+{"t":1798115488626,"type":"town_new","r":"He2f","tw":["셰륨없는셰륨과친구들"]}
+{"t":1798115488626,"type":"town_move","r":"DonQuijote_Sanch","tw":["Edo[江戸]","Hokkaido[北海道]"],"from":"Edo[江戸]","to":"Hokkaido[北海道]"}
+{"t":1798115488626,"type":"nation_rank","r":"DonQuijote_Sanch","na":["일본"],"v":"군인","v2":"군인, PVP, 대신"}
+{"t":1798115488626,"type":"title","r":"DonQuijote_Sanch","v":"","v2":""}
+{"t":1798115488626,"type":"town_join","r":"He2f","tw":["셰륨없는셰륨과친구들"],"to":"셰륨없는셰륨과친구들"}
