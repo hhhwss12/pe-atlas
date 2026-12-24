@@ -13074,3 +13074,11 @@
 {"t":1798125657347,"type":"town_join","r":"helloguysmyname","tw":["헤자즈"],"to":"헤자즈"}
 {"t":1798125657347,"type":"nation_join","r":"helloguysmyname","na":["오스만제국"],"to":"오스만제국"}
 {"t":1798126257755,"type":"resident_new","r":"Wafri","tw":["그린란드"],"na":["대영제국"]}
+{"t":1798126857263,"type":"resident_new","r":"ajw126"}
+{"t":1798126857263,"type":"title","r":"gksxkrrb7","v":"&#23DAFF&l핫도그","v2":"&#f31414&l[병조참판]"}
+{"t":1798126857263,"type":"title","r":"helloguysmyname","v":"&e 춘배","v2":""}
+{"t":1798126857263,"type":"resident_new","r":"june422","tw":["연의"],"na":["대한"]}
+{"t":1798126857263,"type":"town_move","r":"Wafri","tw":["그린란드","Spain"],"from":"그린란드","to":"Spain"}
+{"t":1798126857263,"type":"nation_move","r":"Wafri","na":["대영제국","The_Covenant"],"from":"대영제국","to":"The_Covenant"}
+{"t":1798126857263,"type":"town_leave","r":"__AkaneLIZE","tw":["RIOT"],"from":"RIOT"}
+{"t":1798126857263,"type":"nation_leave","r":"__AkaneLIZE","na":["대한제국"],"from":"대한제국"}
