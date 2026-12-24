@@ -13062,3 +13062,10 @@
 {"t":1798124457273,"type":"town_join","r":"rkatlrdl","tw":["Katanka"],"to":"Katanka"}
 {"t":1798124457273,"type":"nation_join","r":"rkatlrdl","na":["Soviet_Union"],"to":"Soviet_Union"}
 {"t":1798124457273,"type":"title","r":"secu_134","v":"&x&6&9&E&F&8&8훈련병단","v2":"러드"}
+{"t":1798125057526,"type":"town_leave","r":"AllRight_mind","tw":["뮌헨"],"from":"뮌헨"}
+{"t":1798125057526,"type":"nation_leave","r":"AllRight_mind","na":["신성로마제국"],"from":"신성로마제국"}
+{"t":1798125057526,"type":"title","r":"AllRight_mind","v":"","v2":""}
+{"t":1798125057526,"type":"title","r":"hollymolet","v":"&4&l산타카리나","v2":"&4&l보석 홀리"}
+{"t":1798125057526,"type":"town_move","r":"_Injik_","tw":["레벨리오","시드니"],"from":"레벨리오","to":"시드니"}
+{"t":1798125057526,"type":"nation_move","r":"_Injik_","na":["에르디아_제국","오세아니아"],"from":"에르디아_제국","to":"오세아니아"}
+{"t":1798125057526,"type":"title","r":"_Injik_","v":"","v2":""}
