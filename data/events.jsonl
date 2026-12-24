@@ -12788,3 +12788,10 @@
 {"t":1798108289473,"type":"town_move","r":"_COMMABC","tw":["Alfheim","솔로모임"],"from":"Alfheim","to":"솔로모임"}
 {"t":1798108289473,"type":"town_move","r":"_HAAAM_","tw":["Alfheim","솔로모임"],"from":"Alfheim","to":"솔로모임"}
 {"t":1798108289473,"type":"nation_rank","r":"___Mashiro","na":["Soviet_Union"],"v":"부관, PVP","v2":"부관"}
+{"t":1798108889329,"type":"nation_rank","r":"diqocowqs2","na":["로마_제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1798108889329,"type":"town_leave","r":"FURSSY","tw":["뮌헨"],"from":"뮌헨"}
+{"t":1798108889329,"type":"nation_leave","r":"FURSSY","na":["신성로마제국"],"from":"신성로마제국"}
+{"t":1798108889329,"type":"title","r":"FURSSY","v":"","v2":""}
+{"t":1798108889329,"type":"nation_rank","r":"Hex3unboi","na":["동로마_제국"],"v":"PVP","v2":""}
+{"t":1798108889329,"type":"town_join","r":"jodoking52","tw":["사하라"],"to":"사하라"}
+{"t":1798108889329,"type":"nation_join","r":"jodoking52","na":["로마_제국"],"to":"로마_제국"}
