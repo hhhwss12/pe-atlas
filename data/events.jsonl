@@ -12651,3 +12651,5 @@
 {"t":1798088491922,"type":"nation_join","r":"AFK_Jux","na":["대한"],"to":"대한"}
 {"t":1798090291499,"type":"title","r":"n__ame","v":"{FFFFFF}&l네임","v2":""}
 {"t":1798091478469,"type":"resident_new","r":"qpqpkr","tw":["연의"],"na":["대한"]}
+{"t":1798092094947,"type":"nation_rank","r":"RF_Pumpk1n","na":["The_Covenant"],"v":"PVP, 부관","v2":"PVP"}
+{"t":1798092094947,"type":"title","r":"_CookieAddict","v":"쿠키중독자","v2":""}
