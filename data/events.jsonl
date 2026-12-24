@@ -12689,3 +12689,7 @@
 {"t":1798104064555,"type":"town_rank","r":"lordlee9","tw":["Karafuto[樺太]"],"v":"부시장","v2":""}
 {"t":1798104064555,"type":"resident_new","r":"OPRANS"}
 {"t":1798104064555,"type":"title","r":"zerocline","v":"","v2":"8시30분"}
+{"t":1798104656054,"type":"town_join","r":"bluefoungs","tw":["펭귄마을"],"to":"펭귄마을"}
+{"t":1798104656054,"type":"nation_join","r":"bluefoungs","na":["고독한_황제펭귄왕국"],"to":"고독한_황제펭귄왕국"}
+{"t":1798104656054,"type":"town_join","r":"OPRANS","tw":["펭귄마을"],"to":"펭귄마을"}
+{"t":1798104656054,"type":"nation_join","r":"OPRANS","na":["고독한_황제펭귄왕국"],"to":"고독한_황제펭귄왕국"}
