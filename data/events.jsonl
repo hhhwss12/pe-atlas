@@ -12795,3 +12795,12 @@
 {"t":1798108889329,"type":"nation_rank","r":"Hex3unboi","na":["동로마_제국"],"v":"PVP","v2":""}
 {"t":1798108889329,"type":"town_join","r":"jodoking52","tw":["사하라"],"to":"사하라"}
 {"t":1798108889329,"type":"nation_join","r":"jodoking52","na":["로마_제국"],"to":"로마_제국"}
+{"t":1798109490886,"type":"nation_leader","na":["신성로마제국"],"from":"TC_Yustin","to":"zhtmak"}
+{"t":1798109490886,"type":"town_mayor","tw":["뮌헨"],"from":"TC_Yustin","to":"zhtmak"}
+{"t":1798109490886,"type":"resident_new","r":"leejunseo2012","tw":["Dream"],"na":["Iris"]}
+{"t":1798109490886,"type":"town_move","r":"TC_Yustin","tw":["뮌헨","마고특별시"],"from":"뮌헨","to":"마고특별시"}
+{"t":1798109490886,"type":"nation_move","r":"TC_Yustin","na":["신성로마제국","조정"],"from":"신성로마제국","to":"조정"}
+{"t":1798109490886,"type":"title","r":"TC_Yustin","v":"","v2":""}
+{"t":1798109490886,"type":"town_move","r":"zpqm_6","tw":["뮌헨","마고특별시"],"from":"뮌헨","to":"마고특별시"}
+{"t":1798109490886,"type":"nation_move","r":"zpqm_6","na":["신성로마제국","조정"],"from":"신성로마제국","to":"조정"}
+{"t":1798109490886,"type":"title","r":"zpqm_6","v":"","v2":""}
