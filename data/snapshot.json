@@ -123,7 +123,7 @@
 "Victoria":[
 "alskapdiakd",
 "Persian_Empire,대한제국,동로마_제국,인도_제국",
-"로마_제국"
+""
 ],
 "文":[
 "TurtleFisherman",
@@ -796,7 +796,7 @@
 ""
 ],
 "02Devil":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "부시장",
 "군인, PVP",
@@ -14201,6 +14201,14 @@
 "",
 "",
 "",
+""
+],
+"AllRight_mind":[
+"뮌헨",
+"신성로마제국",
+"",
+"PVP",
+"&#E61E2B&l시진",
 ""
 ],
 "AllTime_Devil":[
@@ -34740,7 +34748,7 @@
 ""
 ],
 "CrowxN":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "",
@@ -69052,7 +69060,7 @@
 ""
 ],
 "Hayabusa_Ito":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -71852,7 +71860,7 @@
 ""
 ],
 "Hongeonam":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "군인, PVP, 대신, 지휘관",
@@ -74148,7 +74156,7 @@
 ""
 ],
 "Hyuil201":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -100652,7 +100660,7 @@
 ""
 ],
 "LIAN_xv":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -116092,7 +116100,7 @@
 ""
 ],
 "MindlessI":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -122788,7 +122796,7 @@
 ""
 ],
 "NVIDA_GREATAGAIN":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "군인, PVP",
@@ -124532,7 +124540,7 @@
 ""
 ],
 "Neon0910":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -125732,7 +125740,7 @@
 ""
 ],
 "NnomC_":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "부시장",
 "PVP, 군인, 대신",
@@ -126273,14 +126281,6 @@
 "",
 "",
 "",
-""
-],
-"NomarlHuman":[
-"뮌헨",
-"신성로마제국",
-"",
-"PVP",
-"&#E61E2B&l시진",
 ""
 ],
 "Nomuhyun_":[
@@ -133196,7 +133196,7 @@
 ""
 ],
 "PURPLE777":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -146812,7 +146812,7 @@
 ""
 ],
 "Runney_":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -172244,7 +172244,7 @@
 ""
 ],
 "Uroko_Infinite":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "부시장",
 "PVP",
@@ -178284,7 +178284,7 @@
 "&l&9아르하"
 ],
 "X_dyp":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -192036,7 +192036,7 @@
 ""
 ],
 "___Mashiro":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "부시장",
 "부관, PVP",
@@ -194852,7 +194852,7 @@
 ""
 ],
 "_sleep1":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "부시장",
 "PVP, 부관",
@@ -232652,7 +232652,7 @@
 ""
 ],
 "dongyi":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -264488,7 +264488,7 @@
 "조정",
 "",
 "",
-"&f&l&o해태",
+"&f&l&o현태&r",
 ""
 ],
 "hyeonwoo0209":[
@@ -277940,7 +277940,7 @@
 ""
 ],
 "jjon_heo":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -279596,7 +279596,7 @@
 ""
 ],
 "jonjalminchan":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "부시장",
 "PVP, 대신",
@@ -304584,7 +304584,7 @@
 "조정",
 "",
 "군인, PVP",
-"",
+"&f&l백호&r",
 ""
 ],
 "ljs0_311":[
@@ -325428,7 +325428,7 @@
 ""
 ],
 "nuggon":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -334012,7 +334012,7 @@
 ""
 ],
 "pjh0713":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -347988,7 +347988,7 @@
 ""
 ],
 "sadolgi":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "부시장",
 "군인, PVP",
@@ -358084,7 +358084,7 @@
 ""
 ],
 "sinwoochan":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP",
@@ -370156,7 +370156,7 @@
 ""
 ],
 "sunymax12":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "",
 "PVP, 군인",
@@ -396604,7 +396604,7 @@
 ""
 ],
 "youbucobob":[
-"Kalymar",
+"Taiga",
 "Soviet_Union",
 "부시장",
 "PVP",
@@ -402729,10 +402729,6 @@
 "eintergen",
 "일본"
 ],
-"Kalymar":[
-"Hongeonam",
-"Soviet_Union"
-],
 "Karafuto[樺太]":[
 "Faruma_51",
 "일본"
@@ -402916,6 +402912,10 @@
 "Stellive":[
 "tabi_bbudae",
 "아르텔_학장국"
+],
+"Taiga":[
+"Hongeonam",
+"Soviet_Union"
 ],
 "Texas":[
 "ahwkdtq",
