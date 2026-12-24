@@ -12645,3 +12645,5 @@
 {"t":1798080090720,"type":"town_leave","r":"wookiboi","tw":["Spain"],"from":"Spain"}
 {"t":1798080090720,"type":"nation_leave","r":"wookiboi","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1798080090720,"type":"title","r":"wookiboi","v":"","v2":""}
+{"t":1798087293163,"type":"resident_new","r":"AFK_Jux"}
+{"t":1798087293163,"type":"title","r":"sola_L","v":"{DCC4FF}&l소라","v2":""}
