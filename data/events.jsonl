@@ -12639,3 +12639,9 @@
 {"t":1798075891330,"type":"town_leave","r":"Yuiso_i","tw":["경성"],"from":"경성"}
 {"t":1798075891330,"type":"nation_leave","r":"Yuiso_i","na":["대한"],"from":"대한"}
 {"t":1798076493416,"type":"resident_new","r":"_kuro1"}
+{"t":1798080090720,"type":"town_mayor","tw":["Spain"],"from":"wookiboi","to":"Playboiwooki"}
+{"t":1798080090720,"type":"town_join","r":"Playboiwooki","tw":["Spain"],"to":"Spain"}
+{"t":1798080090720,"type":"nation_join","r":"Playboiwooki","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798080090720,"type":"town_leave","r":"wookiboi","tw":["Spain"],"from":"Spain"}
+{"t":1798080090720,"type":"nation_leave","r":"wookiboi","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1798080090720,"type":"title","r":"wookiboi","v":"","v2":""}
