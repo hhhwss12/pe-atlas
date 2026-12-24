@@ -12814,3 +12814,8 @@
 {"t":1798111285016,"type":"nation_unenemy","na":["Persian_Empire","로마_제국"]}
 {"t":1798111285016,"type":"resident_new","r":"yunho4718"}
 {"t":1798111285016,"type":"town_move","r":"zpqm_6","tw":["마고특별시","송령직할시"],"from":"마고특별시","to":"송령직할시"}
+{"t":1798111886517,"type":"title","r":"FURSSY","v":"&a&l털좋아청년","v2":""}
+{"t":1798111886517,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-11","v2":""}
+{"t":1798111886517,"type":"title","r":"leejunseo2012","v":"&b&l박스","v2":""}
+{"t":1798111886517,"type":"title","r":"Ongoingjuni13","v":"히만","v2":""}
+{"t":1798111886517,"type":"town_rank","r":"zpqm_6","tw":["송령직할시"],"v":"부시장","v2":""}
