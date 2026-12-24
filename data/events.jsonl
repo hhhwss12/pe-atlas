@@ -12638,3 +12638,4 @@
 {"t":1798074696739,"type":"nation_join","r":"octopussucker","na":["대한"],"to":"대한"}
 {"t":1798075891330,"type":"town_leave","r":"Yuiso_i","tw":["경성"],"from":"경성"}
 {"t":1798075891330,"type":"nation_leave","r":"Yuiso_i","na":["대한"],"from":"대한"}
+{"t":1798076493416,"type":"resident_new","r":"_kuro1"}
