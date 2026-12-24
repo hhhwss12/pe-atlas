@@ -12632,3 +12632,4 @@
 {"t":1798069521506,"type":"town_move","r":"_ManchesterIsRed","tw":["DEATH_METAL","Luca"],"from":"DEATH_METAL","to":"Luca"}
 {"t":1798069521506,"type":"nation_move","r":"_ManchesterIsRed","na":["ONE_PIECE","Victoria"],"from":"ONE_PIECE","to":"Victoria"}
 {"t":1798069521506,"type":"nation_rank","r":"_Run2","na":["The_Covenant"],"v":"PVP, 부관, 지휘관","v2":"PVP"}
+{"t":1798071082032,"type":"resident_new","r":"n__ame","tw":["백야"],"na":["대한"]}
