@@ -12966,3 +12966,8 @@
 {"t":1798122058155,"type":"town_join","r":"secu_134","tw":["미트라스"],"to":"미트라스"}
 {"t":1798122058155,"type":"nation_join","r":"secu_134","na":["에르디아_제국"],"to":"에르디아_제국"}
 {"t":1798122058155,"type":"nation_rank","r":"shy10_29","na":["Soviets"],"v":"PVP, 지휘관","v2":"PVP"}
+{"t":1798122657311,"type":"town_move","r":"dlfmaanjffh","tw":["Poland","헤자즈"],"from":"Poland","to":"헤자즈"}
+{"t":1798122657311,"type":"nation_move","r":"dlfmaanjffh","na":["The_Covenant","오스만제국"],"from":"The_Covenant","to":"오스만제국"}
+{"t":1798122657311,"type":"town_leave","r":"_sacabam_","tw":["뮌헨"],"from":"뮌헨"}
+{"t":1798122657311,"type":"nation_leave","r":"_sacabam_","na":["신성로마제국"],"from":"신성로마제국"}
+{"t":1798122657311,"type":"title","r":"_sacabam_","v":"","v2":""}
