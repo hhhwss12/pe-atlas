@@ -12655,3 +12655,14 @@
 {"t":1798092094947,"type":"title","r":"_CookieAddict","v":"쿠키중독자","v2":""}
 {"t":1798092693035,"type":"title","r":"CyberLover","v":"<#A5FFA8>&l파<#C0FFC6>&l슬리&r","v2":"<#A5FFA8>🥬"}
 {"t":1798092693035,"type":"nation_rank","r":"RF_Pumpk1n","na":["The_Covenant"],"v":"PVP","v2":"PVP, 부관"}
+{"t":1798096264739,"type":"title","r":"doumpe_JOKER","v":"&3&l둠피","v2":"&c&l해병"}
+{"t":1798096264739,"type":"resident_new","r":"ef389w5434","tw":["사하라"],"na":["로마_제국"]}
+{"t":1798096264739,"type":"town_move","r":"hyeontae12","tw":["Oregon","마고특별시"],"from":"Oregon","to":"마고특별시"}
+{"t":1798096264739,"type":"nation_move","r":"hyeontae12","na":["U.S.A","조정"],"from":"U.S.A","to":"조정"}
+{"t":1798096264739,"type":"title","r":"hyeontae12","v":"","v2":""}
+{"t":1798096264739,"type":"title","r":"Napol1","v":"사키","v2":""}
+{"t":1798096264739,"type":"resident_new","r":"Selyn13","tw":["Novosibirsk"],"na":["Soviet_Union"]}
+{"t":1798096264739,"type":"town_move","r":"SoraLila","tw":["Spain","펭귄마을"],"from":"Spain","to":"펭귄마을"}
+{"t":1798096264739,"type":"nation_move","r":"SoraLila","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
+{"t":1798096264739,"type":"town_leave","r":"_j_xhx_","tw":["Hokkaido[北海道]"],"from":"Hokkaido[北海道]"}
+{"t":1798096264739,"type":"nation_leave","r":"_j_xhx_","na":["일본"],"from":"일본"}
