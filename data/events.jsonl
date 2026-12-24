@@ -12809,3 +12809,5 @@
 {"t":1798110088300,"type":"title","r":"CyberLover","v":"","v2":""}
 {"t":1798110088300,"type":"town_join","r":"FURSSY","tw":["팔리키르"],"to":"팔리키르"}
 {"t":1798110088300,"type":"nation_join","r":"FURSSY","na":["미크로네시아_연방"],"to":"미크로네시아_연방"}
+{"t":1798110690889,"type":"nation_enemy","na":["Persian_Empire","로마_제국"]}
+{"t":1798110690889,"type":"nation_enemy","na":["Victoria","로마_제국"]}
