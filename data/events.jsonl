@@ -13732,3 +13732,7 @@
 {"t":1798213856606,"type":"title","r":"yongryeongi","v":"&4&l샌드백 피엔나&f","v2":"&e&l이용용"}
 {"t":1798213856606,"type":"town_join","r":"_0328_","tw":["Brasília"],"to":"Brasília"}
 {"t":1798213856606,"type":"nation_join","r":"_0328_","na":["아르카디아"],"to":"아르카디아"}
+{"t":1798214456167,"type":"resident_new","r":"AkaneLize_Pienn","tw":["Stellive"],"na":["아르텔_학장국"]}
+{"t":1798214456167,"type":"town_move","r":"RIfmr111","tw":["한양","상해"],"from":"한양","to":"상해"}
+{"t":1798214456167,"type":"nation_rank","r":"RIfmr111","na":["대한"],"v":"군인","v2":"PVP, 군인"}
+{"t":1798214456167,"type":"title","r":"RIfmr111","v":"{FFAA00}&l총리대신(總理大臣)","v2":""}
