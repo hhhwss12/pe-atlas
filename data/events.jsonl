@@ -13576,3 +13576,8 @@
 {"t":1798204256804,"type":"town_leave","r":"PICO_MAY","tw":["Stellive"],"from":"Stellive"}
 {"t":1798204256804,"type":"nation_leave","r":"PICO_MAY","na":["아르텔_학장국"],"from":"아르텔_학장국"}
 {"t":1798204256804,"type":"resident_new","r":"xopetpl"}
+{"t":1798204856515,"type":"resident_new","r":"Heart_Breaker13"}
+{"t":1798204856515,"type":"town_leave","r":"white_67","tw":["뭄바이"],"from":"뭄바이"}
+{"t":1798204856515,"type":"nation_leave","r":"white_67","na":["인도_제국"],"from":"인도_제국"}
+{"t":1798204856515,"type":"title","r":"white_67","v":"","v2":""}
+{"t":1798204856515,"type":"resident_new","r":"_P4STEL","tw":["D.U._시라토리구"]}
