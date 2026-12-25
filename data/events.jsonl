@@ -13625,3 +13625,8 @@
 {"t":1798207256511,"type":"town_leave","r":"sxhhyun","tw":["병아리_마을"],"from":"병아리_마을"}
 {"t":1798207256511,"type":"town_leave","r":"uni007942","tw":["병아리_마을"],"from":"병아리_마을"}
 {"t":1798207256511,"type":"town_rank","r":"_PoLitu","tw":["Poland"],"v":"행정관","v2":"행정관, 부시장"}
+{"t":1798207856347,"type":"title","r":"Ag_ronnew","v":"&x&8&B&C&F&F&C&l 론뉴 Pastel_","v2":"[행정부 비서실장]"}
+{"t":1798207856347,"type":"town_move","r":"shwya123","tw":["헤자즈","Stellive"],"from":"헤자즈","to":"Stellive"}
+{"t":1798207856347,"type":"nation_move","r":"shwya123","na":["오스만제국","아르텔_학장국"],"from":"오스만제국","to":"아르텔_학장국"}
+{"t":1798207856347,"type":"town_join","r":"woojoo_17","tw":["Luca"],"to":"Luca"}
+{"t":1798207856347,"type":"nation_join","r":"woojoo_17","na":["Victoria"],"to":"Victoria"}
