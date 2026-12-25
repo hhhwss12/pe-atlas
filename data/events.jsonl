@@ -13351,3 +13351,7 @@
 {"t":1798178455706,"type":"town_mayor","tw":["편홍토월_[片紅兔月]"],"from":"Iwhite_rabbitI","to":"NPC155"}
 {"t":1798178455706,"type":"resident_new","r":"NPC154","tw":["편자백월_[片白紫月]"]}
 {"t":1798178455706,"type":"resident_new","r":"NPC155","tw":["편홍토월_[片紅兔月]"]}
+{"t":1798179055924,"type":"town_move","r":"BelArom","tw":["편자백월_[片白紫月]","아르카나"],"from":"편자백월_[片白紫月]","to":"아르카나"}
+{"t":1798179055924,"type":"nation_join","r":"BelArom","na":["오스만제국"],"to":"오스만제국"}
+{"t":1798179055924,"type":"town_move","r":"Iwhite_rabbitI","tw":["편홍토월_[片紅兔月]","아르카나"],"from":"편홍토월_[片紅兔月]","to":"아르카나"}
+{"t":1798179055924,"type":"nation_join","r":"Iwhite_rabbitI","na":["오스만제국"],"to":"오스만제국"}
