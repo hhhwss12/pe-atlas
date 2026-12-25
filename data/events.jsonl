@@ -13347,3 +13347,7 @@
 {"t":1798177863830,"type":"town_nation","tw":["편홍토월_[片紅兔月]"],"na":["백자월향"],"from":"백자월향","to":""}
 {"t":1798177863830,"type":"title","r":"Iwhite_rabbitI","v":"","v2":""}
 {"t":1798177863830,"type":"nation_rank","r":"PizzaKingDoni","na":["Persian_Empire"],"v":"PVP","v2":""}
+{"t":1798178455706,"type":"town_mayor","tw":["편자백월_[片白紫月]"],"from":"BelArom","to":"NPC154"}
+{"t":1798178455706,"type":"town_mayor","tw":["편홍토월_[片紅兔月]"],"from":"Iwhite_rabbitI","to":"NPC155"}
+{"t":1798178455706,"type":"resident_new","r":"NPC154","tw":["편자백월_[片白紫月]"]}
+{"t":1798178455706,"type":"resident_new","r":"NPC155","tw":["편홍토월_[片紅兔月]"]}
