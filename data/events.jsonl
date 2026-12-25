@@ -13510,3 +13510,14 @@
 {"t":1798198856321,"type":"town_rank","r":"Pastel_cure","tw":["Vardheim"],"v":"사무관","v2":""}
 {"t":1798198856321,"type":"resident_new","r":"suun_ae"}
 {"t":1798198856321,"type":"town_rank","r":"_ManchesterIsRed","tw":["Luca"],"v":"","v2":"부시장"}
+{"t":1798199456772,"type":"town_mayor","tw":["셰륨없는셰륨과친구들"],"from":"He2f","to":"NPC156"}
+{"t":1798199456772,"type":"title","r":"Auanz","v":"영민","v2":""}
+{"t":1798199456772,"type":"title","r":"bayconn","v":"레인","v2":""}
+{"t":1798199456772,"type":"nation_rank","r":"EL_coco_Lover","na":["오세아니아"],"v":"PVP, 부관","v2":"PVP"}
+{"t":1798199456772,"type":"town_move","r":"He2f","tw":["셰륨없는셰륨과친구들","마고특별시"],"from":"셰륨없는셰륨과친구들","to":"마고특별시"}
+{"t":1798199456772,"type":"nation_join","r":"He2f","na":["조정"],"to":"조정"}
+{"t":1798199456772,"type":"title","r":"He2f","v":"&f&l&n힙&r","v2":""}
+{"t":1798199456772,"type":"resident_new","r":"karden_gaang010"}
+{"t":1798199456772,"type":"resident_new","r":"NPC156","tw":["셰륨없는셰륨과친구들"]}
+{"t":1798199456772,"type":"town_join","r":"suun_ae","tw":["크림"],"to":"크림"}
+{"t":1798199456772,"type":"nation_join","r":"suun_ae","na":["오스만제국"],"to":"오스만제국"}
