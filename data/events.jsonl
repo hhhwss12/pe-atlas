@@ -13608,3 +13608,20 @@
 {"t":1798206656356,"type":"town_move","r":"top0411","tw":["뭄바이","Water_Fall"],"from":"뭄바이","to":"Water_Fall"}
 {"t":1798206656356,"type":"nation_move","r":"top0411","na":["인도_제국","프린스오브_웨일스_대공국"],"from":"인도_제국","to":"프린스오브_웨일스_대공국"}
 {"t":1798206656356,"type":"resident_new","r":"woojoo_17"}
+{"t":1798207256511,"type":"town_mayor","tw":["도서관"],"from":"SWZ1357","to":"NPC157"}
+{"t":1798207256511,"type":"town_mayor","tw":["쿠미니카"],"from":"blue_lions1","to":"NPC158"}
+{"t":1798207256511,"type":"town_gone","tw":["SKT"]}
+{"t":1798207256511,"type":"town_gone","tw":["병아리_마을"]}
+{"t":1798207256511,"type":"town_leave","r":"Alkalian","tw":["병아리_마을"],"from":"병아리_마을"}
+{"t":1798207256511,"type":"town_leave","r":"freewanwoo","tw":["병아리_마을"],"from":"병아리_마을"}
+{"t":1798207256511,"type":"town_leave","r":"Fried_PoTaTo_o9","tw":["병아리_마을"],"from":"병아리_마을"}
+{"t":1798207256511,"type":"town_leave","r":"hyunggeun2222","tw":["병아리_마을"],"from":"병아리_마을"}
+{"t":1798207256511,"type":"town_leave","r":"Kimjeje16","tw":["병아리_마을"],"from":"병아리_마을"}
+{"t":1798207256511,"type":"resident_new","r":"NPC157","tw":["도서관"]}
+{"t":1798207256511,"type":"resident_new","r":"NPC158","tw":["쿠미니카"]}
+{"t":1798207256511,"type":"town_leave","r":"redsky0908","tw":["병아리_마을"],"from":"병아리_마을"}
+{"t":1798207256511,"type":"town_leave","r":"ROUN_KR","tw":["병아리_마을"],"from":"병아리_마을"}
+{"t":1798207256511,"type":"town_leave","r":"SKT1324","tw":["SKT"],"from":"SKT"}
+{"t":1798207256511,"type":"town_leave","r":"sxhhyun","tw":["병아리_마을"],"from":"병아리_마을"}
+{"t":1798207256511,"type":"town_leave","r":"uni007942","tw":["병아리_마을"],"from":"병아리_마을"}
+{"t":1798207256511,"type":"town_rank","r":"_PoLitu","tw":["Poland"],"v":"행정관","v2":"행정관, 부시장"}
