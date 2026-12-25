@@ -13377,3 +13377,8 @@
 {"t":1798184455656,"type":"town_leave","r":"OCKAY","tw":["뉴질랜드"],"from":"뉴질랜드"}
 {"t":1798184455656,"type":"nation_leave","r":"OCKAY","na":["오세아니아"],"from":"오세아니아"}
 {"t":1798184455656,"type":"title","r":"OCKAY","v":"","v2":""}
+{"t":1798185055604,"type":"nation_new","r":"burgunkingg","na":["미소녀국"]}
+{"t":1798185055604,"type":"town_nation","tw":["미소녀들"],"na":["미소녀국"],"from":"","to":"미소녀국"}
+{"t":1798185055604,"type":"town_move","r":"yongryeongi","tw":["핑란트","Stellive"],"from":"핑란트","to":"Stellive"}
+{"t":1798185055604,"type":"nation_rank","r":"yongryeongi","na":["아르텔_학장국"],"v":"군인","v2":"PVP, 군인, 대신"}
+{"t":1798185055604,"type":"title","r":"yongryeongi","v":"","v2":""}
