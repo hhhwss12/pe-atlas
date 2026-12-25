@@ -13297,3 +13297,6 @@
 {"t":1798174855417,"type":"nation_rank","r":"Milk3679","na":["동로마_제국"],"v":"군인","v2":"PVP"}
 {"t":1798176055730,"type":"nation_unenemy","na":["Victoria","Soviets"]}
 {"t":1798176055730,"type":"resident_new","r":"sexyhwajun_emt","tw":["코러산트"],"na":["대한제국"]}
+{"t":1798176655901,"type":"title","r":"gimbu618","v":"&x&F&F&0&0&6&7&l김부","v2":""}
+{"t":1798176655901,"type":"resident_new","r":"saoare_potato","tw":["인도네시아"],"na":["오세아니아"]}
+{"t":1798176655901,"type":"town_rank","r":"sexyhwajun_emt","tw":["코러산트"],"v":"부시장","v2":""}
