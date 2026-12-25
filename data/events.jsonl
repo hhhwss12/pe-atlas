@@ -13295,3 +13295,5 @@
 {"t":1798174855417,"type":"nation_enemy","na":["Victoria","Soviets"]}
 {"t":1798174855417,"type":"town_move","r":"Milk3679","tw":["에소스","홍콩"],"from":"에소스","to":"홍콩"}
 {"t":1798174855417,"type":"nation_rank","r":"Milk3679","na":["동로마_제국"],"v":"군인","v2":"PVP"}
+{"t":1798176055730,"type":"nation_unenemy","na":["Victoria","Soviets"]}
+{"t":1798176055730,"type":"resident_new","r":"sexyhwajun_emt","tw":["코러산트"],"na":["대한제국"]}
