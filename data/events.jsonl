@@ -13542,3 +13542,10 @@
 {"t":1798200656380,"type":"town_move","r":"sky_yuhangnang","tw":["팔리키르","세인트라"],"from":"팔리키르","to":"세인트라"}
 {"t":1798200656380,"type":"title","r":"suun_ae","v":"&x&9&E&8&9&C&6&l준딱","v2":""}
 {"t":1798200656380,"type":"town_move","r":"_sacabam_","tw":["팔리키르","세인트라"],"from":"팔리키르","to":"세인트라"}
+{"t":1798201266043,"type":"nation_enemy","na":["Asgard","백록제국"]}
+{"t":1798201266043,"type":"nation_enemy","na":["Asgard","사나이클럽"]}
+{"t":1798201266043,"type":"nation_enemy","na":["백록제국","Asgard"]}
+{"t":1798201266043,"type":"nation_enemy","na":["사나이클럽","Asgard"]}
+{"t":1798201266043,"type":"resident_new","r":"GJ_1102"}
+{"t":1798201266043,"type":"nation_rank","r":"YiRam_","na":["오스만제국"],"v":"부관","v2":""}
+{"t":1798201266043,"type":"title","r":"YouTubeKorea","v":"<#A42424>おかしい&f","v2":"유코"}
