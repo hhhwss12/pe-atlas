@@ -13399,3 +13399,7 @@
 {"t":1798190456132,"type":"town_rank","r":"SMITH_GOD_ORNN","tw":["한양"],"v":"부시장","v2":""}
 {"t":1798191055994,"type":"resident_new","r":"tae0113","tw":["비키니시티"],"na":["사나이클럽"]}
 {"t":1798191055994,"type":"nation_rank","r":"yongryeongi","na":["아르텔_학장국"],"v":"군인, PVP","v2":"군인"}
+{"t":1798191656541,"type":"nation_rank","r":"DragonJunw0o","na":["Persian_Empire"],"v":"PVP","v2":""}
+{"t":1798191656541,"type":"resident_new","r":"HexMinCh4n","tw":["Taiga"],"na":["Soviet_Union"]}
+{"t":1798191656541,"type":"resident_new","r":"Hx_rxm","tw":["로사리오"],"na":["아르헨티나"]}
+{"t":1798191656541,"type":"title","r":"lettics","v":"&2&l레틱스","v2":""}
