@@ -13411,3 +13411,5 @@
 {"t":1798192855923,"type":"town_join","r":"Zp1241","tw":["RIOT"],"to":"RIOT"}
 {"t":1798192855923,"type":"nation_join","r":"Zp1241","na":["대한제국"],"to":"대한제국"}
 {"t":1798192855923,"type":"title","r":"_akuo_","v":"<#A42424>おかしい&f","v2":"박쿠오"}
+{"t":1798193456164,"type":"town_join","r":"sky_yuhangnang","tw":["팔리키르"],"to":"팔리키르"}
+{"t":1798193456164,"type":"nation_join","r":"sky_yuhangnang","na":["미크로네시아_연방"],"to":"미크로네시아_연방"}
