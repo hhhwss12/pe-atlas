@@ -13478,3 +13478,9 @@
 {"t":1798195256116,"type":"nation_leave","r":"Yookoy","na":["이스라엘"],"from":"이스라엘"}
 {"t":1798195856334,"type":"title","r":"WTP_SSUN","v":"&x&F&F&C&0&E&2&l&l『인사부 단장』","v2":"썬"}
 {"t":1798195856334,"type":"title","r":"z4ox","v":"&4『 중앙집행위원회 』 : &f","v2":"&6한별"}
+{"t":1798196456026,"type":"town_leave","r":"CT_YUNCW","tw":["미트라스"],"from":"미트라스"}
+{"t":1798196456026,"type":"nation_leave","r":"CT_YUNCW","na":["에르디아_제국"],"from":"에르디아_제국"}
+{"t":1798196456026,"type":"title","r":"CT_YUNCW","v":"","v2":""}
+{"t":1798196456026,"type":"town_leave","r":"drxmacocococo","tw":["미트라스"],"from":"미트라스"}
+{"t":1798196456026,"type":"nation_leave","r":"drxmacocococo","na":["에르디아_제국"],"from":"에르디아_제국"}
+{"t":1798196456026,"type":"title","r":"drxmacocococo","v":"","v2":""}
