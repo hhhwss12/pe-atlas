@@ -13699,3 +13699,36 @@
 {"t":1798213256335,"type":"title","r":"Klyckz","v":"","v2":""}
 {"t":1798213256335,"type":"town_leave","r":"koi__","tw":["Taiga"],"from":"Taiga"}
 {"t":1798213256335,"type":"nation_leave","r":"koi__","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1798213856606,"type":"nation_leader","na":["대한"],"from":"RIfmr111","to":"Aemeath_01"}
+{"t":1798213856606,"type":"town_mayor","tw":["한양"],"from":"RIfmr111","to":"Aemeath_01"}
+{"t":1798213856606,"type":"town_rank","r":"Aemeath_01","tw":["한양"],"v":"","v2":"부시장"}
+{"t":1798213856606,"type":"town_move","r":"Bxmxn_","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"Cruzsh","tw":["Moscow","New_Sealand"],"from":"Moscow","to":"New_Sealand"}
+{"t":1798213856606,"type":"nation_move","r":"Cruzsh","na":["Soviets","The_Covenant"],"from":"Soviets","to":"The_Covenant"}
+{"t":1798213856606,"type":"title","r":"Cruzsh","v":"<#A42424>おかしい&f","v2":""}
+{"t":1798213856606,"type":"town_move","r":"gabriel1701","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"hamafather523","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_rank","r":"hanjunhyun","tw":["Stellive"],"v":"사무관, 부시장","v2":""}
+{"t":1798213856606,"type":"town_move","r":"Hankang12","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"hanmine0113","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"KimChanHiu","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_join","r":"Klyckz","tw":["France"],"to":"France"}
+{"t":1798213856606,"type":"nation_join","r":"Klyckz","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798213856606,"type":"title","r":"Klyckz","v":"<#A42424>おかしい&f","v2":""}
+{"t":1798213856606,"type":"town_move","r":"Klyczk","tw":["Moscow","Spain"],"from":"Moscow","to":"Spain"}
+{"t":1798213856606,"type":"nation_move","r":"Klyczk","na":["Soviets","The_Covenant"],"from":"Soviets","to":"The_Covenant"}
+{"t":1798213856606,"type":"title","r":"Klyczk","v":"<#A42424>おかしい&f","v2":""}
+{"t":1798213856606,"type":"town_move","r":"Korea_shiro","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"Kumy2828","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"leemoban","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"master10408","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"minecraft0857","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"mooncw0622","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"Rekan4920","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"sexyhwajun_emt","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"SQ_PI78","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"tak5tak","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"town_move","r":"yhsmax11","tw":["코러산트","이삭토스트"],"from":"코러산트","to":"이삭토스트"}
+{"t":1798213856606,"type":"title","r":"yongryeongi","v":"&4&l샌드백 피엔나&f","v2":"&e&l이용용"}
+{"t":1798213856606,"type":"town_join","r":"_0328_","tw":["Brasília"],"to":"Brasília"}
+{"t":1798213856606,"type":"nation_join","r":"_0328_","na":["아르카디아"],"to":"아르카디아"}
