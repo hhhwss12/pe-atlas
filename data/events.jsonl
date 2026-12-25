@@ -13531,3 +13531,14 @@
 {"t":1798200056492,"type":"nation_join","r":"karden_gaang010","na":["미크로네시아_연방"],"to":"미크로네시아_연방"}
 {"t":1798200056492,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-10","v2":""}
 {"t":1798200056492,"type":"nation_rank","r":"YarrSeoJun","na":["The_Covenant"],"v":"PVP, 군인, 보급관, 지휘관, 부관","v2":"PVP, 군인, 보급관, 지휘관"}
+{"t":1798200656380,"type":"nation_enemy","na":["러시아_제국","오스만제국"]}
+{"t":1798200656380,"type":"town_new","r":"FURSSY","tw":["세인트라"],"na":["미크로네시아_연방"]}
+{"t":1798200656380,"type":"town_gone","tw":["팔리키르"]}
+{"t":1798200656380,"type":"town_move","r":"FURSSY","tw":["팔리키르","세인트라"],"from":"팔리키르","to":"세인트라"}
+{"t":1798200656380,"type":"town_move","r":"karden_gaang010","tw":["팔리키르","세인트라"],"from":"팔리키르","to":"세인트라"}
+{"t":1798200656380,"type":"town_join","r":"KimJW1208","tw":["Luca"],"to":"Luca"}
+{"t":1798200656380,"type":"nation_join","r":"KimJW1208","na":["Victoria"],"to":"Victoria"}
+{"t":1798200656380,"type":"nation_rank","r":"Kwon0208","na":["동로마_제국"],"v":"PVP","v2":""}
+{"t":1798200656380,"type":"town_move","r":"sky_yuhangnang","tw":["팔리키르","세인트라"],"from":"팔리키르","to":"세인트라"}
+{"t":1798200656380,"type":"title","r":"suun_ae","v":"&x&9&E&8&9&C&6&l준딱","v2":""}
+{"t":1798200656380,"type":"town_move","r":"_sacabam_","tw":["팔리키르","세인트라"],"from":"팔리키르","to":"세인트라"}
