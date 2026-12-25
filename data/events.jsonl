@@ -13484,3 +13484,12 @@
 {"t":1798196456026,"type":"town_leave","r":"drxmacocococo","tw":["미트라스"],"from":"미트라스"}
 {"t":1798196456026,"type":"nation_leave","r":"drxmacocococo","na":["에르디아_제국"],"from":"에르디아_제국"}
 {"t":1798196456026,"type":"title","r":"drxmacocococo","v":"","v2":""}
+{"t":1798197066271,"type":"title","r":"AppleMengo","v":"","v2":""}
+{"t":1798197066271,"type":"nation_rank","r":"bobo33ff","na":["미소녀국"],"v":"군인, PVP","v2":"군인"}
+{"t":1798197066271,"type":"town_rank","r":"duck13241","tw":["Helsinki"],"v":"행정관","v2":""}
+{"t":1798197066271,"type":"title","r":"Glo_T","v":"&l글로딱","v2":""}
+{"t":1798197066271,"type":"town_join","r":"mooncw0622","tw":["코러산트"],"to":"코러산트"}
+{"t":1798197066271,"type":"nation_join","r":"mooncw0622","na":["대한제국"],"to":"대한제국"}
+{"t":1798197066271,"type":"town_move","r":"SNgengs24","tw":["마을","Norilsk"],"from":"마을","to":"Norilsk"}
+{"t":1798197066271,"type":"nation_move","r":"SNgengs24","na":["국가","Soviet_Union"],"from":"국가","to":"Soviet_Union"}
+{"t":1798197066271,"type":"title","r":"SNgengs24","v":"","v2":""}
