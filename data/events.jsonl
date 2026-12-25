@@ -13591,3 +13591,10 @@
 {"t":1798205465944,"type":"town_join","r":"svoc__","tw":["홍콩"],"to":"홍콩"}
 {"t":1798205465944,"type":"nation_join","r":"svoc__","na":["동로마_제국"],"to":"동로마_제국"}
 {"t":1798205465944,"type":"nation_rank","r":"_growl_","na":["UK_Canada"],"v":"PVP","v2":""}
+{"t":1798206056154,"type":"nation_enemy","na":["대한","Soviet_Union"]}
+{"t":1798206056154,"type":"nation_enemy","na":["대한","몽골제국"]}
+{"t":1798206056154,"type":"town_leave","r":"holybean11","tw":["노보로시스크"],"from":"노보로시스크"}
+{"t":1798206056154,"type":"nation_leave","r":"holybean11","na":["오스만제국"],"from":"오스만제국"}
+{"t":1798206056154,"type":"title","r":"holybean11","v":"","v2":""}
+{"t":1798206056154,"type":"title","r":"koreadream1","v":"&#FFEE00&l코리아드림","v2":""}
+{"t":1798206056154,"type":"resident_new","r":"shwya123"}
