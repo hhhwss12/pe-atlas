@@ -13356,3 +13356,6 @@
 {"t":1798179055924,"type":"town_move","r":"Iwhite_rabbitI","tw":["편홍토월_[片紅兔月]","아르카나"],"from":"편홍토월_[片紅兔月]","to":"아르카나"}
 {"t":1798179055924,"type":"nation_join","r":"Iwhite_rabbitI","na":["오스만제국"],"to":"오스만제국"}
 {"t":1798179655561,"type":"nation_rank","r":"Milk3679","na":["동로마_제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1798180856406,"type":"town_join","r":"Eric_Jp","tw":["France"],"to":"France"}
+{"t":1798180856406,"type":"nation_join","r":"Eric_Jp","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798180856406,"type":"title","r":"Eric_Jp","v":"에릭","v2":""}
