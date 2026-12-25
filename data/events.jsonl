@@ -13442,3 +13442,37 @@
 {"t":1798194655936,"type":"title","r":"WTP_SSUN","v":"&x&F&F&7&4&F&0&l인사부 단장","v2":"썬"}
 {"t":1798194655936,"type":"town_leave","r":"yizoo","tw":["예루살렘"],"from":"예루살렘"}
 {"t":1798194655936,"type":"nation_leave","r":"yizoo","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"danwoo2010","tw":["알레포"],"from":"알레포"}
+{"t":1798195256116,"type":"nation_leave","r":"danwoo2010","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"error_255","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798195256116,"type":"nation_leave","r":"error_255","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"Havard1dongchang","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798195256116,"type":"nation_leave","r":"Havard1dongchang","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"hum523","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798195256116,"type":"nation_leave","r":"hum523","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"I_Love_Yookoy","tw":["알레포"],"from":"알레포"}
+{"t":1798195256116,"type":"nation_leave","r":"I_Love_Yookoy","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"junyoun0423","tw":["알레포"],"from":"알레포"}
+{"t":1798195256116,"type":"nation_leave","r":"junyoun0423","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"kimeunez11","tw":["알레포"],"from":"알레포"}
+{"t":1798195256116,"type":"nation_leave","r":"kimeunez11","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"Madrid15","tw":["알레포"],"from":"알레포"}
+{"t":1798195256116,"type":"nation_leave","r":"Madrid15","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"resident_new","r":"mdh775","tw":["Luca"],"na":["Victoria"]}
+{"t":1798195256116,"type":"town_leave","r":"Neong2","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798195256116,"type":"nation_leave","r":"Neong2","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"Physics0","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798195256116,"type":"nation_leave","r":"Physics0","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"QREAWA","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798195256116,"type":"nation_leave","r":"QREAWA","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"Snorlax215","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798195256116,"type":"nation_leave","r":"Snorlax215","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"snuuy_","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798195256116,"type":"nation_leave","r":"snuuy_","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"Sookoy","tw":["알레포"],"from":"알레포"}
+{"t":1798195256116,"type":"nation_leave","r":"Sookoy","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"town_leave","r":"TETOMA12","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798195256116,"type":"nation_leave","r":"TETOMA12","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798195256116,"type":"title","r":"WTP_SSUN","v":"&#fbbede&l『인사부 단장』","v2":"썬"}
+{"t":1798195256116,"type":"town_leave","r":"Yookoy","tw":["알레포"],"from":"알레포"}
+{"t":1798195256116,"type":"nation_leave","r":"Yookoy","na":["이스라엘"],"from":"이스라엘"}
