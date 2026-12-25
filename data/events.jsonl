@@ -13630,3 +13630,8 @@
 {"t":1798207856347,"type":"nation_move","r":"shwya123","na":["오스만제국","아르텔_학장국"],"from":"오스만제국","to":"아르텔_학장국"}
 {"t":1798207856347,"type":"town_join","r":"woojoo_17","tw":["Luca"],"to":"Luca"}
 {"t":1798207856347,"type":"nation_join","r":"woojoo_17","na":["Victoria"],"to":"Victoria"}
+{"t":1798208456256,"type":"town_new","r":"GreenPoem37","tw":["클라우드베리"],"na":["동로마_제국"]}
+{"t":1798208456256,"type":"town_join","r":"GreenPoem37","tw":["클라우드베리"],"to":"클라우드베리"}
+{"t":1798208456256,"type":"nation_join","r":"GreenPoem37","na":["동로마_제국"],"to":"동로마_제국"}
+{"t":1798208456256,"type":"town_join","r":"miniverseMine","tw":["클라우드베리"],"to":"클라우드베리"}
+{"t":1798208456256,"type":"nation_join","r":"miniverseMine","na":["동로마_제국"],"to":"동로마_제국"}
