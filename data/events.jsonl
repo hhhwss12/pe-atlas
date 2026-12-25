@@ -13672,3 +13672,7 @@
 {"t":1798209656484,"type":"town_leave","r":"ujjultv07","tw":["New_Sealand"],"from":"New_Sealand"}
 {"t":1798209656484,"type":"nation_leave","r":"ujjultv07","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1798209656484,"type":"title","r":"ujjultv07","v":"","v2":""}
+{"t":1798210256457,"type":"town_rank","r":"ktj110520","tw":["뉴올리언스"],"v":"사무관","v2":""}
+{"t":1798210256457,"type":"resident_new","r":"MinedMushroom","tw":["헤자즈"],"na":["오스만제국"]}
+{"t":1798210256457,"type":"title","r":"suho20130","v":"&x&6&9&E&F&8&8훈련병단","v2":"수호"}
+{"t":1798210256457,"type":"nation_rank","r":"yasbrain","na":["오세아니아"],"v":"PVP","v2":""}
