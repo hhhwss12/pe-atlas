@@ -13566,3 +13566,13 @@
 {"t":1798203656518,"type":"nation_enemy","na":["Soviet_Union","인도_제국"]}
 {"t":1798203656518,"type":"nation_unenemy","na":["인도_제국","오스만제국"]}
 {"t":1798203656518,"type":"town_rank","r":"Ppoillsee","tw":["Poland"],"v":"부시장","v2":""}
+{"t":1798204256804,"type":"nation_unenemy","na":["러시아_제국","오스만제국"]}
+{"t":1798204256804,"type":"nation_unenemy","na":["이스라엘","오스만제국"]}
+{"t":1798204256804,"type":"town_mayor","tw":["쿠미니카"],"from":"0Violetwizard0","to":"blue_lions1"}
+{"t":1798204256804,"type":"town_move","r":"0Violetwizard0","tw":["쿠미니카","유카탄"],"from":"쿠미니카","to":"유카탄"}
+{"t":1798204256804,"type":"nation_join","r":"0Violetwizard0","na":["파나마_공화국"],"to":"파나마_공화국"}
+{"t":1798204256804,"type":"title","r":"0Violetwizard0","v":"위자드","v2":""}
+{"t":1798204256804,"type":"title","r":"Fadeom","v":"","v2":"&x&f&f&f&7&a&d&l 아가리"}
+{"t":1798204256804,"type":"town_leave","r":"PICO_MAY","tw":["Stellive"],"from":"Stellive"}
+{"t":1798204256804,"type":"nation_leave","r":"PICO_MAY","na":["아르텔_학장국"],"from":"아르텔_학장국"}
+{"t":1798204256804,"type":"resident_new","r":"xopetpl"}
