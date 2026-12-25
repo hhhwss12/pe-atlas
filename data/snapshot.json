@@ -88,7 +88,7 @@
 "Soviet_Union":[
 "HexWrx2",
 "The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국"
+"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국"
 ],
 "Soviets":[
 "RF_June",
@@ -323,7 +323,7 @@
 "인도_제국":[
 "you_to7777",
 "Persian_Empire,Victoria,대한제국,동로마_제국",
-"오스만제국"
+""
 ],
 "일본":[
 "G_Gardener",
@@ -137534,7 +137534,7 @@
 "Ppoillsee":[
 "Poland",
 "The_Covenant",
-"",
+"부시장",
 "PVP",
 "<#A42424>おかしい&f 박정혁",
 ""

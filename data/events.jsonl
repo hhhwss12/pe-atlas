@@ -13563,3 +13563,6 @@
 {"t":1798203056079,"type":"nation_join","r":"ohtaejun","na":["Soviet_Union"],"to":"Soviet_Union"}
 {"t":1798203056079,"type":"resident_new","r":"PICO_MAY","tw":["Stellive"],"na":["아르텔_학장국"]}
 {"t":1798203056079,"type":"title","r":"Spica_A","v":"&3&l스피카","v2":"&8청년치매"}
+{"t":1798203656518,"type":"nation_enemy","na":["Soviet_Union","인도_제국"]}
+{"t":1798203656518,"type":"nation_unenemy","na":["인도_제국","오스만제국"]}
+{"t":1798203656518,"type":"town_rank","r":"Ppoillsee","tw":["Poland"],"v":"부시장","v2":""}
