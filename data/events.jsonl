@@ -13382,3 +13382,5 @@
 {"t":1798185055604,"type":"town_move","r":"yongryeongi","tw":["핑란트","Stellive"],"from":"핑란트","to":"Stellive"}
 {"t":1798185055604,"type":"nation_rank","r":"yongryeongi","na":["아르텔_학장국"],"v":"군인","v2":"PVP, 군인, 대신"}
 {"t":1798185055604,"type":"title","r":"yongryeongi","v":"","v2":""}
+{"t":1798185656077,"type":"nation_rank","r":"burgunkingg","na":["미소녀국"],"v":"PVP","v2":""}
+{"t":1798185656077,"type":"resident_new","r":"Hiez11","tw":["Novosibirsk"],"na":["Soviet_Union"]}
