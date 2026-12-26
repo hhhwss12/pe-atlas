@@ -14983,3 +14983,5 @@
 {"t":1798301470652,"type":"nation_join","r":"khj9548","na":["인도_제국"],"to":"인도_제국"}
 {"t":1798302657287,"type":"nation_rank","r":"runt_hama","na":["North_American_Union"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798302657287,"type":"title","r":"runt_hama","v":"","v2":"&l아델"}
+{"t":1798303256990,"type":"town_join","r":"Mavil_","tw":["Spain"],"to":"Spain"}
+{"t":1798303256990,"type":"nation_join","r":"Mavil_","na":["The_Covenant"],"to":"The_Covenant"}
