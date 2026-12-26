@@ -99,7 +99,7 @@
 "Persian_Empire":[
 "minimini_umini",
 "Victoria,대한제국,동로마_제국,인도_제국",
-"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
+"",
 "d74323ea5619"
 ],
 "Soviet_Union":[
@@ -14710,15 +14710,6 @@
 "d",
 "&x&F&8&C&3&F&0&l✧ 송하영 ✧",
 "7d1c2b713352"
-],
-"Ag_ronnew":[
-"Vardheim",
-"Asgard",
-"부시장",
-"PVP, 군인, 대신",
-"&x&8&B&C&F&F&C&l 론뉴 Pastel_",
-"[행정부 비서실장]",
-"9b5df443e278"
 ],
 "Ag_tldbsdl":[
 "Vardheim",
@@ -129969,7 +129960,7 @@
 "Vardheim",
 "Asgard",
 "",
-"",
+"PVP",
 "",
 "",
 "97f610dc21b8"
@@ -152047,7 +152038,7 @@
 "에르디아_제국",
 "",
 "군인, PVP",
-"",
+"&x&6&9&E&F&8&8훈련병단",
 "펭귄",
 "570cdc599719"
 ],
@@ -167373,7 +167364,7 @@
 "Wrigley",
 "North_American_Union",
 "사무관",
-"",
+"PVP",
 "",
 "&l재연",
 "8e9c7eb4ed89"
@@ -186817,6 +186808,15 @@
 "",
 "",
 "62d1a1b76fbe"
+],
+"Tabi_yayo":[
+"Vardheim",
+"Asgard",
+"부시장",
+"PVP, 군인, 대신",
+"&x&8&B&C&F&F&C&l 론뉴 Pastel_",
+"[행정부 비서실장]",
+"9b5df443e278"
 ],
 "Taboni":[
 "",
@@ -227106,7 +227106,7 @@
 "사하라",
 "로마_제국",
 "",
-"PVP",
+"PVP, 군인",
 "&6&l개구리&f",
 "",
 "c1e4070714f4"
@@ -416094,10 +416094,10 @@
 "bd00470eefa5"
 ],
 "sunghyunpqrk":[
-"프리토리아",
+"적도기니",
 "로마_제국",
 "",
-"군인, PVP",
+"군인",
 "",
 "",
 "13590b1d9d02"
@@ -454796,6 +454796,11 @@
 "yexnzv",
 "백록제국",
 "febdda646121"
+],
+"적도기니":[
+"sunghyunpqrk",
+"로마_제국",
+"2aa8c3f7dd35"
 ],
 "제임스타운":[
 "juram258",

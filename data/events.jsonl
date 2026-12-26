@@ -4161,7 +4161,7 @@
 {"t":1797065455959,"type":"nation_enemy","na":["프린스오브_웨일스_대공국","아우라_파밍"]}
 {"t":1797065455959,"type":"town_mayor","tw":["대한민국"],"from":"KR_UNDER","to":"NPC147"}
 {"t":1797065455959,"type":"nation_rank","r":"Ag_MANGO","na":["Asgard"],"v":"PVP, 군인, 부왕","v2":"부왕, PVP, 군인"}
-{"t":1797065455959,"type":"title","r":"Ag_ronnew","v":"&b&l론뉴 Ag_","v2":"&b&l[행정부 비서실장]"}
+{"t":1797065455959,"type":"title","r":"Tabi_yayo","v":"&b&l론뉴 Ag_","v2":"&b&l[행정부 비서실장]"}
 {"t":1797065455959,"type":"title","r":"bonelaphy","v":"&a 장례희망 노무사 화준","v2":""}
 {"t":1797065455959,"type":"title","r":"gangur","v":"갱갱갱 ag_","v2":"&0갱갱갱"}
 {"t":1797065455959,"type":"title","r":"jinjin59","v":"&6&l오딘 ag_","v2":"&6&l[국왕]"}
@@ -4205,7 +4205,7 @@
 {"t":1797069656155,"type":"nation_leave","r":"brimstone1004","na":["오세아니아"],"from":"오세아니아"}
 {"t":1797069656155,"type":"title","r":"brimstone1004","v":"","v2":""}
 {"t":1797069656155,"type":"town_move","r":"_EXIT___","tw":["이름추천해주세요나진짜뭘로해야할지모르겟어","NoThink"],"from":"이름추천해주세요나진짜뭘로해야할지모르겟어","to":"NoThink"}
-{"t":1797070255957,"type":"title","r":"Ag_ronnew","v":"&b&l론뉴 Ag_ Ag_","v2":"&b&l[행정부 비서실장]"}
+{"t":1797070255957,"type":"title","r":"Tabi_yayo","v":"&b&l론뉴 Ag_ Ag_","v2":"&b&l[행정부 비서실장]"}
 {"t":1797070255957,"type":"town_leave","r":"oiuesse_10","tw":["한양"],"from":"한양"}
 {"t":1797070255957,"type":"nation_leave","r":"oiuesse_10","na":["대한"],"from":"대한"}
 {"t":1797070255957,"type":"title","r":"oiuesse_10","v":"","v2":""}
@@ -5859,7 +5859,7 @@
 {"t":1797225055919,"type":"nation_rank","r":"Ag_LUCK","na":["Asgard"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"Ag_MANGO","na":["Asgard"],"v":"PVP, 군인, 대신","v2":"PVP, 군인, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"Ag_pig","na":["Asgard"],"v":"PVP, 대신, 군인","v2":"PVP, 부왕, 군인"}
-{"t":1797225055919,"type":"nation_rank","r":"Ag_ronnew","na":["Asgard"],"v":"PVP, 군인, 대신","v2":"PVP, 군인, 부왕"}
+{"t":1797225055919,"type":"nation_rank","r":"Tabi_yayo","na":["Asgard"],"v":"PVP, 군인, 대신","v2":"PVP, 군인, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"ahwkdtq","na":["U.S.A"],"v":"대신, 군인, PVP, 보급관","v2":"부왕, 군인, PVP, 보급관"}
 {"t":1797225055919,"type":"nation_rank","r":"AiriKanna__","na":["정우제국"],"v":"군인, 대신, PVP","v2":"군인, 부왕, PVP"}
 {"t":1797225055919,"type":"nation_rank","r":"Akrgu","na":["일본"],"v":"PVP, 대신, 군인, 지휘관, 보급관, 총리","v2":"PVP, 부왕, 군인, 지휘관, 보급관, 총리"}
@@ -7781,7 +7781,7 @@
 {"t":1797340256094,"type":"title","r":"Suify","v":"","v2":"승혁"}
 {"t":1797340256094,"type":"title","r":"TC_Yustin","v":"&l&o유스틴","v2":""}
 {"t":1797340256094,"type":"nation_rank","r":"z4ox","na":["소비에트_주권_공화국_연방"],"v":"PVP, 군인, 대신, 총리","v2":"PVP, 군인, 대신"}
-{"t":1797340857588,"type":"title","r":"Ag_ronnew","v":"&b&l론뉴","v2":"&b&l[행정부 비서실장]"}
+{"t":1797340857588,"type":"title","r":"Tabi_yayo","v":"&b&l론뉴","v2":"&b&l[행정부 비서실장]"}
 {"t":1797340857588,"type":"town_rank","r":"hheeh","tw":["크림"],"v":"부시장","v2":""}
 {"t":1797340857588,"type":"town_leave","r":"jb0120","tw":["모스크바"],"from":"모스크바"}
 {"t":1797340857588,"type":"nation_leave","r":"jb0120","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
@@ -10504,7 +10504,7 @@
 {"t":1797685255817,"type":"nation_unenemy","na":["아르텔_학장국","DOGE"]}
 {"t":1797685255817,"type":"nation_unenemy","na":["아르텔_학장국","백록제국"]}
 {"t":1797685255817,"type":"title","r":"Ag_happypengsun","v":"&6⟨⟨G⟩⟩&4","v2":"&9『재정부 장관』"}
-{"t":1797685255817,"type":"title","r":"Ag_ronnew","v":"&x&b&1&d&6&f&f&l론&x&8&5&c&4&f&f뉴","v2":"&7&0&b&4&f&f[행정부&5&8&a&e&f&f 비서실장]"}
+{"t":1797685255817,"type":"title","r":"Tabi_yayo","v":"&x&b&1&d&6&f&f&l론&x&8&5&c&4&f&f뉴","v2":"&7&0&b&4&f&f[행정부&5&8&a&e&f&f 비서실장]"}
 {"t":1797685255817,"type":"town_join","r":"Cos_susi","tw":["에세키보"],"to":"에세키보"}
 {"t":1797685255817,"type":"nation_join","r":"Cos_susi","na":["아르카디아"],"to":"아르카디아"}
 {"t":1797685255817,"type":"town_leave","r":"Mavil_","tw":["Spain"],"from":"Spain"}
@@ -10513,7 +10513,7 @@
 {"t":1797685255817,"type":"nation_rank","r":"St_SkAnsootbul92","na":["Finland_Kingdom"],"v":"PVP","v2":""}
 {"t":1797685255817,"type":"title","r":"Yunsul_0514","v":"&f&l스톤","v2":""}
 {"t":1797685855486,"type":"nation_unenemy","na":["인도_제국","오스만제국"]}
-{"t":1797685855486,"type":"title","r":"Ag_ronnew","v":"&x&b&1&d&6&f&f&l론&x&8&5&c&4&f&f&l뉴","v2":"[행정부 비서실장]"}
+{"t":1797685855486,"type":"title","r":"Tabi_yayo","v":"&x&b&1&d&6&f&f&l론&x&8&5&c&4&f&f&l뉴","v2":"[행정부 비서실장]"}
 {"t":1797685855486,"type":"title","r":"Hanbora","v":"{DCC4FF}&l후작(侯爵)","v2":"&x5&F&6&B&9&F&lAJin"}
 {"t":1797685855486,"type":"town_leave","r":"NomarlHuman","tw":["마고특별시"],"from":"마고특별시"}
 {"t":1797685855486,"type":"nation_leave","r":"NomarlHuman","na":["조정"],"from":"조정"}
@@ -13625,7 +13625,7 @@
 {"t":1798207256511,"type":"town_leave","r":"sxhhyun","tw":["병아리_마을"],"from":"병아리_마을"}
 {"t":1798207256511,"type":"town_leave","r":"uni007942","tw":["병아리_마을"],"from":"병아리_마을"}
 {"t":1798207256511,"type":"town_rank","r":"_PoLitu","tw":["Poland"],"v":"행정관","v2":"행정관, 부시장"}
-{"t":1798207856347,"type":"title","r":"Ag_ronnew","v":"&x&8&B&C&F&F&C&l 론뉴 Pastel_","v2":"[행정부 비서실장]"}
+{"t":1798207856347,"type":"title","r":"Tabi_yayo","v":"&x&8&B&C&F&F&C&l 론뉴 Pastel_","v2":"[행정부 비서실장]"}
 {"t":1798207856347,"type":"town_move","r":"shwya123","tw":["헤자즈","Stellive"],"from":"헤자즈","to":"Stellive"}
 {"t":1798207856347,"type":"nation_move","r":"shwya123","na":["오스만제국","아르텔_학장국"],"from":"오스만제국","to":"아르텔_학장국"}
 {"t":1798207856347,"type":"town_join","r":"woojoo_17","tw":["Luca"],"to":"Luca"}
@@ -14941,3 +14941,18 @@
 {"t":1798296086731,"type":"resident_rename","from":"GessapGoa","to":"SEXYmodelSSAMU","r":"SEXYmodelSSAMU"}
 {"t":1798296086731,"type":"title","r":"Penguin_Lucky","v":"","v2":"펭귄"}
 {"t":1798296086731,"type":"nation_rank","r":"_flar","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798296688481,"type":"resident_rename","from":"Ag_ronnew","to":"Tabi_yayo","r":"Tabi_yayo"}
+{"t":1798296688481,"type":"nation_unenemy","na":["Persian_Empire","Soviet_Union"]}
+{"t":1798296688481,"type":"nation_unenemy","na":["Persian_Empire","The_Covenant"]}
+{"t":1798296688481,"type":"nation_unenemy","na":["Persian_Empire","U.S.A"]}
+{"t":1798296688481,"type":"nation_unenemy","na":["Persian_Empire","UK_Canada"]}
+{"t":1798296688481,"type":"nation_unenemy","na":["Persian_Empire","UK_Reino_Bolivar"]}
+{"t":1798296688481,"type":"nation_unenemy","na":["Persian_Empire","대영제국"]}
+{"t":1798296688481,"type":"nation_unenemy","na":["Persian_Empire","몽골제국"]}
+{"t":1798296688481,"type":"town_new","r":"sunghyunpqrk","tw":["적도기니"],"na":["로마_제국"]}
+{"t":1798296688481,"type":"nation_rank","r":"asd55555","na":["로마_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798296688481,"type":"nation_rank","r":"Miko__1","na":["Asgard"],"v":"PVP","v2":""}
+{"t":1798296688481,"type":"title","r":"Penguin_Lucky","v":"&x&6&9&E&F&8&8훈련병단","v2":"펭귄"}
+{"t":1798296688481,"type":"nation_rank","r":"SEXYmodelSSAMU","na":["North_American_Union"],"v":"PVP","v2":""}
+{"t":1798296688481,"type":"town_move","r":"sunghyunpqrk","tw":["프리토리아","적도기니"],"from":"프리토리아","to":"적도기니"}
+{"t":1798296688481,"type":"nation_rank","r":"sunghyunpqrk","na":["로마_제국"],"v":"군인","v2":"군인, PVP"}
