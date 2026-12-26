@@ -14899,3 +14899,21 @@
 {"t":1798292492605,"type":"nation_join","r":"sunghyunpqrk","na":["로마_제국"],"to":"로마_제국"}
 {"t":1798292492605,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"PVP, 군인, 지휘관, 대신","v2":"부관, PVP, 군인, 지휘관"}
 {"t":1798293087053,"type":"title","r":"Spica_A","v":"&3&l스피카","v2":"&8하직"}
+{"t":1798293688647,"type":"nation_gone","na":["신성로마제국"]}
+{"t":1798293688647,"type":"nation_unenemy","na":["백록제국","사나이클럽"]}
+{"t":1798293688647,"type":"nation_unenemy","na":["사나이클럽","백록제국"]}
+{"t":1798293688647,"type":"town_nation","tw":["뮌헨"],"na":["신성로마제국"],"from":"신성로마제국","to":""}
+{"t":1798293688647,"type":"town_gone","tw":["도서관"]}
+{"t":1798293688647,"type":"town_gone","tw":["쿠미니카"]}
+{"t":1798293688647,"type":"town_leave","r":"blue_lions1","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1798293688647,"type":"town_leave","r":"brightpig","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1798293688647,"type":"town_leave","r":"Dyan77","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1798293688647,"type":"resident_new","r":"Hanwhaeaglesss"}
+{"t":1798293688647,"type":"town_leave","r":"L0nxy9_Pudding","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1798293688647,"type":"town_leave","r":"minki_54321","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1798293688647,"type":"town_leave","r":"realdrupy","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1798293688647,"type":"town_leave","r":"Ruminaz","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1798293688647,"type":"title","r":"SolsticeK2","v":"쓱","v2":""}
+{"t":1798293688647,"type":"town_leave","r":"SWZ1357","tw":["도서관"],"from":"도서관"}
+{"t":1798293688647,"type":"town_leave","r":"yongboem","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1798293688647,"type":"town_leave","r":"Yoon_Sung12","tw":["쿠미니카"],"from":"쿠미니카"}
