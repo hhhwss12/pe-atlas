@@ -74,7 +74,7 @@ def admin_password() -> str:
     return pw.strip()
 
 
-def update_admin_history(alliances: list[dict], t: int) -> list[dict]:
+def update_admin_history(alliances: list[dict], t: int, renames: dict[str, str] | None = None) -> list[dict]:
     """동맹체·국가별 현금을 기록에 더하고 전체 기록을 돌려준다.
 
     한 줄: {"t", "a": {동맹체: [총자산, 국고, 마을금고, 주민잔고, 접속]}, "n": {국가: [총자산, 국고, 주민잔고]}}
@@ -87,6 +87,11 @@ def update_admin_history(alliances: list[dict], t: int) -> list[dict]:
                 rows.append(json.loads(line))
             except ValueError:
                 pass
+    for r in rows:  # 이름이 바뀐 국가는 옛 기록도 새 이름으로 이어 붙인다
+        n = r.get("n") or {}
+        for old, new in (renames or {}).items():
+            if old in n and new not in n:
+                n[new] = n.pop(old)
     if not rows or rows[-1]["t"] < t:
         rows.append({
             "t": t,
@@ -256,6 +261,55 @@ def detect_ally_groups(s: Snapshot) -> list[list[str]]:
     return groups
 
 
+ID_KEY = "_국가ID"  # alliances.json 안에 수집기가 자동으로 적는 국가 고유 ID → 이름 (손대지 않아도 됨)
+
+
+def _norm_nation(x: str) -> str:
+    """손으로 적은 이름도 맞춰 준다: 대소문자, 공백↔밑줄, 끝의 마침표("U.S.A." → U.S.A) 차이는 무시한다."""
+    return "_".join(x.replace("_", " ").split()).rstrip(".").lower()
+
+
+def follow_nation_renames(s: Snapshot) -> dict[str, str]:
+    """국가 이름이 바뀌어도 고유 ID(uuid)로 알아보고 alliances.json 의 이름을 새 이름으로 고친다.
+
+    수집할 때마다 모든 국가의 ID → 이름을 alliances.json 에 적어 두고, 다음 수집 때 같은 ID 의 이름이
+    달라졌으면 바뀐 것으로 본다. 돌려주는 값: {옛 이름: 새 이름} (서버 표기, 밑줄 포함)
+    """
+    try:
+        cfg = json.loads(ALLIANCE_FILE.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return {}
+    if not isinstance(cfg, dict):
+        return {}
+    cur = {n["uuid"]: n["name"] for n in s.nations.values() if n.get("uuid") and n.get("name")}
+    if not cur:  # 서버가 ID 를 안 주면 아무것도 바꾸지 않는다
+        return {}
+    known = cfg.get(ID_KEY) if isinstance(cfg.get(ID_KEY), dict) else {}
+    renames = {known[u]: name for u, name in cur.items() if known.get(u) and known[u] != name}
+    by_old = {_norm_nation(o): n for o, n in renames.items()}
+    changed = False
+    for a in cfg.get("alliances") or []:
+        if not isinstance(a, dict):
+            continue
+        for key in ("nations", "alliesOf"):
+            names = a.get(key)
+            if isinstance(names, str):
+                names = [names]
+            if not isinstance(names, list):
+                continue
+            new = [by_old.get(_norm_nation(str(x)), x) for x in names]
+            if new != names:
+                a[key], changed = new, True
+    for old, new in renames.items():
+        log(f"국가 이름 바뀜: {old} → {new} (동맹체 목록과 기록을 새 이름으로 이어 갑니다)")
+    if changed or known != cur:
+        cfg[ID_KEY] = dict(sorted(cur.items(), key=lambda kv: kv[1].lower()))
+        tmp = ALLIANCE_FILE.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        os.replace(tmp, ALLIANCE_FILE)
+    return renames
+
+
 def load_alliance_config() -> list[dict]:
     """alliances.json(직접 정하는 동맹체 목록)을 읽는다. 잘못된 항목은 건너뛴다."""
     try:
@@ -289,9 +343,7 @@ def build_alliances(s: Snapshot) -> tuple[list[dict], dict[str, list[str]]]:
     """
     out: list[dict] = []
     of: dict[str, list[str]] = {}
-    # 손으로 적은 이름도 맞춰 준다: 대소문자, 공백↔밑줄, 끝의 마침표("U.S.A." → U.S.A) 차이는 무시한다.
-    def norm(x: str) -> str:
-        return "_".join(x.replace("_", " ").split()).rstrip(".").lower()
+    norm = _norm_nation
 
     by_norm = {norm(n["name"]): k for k, n in s.nations.items()}
     for cfg in load_alliance_config():
@@ -412,6 +464,11 @@ def build_site(store: core.Store) -> None:
     # 관리자 페이지: 동맹체 현황. 비밀번호가 없으면 만들지 않는다.
     password = admin_password()
     if password:
+        try:
+            renames = follow_nation_renames(s)
+        except Exception as e:  # 실패해도 예전처럼 이름으로 찾는다
+            renames = {}
+            log(f"국가 이름 변경 확인 실패: {e!r}")
         alliances, _ = build_alliances(s)
         for a in alliances:
             # 동맹체 국가들의 외교·지도부 변화만 모은다.
@@ -423,11 +480,11 @@ def build_site(store: core.Store) -> None:
                         evs.append(e)
             evs.sort(key=lambda e: -e["t"])
             a["events"] = evs[:100]
-        attach_cash_changes(alliances, update_admin_history(alliances, s.fetched_at), s.fetched_at)
+        attach_cash_changes(alliances, update_admin_history(alliances, s.fetched_at, renames), s.fetched_at)
         strategic_view = None
         try:
             progress.step("auction")
-            spend_rows, trade_rows = spend.track(s, alliances, s.fetched_at)
+            spend_rows, trade_rows = spend.track(s, alliances, s.fetched_at, renames)
             for a in alliances:
                 if a["watch"]:
                     a["spend"] = spend.summarize(spend_rows, a, s, s.fetched_at)

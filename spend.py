@@ -97,7 +97,7 @@ def _save(path: Path, text: str) -> None:
     tmp.replace(path)
 
 
-def track(s: Snapshot, alliances: list[dict], now: int) -> tuple[list[dict], list[dict]]:
+def track(s: Snapshot, alliances: list[dict], now: int, renames: dict[str, str] | None = None) -> tuple[list[dict], list[dict]]:
     """이번 수집분을 비교해 기록에 더한다. (감시 동맹 돈 흐름 30일, 전략 물자 거래 60일) 를 돌려준다."""
     people, watch_towns = _members(s, alliances)
     nation_alliance = {r["name"]: a["name"] for a in alliances for r in a["nations"]}
@@ -116,6 +116,11 @@ def track(s: Snapshot, alliances: list[dict], now: int) -> tuple[list[dict], lis
         }
 
     prev = _load_state()
+    if prev:  # 이름만 바뀐 국가를 새로 세운 국가나 돈이 사라진 국가로 보지 않게 직전 상태의 이름도 바꾼다
+        pn = prev.get("nat") or {}
+        for old, new in (renames or {}).items():
+            if old in pn and new not in pn:
+                pn[new] = pn.pop(old)
     events: list[dict] = []
     trades: list[dict] = []
     seen_tx = set(prev.get("txSeen", [])) if prev else set()
