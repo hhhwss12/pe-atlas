@@ -13802,3 +13802,7 @@
 {"t":1798253456175,"type":"nation_join","r":"rhemddj_2","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1798254056473,"type":"town_join","r":"JJUN2014","tw":["Poland"],"to":"Poland"}
 {"t":1798254056473,"type":"nation_join","r":"JJUN2014","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798254657222,"type":"resident_new","r":"asd55555","tw":["사하라"],"na":["로마_제국"]}
+{"t":1798254657222,"type":"town_leave","r":"Kh4xl","tw":["노보로시스크"],"from":"노보로시스크"}
+{"t":1798254657222,"type":"nation_leave","r":"Kh4xl","na":["오스만제국"],"from":"오스만제국"}
+{"t":1798254657222,"type":"title","r":"rhemddj_2","v":"고등어","v2":""}
