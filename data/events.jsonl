@@ -14042,3 +14042,10 @@
 {"t":1798276286123,"type":"resident_new","r":"jeju_0226"}
 {"t":1798276286123,"type":"nation_rank","r":"kosiri","na":["The_Covenant"],"v":"PVP, 부관, 군인","v2":"PVP, 부관"}
 {"t":1798276286123,"type":"title","r":"mooncw0622","v":"&e","v2":"&eㅣ 문찬우"}
+{"t":1798276887589,"type":"nation_unenemy","na":["인도_제국","로마_제국"]}
+{"t":1798276887589,"type":"town_join","r":"bbsbbs11","tw":["클라우드베리"],"to":"클라우드베리"}
+{"t":1798276887589,"type":"nation_join","r":"bbsbbs11","na":["동로마_제국"],"to":"동로마_제국"}
+{"t":1798276887589,"type":"nation_rank","r":"Caddooo","na":["UK_Reino_Bolivar"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798276887589,"type":"title","r":"Snwclud","v":"&x&D&6&A&E&0&0&l농민","v2":"응애베프"}
+{"t":1798276887589,"type":"town_join","r":"xopetpl","tw":["클라우드베리"],"to":"클라우드베리"}
+{"t":1798276887589,"type":"nation_join","r":"xopetpl","na":["동로마_제국"],"to":"동로마_제국"}
