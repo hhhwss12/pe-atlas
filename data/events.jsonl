@@ -14093,3 +14093,19 @@
 {"t":1798284087103,"type":"nation_rank","r":"goman1211","na":["몽골제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798284087103,"type":"nation_rank","r":"Pfannkuchen23","na":["오스만제국"],"v":"군인, PVP","v2":"군인"}
 {"t":1798284087103,"type":"nation_rank","r":"yongpal2077","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798284697804,"type":"nation_enemy","na":["로마_제국","대영제국"]}
+{"t":1798284697804,"type":"nation_enemy","na":["몽골제국","Persian_Empire"]}
+{"t":1798284697804,"type":"nation_enemy","na":["몽골제국","Soviets"]}
+{"t":1798284697804,"type":"nation_enemy","na":["몽골제국","Victoria"]}
+{"t":1798284697804,"type":"nation_enemy","na":["몽골제국","대한제국"]}
+{"t":1798284697804,"type":"nation_enemy","na":["몽골제국","동로마_제국"]}
+{"t":1798284697804,"type":"nation_enemy","na":["몽골제국","로마_제국"]}
+{"t":1798284697804,"type":"nation_enemy","na":["몽골제국","오세아니아"]}
+{"t":1798284697804,"type":"nation_enemy","na":["몽골제국","오스만제국"]}
+{"t":1798284697804,"type":"nation_enemy","na":["몽골제국","인도_제국"]}
+{"t":1798284697804,"type":"nation_unenemy","na":["오스만제국","Soviet_Union"]}
+{"t":1798284697804,"type":"nation_unenemy","na":["오스만제국","U.S.A"]}
+{"t":1798284697804,"type":"nation_unenemy","na":["오스만제국","UK_Canada"]}
+{"t":1798284697804,"type":"nation_unenemy","na":["오스만제국","UK_Reino_Bolivar"]}
+{"t":1798284697804,"type":"nation_unenemy","na":["오스만제국","몽골제국"]}
+{"t":1798284697804,"type":"nation_rank","r":"FM_Poss","na":["로마_제국"],"v":"PVP, 군인","v2":"PVP"}

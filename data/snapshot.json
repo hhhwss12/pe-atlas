@@ -243,7 +243,7 @@
 "로마_제국":[
 "RM_dugary",
 "오세아니아,오스만제국",
-"The_Covenant",
+"The_Covenant,대영제국",
 "944ed12b540c"
 ],
 "로마제국[Βασιλεία_Ῥωμαίων]":[
@@ -261,7 +261,7 @@
 "몽골제국":[
 "ME_hillgeem",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국",
-"",
+"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국",
 "df3882613a9a"
 ],
 "무역":[
@@ -369,7 +369,7 @@
 "오스만제국":[
 "GamePlay1004",
 "로마_제국,오세아니아",
-"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
+"The_Covenant,대영제국",
 "ad21c48ff01b"
 ],
 "운하":[
@@ -57786,7 +57786,7 @@
 "사하라",
 "로마_제국",
 "",
-"PVP",
+"PVP, 군인",
 "",
 "&6&l포스&f",
 "1758f24f6a85"
