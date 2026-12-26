@@ -14924,3 +14924,8 @@
 {"t":1798294289042,"type":"title","r":"nnksn2n","v":"&a&l엔키","v2":""}
 {"t":1798294289042,"type":"title","r":"xxxkmnyn","v":"&#8BC2FF&l김&#6891FF&l나&#8078FF&l윤","v2":"&#FF0000&l반포티 D-6"}
 {"t":1798294289042,"type":"title","r":"zerocline","v":"","v2":"11시 50분"}
+{"t":1798294887370,"type":"town_move","r":"happy__0","tw":["멸공","시드니"],"from":"멸공","to":"시드니"}
+{"t":1798294887370,"type":"nation_move","r":"happy__0","na":["몽골제국","오세아니아"],"from":"몽골제국","to":"오세아니아"}
+{"t":1798294887370,"type":"title","r":"happy__0","v":"","v2":""}
+{"t":1798294887370,"type":"town_move","r":"_growl_","tw":["뉴올리언스","Los_Angeles"],"from":"뉴올리언스","to":"Los_Angeles"}
+{"t":1798294887370,"type":"nation_move","r":"_growl_","na":["UK_Canada","U.S.A"],"from":"UK_Canada","to":"U.S.A"}
