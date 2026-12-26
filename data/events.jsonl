@@ -13864,3 +13864,16 @@
 {"t":1798261256310,"type":"town_move","r":"TC_mandoo","tw":["에소스","Vardheim"],"from":"에소스","to":"Vardheim"}
 {"t":1798261256310,"type":"nation_move","r":"TC_mandoo","na":["동로마_제국","Asgard"],"from":"동로마_제국","to":"Asgard"}
 {"t":1798261256310,"type":"title","r":"TC_mandoo","v":"","v2":""}
+{"t":1798261856293,"type":"town_move","r":"k1ssmES0mebOdY","tw":["Spain","Davis"],"from":"Spain","to":"Davis"}
+{"t":1798261856293,"type":"nation_move","r":"k1ssmES0mebOdY","na":["The_Covenant","Dracovia"],"from":"The_Covenant","to":"Dracovia"}
+{"t":1798261856293,"type":"title","r":"k1ssmES0mebOdY","v":"","v2":""}
+{"t":1798261856293,"type":"town_move","r":"Klyczk","tw":["Spain","Davis"],"from":"Spain","to":"Davis"}
+{"t":1798261856293,"type":"nation_move","r":"Klyczk","na":["The_Covenant","Dracovia"],"from":"The_Covenant","to":"Dracovia"}
+{"t":1798261856293,"type":"title","r":"Klyczk","v":"","v2":""}
+{"t":1798261856293,"type":"town_leave","r":"NPC154","tw":["편자백월_[片白紫月]"],"from":"편자백월_[片白紫月]"}
+{"t":1798261856293,"type":"town_leave","r":"NPC155","tw":["편홍토월_[片紅兔月]"],"from":"편홍토월_[片紅兔月]"}
+{"t":1798261856293,"type":"town_leave","r":"ohtaejun","tw":["Katanka"],"from":"Katanka"}
+{"t":1798261856293,"type":"nation_leave","r":"ohtaejun","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1798261856293,"type":"title","r":"RunamiYachiyo","v":"&9&l스이","v2":""}
+{"t":1798261856293,"type":"town_move","r":"TC_mandoo","tw":["Vardheim","예루살렘"],"from":"Vardheim","to":"예루살렘"}
+{"t":1798261856293,"type":"nation_move","r":"TC_mandoo","na":["Asgard","이스라엘"],"from":"Asgard","to":"이스라엘"}
