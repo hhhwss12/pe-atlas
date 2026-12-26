@@ -14956,3 +14956,11 @@
 {"t":1798296688481,"type":"nation_rank","r":"SEXYmodelSSAMU","na":["North_American_Union"],"v":"PVP","v2":""}
 {"t":1798296688481,"type":"town_move","r":"sunghyunpqrk","tw":["프리토리아","적도기니"],"from":"프리토리아","to":"적도기니"}
 {"t":1798296688481,"type":"nation_rank","r":"sunghyunpqrk","na":["로마_제국"],"v":"군인","v2":"군인, PVP"}
+{"t":1798297299480,"type":"town_gone","tw":["적도기니"]}
+{"t":1798297299480,"type":"title","r":"BelArom","v":"","v2":""}
+{"t":1798297299480,"type":"resident_new","r":"karzinnee","tw":["Edo[江戸]"],"na":["일본"]}
+{"t":1798297299480,"type":"town_rank","r":"koi__","tw":["Moscow"],"v":"사무관, 행정관","v2":""}
+{"t":1798297299480,"type":"resident_new","r":"Myways"}
+{"t":1798297299480,"type":"resident_new","r":"slrakcle"}
+{"t":1798297299480,"type":"town_move","r":"sunghyunpqrk","tw":["적도기니","프리토리아"],"from":"적도기니","to":"프리토리아"}
+{"t":1798297299480,"type":"nation_rank","r":"sunghyunpqrk","na":["로마_제국"],"v":"군인, PVP","v2":"군인"}
