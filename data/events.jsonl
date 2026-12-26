@@ -13900,3 +13900,19 @@
 {"t":1798264257795,"type":"nation_join","r":"orvs_","na":["Soviets"],"to":"Soviets"}
 {"t":1798264257795,"type":"town_move","r":"VVEDD","tw":["The_Citadel","펭귄마을"],"from":"The_Citadel","to":"펭귄마을"}
 {"t":1798264257795,"type":"nation_move","r":"VVEDD","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
+{"t":1798264856483,"type":"nation_leader","na":["Lucia"],"from":"Packed_Stone","to":"ksy11262"}
+{"t":1798264856483,"type":"nation_enemy","na":["The_Covenant","Persian_Empire"]}
+{"t":1798264856483,"type":"nation_enemy","na":["동로마_제국","대한"]}
+{"t":1798264856483,"type":"town_mayor","tw":["Lunar"],"from":"Packed_Stone","to":"ksy11262"}
+{"t":1798264856483,"type":"town_new","r":"dorodorodon","tw":["로비"]}
+{"t":1798264856483,"type":"town_join","r":"dorodorodon","tw":["로비"],"to":"로비"}
+{"t":1798264856483,"type":"town_leave","r":"froglife0324","tw":["Maria"],"from":"Maria"}
+{"t":1798264856483,"type":"nation_leave","r":"froglife0324","na":["대한제국"],"from":"대한제국"}
+{"t":1798264856483,"type":"title","r":"gunhoo1404","v":"&a","v2":"ㅣ 건후"}
+{"t":1798264856483,"type":"town_join","r":"IAMCUTE80","tw":["로비"],"to":"로비"}
+{"t":1798264856483,"type":"title","r":"orvs_","v":"","v2":"&a오브"}
+{"t":1798264856483,"type":"town_leave","r":"Packed_Stone","tw":["Lunar"],"from":"Lunar"}
+{"t":1798264856483,"type":"nation_leave","r":"Packed_Stone","na":["Lucia"],"from":"Lucia"}
+{"t":1798264856483,"type":"town_join","r":"ParkJW1234","tw":["로비"],"to":"로비"}
+{"t":1798264856483,"type":"town_join","r":"start12021","tw":["로비"],"to":"로비"}
+{"t":1798264856483,"type":"nation_rank","r":"wedsteam2169324","na":["오세아니아"],"v":"부관, 지휘관, PVP, 군인, 대신","v2":"부관, 지휘관, PVP, 군인"}
