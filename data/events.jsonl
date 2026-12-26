@@ -13916,3 +13916,8 @@
 {"t":1798264856483,"type":"town_join","r":"ParkJW1234","tw":["로비"],"to":"로비"}
 {"t":1798264856483,"type":"town_join","r":"start12021","tw":["로비"],"to":"로비"}
 {"t":1798264856483,"type":"nation_rank","r":"wedsteam2169324","na":["오세아니아"],"v":"부관, 지휘관, PVP, 군인, 대신","v2":"부관, 지휘관, PVP, 군인"}
+{"t":1798265467699,"type":"nation_new","r":"dorodorodon","na":["ㄱ"]}
+{"t":1798265467699,"type":"town_nation","tw":["로비"],"na":["ㄱ"],"from":"","to":"ㄱ"}
+{"t":1798265467699,"type":"town_join","r":"minjoon0303","tw":["코러산트"],"to":"코러산트"}
+{"t":1798265467699,"type":"nation_join","r":"minjoon0303","na":["대한제국"],"to":"대한제국"}
+{"t":1798265467699,"type":"nation_rank","r":"sexyhwajun_emt","na":["대한제국"],"v":"PVP","v2":""}
