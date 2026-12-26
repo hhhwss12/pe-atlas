@@ -13883,3 +13883,14 @@
 {"t":1798263056413,"type":"resident_new","r":"KR_kimchifried"}
 {"t":1798263056413,"type":"town_leave","r":"TC_mandoo","tw":["예루살렘"],"from":"예루살렘"}
 {"t":1798263056413,"type":"nation_leave","r":"TC_mandoo","na":["이스라엘"],"from":"이스라엘"}
+{"t":1798263656471,"type":"title","r":"gunhoo1404","v":"&6&l건후&f","v2":""}
+{"t":1798263656471,"type":"title","r":"m1n1031","v":"&a","v2":"ㅣ 민"}
+{"t":1798263656471,"type":"resident_new","r":"orvs_"}
+{"t":1798263656471,"type":"town_leave","r":"smartmint","tw":["RIOT"],"from":"RIOT"}
+{"t":1798263656471,"type":"nation_leave","r":"smartmint","na":["대한제국"],"from":"대한제국"}
+{"t":1798263656471,"type":"town_leave","r":"sungkhappy2013","tw":["Moscow"],"from":"Moscow"}
+{"t":1798263656471,"type":"nation_leave","r":"sungkhappy2013","na":["Soviets"],"from":"Soviets"}
+{"t":1798263656471,"type":"town_join","r":"TC_mandoo","tw":["아이슬란드"],"to":"아이슬란드"}
+{"t":1798263656471,"type":"nation_join","r":"TC_mandoo","na":["대영제국"],"to":"대영제국"}
+{"t":1798263656471,"type":"town_join","r":"vmanjb","tw":["RIOT"],"to":"RIOT"}
+{"t":1798263656471,"type":"nation_join","r":"vmanjb","na":["대한제국"],"to":"대한제국"}
