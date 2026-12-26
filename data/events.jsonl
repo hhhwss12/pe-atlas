@@ -4201,9 +4201,9 @@
 {"t":1797069656155,"type":"title","r":"Fadeom","v":"","v2":"&x&f&f&f&7&a&d&l바나나맛 신"}
 {"t":1797069656155,"type":"resident_new","r":"jsw101123"}
 {"t":1797069656155,"type":"resident_new","r":"MapleRion"}
-{"t":1797069656155,"type":"town_leave","r":"zpqm_6","tw":["브리즈번"],"from":"브리즈번"}
-{"t":1797069656155,"type":"nation_leave","r":"zpqm_6","na":["오세아니아"],"from":"오세아니아"}
-{"t":1797069656155,"type":"title","r":"zpqm_6","v":"","v2":""}
+{"t":1797069656155,"type":"town_leave","r":"brimstone1004","tw":["브리즈번"],"from":"브리즈번"}
+{"t":1797069656155,"type":"nation_leave","r":"brimstone1004","na":["오세아니아"],"from":"오세아니아"}
+{"t":1797069656155,"type":"title","r":"brimstone1004","v":"","v2":""}
 {"t":1797069656155,"type":"town_move","r":"_EXIT___","tw":["이름추천해주세요나진짜뭘로해야할지모르겟어","NoThink"],"from":"이름추천해주세요나진짜뭘로해야할지모르겟어","to":"NoThink"}
 {"t":1797070255957,"type":"title","r":"Ag_ronnew","v":"&b&l론뉴 Ag_ Ag_","v2":"&b&l[행정부 비서실장]"}
 {"t":1797070255957,"type":"town_leave","r":"oiuesse_10","tw":["한양"],"from":"한양"}
@@ -4248,8 +4248,8 @@
 {"t":1797075655972,"type":"town_join","r":"gpg0","tw":["알제리"],"to":"알제리"}
 {"t":1797075655972,"type":"nation_join","r":"gpg0","na":["로마_제국"],"to":"로마_제국"}
 {"t":1797075655972,"type":"title","r":"zerocline","v":"","v2":"11시"}
-{"t":1797075655972,"type":"town_join","r":"zpqm_6","tw":["오로라"],"to":"오로라"}
-{"t":1797075655972,"type":"nation_join","r":"zpqm_6","na":["하치노스"],"to":"하치노스"}
+{"t":1797075655972,"type":"town_join","r":"brimstone1004","tw":["오로라"],"to":"오로라"}
+{"t":1797075655972,"type":"nation_join","r":"brimstone1004","na":["하치노스"],"to":"하치노스"}
 {"t":1797075655972,"type":"resident_new","r":"zupasubukang","tw":["France"],"na":["The_Covenant"]}
 {"t":1797075655972,"type":"town_move","r":"_EXIT___","tw":["NoThink","쉼표물음표느낌표따옴표쌍따옴표마침표"],"from":"NoThink","to":"쉼표물음표느낌표따옴표쌍따옴표마침표"}
 {"t":1797076255941,"type":"nation_enemy","na":["아우라_파밍","프린스오브_웨일스_대공국"]}
@@ -7768,7 +7768,7 @@
 {"t":1797339655943,"type":"nation_rank","r":"IM_SO_CUTY","na":["하치노스"],"v":"PVP","v2":""}
 {"t":1797339655943,"type":"nation_rank","r":"Oind","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1797339655943,"type":"title","r":"TC_Yustin","v":"보라색 유스틴","v2":""}
-{"t":1797339655943,"type":"nation_rank","r":"zpqm_6","na":["하치노스"],"v":"PVP","v2":""}
+{"t":1797339655943,"type":"nation_rank","r":"brimstone1004","na":["하치노스"],"v":"PVP","v2":""}
 {"t":1797340256094,"type":"nation_leader","na":["Asgard"],"from":"jinjin59","to":"Ag_jinjin"}
 {"t":1797340256094,"type":"town_mayor","tw":["Alfheim"],"from":"jinjin59","to":"Ag_jinjin"}
 {"t":1797340256094,"type":"resident_new","r":"Ag_jinjin","tw":["Alfheim"],"na":["Asgard"]}
@@ -10953,9 +10953,9 @@
 {"t":1797733856213,"type":"town_move","r":"zhtmak","tw":["오로라","뮌헨"],"from":"오로라","to":"뮌헨"}
 {"t":1797733856213,"type":"nation_move","r":"zhtmak","na":["하치노스","신성로마제국"],"from":"하치노스","to":"신성로마제국"}
 {"t":1797733856213,"type":"title","r":"zhtmak","v":"&x&5&5&8&D&A&9&l성주","v2":"&x&F&F&C&C&2&0&l[황제]"}
-{"t":1797733856213,"type":"town_move","r":"zpqm_6","tw":["오로라","뮌헨"],"from":"오로라","to":"뮌헨"}
-{"t":1797733856213,"type":"nation_move","r":"zpqm_6","na":["하치노스","신성로마제국"],"from":"하치노스","to":"신성로마제국"}
-{"t":1797733856213,"type":"title","r":"zpqm_6","v":"&#527DFF&l케빈","v2":""}
+{"t":1797733856213,"type":"town_move","r":"brimstone1004","tw":["오로라","뮌헨"],"from":"오로라","to":"뮌헨"}
+{"t":1797733856213,"type":"nation_move","r":"brimstone1004","na":["하치노스","신성로마제국"],"from":"하치노스","to":"신성로마제국"}
+{"t":1797733856213,"type":"title","r":"brimstone1004","v":"&#527DFF&l케빈","v2":""}
 {"t":1797733856213,"type":"town_move","r":"Zzskw8227s","tw":["스프링필드령_시칠리아_식민지","로마"],"from":"스프링필드령_시칠리아_식민지","to":"로마"}
 {"t":1797733856213,"type":"town_move","r":"_kkamja","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
 {"t":1797733856213,"type":"resident_new","r":"_m1z_"}
@@ -12801,9 +12801,9 @@
 {"t":1798109490886,"type":"town_move","r":"TC_Yustin","tw":["뮌헨","마고특별시"],"from":"뮌헨","to":"마고특별시"}
 {"t":1798109490886,"type":"nation_move","r":"TC_Yustin","na":["신성로마제국","조정"],"from":"신성로마제국","to":"조정"}
 {"t":1798109490886,"type":"title","r":"TC_Yustin","v":"","v2":""}
-{"t":1798109490886,"type":"town_move","r":"zpqm_6","tw":["뮌헨","마고특별시"],"from":"뮌헨","to":"마고특별시"}
-{"t":1798109490886,"type":"nation_move","r":"zpqm_6","na":["신성로마제국","조정"],"from":"신성로마제국","to":"조정"}
-{"t":1798109490886,"type":"title","r":"zpqm_6","v":"","v2":""}
+{"t":1798109490886,"type":"town_move","r":"brimstone1004","tw":["뮌헨","마고특별시"],"from":"뮌헨","to":"마고특별시"}
+{"t":1798109490886,"type":"nation_move","r":"brimstone1004","na":["신성로마제국","조정"],"from":"신성로마제국","to":"조정"}
+{"t":1798109490886,"type":"title","r":"brimstone1004","v":"","v2":""}
 {"t":1798110088300,"type":"nation_new","r":"FURSSY","na":["미크로네시아_연방"]}
 {"t":1798110088300,"type":"town_new","r":"FURSSY","tw":["팔리키르"],"na":["미크로네시아_연방"]}
 {"t":1798110088300,"type":"title","r":"CyberLover","v":"","v2":""}
@@ -12813,12 +12813,12 @@
 {"t":1798110690889,"type":"nation_enemy","na":["Victoria","로마_제국"]}
 {"t":1798111285016,"type":"nation_unenemy","na":["Persian_Empire","로마_제국"]}
 {"t":1798111285016,"type":"resident_new","r":"yunho4718"}
-{"t":1798111285016,"type":"town_move","r":"zpqm_6","tw":["마고특별시","송령직할시"],"from":"마고특별시","to":"송령직할시"}
+{"t":1798111285016,"type":"town_move","r":"brimstone1004","tw":["마고특별시","송령직할시"],"from":"마고특별시","to":"송령직할시"}
 {"t":1798111886517,"type":"title","r":"FURSSY","v":"&a&l털좋아청년","v2":""}
 {"t":1798111886517,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-11","v2":""}
 {"t":1798111886517,"type":"title","r":"leejunseo2012","v":"&b&l박스","v2":""}
 {"t":1798111886517,"type":"title","r":"Ongoingjuni13","v":"히만","v2":""}
-{"t":1798111886517,"type":"town_rank","r":"zpqm_6","tw":["송령직할시"],"v":"부시장","v2":""}
+{"t":1798111886517,"type":"town_rank","r":"brimstone1004","tw":["송령직할시"],"v":"부시장","v2":""}
 {"t":1798112485050,"type":"nation_rank","r":"Ac_sumyu0206","na":["대한"],"v":"PVP","v2":""}
 {"t":1798112485050,"type":"title","r":"zerocline","v":"","v2":""}
 {"t":1798113088887,"type":"title","r":"Ma9_","v":"&#C9FF04&l망구장군","v2":"&#FF0000&lET5"}
@@ -13056,7 +13056,7 @@
 {"t":1798123872974,"type":"town_move","r":"XPRAIN","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
 {"t":1798123872974,"type":"town_move","r":"YACHUCLUB","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
 {"t":1798123872974,"type":"resident_new","r":"yesbrian","tw":["사하라"],"na":["로마_제국"]}
-{"t":1798123872974,"type":"title","r":"zpqm_6","v":"&#FABF1C&l케빈","v2":""}
+{"t":1798123872974,"type":"title","r":"brimstone1004","v":"&#FABF1C&l케빈","v2":""}
 {"t":1798123872974,"type":"town_move","r":"_COMMABC","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
 {"t":1798123872974,"type":"town_move","r":"_HAAAM_","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
 {"t":1798124457273,"type":"town_join","r":"rkatlrdl","tw":["Katanka"],"to":"Katanka"}
@@ -14009,6 +14009,7 @@
 {"t":1798273288486,"type":"nation_rank","r":"KIUUKISS","na":["대한제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798273288486,"type":"town_join","r":"P_Parky","tw":["카르타고"],"to":"카르타고"}
 {"t":1798273288486,"type":"nation_join","r":"P_Parky","na":["오스만제국"],"to":"오스만제국"}
-{"t":1798273288486,"type":"town_leave","r":"zpqm_6","tw":["송령직할시"],"from":"송령직할시"}
-{"t":1798273288486,"type":"nation_leave","r":"zpqm_6","na":["조정"],"from":"조정"}
-{"t":1798273288486,"type":"title","r":"zpqm_6","v":"","v2":""}
+{"t":1798273288486,"type":"town_leave","r":"brimstone1004","tw":["송령직할시"],"from":"송령직할시"}
+{"t":1798273288486,"type":"nation_leave","r":"brimstone1004","na":["조정"],"from":"조정"}
+{"t":1798273288486,"type":"title","r":"brimstone1004","v":"","v2":""}
+{"t":1798273623478,"type":"resident_rename","from":"zpqm_6","to":"brimstone1004","r":"brimstone1004"}
