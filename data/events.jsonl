@@ -13877,3 +13877,6 @@
 {"t":1798261856293,"type":"title","r":"RunamiYachiyo","v":"&9&l스이","v2":""}
 {"t":1798261856293,"type":"town_move","r":"TC_mandoo","tw":["Vardheim","예루살렘"],"from":"Vardheim","to":"예루살렘"}
 {"t":1798261856293,"type":"nation_move","r":"TC_mandoo","na":["Asgard","이스라엘"],"from":"Asgard","to":"이스라엘"}
+{"t":1798262456457,"type":"nation_rank","r":"henry__2","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1798262456457,"type":"resident_new","r":"Parkjungin0048","tw":["Norilsk"],"na":["Soviet_Union"]}
+{"t":1798262456457,"type":"title","r":"RunamiYachiyo","v":"&x&F&2&C&6&D&E윤솔","v2":""}
