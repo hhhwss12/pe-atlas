@@ -13743,3 +13743,45 @@
 {"t":1798215662688,"type":"nation_rank","r":"rhkgkrcnd","na":["로마_제국"],"v":"PVP","v2":""}
 {"t":1798215662688,"type":"title","r":"St_Firepotion","v":"&6&l화저&f","v2":""}
 {"t":1798215662688,"type":"town_rank","r":"_Naml","tw":["브리즈번"],"v":"부시장","v2":""}
+{"t":1798249681999,"type":"nation_new","r":"Klyckz","na":["Dracovia"]}
+{"t":1798249681999,"type":"nation_leader","na":["신성로마제국"],"from":"zhtmak","to":"NZ10203040"}
+{"t":1798249681999,"type":"town_new","r":"Klyckz","tw":["Davis"],"na":["Dracovia"]}
+{"t":1798249681999,"type":"town_new","r":"IM_SO_CUTY","tw":["노스"]}
+{"t":1798249681999,"type":"town_mayor","tw":["뮌헨"],"from":"zhtmak","to":"NZ10203040"}
+{"t":1798249681999,"type":"town_mayor","tw":["알제리"],"from":"bulbuldy","to":"Rm_Kaya"}
+{"t":1798249681999,"type":"town_move","r":"1O14","tw":["Spain","비키니시티"],"from":"Spain","to":"비키니시티"}
+{"t":1798249681999,"type":"nation_move","r":"1O14","na":["The_Covenant","사나이클럽"],"from":"The_Covenant","to":"사나이클럽"}
+{"t":1798249681999,"type":"title","r":"adfjxm","v":"&#6ED9FF미쿠&f","v2":""}
+{"t":1798249681999,"type":"nation_rank","r":"Aemeath_01","na":["대한"],"v":"군인, PVP","v2":"군인, PVP, 총리"}
+{"t":1798249681999,"type":"resident_new","r":"bitbit488"}
+{"t":1798249681999,"type":"town_rank","r":"bulbuldy","tw":["알제리"],"v":"부시장","v2":""}
+{"t":1798249681999,"type":"town_rank","r":"eletric817chair","tw":["뮌헨"],"v":"","v2":"부시장"}
+{"t":1798249681999,"type":"town_leave","r":"GoingAphid55674","tw":["Moscow"],"from":"Moscow"}
+{"t":1798249681999,"type":"nation_leave","r":"GoingAphid55674","na":["Soviets"],"from":"Soviets"}
+{"t":1798249681999,"type":"title","r":"GoingAphid55674","v":"","v2":""}
+{"t":1798249681999,"type":"title","r":"Guardian_Fire","v":"이기화","v2":""}
+{"t":1798249681999,"type":"resident_new","r":"hayul_bot","tw":["Germany"],"na":["The_Covenant"]}
+{"t":1798249681999,"type":"town_move","r":"IM_SO_CUTY","tw":["뮌헨","노스"],"from":"뮌헨","to":"노스"}
+{"t":1798249681999,"type":"nation_leave","r":"IM_SO_CUTY","na":["신성로마제국"],"from":"신성로마제국"}
+{"t":1798249681999,"type":"title","r":"IM_SO_CUTY","v":"","v2":""}
+{"t":1798249681999,"type":"nation_rank","r":"Iskrani","na":["The_Covenant"],"v":"군인, PVP, 지휘관, 보급관, 부관","v2":"군인, PVP, 지휘관, 부관, 보급관"}
+{"t":1798249681999,"type":"town_move","r":"Klyckz","tw":["France","Davis"],"from":"France","to":"Davis"}
+{"t":1798249681999,"type":"nation_move","r":"Klyckz","na":["The_Covenant","Dracovia"],"from":"The_Covenant","to":"Dracovia"}
+{"t":1798249681999,"type":"title","r":"Klyckz","v":"","v2":""}
+{"t":1798249681999,"type":"title","r":"koi__","v":"&e『 특수작전대 』 : &f","v2":"&a코이"}
+{"t":1798249681999,"type":"title","r":"KoreaNight","v":"&#2613CA&l소드","v2":""}
+{"t":1798249681999,"type":"town_rank","r":"NZ10203040","tw":["뮌헨"],"v":"","v2":"부시장"}
+{"t":1798249681999,"type":"town_rank","r":"Oliver_010","tw":["뮌헨"],"v":"","v2":"부시장"}
+{"t":1798249681999,"type":"town_leave","r":"potato_chrisp","tw":["헤자즈"],"from":"헤자즈"}
+{"t":1798249681999,"type":"nation_leave","r":"potato_chrisp","na":["오스만제국"],"from":"오스만제국"}
+{"t":1798249681999,"type":"title","r":"potato_chrisp","v":"","v2":""}
+{"t":1798249681999,"type":"nation_rank","r":"RIfmr111","na":["대한"],"v":"군인, PVP, 총리","v2":"군인"}
+{"t":1798249681999,"type":"nation_rank","r":"sua1212","na":["만두찐빵대마왕국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798249681999,"type":"title","r":"TC_Yustin","v":"&#6FF2F0&l유스틴","v2":"&#900d0f&l[이조판서]"}
+{"t":1798249681999,"type":"resident_new","r":"Whomakingthis","tw":["Dream"],"na":["Iris"]}
+{"t":1798249681999,"type":"town_move","r":"zhtmak","tw":["뮌헨","상해"],"from":"뮌헨","to":"상해"}
+{"t":1798249681999,"type":"nation_move","r":"zhtmak","na":["신성로마제국","대한"],"from":"신성로마제국","to":"대한"}
+{"t":1798249681999,"type":"title","r":"zhtmak","v":"","v2":""}
+{"t":1798249681999,"type":"title","r":"_0328_","v":"","v2":"현빈"}
+{"t":1798249681999,"type":"town_leave","r":"_M1nsu","tw":["마왕성"],"from":"마왕성"}
+{"t":1798249681999,"type":"nation_leave","r":"_M1nsu","na":["몽골제국"],"from":"몽골제국"}
