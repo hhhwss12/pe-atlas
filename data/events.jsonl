@@ -14966,3 +14966,8 @@
 {"t":1798297299480,"type":"nation_rank","r":"sunghyunpqrk","na":["로마_제국"],"v":"군인, PVP","v2":"군인"}
 {"t":1798297876020,"type":"title","r":"happy__0","v":"&x&C&F&8&9&E&7&l해피","v2":"해피 해피 해~피~"}
 {"t":1798297876020,"type":"town_rank","r":"_ManchesterIsRed","tw":["Luca"],"v":"부시장","v2":""}
+{"t":1798299058351,"type":"town_join","r":"slrakcle","tw":["Stellive"],"to":"Stellive"}
+{"t":1798299058351,"type":"nation_join","r":"slrakcle","na":["아르텔_학장국"],"to":"아르텔_학장국"}
+{"t":1798299058351,"type":"town_move","r":"Y0_N","tw":["France","펭귄마을"],"from":"France","to":"펭귄마을"}
+{"t":1798299058351,"type":"nation_move","r":"Y0_N","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
+{"t":1798299058351,"type":"title","r":"zerocline","v":"","v2":""}
