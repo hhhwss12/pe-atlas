@@ -13956,3 +13956,11 @@
 {"t":1798268456833,"type":"nation_join","r":"runt_hama","na":["Soviets"],"to":"Soviets"}
 {"t":1798268456833,"type":"title","r":"runt_hama","v":"","v2":"&a아델"}
 {"t":1798268456833,"type":"nation_rank","r":"YiRam_","na":["오스만제국"],"v":"부관, PVP","v2":"부관"}
+{"t":1798269057050,"type":"nation_unenemy","na":["Asgard","백록제국"]}
+{"t":1798269057050,"type":"nation_unenemy","na":["Asgard","사나이클럽"]}
+{"t":1798269057050,"type":"nation_unenemy","na":["백록제국","Asgard"]}
+{"t":1798269057050,"type":"nation_unenemy","na":["백록제국","사나이클럽"]}
+{"t":1798269057050,"type":"nation_rank","r":"leemoban","na":["대한제국"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
+{"t":1798269057050,"type":"town_rank","r":"SNgengs24","tw":["Norilsk"],"v":"부시장","v2":""}
+{"t":1798269057050,"type":"title","r":"SNgengs24","v":"&6&l갱스","v2":""}
+{"t":1798269057050,"type":"nation_rank","r":"__JPARK__","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
