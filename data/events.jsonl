@@ -13995,3 +13995,6 @@
 {"t":1798272065851,"type":"town_join","r":"Leeeum110908","tw":["에소스"],"to":"에소스"}
 {"t":1798272065851,"type":"nation_join","r":"Leeeum110908","na":["동로마_제국"],"to":"동로마_제국"}
 {"t":1798272065851,"type":"nation_rank","r":"T_REX_9t","na":["Iris"],"v":"PVP","v2":""}
+{"t":1798272680289,"type":"nation_rank","r":"captin1","na":["대한제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798272680289,"type":"town_rank","r":"Lnoww","tw":["홍콩"],"v":"","v2":"부시장"}
+{"t":1798272680289,"type":"town_rank","r":"WealthyKebab","tw":["홍콩"],"v":"","v2":"부시장"}
