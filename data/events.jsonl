@@ -14085,3 +14085,8 @@
 {"t":1798282886802,"type":"nation_join","r":"E_JIHO","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1798282886802,"type":"nation_rank","r":"Minho0415","na":["인도_제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798282886802,"type":"town_leave","r":"NPC156","tw":["셰륨없는셰륨과친구들"],"from":"셰륨없는셰륨과친구들"}
+{"t":1798283489244,"type":"nation_unenemy","na":["대한","Persian_Empire"]}
+{"t":1798283489244,"type":"nation_unenemy","na":["대한","대한제국"]}
+{"t":1798283489244,"type":"nation_rank","r":"COOKEE1217","na":["대한제국"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
+{"t":1798283489244,"type":"nation_rank","r":"injeulmi_dducl","na":["Soviet_Union"],"v":"부관, PVP, 대신","v2":"부관, PVP"}
+{"t":1798283489244,"type":"nation_rank","r":"wooju0528","na":["Victoria"],"v":"PVP, 군인","v2":"PVP"}
