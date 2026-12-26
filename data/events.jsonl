@@ -13880,3 +13880,6 @@
 {"t":1798262456457,"type":"nation_rank","r":"henry__2","na":["Soviet_Union"],"v":"PVP","v2":""}
 {"t":1798262456457,"type":"resident_new","r":"Parkjungin0048","tw":["Norilsk"],"na":["Soviet_Union"]}
 {"t":1798262456457,"type":"title","r":"RunamiYachiyo","v":"&x&F&2&C&6&D&E윤솔","v2":""}
+{"t":1798263056413,"type":"resident_new","r":"KR_kimchifried"}
+{"t":1798263056413,"type":"town_leave","r":"TC_mandoo","tw":["예루살렘"],"from":"예루살렘"}
+{"t":1798263056413,"type":"nation_leave","r":"TC_mandoo","na":["이스라엘"],"from":"이스라엘"}
