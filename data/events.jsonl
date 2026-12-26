@@ -13858,3 +13858,9 @@
 {"t":1798260065564,"type":"nation_move","r":"J0k9Rz","na":["The_Covenant","Dracovia"],"from":"The_Covenant","to":"Dracovia"}
 {"t":1798260065564,"type":"title","r":"tjmb0201","v":"&#1343CA&l목따","v2":""}
 {"t":1798260656378,"type":"title","r":"HexPb10","v":"<#A42424>おかしい&f","v2":""}
+{"t":1798261256310,"type":"town_gone","tw":["편자백월_[片白紫月]"]}
+{"t":1798261256310,"type":"town_gone","tw":["편홍토월_[片紅兔月]"]}
+{"t":1798261256310,"type":"town_rank","r":"MINGOD","tw":["Spain"],"v":"행정관, 부시장","v2":"행정관"}
+{"t":1798261256310,"type":"town_move","r":"TC_mandoo","tw":["에소스","Vardheim"],"from":"에소스","to":"Vardheim"}
+{"t":1798261256310,"type":"nation_move","r":"TC_mandoo","na":["동로마_제국","Asgard"],"from":"동로마_제국","to":"Asgard"}
+{"t":1798261256310,"type":"title","r":"TC_mandoo","v":"","v2":""}
