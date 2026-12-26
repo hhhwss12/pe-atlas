@@ -13806,3 +13806,5 @@
 {"t":1798254657222,"type":"town_leave","r":"Kh4xl","tw":["노보로시스크"],"from":"노보로시스크"}
 {"t":1798254657222,"type":"nation_leave","r":"Kh4xl","na":["오스만제국"],"from":"오스만제국"}
 {"t":1798254657222,"type":"title","r":"rhemddj_2","v":"고등어","v2":""}
+{"t":1798255864483,"type":"title","r":"Fadeom","v":"","v2":"&x&f&f&f&7&a&d&l 바나나맛 따까리"}
+{"t":1798255864483,"type":"resident_new","r":"sppppider_man","tw":["헤자즈"],"na":["오스만제국"]}
