@@ -14057,3 +14057,11 @@
 {"t":1798277494500,"type":"nation_join","r":"_flar","na":["동로마_제국"],"to":"동로마_제국"}
 {"t":1798278086661,"type":"title","r":"BUGO_NAMU","v":"&f&l신군둠","v2":""}
 {"t":1798278086661,"type":"title","r":"sexyhwajun_emt","v":"&a","v2":"&aㅣ 은마터"}
+{"t":1798278687858,"type":"nation_unenemy","na":["오스만제국","대한"]}
+{"t":1798278687858,"type":"nation_unenemy","na":["오스만제국","아르텔_학장국"]}
+{"t":1798278687858,"type":"nation_rank","r":"Lee_YeeRin","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798278687858,"type":"title","r":"mooncw0622","v":"&e","v2":"&eㅣ 찬우"}
+{"t":1798278687858,"type":"title","r":"Moonlight3123","v":"&c문라이트&r","v2":""}
+{"t":1798278687858,"type":"title","r":"Pfannkuchen23","v":"&6개분탕&r","v2":"&6나목단"}
+{"t":1798278687858,"type":"title","r":"shwya123","v":"&e&l유니세프&f","v2":""}
+{"t":1798278687858,"type":"title","r":"Smin05070","v":"&e&l스민&f","v2":""}
