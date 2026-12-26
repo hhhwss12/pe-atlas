@@ -14013,3 +14013,5 @@
 {"t":1798273288486,"type":"nation_leave","r":"brimstone1004","na":["조정"],"from":"조정"}
 {"t":1798273288486,"type":"title","r":"brimstone1004","v":"","v2":""}
 {"t":1798273623478,"type":"resident_rename","from":"zpqm_6","to":"brimstone1004","r":"brimstone1004"}
+{"t":1798273885549,"type":"nation_enemy","na":["Persian_Empire","The_Covenant"]}
+{"t":1798273885549,"type":"title","r":"AllRight_mind","v":"&l&1인드","v2":""}
