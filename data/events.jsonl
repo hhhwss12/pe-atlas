@@ -13788,3 +13788,10 @@
 {"t":1798250456593,"type":"resident_new","r":"ahempropee","tw":["마왕성"],"na":["몽골제국"]}
 {"t":1798250456593,"type":"resident_new","r":"Angry_Taehyun","tw":["헤자즈"],"na":["오스만제국"]}
 {"t":1798251656313,"type":"town_rank","r":"Rm_Kaya","tw":["알제리"],"v":"","v2":"부시장"}
+{"t":1798252266455,"type":"town_mayor","tw":["Norilsk"],"from":"HexPb10","to":"HexRd1"}
+{"t":1798252266455,"type":"resident_new","r":"bluepuppy0481"}
+{"t":1798252266455,"type":"town_rank","r":"bread_man25","tw":["홍콩"],"v":"부시장","v2":""}
+{"t":1798252266455,"type":"resident_new","r":"dorodorodon"}
+{"t":1798252266455,"type":"town_rank","r":"HexRd1","tw":["Norilsk"],"v":"","v2":"부시장"}
+{"t":1798252266455,"type":"resident_new","r":"HwangTeaYoung80"}
+{"t":1798252266455,"type":"resident_new","r":"start12021"}
