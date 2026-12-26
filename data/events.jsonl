@@ -13796,3 +13796,7 @@
 {"t":1798252266455,"type":"resident_new","r":"HwangTeaYoung80"}
 {"t":1798252266455,"type":"resident_new","r":"start12021"}
 {"t":1798252856342,"type":"resident_new","r":"IAMCUTE80"}
+{"t":1798253456175,"type":"town_join","r":"GoingAphid55674","tw":["연화"],"to":"연화"}
+{"t":1798253456175,"type":"nation_join","r":"GoingAphid55674","na":["백록제국"],"to":"백록제국"}
+{"t":1798253456175,"type":"town_join","r":"rhemddj_2","tw":["France"],"to":"France"}
+{"t":1798253456175,"type":"nation_join","r":"rhemddj_2","na":["The_Covenant"],"to":"The_Covenant"}
