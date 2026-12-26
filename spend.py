@@ -26,6 +26,7 @@ import re
 from pathlib import Path
 
 import core
+import renames
 import strategic
 from core import Snapshot, log, num
 
@@ -97,7 +98,35 @@ def _save(path: Path, text: str) -> None:
     tmp.replace(path)
 
 
-def track(s: Snapshot, alliances: list[dict], now: int, renames: dict[str, str] | None = None) -> tuple[list[dict], list[dict]]:
+def _follow_renames(prev: dict, ren: dict) -> None:
+    """이름만 바뀐 주민·마을·국가를 새로 생기거나 돈이 사라진 것으로 보지 않게 직전 상태의 이름을 바꾸고,
+    쌓인 지출·거래 기록의 옛 이름도 새 이름으로 바꿔 한 사람의 기록이 이어지게 한다."""
+    for key, k in (("bal", "r"), ("town", "t"), ("nat", "n")):
+        d = prev.get(key) or {}
+        out = {}
+        for name, v in d.items():
+            new = ren[k].get(name, name)
+            out[new if new == name or new not in d else name] = v  # 새 이름이 이미 있으면 그대로 둔다
+        prev[key] = out
+    for it in (prev.get("list") or {}).values():
+        it["s"] = ren["r"].get(it.get("s"), it.get("s"))
+    for path in (LOG_FILE, strategic.TRADES_FILE):
+        if not path.exists():
+            continue
+        lines, changed = [], False
+        for line in path.read_text(encoding="utf-8").splitlines():
+            try:
+                row = json.loads(line)
+            except ValueError:
+                continue
+            new = renames.apply_admin(row, ren)
+            changed |= new != row
+            lines.append(json.dumps(new, ensure_ascii=False, separators=(",", ":")))
+        if changed:
+            _save(path, "".join(x + "\n" for x in lines))
+
+
+def track(s: Snapshot, alliances: list[dict], now: int, ren: dict | None = None) -> tuple[list[dict], list[dict]]:
     """이번 수집분을 비교해 기록에 더한다. (감시 동맹 돈 흐름 30일, 전략 물자 거래 60일) 를 돌려준다."""
     people, watch_towns = _members(s, alliances)
     nation_alliance = {r["name"]: a["name"] for a in alliances for r in a["nations"]}
@@ -116,11 +145,8 @@ def track(s: Snapshot, alliances: list[dict], now: int, renames: dict[str, str] 
         }
 
     prev = _load_state()
-    if prev:  # 이름만 바뀐 국가를 새로 세운 국가나 돈이 사라진 국가로 보지 않게 직전 상태의 이름도 바꾼다
-        pn = prev.get("nat") or {}
-        for old, new in (renames or {}).items():
-            if old in pn and new not in pn:
-                pn[new] = pn.pop(old)
+    if prev and renames.any_renamed(ren):
+        _follow_renames(prev, ren)
     events: list[dict] = []
     trades: list[dict] = []
     seen_tx = set(prev.get("txSeen", [])) if prev else set()

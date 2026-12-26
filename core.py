@@ -20,6 +20,7 @@ import urllib.error
 import urllib.request
 
 import progress
+import renames
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -234,16 +235,19 @@ def compact_snapshot(towns, nations, residents) -> dict:
                 r.get("nationRanks") or "",
                 r.get("title") or "",
                 r.get("surname") or "",
+                renames.sid(r.get("uuid")),  # 이름이 바뀌어도 같은 주민으로 알아보기 위한 ID
             ]
             for r in residents
             if r.get("name")
         },
-        "t": {t["name"]: [t.get("mayor") or "", t.get("nation") or ""] for t in towns if t.get("name")},
+        "t": {t["name"]: [t.get("mayor") or "", t.get("nation") or "", renames.sid(t.get("uuid"))]
+              for t in towns if t.get("name")},
         "n": {
             n["name"]: [
                 n.get("leader") or "",
                 ",".join(sorted(split_list(n.get("allies")))),
                 ",".join(sorted(split_list(n.get("enemies")))),
+                renames.sid(n.get("uuid")),
             ]
             for n in nations
             if n.get("name")
@@ -307,11 +311,11 @@ def diff_snapshots(prev: dict, cur: dict, t: int) -> list[dict]:
 
     pt, ct = prev["t"], cur["t"]
     town_nation_changed = set()
-    for name, (mayor, nation) in ct.items():
+    for name, (mayor, nation, *_) in ct.items():
         if name not in pt:
             ev("town_new", r=mayor, tw=[name], na=[nation])
             continue
-        p_mayor, p_nation = pt[name]
+        p_mayor, p_nation = pt[name][:2]
         if p_mayor != mayor:
             ev("town_mayor", tw=[name], frm=p_mayor, to=mayor)
         if p_nation != nation:
@@ -323,12 +327,12 @@ def diff_snapshots(prev: dict, cur: dict, t: int) -> list[dict]:
 
     pr = prev["r"]
     for name, cur_r in cur["r"].items():
-        town, nation, t_ranks, n_ranks, title, surname = cur_r
+        town, nation, t_ranks, n_ranks, title, surname = cur_r[:6]
         p = pr.get(name)
         if p is None:
             ev("resident_new", r=name, tw=[town], na=[nation])
             continue
-        p_town, p_nation, p_tranks, p_nranks, p_title, p_surname = p
+        p_town, p_nation, p_tranks, p_nranks, p_title, p_surname = p[:6]
         if p_town != town:
             if not p_town:
                 ev("town_join", r=name, tw=[town], to=town)
@@ -364,6 +368,7 @@ class Store:
         self.last_error: str | None = None
         self.last_attempt = 0
         self.next_refresh = 0
+        self.renames = renames.empty()  # 이번 수집에서 이름이 바뀐 주민·마을·국가 {종류: {옛: 새}}
 
         self.prev = self._load_json(DATA / "snapshot.json")
         self.events = self._load_jsonl(DATA / "events.jsonl")
@@ -463,6 +468,18 @@ class Store:
         cur = compact_snapshot(towns, nations, residents)
 
         new_events: list[dict] = []
+        rename_events: list[dict] = []
+        self.renames = renames.empty()
+        if self.prev:
+            ren = renames.detect(self.prev, cur)
+            if renames.any_renamed(ren):
+                self.renames = ren
+                renames.apply_snapshot(self.prev, ren)
+                if sum(renames.apply_event(e, ren) for e in self.events):
+                    self._rewrite_jsonl(DATA / "events.jsonl", self.events)
+                rename_events = renames.events(ren, t)
+                for e in rename_events:
+                    log(f"이름 바뀜: {e['from']} → {e['to']}")
         if self.prev:
             shrink = (
                 len(cur["r"]) < len(self.prev["r"]) * 0.95
@@ -494,6 +511,7 @@ class Store:
         }
         with self.lock:
             self.snap = snap
+            new_events = rename_events + new_events
             self.events.extend(new_events)
             if len(self.events) > EVENTS_KEEP * 1.2:
                 self.events = self.events[-EVENTS_KEEP:]

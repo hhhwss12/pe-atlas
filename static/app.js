@@ -368,6 +368,9 @@ const EVENT_DEFS = {
   nation_unally: (e) => ['동맹 해제', 'tag-red', `<span class="arrow">↔</span>${ln(e.na?.[1])}`],
   nation_enemy: (e) => ['적대 선언', 'tag-red', `<span class="arrow">→</span>${ln(e.na?.[1])}`],
   nation_unenemy: (e) => ['적대 해제', 'tag-blue', `<span class="arrow">→</span>${ln(e.na?.[1])}`],
+  resident_rename: (e) => ['이름 변경', 'tag-yellow', `<span class="muted">${esc(e.from)}</span><span class="arrow">→</span>${lr(e.to)}`],
+  town_rename: (e) => ['마을 이름 변경', 'tag-yellow', `<span class="muted">${esc(e.from)}</span><span class="arrow">→</span>${lt(e.to)}`],
+  nation_rename: (e) => ['국가 이름 변경', 'tag-yellow', `<span class="muted">${esc(e.from)}</span><span class="arrow">→</span>${ln(e.to)}`],
 };
 
 function eventSubject(e) {
@@ -806,6 +809,7 @@ const ACTIVITY_FILTERS = {
   title: ['칭호', 'title'],
   new: ['신규 주민', 'resident_new'],
   gov: ['마을·국가 변화', 'town_new,town_gone,town_mayor,town_nation,nation_new,nation_gone,nation_leader'],
+  rename: ['이름 변경', 'resident_rename,town_rename,nation_rename'],
   diplo: ['외교', 'nation_ally,nation_unally,nation_enemy,nation_unenemy'],
 };
 

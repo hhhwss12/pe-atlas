@@ -93,6 +93,7 @@ http://127.0.0.1:8000 을 엽니다. Python 3.9 이상이면 되고 설치할 �
 | `collect.py` | 한 번 수집하고 `site/` 를 만듦 |
 | `static/` | 화면 (프레임워크 없는 단일 페이지 앱, `#/town/이름` 형태 주소) |
 | `publish.py` | 수집 후 `data/` 는 main, `site/` 는 gh-pages 로 올림 |
+| `renames.py` | 주민·마을·국가 이름이 바뀌어도 고유 ID 로 알아보고 기록을 새 이름으로 이어 가기 |
 | `datasync.py` | 여러 PC 의 누적 기록(`data/`)이 충돌하면 합치기 |
 | `update-now.py`, `progress.py` | 지금 업데이트 버튼과 진행 화면, 수집 단계 기록(`progress.json`) |
 | `install-task.ps1` | 10분마다 `publish.py` 를 실행하는 예약 작업 등록/해제 |

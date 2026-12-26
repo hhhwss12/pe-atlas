@@ -24,6 +24,7 @@ from pathlib import Path
 
 import core
 import progress
+import renames as rn
 import spend
 import strategic
 from core import Snapshot, log, num, split_list
@@ -48,7 +49,7 @@ EVENTS_RECENT = 3000
 EV_CAP = {"r": 200, "t": 300, "n": 300}
 ALLIANCE_EVENT_TYPES = {
     "nation_ally", "nation_unally", "nation_enemy", "nation_unenemy",
-    "nation_new", "nation_gone", "nation_leader", "town_nation",
+    "nation_new", "nation_gone", "nation_leader", "town_nation", "nation_rename",
 }
 RESIDENT_FROM_TO = {"town_mayor", "nation_leader"}  # from/to 가 주민 이름인 활동
 
@@ -464,11 +465,13 @@ def build_site(store: core.Store) -> None:
     # 관리자 페이지: 동맹체 현황. 비밀번호가 없으면 만들지 않는다.
     password = admin_password()
     if password:
+        ren = getattr(store, "renames", None) or rn.empty()
         try:
-            renames = follow_nation_renames(s)
+            nat = {**ren["n"], **follow_nation_renames(s)}
         except Exception as e:  # 실패해도 예전처럼 이름으로 찾는다
-            renames = {}
+            nat = dict(ren["n"])
             log(f"국가 이름 변경 확인 실패: {e!r}")
+        ren = {"r": ren["r"], "t": ren["t"], "n": nat}
         alliances, _ = build_alliances(s)
         for a in alliances:
             # 동맹체 국가들의 외교·지도부 변화만 모은다.
@@ -480,11 +483,11 @@ def build_site(store: core.Store) -> None:
                         evs.append(e)
             evs.sort(key=lambda e: -e["t"])
             a["events"] = evs[:100]
-        attach_cash_changes(alliances, update_admin_history(alliances, s.fetched_at, renames), s.fetched_at)
+        attach_cash_changes(alliances, update_admin_history(alliances, s.fetched_at, nat), s.fetched_at)
         strategic_view = None
         try:
             progress.step("auction")
-            spend_rows, trade_rows = spend.track(s, alliances, s.fetched_at, renames)
+            spend_rows, trade_rows = spend.track(s, alliances, s.fetched_at, ren)
             for a in alliances:
                 if a["watch"]:
                     a["spend"] = spend.summarize(spend_rows, a, s, s.fetched_at)
