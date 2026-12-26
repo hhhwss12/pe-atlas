@@ -14079,3 +14079,9 @@
 {"t":1798281686135,"type":"nation_rank","r":"wjddn__8","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798282290549,"type":"nation_rank","r":"FiveSign2009603","na":["로마_제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798282290549,"type":"title","r":"HexNw0","v":"&x&5&4&D&A&F&4소련꼽&x&5&4&5&E&B&6사리남","v2":""}
+{"t":1798282886802,"type":"town_gone","tw":["셰륨없는셰륨과친구들"]}
+{"t":1798282886802,"type":"nation_rank","r":"dduman","na":["인도_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798282886802,"type":"town_join","r":"E_JIHO","tw":["France"],"to":"France"}
+{"t":1798282886802,"type":"nation_join","r":"E_JIHO","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798282886802,"type":"nation_rank","r":"Minho0415","na":["인도_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798282886802,"type":"town_leave","r":"NPC156","tw":["셰륨없는셰륨과친구들"],"from":"셰륨없는셰륨과친구들"}
