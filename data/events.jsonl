@@ -13964,3 +13964,15 @@
 {"t":1798269057050,"type":"town_rank","r":"SNgengs24","tw":["Norilsk"],"v":"부시장","v2":""}
 {"t":1798269057050,"type":"title","r":"SNgengs24","v":"&6&l갱스","v2":""}
 {"t":1798269057050,"type":"nation_rank","r":"__JPARK__","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798269656763,"type":"nation_unenemy","na":["대한","Soviets"]}
+{"t":1798269656763,"type":"nation_unenemy","na":["대한","로마_제국"]}
+{"t":1798269656763,"type":"nation_unenemy","na":["대한","오세아니아"]}
+{"t":1798269656763,"type":"nation_unenemy","na":["대한","오스만제국"]}
+{"t":1798269656763,"type":"nation_rank","r":"baboo0504","na":["U.S.A"],"v":"군인, PVP","v2":"군인"}
+{"t":1798269656763,"type":"nation_rank","r":"Cruzsh","na":["Dracovia"],"v":"대신","v2":""}
+{"t":1798269656763,"type":"town_rank","r":"Galicien_4ever","tw":["Moscow"],"v":"행정관, 부시장","v2":"행정관"}
+{"t":1798269656763,"type":"town_rank","r":"J0k9Rz","tw":["Davis"],"v":"부시장","v2":""}
+{"t":1798269656763,"type":"nation_rank","r":"J0k9Rz","na":["Dracovia"],"v":"총리","v2":""}
+{"t":1798269656763,"type":"title","r":"Klyckz","v":"","v2":"&4&l김종원"}
+{"t":1798269656763,"type":"town_rank","r":"Klyczk","tw":["Davis"],"v":"부시장","v2":""}
+{"t":1798269656763,"type":"nation_rank","r":"Klyczk","na":["Dracovia"],"v":"대신","v2":""}
