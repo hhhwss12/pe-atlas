@@ -7287,7 +7287,7 @@
 {"t":1797327055688,"type":"town_move","r":"_snack_e","tw":["페르세폴리스","박은혁"],"from":"페르세폴리스","to":"박은혁"}
 {"t":1797327656424,"type":"town_leave","r":"Cruzsh","tw":["Poland"],"from":"Poland"}
 {"t":1797327656424,"type":"nation_leave","r":"Cruzsh","na":["The_Covenant"],"from":"The_Covenant"}
-{"t":1797327656424,"type":"resident_new","r":"GessapGoa","tw":["마딱도란"],"na":["오스만제국"]}
+{"t":1797327656424,"type":"resident_new","r":"SEXYmodelSSAMU","tw":["마딱도란"],"na":["오스만제국"]}
 {"t":1797328255722,"type":"town_new","r":"jinjin59","tw":["StokCity보유마을"],"na":["Asgard"]}
 {"t":1797328255722,"type":"town_gone","tw":["Alfheim"]}
 {"t":1797328255722,"type":"town_move","r":"00ooooo00","tw":["Alfheim","StokCity보유마을"],"from":"Alfheim","to":"StokCity보유마을"}
@@ -8872,9 +8872,9 @@
 {"t":1797428455521,"type":"town_join","r":"D_BamTi","tw":["와뉴팸"],"to":"와뉴팸"}
 {"t":1797428455521,"type":"resident_new","r":"Max_Dex"}
 {"t":1797428455521,"type":"title","r":"SYSTEMKIWI","v":"","v2":"12년생 막내 키위"}
-{"t":1797429064171,"type":"town_move","r":"GessapGoa","tw":["마딱도란","메롱시티"],"from":"마딱도란","to":"메롱시티"}
-{"t":1797429064171,"type":"nation_move","r":"GessapGoa","na":["오스만제국","사나이클럽"],"from":"오스만제국","to":"사나이클럽"}
-{"t":1797429064171,"type":"title","r":"GessapGoa","v":"","v2":""}
+{"t":1797429064171,"type":"town_move","r":"SEXYmodelSSAMU","tw":["마딱도란","메롱시티"],"from":"마딱도란","to":"메롱시티"}
+{"t":1797429064171,"type":"nation_move","r":"SEXYmodelSSAMU","na":["오스만제국","사나이클럽"],"from":"오스만제국","to":"사나이클럽"}
+{"t":1797429064171,"type":"title","r":"SEXYmodelSSAMU","v":"","v2":""}
 {"t":1797429064171,"type":"town_rank","r":"Kihe","tw":["New_Sealand"],"v":"사무관","v2":""}
 {"t":1797429064171,"type":"town_move","r":"Narshy00","tw":["Texas","Ohio"],"from":"Texas","to":"Ohio"}
 {"t":1797429064171,"type":"nation_rank","r":"Narshy00","na":["U.S.A"],"v":"군인, PVP","v2":"PVP"}
@@ -8898,7 +8898,7 @@
 {"t":1797429655483,"type":"town_leave","r":"editmaster","tw":["Manaus"],"from":"Manaus"}
 {"t":1797429655483,"type":"nation_move","r":"Elynr","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
 {"t":1797429655483,"type":"nation_leave","r":"GAW_DO","na":["극동연방공화국"],"from":"극동연방공화국"}
-{"t":1797429655483,"type":"nation_leave","r":"GessapGoa","na":["사나이클럽"],"from":"사나이클럽"}
+{"t":1797429655483,"type":"nation_leave","r":"SEXYmodelSSAMU","na":["사나이클럽"],"from":"사나이클럽"}
 {"t":1797429655483,"type":"nation_move","r":"gimbu618","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
 {"t":1797429655483,"type":"nation_move","r":"Gracid","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
 {"t":1797429655483,"type":"nation_move","r":"Grimmzoh","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
@@ -8934,8 +8934,8 @@
 {"t":1797430255608,"type":"town_move","r":"320kg","tw":["Spain","Balti"],"from":"Spain","to":"Balti"}
 {"t":1797430255608,"type":"nation_move","r":"320kg","na":["The_Covenant","The_Arkelia"],"from":"The_Covenant","to":"The_Arkelia"}
 {"t":1797430255608,"type":"nation_rank","r":"COOKEE1217","na":["대한제국"],"v":"군인, PVP","v2":"군인"}
-{"t":1797430255608,"type":"nation_join","r":"GessapGoa","na":["사나이클럽"],"to":"사나이클럽"}
-{"t":1797430255608,"type":"town_rank","r":"GessapGoa","tw":["메롱시티"],"v":"부시장","v2":""}
+{"t":1797430255608,"type":"nation_join","r":"SEXYmodelSSAMU","na":["사나이클럽"],"to":"사나이클럽"}
+{"t":1797430255608,"type":"town_rank","r":"SEXYmodelSSAMU","tw":["메롱시티"],"v":"부시장","v2":""}
 {"t":1797430255608,"type":"nation_join","r":"StokCity","na":["사나이클럽"],"to":"사나이클럽"}
 {"t":1797430855425,"type":"resident_new","r":"injeulmi_dducl","tw":["Novosibirsk"],"na":["Soviet_Union"]}
 {"t":1797431455624,"type":"resident_new","r":"geun73478"}
@@ -11195,13 +11195,13 @@
 {"t":1797752462633,"type":"nation_join","r":"snsks_","na":["소비에트_주권_공화국_연방"],"to":"소비에트_주권_공화국_연방"}
 {"t":1797752462633,"type":"title","r":"TC_Yustin","v":"&#14DCB4&l유스틴","v2":"&#DC3545&l[제국총리]"}
 {"t":1797752462633,"type":"nation_rank","r":"Yongsan2","na":["ONE_PIECE"],"v":"PVP","v2":""}
-{"t":1797753055956,"type":"town_mayor","tw":["메롱시티"],"from":"StokCity","to":"GessapGoa"}
+{"t":1797753055956,"type":"town_mayor","tw":["메롱시티"],"from":"StokCity","to":"SEXYmodelSSAMU"}
 {"t":1797753055956,"type":"town_join","r":"Comet_01302","tw":["페르세폴리스"],"to":"페르세폴리스"}
 {"t":1797753055956,"type":"nation_join","r":"Comet_01302","na":["Persian_Empire"],"to":"Persian_Empire"}
 {"t":1797753055956,"type":"title","r":"Comet_01302","v":"&3팬텀","v2":""}
-{"t":1797753055956,"type":"town_rank","r":"GessapGoa","tw":["메롱시티"],"v":"","v2":"부시장"}
+{"t":1797753055956,"type":"town_rank","r":"SEXYmodelSSAMU","tw":["메롱시티"],"v":"","v2":"부시장"}
 {"t":1797753055956,"type":"title","r":"snsks_","v":"","v2":"&aSNS"}
-{"t":1797753655910,"type":"nation_rank","r":"GessapGoa","na":["사나이클럽"],"v":"PVP","v2":""}
+{"t":1797753655910,"type":"nation_rank","r":"SEXYmodelSSAMU","na":["사나이클럽"],"v":"PVP","v2":""}
 {"t":1797754256270,"type":"nation_enemy","na":["소비에트_주권_공화국_연방","Persian_Empire"]}
 {"t":1797754256270,"type":"town_mayor","tw":["경성"],"from":"CandyLizard","to":"Plus_plz"}
 {"t":1797754256270,"type":"resident_new","r":"KINGS00"}
@@ -11227,12 +11227,12 @@
 {"t":1797755456029,"type":"town_join","r":"named22233","tw":["모스크바"],"to":"모스크바"}
 {"t":1797755456029,"type":"nation_join","r":"named22233","na":["소비에트_주권_공화국_연방"],"to":"소비에트_주권_공화국_연방"}
 {"t":1797755456029,"type":"resident_new","r":"ryuhohoho"}
-{"t":1797756056178,"type":"town_mayor","tw":["메롱시티"],"from":"GessapGoa","to":"Qxh7"}
+{"t":1797756056178,"type":"town_mayor","tw":["메롱시티"],"from":"SEXYmodelSSAMU","to":"Qxh7"}
 {"t":1797756056178,"type":"town_nation","tw":["메롱시티"],"na":["사나이클럽"],"from":"사나이클럽","to":""}
 {"t":1797756056178,"type":"town_mayor","tw":["코러산트"],"from":"MEOWL_Rekan","to":"Rekan4920"}
 {"t":1797756056178,"type":"title","r":"donggun202503","v":"{AA0000}&l시로","v2":""}
-{"t":1797756056178,"type":"town_move","r":"GessapGoa","tw":["메롱시티","Alberta"],"from":"메롱시티","to":"Alberta"}
-{"t":1797756056178,"type":"nation_leave","r":"GessapGoa","na":["사나이클럽"],"from":"사나이클럽"}
+{"t":1797756056178,"type":"town_move","r":"SEXYmodelSSAMU","tw":["메롱시티","Alberta"],"from":"메롱시티","to":"Alberta"}
+{"t":1797756056178,"type":"nation_leave","r":"SEXYmodelSSAMU","na":["사나이클럽"],"from":"사나이클럽"}
 {"t":1797756056178,"type":"nation_rank","r":"Healia_","na":["The_Covenant"],"v":"PVP, 부관, 지휘관","v2":"PVP, 부관"}
 {"t":1797756056178,"type":"title","r":"MunekPoTripie","v":"","v2":"&a노준"}
 {"t":1797756056178,"type":"title","r":"named22233","v":"","v2":"&a김유빈"}
@@ -11244,7 +11244,7 @@
 {"t":1797756656302,"type":"town_leave","r":"castella_era","tw":["Norilsk"],"from":"Norilsk"}
 {"t":1797756656302,"type":"nation_leave","r":"castella_era","na":["Soviet_Union"],"from":"Soviet_Union"}
 {"t":1797756656302,"type":"title","r":"castella_era","v":"","v2":""}
-{"t":1797756656302,"type":"town_rank","r":"GessapGoa","tw":["Alberta"],"v":"부시장","v2":""}
+{"t":1797756656302,"type":"town_rank","r":"SEXYmodelSSAMU","tw":["Alberta"],"v":"부시장","v2":""}
 {"t":1797756656302,"type":"town_leave","r":"KimJW1208","tw":["경성"],"from":"경성"}
 {"t":1797756656302,"type":"nation_leave","r":"KimJW1208","na":["대한"],"from":"대한"}
 {"t":1797756656302,"type":"title","r":"KimJW1208","v":"","v2":""}
@@ -11376,9 +11376,9 @@
 {"t":1797815158366,"type":"town_move","r":"FangLas","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
 {"t":1797815158366,"type":"town_move","r":"fire_dol","tw":["Port_Moresby","Mount_Hagen"],"from":"Port_Moresby","to":"Mount_Hagen"}
 {"t":1797815158366,"type":"resident_new","r":"Flowerhang","tw":["히말라야"],"na":["인도_제국"]}
-{"t":1797815158366,"type":"town_move","r":"GessapGoa","tw":["Alberta","Wrigley"],"from":"Alberta","to":"Wrigley"}
-{"t":1797815158366,"type":"nation_join","r":"GessapGoa","na":["North_American_Union"],"to":"North_American_Union"}
-{"t":1797815158366,"type":"title","r":"GessapGoa","v":"","v2":"&l재연"}
+{"t":1797815158366,"type":"town_move","r":"SEXYmodelSSAMU","tw":["Alberta","Wrigley"],"from":"Alberta","to":"Wrigley"}
+{"t":1797815158366,"type":"nation_join","r":"SEXYmodelSSAMU","na":["North_American_Union"],"to":"North_American_Union"}
+{"t":1797815158366,"type":"title","r":"SEXYmodelSSAMU","v":"","v2":"&l재연"}
 {"t":1797815158366,"type":"nation_rank","r":"ggot_you","na":["이스라엘"],"v":"","v2":"PVP"}
 {"t":1797815158366,"type":"title","r":"gimbu618","v":"&x&F&D&B&6&F&0&l김부","v2":""}
 {"t":1797815158366,"type":"nation_rank","r":"Glo_T","na":["이스라엘"],"v":"대신, PVP","v2":"PVP, 대신"}
@@ -14938,3 +14938,6 @@
 {"t":1798295489709,"type":"nation_join","r":"r______________","na":["North_American_Union"],"to":"North_American_Union"}
 {"t":1798295489709,"type":"town_rank","r":"_growl_","tw":["Los_Angeles"],"v":"부시장","v2":""}
 {"t":1798295489709,"type":"title","r":"_growl_","v":"","v2":"&l그로우"}
+{"t":1798296086731,"type":"resident_rename","from":"GessapGoa","to":"SEXYmodelSSAMU","r":"SEXYmodelSSAMU"}
+{"t":1798296086731,"type":"title","r":"Penguin_Lucky","v":"","v2":"펭귄"}
+{"t":1798296086731,"type":"nation_rank","r":"_flar","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
