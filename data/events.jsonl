@@ -13894,3 +13894,9 @@
 {"t":1798263656471,"type":"nation_join","r":"TC_mandoo","na":["대영제국"],"to":"대영제국"}
 {"t":1798263656471,"type":"town_join","r":"vmanjb","tw":["RIOT"],"to":"RIOT"}
 {"t":1798263656471,"type":"nation_join","r":"vmanjb","na":["대한제국"],"to":"대한제국"}
+{"t":1798264257795,"type":"nation_enemy","na":["동로마_제국","UK_Reino_Bolivar"]}
+{"t":1798264257795,"type":"nation_rank","r":"HelloSoha","na":["백록제국"],"v":"PVP","v2":""}
+{"t":1798264257795,"type":"town_join","r":"orvs_","tw":["Moscow"],"to":"Moscow"}
+{"t":1798264257795,"type":"nation_join","r":"orvs_","na":["Soviets"],"to":"Soviets"}
+{"t":1798264257795,"type":"town_move","r":"VVEDD","tw":["The_Citadel","펭귄마을"],"from":"The_Citadel","to":"펭귄마을"}
+{"t":1798264257795,"type":"nation_move","r":"VVEDD","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
