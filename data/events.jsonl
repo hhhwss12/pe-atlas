@@ -14875,3 +14875,14 @@
 {"t":1798290689612,"type":"nation_rank","r":"_quao_","na":["고독한_황제펭귄왕국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"_Run2","na":["The_Covenant"],"v":"PVP, 부관, 지휘관, 군인","v2":"PVP, 부관, 지휘관"}
 {"t":1798290689612,"type":"nation_rank","r":"_XIAvix","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798291289285,"type":"nation_rank","r":"haram0315","na":["로마_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798291289285,"type":"town_move","r":"nnksn2n","tw":["New_Sealand","예루살렘"],"from":"New_Sealand","to":"예루살렘"}
+{"t":1798291289285,"type":"nation_move","r":"nnksn2n","na":["The_Covenant","이스라엘"],"from":"The_Covenant","to":"이스라엘"}
+{"t":1798291289285,"type":"title","r":"nnksn2n","v":"","v2":""}
+{"t":1798291289285,"type":"nation_rank","r":"NoToriax","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1798291289285,"type":"title","r":"RIfmr111","v":"{AA0000}&l총리대신(總理大臣)","v2":""}
+{"t":1798291289285,"type":"town_rank","r":"RIfmr112","tw":["연의"],"v":"","v2":"부시장"}
+{"t":1798291289285,"type":"nation_rank","r":"RIfmr112","na":["대한"],"v":"군인","v2":"대신, PVP, 군인"}
+{"t":1798291289285,"type":"title","r":"RIfmr112","v":"{DCC4FF}&l공작(公爵)","v2":""}
+{"t":1798291289285,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"부관, PVP, 군인, 지휘관","v2":"부관, PVP, 군인"}
+{"t":1798291289285,"type":"town_rank","r":"yesbrian","tw":["사하라"],"v":"부시장","v2":""}
