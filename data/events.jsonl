@@ -13854,3 +13854,6 @@
 {"t":1798259456392,"type":"nation_leave","r":"y2_nn7","na":["U.S.A"],"from":"U.S.A"}
 {"t":1798259456392,"type":"town_leave","r":"YR_namon","tw":["Texas"],"from":"Texas"}
 {"t":1798259456392,"type":"nation_leave","r":"YR_namon","na":["U.S.A"],"from":"U.S.A"}
+{"t":1798260065564,"type":"town_move","r":"J0k9Rz","tw":["Balti","Davis"],"from":"Balti","to":"Davis"}
+{"t":1798260065564,"type":"nation_move","r":"J0k9Rz","na":["The_Covenant","Dracovia"],"from":"The_Covenant","to":"Dracovia"}
+{"t":1798260065564,"type":"title","r":"tjmb0201","v":"&#1343CA&l목따","v2":""}
