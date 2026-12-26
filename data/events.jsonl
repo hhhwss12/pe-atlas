@@ -14979,3 +14979,5 @@
 {"t":1798300857100,"type":"resident_new","r":"khj9548"}
 {"t":1798300857100,"type":"town_join","r":"mornel7","tw":["New_Sealand"],"to":"New_Sealand"}
 {"t":1798300857100,"type":"nation_join","r":"mornel7","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798301470652,"type":"town_join","r":"khj9548","tw":["페르시아"],"to":"페르시아"}
+{"t":1798301470652,"type":"nation_join","r":"khj9548","na":["인도_제국"],"to":"인도_제국"}
