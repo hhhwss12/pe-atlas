@@ -13843,3 +13843,14 @@
 {"t":1798258256838,"type":"town_rank","r":"Cruzsh","tw":["Davis"],"v":"부시장","v2":""}
 {"t":1798258256838,"type":"town_rank","r":"HexPb10","tw":["Norilsk"],"v":"부시장","v2":""}
 {"t":1798258256838,"type":"resident_new","r":"_flar"}
+{"t":1798259456392,"type":"town_leave","r":"Fisch_love","tw":["Texas"],"from":"Texas"}
+{"t":1798259456392,"type":"nation_leave","r":"Fisch_love","na":["U.S.A"],"from":"U.S.A"}
+{"t":1798259456392,"type":"resident_new","r":"godcake123"}
+{"t":1798259456392,"type":"town_leave","r":"JSY_LOVE","tw":["Texas"],"from":"Texas"}
+{"t":1798259456392,"type":"nation_leave","r":"JSY_LOVE","na":["U.S.A"],"from":"U.S.A"}
+{"t":1798259456392,"type":"town_leave","r":"minkimyu","tw":["Texas"],"from":"Texas"}
+{"t":1798259456392,"type":"nation_leave","r":"minkimyu","na":["U.S.A"],"from":"U.S.A"}
+{"t":1798259456392,"type":"town_leave","r":"y2_nn7","tw":["Texas"],"from":"Texas"}
+{"t":1798259456392,"type":"nation_leave","r":"y2_nn7","na":["U.S.A"],"from":"U.S.A"}
+{"t":1798259456392,"type":"town_leave","r":"YR_namon","tw":["Texas"],"from":"Texas"}
+{"t":1798259456392,"type":"nation_leave","r":"YR_namon","na":["U.S.A"],"from":"U.S.A"}
