@@ -14985,3 +14985,6 @@
 {"t":1798302657287,"type":"title","r":"runt_hama","v":"","v2":"&l아델"}
 {"t":1798303256990,"type":"town_join","r":"Mavil_","tw":["Spain"],"to":"Spain"}
 {"t":1798303256990,"type":"nation_join","r":"Mavil_","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798303856785,"type":"title","r":"r______________","v":"","v2":"&l승우"}
+{"t":1798303856785,"type":"town_join","r":"WooArchitect_06","tw":["시드니"],"to":"시드니"}
+{"t":1798303856785,"type":"nation_join","r":"WooArchitect_06","na":["오세아니아"],"to":"오세아니아"}
