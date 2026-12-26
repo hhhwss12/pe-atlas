@@ -13925,3 +13925,11 @@
 {"t":1798266656616,"type":"resident_new","r":"lgykdh"}
 {"t":1798266656616,"type":"nation_rank","r":"Moonlight3123","na":["오스만제국"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
 {"t":1798266656616,"type":"nation_rank","r":"youaresorude","na":["오스만제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1798267256697,"type":"town_mayor","tw":["Lunar"],"from":"ksy11262","to":"ghostsheep11"}
+{"t":1798267256697,"type":"resident_new","r":"dh333123"}
+{"t":1798267256697,"type":"town_leave","r":"ksy11262","tw":["Lunar"],"from":"Lunar"}
+{"t":1798267256697,"type":"nation_leave","r":"ksy11262","na":["Lucia"],"from":"Lucia"}
+{"t":1798267256697,"type":"town_join","r":"lgykdh","tw":["코러산트"],"to":"코러산트"}
+{"t":1798267256697,"type":"nation_join","r":"lgykdh","na":["대한제국"],"to":"대한제국"}
+{"t":1798267256697,"type":"title","r":"Rm_Kaya","v":"&6&L카야&R","v2":""}
+{"t":1798267256697,"type":"resident_new","r":"runt_hama"}
