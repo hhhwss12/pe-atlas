@@ -14971,3 +14971,5 @@
 {"t":1798299058351,"type":"town_move","r":"Y0_N","tw":["France","펭귄마을"],"from":"France","to":"펭귄마을"}
 {"t":1798299058351,"type":"nation_move","r":"Y0_N","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
 {"t":1798299058351,"type":"title","r":"zerocline","v":"","v2":""}
+{"t":1798300256856,"type":"nation_rank","r":"BAE_pig2","na":["이스라엘"],"v":"부관","v2":""}
+{"t":1798300256856,"type":"nation_rank","r":"NL_ifrit74","na":["New_London"],"v":"PVP","v2":""}
