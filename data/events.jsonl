@@ -14886,3 +14886,5 @@
 {"t":1798291289285,"type":"title","r":"RIfmr112","v":"{DCC4FF}&l공작(公爵)","v2":""}
 {"t":1798291289285,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"부관, PVP, 군인, 지휘관","v2":"부관, PVP, 군인"}
 {"t":1798291289285,"type":"town_rank","r":"yesbrian","tw":["사하라"],"v":"부시장","v2":""}
+{"t":1798291887326,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
+{"t":1798291887326,"type":"resident_new","r":"SolsticeK2","tw":["아이슬란드"],"na":["대영제국"]}
