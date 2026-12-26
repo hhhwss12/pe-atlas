@@ -14115,3 +14115,8 @@
 {"t":1798285288343,"type":"nation_unenemy","na":["오세아니아","UK_Reino_Bolivar"]}
 {"t":1798285288343,"type":"nation_unenemy","na":["오세아니아","몽골제국"]}
 {"t":1798285288343,"type":"nation_rank","r":"Inari_18","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798287687974,"type":"title","r":"He2f","v":"&f&l&n&o히프&r","v2":""}
+{"t":1798287687974,"type":"title","r":"SUGAR82","v":"&6&l슈가&f","v2":"&#FF0000&l반포티 D-6"}
+{"t":1798287687974,"type":"title","r":"Torque_23","v":"&6&l무먕&f","v2":"&#FF0000&l반포티 D-6"}
+{"t":1798287687974,"type":"town_move","r":"TownyAPI","tw":["Dev_Island","오만"],"from":"Dev_Island","to":"오만"}
+{"t":1798287687974,"type":"nation_move","r":"TownyAPI","na":["Dev","오스만제국"],"from":"Dev","to":"오스만제국"}
