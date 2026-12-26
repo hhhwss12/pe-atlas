@@ -13840,3 +13840,6 @@
 {"t":1798257656420,"type":"town_join","r":"tjmb0201","tw":["백운군관구"],"to":"백운군관구"}
 {"t":1798257656420,"type":"nation_join","r":"tjmb0201","na":["조정"],"to":"조정"}
 {"t":1798257656420,"type":"resident_new","r":"TompMC"}
+{"t":1798258256838,"type":"town_rank","r":"Cruzsh","tw":["Davis"],"v":"부시장","v2":""}
+{"t":1798258256838,"type":"town_rank","r":"HexPb10","tw":["Norilsk"],"v":"부시장","v2":""}
+{"t":1798258256838,"type":"resident_new","r":"_flar"}
