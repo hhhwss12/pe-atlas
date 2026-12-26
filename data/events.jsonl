@@ -13991,3 +13991,7 @@
 {"t":1798270856812,"type":"nation_rank","r":"_Insideout","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798271457053,"type":"resident_new","r":"Leeeum110908"}
 {"t":1798271457053,"type":"nation_rank","r":"Runyo","na":["동로마_제국"],"v":"군인, 지휘관, PVP, 대신","v2":"군인, 부관, 지휘관, PVP"}
+{"t":1798272065851,"type":"town_rank","r":"didwhdrms1233","tw":["NDK_영구동토"],"v":"부시장","v2":""}
+{"t":1798272065851,"type":"town_join","r":"Leeeum110908","tw":["에소스"],"to":"에소스"}
+{"t":1798272065851,"type":"nation_join","r":"Leeeum110908","na":["동로마_제국"],"to":"동로마_제국"}
+{"t":1798272065851,"type":"nation_rank","r":"T_REX_9t","na":["Iris"],"v":"PVP","v2":""}
