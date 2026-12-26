@@ -14964,3 +14964,5 @@
 {"t":1798297299480,"type":"resident_new","r":"slrakcle"}
 {"t":1798297299480,"type":"town_move","r":"sunghyunpqrk","tw":["적도기니","프리토리아"],"from":"적도기니","to":"프리토리아"}
 {"t":1798297299480,"type":"nation_rank","r":"sunghyunpqrk","na":["로마_제국"],"v":"군인, PVP","v2":"군인"}
+{"t":1798297876020,"type":"title","r":"happy__0","v":"&x&C&F&8&9&E&7&l해피","v2":"해피 해피 해~피~"}
+{"t":1798297876020,"type":"town_rank","r":"_ManchesterIsRed","tw":["Luca"],"v":"부시장","v2":""}
