@@ -14989,3 +14989,6 @@
 {"t":1798303856785,"type":"town_join","r":"WooArchitect_06","tw":["시드니"],"to":"시드니"}
 {"t":1798303856785,"type":"nation_join","r":"WooArchitect_06","na":["오세아니아"],"to":"오세아니아"}
 {"t":1798304463897,"type":"title","r":"WooArchitect_06","v":"&L&d우성","v2":""}
+{"t":1798305056808,"type":"town_move","r":"EVER_MORPH","tw":["Katanka","Salekhard"],"from":"Katanka","to":"Salekhard"}
+{"t":1798305056808,"type":"nation_rank","r":"EVER_MORPH","na":["Soviet_Union"],"v":"군인","v2":"군인, PVP"}
+{"t":1798305056808,"type":"title","r":"EVER_MORPH","v":"&9&l 겐류샤이","v2":""}
