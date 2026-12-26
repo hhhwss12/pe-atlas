@@ -14120,3 +14120,4 @@
 {"t":1798287687974,"type":"title","r":"Torque_23","v":"&6&l무먕&f","v2":"&#FF0000&l반포티 D-6"}
 {"t":1798287687974,"type":"town_move","r":"TownyAPI","tw":["Dev_Island","오만"],"from":"Dev_Island","to":"오만"}
 {"t":1798287687974,"type":"nation_move","r":"TownyAPI","na":["Dev","오스만제국"],"from":"Dev","to":"오스만제국"}
+{"t":1798288287530,"type":"title","r":"zerocline","v":"","v2":"9시 50분"}
