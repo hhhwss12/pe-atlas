@@ -13787,3 +13787,4 @@
 {"t":1798249681999,"type":"nation_leave","r":"_M1nsu","na":["몽골제국"],"from":"몽골제국"}
 {"t":1798250456593,"type":"resident_new","r":"ahempropee","tw":["마왕성"],"na":["몽골제국"]}
 {"t":1798250456593,"type":"resident_new","r":"Angry_Taehyun","tw":["헤자즈"],"na":["오스만제국"]}
+{"t":1798251656313,"type":"town_rank","r":"Rm_Kaya","tw":["알제리"],"v":"","v2":"부시장"}
