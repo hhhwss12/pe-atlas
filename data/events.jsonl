@@ -14121,3 +14121,5 @@
 {"t":1798287687974,"type":"town_move","r":"TownyAPI","tw":["Dev_Island","오만"],"from":"Dev_Island","to":"오만"}
 {"t":1798287687974,"type":"nation_move","r":"TownyAPI","na":["Dev","오스만제국"],"from":"Dev","to":"오스만제국"}
 {"t":1798288287530,"type":"title","r":"zerocline","v":"","v2":"9시 50분"}
+{"t":1798288888969,"type":"town_leave","r":"TownyAPI","tw":["오만"],"from":"오만"}
+{"t":1798288888969,"type":"nation_leave","r":"TownyAPI","na":["오스만제국"],"from":"오스만제국"}
