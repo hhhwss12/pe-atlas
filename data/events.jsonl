@@ -2776,8 +2776,8 @@
 {"t":1796946598353,"type":"title","r":"Runyo","v":"","v2":"런요"}
 {"t":1796946598353,"type":"resident_new","r":"s1a3332"}
 {"t":1796946598353,"type":"town_leave","r":"sada84","tw":["아카츠키"],"from":"아카츠키"}
-{"t":1796946598353,"type":"town_leave","r":"SealPoohWoo","tw":["노보로시스크"],"from":"노보로시스크"}
-{"t":1796946598353,"type":"nation_leave","r":"SealPoohWoo","na":["오스만제국"],"from":"오스만제국"}
+{"t":1796946598353,"type":"town_leave","r":"SAYU_Happy","tw":["노보로시스크"],"from":"노보로시스크"}
+{"t":1796946598353,"type":"nation_leave","r":"SAYU_Happy","na":["오스만제국"],"from":"오스만제국"}
 {"t":1796946598353,"type":"town_leave","r":"sedx8ikcfrulo9","tw":["Manitoba"],"from":"Manitoba"}
 {"t":1796946598353,"type":"nation_leave","r":"sedx8ikcfrulo9","na":["New_Scotland"],"from":"New_Scotland"}
 {"t":1796946598353,"type":"town_leave","r":"seokhunking","tw":["Manitoba"],"from":"Manitoba"}
@@ -14030,3 +14030,15 @@
 {"t":1798275688464,"type":"nation_unenemy","na":["Finland_Kingdom","오세아니아"]}
 {"t":1798275688464,"type":"nation_rank","r":"dorodorodon","na":["ㄱ"],"v":"군인, PVP","v2":"군인"}
 {"t":1798275688464,"type":"title","r":"minjy0505","v":"&a","v2":"ㅣ 고스트"}
+{"t":1798276286123,"type":"resident_rename","from":"SealPoohWoo","to":"SAYU_Happy","r":"SAYU_Happy"}
+{"t":1798276286123,"type":"nation_enemy","na":["인도_제국","로마_제국"]}
+{"t":1798276286123,"type":"nation_unenemy","na":["로마_제국","Soviet_Union"]}
+{"t":1798276286123,"type":"nation_unenemy","na":["로마_제국","U.S.A"]}
+{"t":1798276286123,"type":"nation_unenemy","na":["로마_제국","대한"]}
+{"t":1798276286123,"type":"nation_unenemy","na":["로마_제국","아르텔_학장국"]}
+{"t":1798276286123,"type":"resident_new","r":"bbsbbs11"}
+{"t":1798276286123,"type":"title","r":"brimstone1004","v":"&L&6브림","v2":""}
+{"t":1798276286123,"type":"nation_rank","r":"ho13","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798276286123,"type":"resident_new","r":"jeju_0226"}
+{"t":1798276286123,"type":"nation_rank","r":"kosiri","na":["The_Covenant"],"v":"PVP, 부관, 군인","v2":"PVP, 부관"}
+{"t":1798276286123,"type":"title","r":"mooncw0622","v":"&e","v2":"&eㅣ 문찬우"}
