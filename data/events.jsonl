@@ -14917,3 +14917,10 @@
 {"t":1798293688647,"type":"town_leave","r":"SWZ1357","tw":["도서관"],"from":"도서관"}
 {"t":1798293688647,"type":"town_leave","r":"yongboem","tw":["쿠미니카"],"from":"쿠미니카"}
 {"t":1798293688647,"type":"town_leave","r":"Yoon_Sung12","tw":["쿠미니카"],"from":"쿠미니카"}
+{"t":1798294289042,"type":"title","r":"BAE_pig2","v":"&4&l배피그","v2":""}
+{"t":1798294289042,"type":"town_join","r":"Hanwhaeaglesss","tw":["Water_Fall"],"to":"Water_Fall"}
+{"t":1798294289042,"type":"nation_join","r":"Hanwhaeaglesss","na":["프린스오브_웨일스_대공국"],"to":"프린스오브_웨일스_대공국"}
+{"t":1798294289042,"type":"title","r":"jana6066","v":"&6&l자나&f","v2":"&#FF0000&l반포티 D-6"}
+{"t":1798294289042,"type":"title","r":"nnksn2n","v":"&a&l엔키","v2":""}
+{"t":1798294289042,"type":"title","r":"xxxkmnyn","v":"&#8BC2FF&l김&#6891FF&l나&#8078FF&l윤","v2":"&#FF0000&l반포티 D-6"}
+{"t":1798294289042,"type":"title","r":"zerocline","v":"","v2":"11시 50분"}
