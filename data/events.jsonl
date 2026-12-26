@@ -14015,3 +14015,13 @@
 {"t":1798273623478,"type":"resident_rename","from":"zpqm_6","to":"brimstone1004","r":"brimstone1004"}
 {"t":1798273885549,"type":"nation_enemy","na":["Persian_Empire","The_Covenant"]}
 {"t":1798273885549,"type":"title","r":"AllRight_mind","v":"&l&1인드","v2":""}
+{"t":1798274487832,"type":"nation_enemy","na":["아르텔_학장국","Victoria"]}
+{"t":1798274487832,"type":"nation_unenemy","na":["아르텔_학장국","Persian_Empire"]}
+{"t":1798274487832,"type":"nation_unenemy","na":["아르텔_학장국","대한제국"]}
+{"t":1798274487832,"type":"nation_unenemy","na":["아르텔_학장국","로마_제국"]}
+{"t":1798274487832,"type":"nation_unenemy","na":["아르텔_학장국","오세아니아"]}
+{"t":1798274487832,"type":"nation_unenemy","na":["아르텔_학장국","오스만제국"]}
+{"t":1798274487832,"type":"title","r":"AllRight_mind","v":"&l&4인드","v2":""}
+{"t":1798274487832,"type":"town_join","r":"brimstone1004","tw":["시드니"],"to":"시드니"}
+{"t":1798274487832,"type":"nation_join","r":"brimstone1004","na":["오세아니아"],"to":"오세아니아"}
+{"t":1798274487832,"type":"title","r":"kimdino12","v":"&a","v2":"ㅣ 김공룡"}
