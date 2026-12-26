@@ -13808,3 +13808,7 @@
 {"t":1798254657222,"type":"title","r":"rhemddj_2","v":"고등어","v2":""}
 {"t":1798255864483,"type":"title","r":"Fadeom","v":"","v2":"&x&f&f&f&7&a&d&l 바나나맛 따까리"}
 {"t":1798255864483,"type":"resident_new","r":"sppppider_man","tw":["헤자즈"],"na":["오스만제국"]}
+{"t":1798256456723,"type":"town_new","r":"people21","tw":["지하마을"]}
+{"t":1798256456723,"type":"title","r":"GoingAphid55674","v":"지훈","v2":""}
+{"t":1798256456723,"type":"town_join","r":"people21","tw":["지하마을"],"to":"지하마을"}
+{"t":1798256456723,"type":"title","r":"sppppider_man","v":"&l&6형준","v2":""}
