@@ -13988,3 +13988,4 @@
 {"t":1798270256734,"type":"town_move","r":"Pfannkuchen23","tw":["히바","로마"],"from":"히바","to":"로마"}
 {"t":1798270256734,"type":"nation_rank","r":"Pfannkuchen23","na":["오스만제국"],"v":"군인","v2":"PVP, 군인"}
 {"t":1798270256734,"type":"title","r":"Pfannkuchen23","v":"","v2":""}
+{"t":1798270856812,"type":"nation_rank","r":"_Insideout","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
