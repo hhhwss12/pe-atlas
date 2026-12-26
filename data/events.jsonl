@@ -13933,3 +13933,9 @@
 {"t":1798267256697,"type":"nation_join","r":"lgykdh","na":["대한제국"],"to":"대한제국"}
 {"t":1798267256697,"type":"title","r":"Rm_Kaya","v":"&6&L카야&R","v2":""}
 {"t":1798267256697,"type":"resident_new","r":"runt_hama"}
+{"t":1798267856931,"type":"title","r":"BelArom","v":"","v2":"&b대두&f"}
+{"t":1798267856931,"type":"town_move","r":"lgykdh","tw":["코러산트","Maria"],"from":"코러산트","to":"Maria"}
+{"t":1798267856931,"type":"nation_rank","r":"Puuk9","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798267856931,"type":"nation_rank","r":"RIfmr112","na":["대한"],"v":"대신, PVP, 군인","v2":"대신, PVP"}
+{"t":1798267856931,"type":"nation_rank","r":"S_ALL","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798267856931,"type":"title","r":"S_ALL","v":"{AA0000}&l스올","v2":""}
