@@ -15171,3 +15171,12 @@
 {"t":1798367488023,"type":"resident_new","r":"Infamous_Bandit"}
 {"t":1798367488023,"type":"title","r":"korea_piemc","v":"","v2":"모리 나오히데 &1侯爵"}
 {"t":1798367488023,"type":"nation_rank","r":"xopetpl","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798368075876,"type":"resident_rename","from":"Bilifys","to":"infoy","r":"infoy"}
+{"t":1798368075876,"type":"title","r":"all4u0404","v":"&x&B&3&F&9&E&D&L&O제곱근&R","v2":"&l🚽"}
+{"t":1798368075876,"type":"town_join","r":"Infamous_Bandit","tw":["RIOT"],"to":"RIOT"}
+{"t":1798368075876,"type":"nation_join","r":"Infamous_Bandit","na":["대한제국"],"to":"대한제국"}
+{"t":1798368075876,"type":"town_join","r":"infoy","tw":["에소스"],"to":"에소스"}
+{"t":1798368075876,"type":"nation_join","r":"infoy","na":["동로마_제국"],"to":"동로마_제국"}
+{"t":1798368075876,"type":"title","r":"QuanMang","v":"&#078FFF&l내각총&#0984FD&l리대신&f&l&o","v2":"&9❀나카모리 아키나 &4伯爵"}
+{"t":1798368075876,"type":"town_leave","r":"TaeMini_S2","tw":["RIOT"],"from":"RIOT"}
+{"t":1798368075876,"type":"nation_leave","r":"TaeMini_S2","na":["대한제국"],"from":"대한제국"}
