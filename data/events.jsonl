@@ -15040,3 +15040,7 @@
 {"t":1798347656681,"type":"nation_join","r":"s1n_w0o","na":["Valkyria"],"to":"Valkyria"}
 {"t":1798347656681,"type":"title","r":"s1n_w0o","v":"&2 [군인] 신우","v2":""}
 {"t":1798348256231,"type":"resident_new","r":"S1ash_1","tw":["Wrigley"],"na":["North_American_Union"]}
+{"t":1798348866652,"type":"resident_rename","from":"chaeu1210","to":"cladio2474","r":"cladio2474"}
+{"t":1798348866652,"type":"town_rank","r":"ME_ppvpdrnls","tw":["마왕성"],"v":"부시장","v2":"사무관, 행정관, 부시장"}
+{"t":1798348866652,"type":"nation_rank","r":"mingming0103","na":["오세아니아"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798348866652,"type":"resident_new","r":"PixelForge_12"}
