@@ -15026,3 +15026,6 @@
 {"t":1798344450607,"type":"title","r":"xxxkmnyn","v":"&#8BC2FF&l김&#6891FF&l나&#8078FF&l윤","v2":"&#FF0000&l반포티 D-5"}
 {"t":1798344450607,"type":"title","r":"yasbrain","v":"&L&6연호","v2":"짭천재"}
 {"t":1798344450607,"type":"title","r":"yesbrain","v":"&6&l연호","v2":"&#FFBCE0&L갸&#FFFFFF&L루&#70DCFF&L남"}
+{"t":1798345858189,"type":"town_rank","r":"henry__2","tw":["Norilsk"],"v":"부시장","v2":""}
+{"t":1798345858189,"type":"town_move","r":"MA5O","tw":["피라미드","Dev_Island"],"from":"피라미드","to":"Dev_Island"}
+{"t":1798345858189,"type":"nation_move","r":"MA5O","na":["보물사냥꾼","Dev"],"from":"보물사냥꾼","to":"Dev"}
