@@ -15105,3 +15105,20 @@
 {"t":1798361456520,"type":"nation_rank","r":"KimKohli","na":["인도_제국"],"v":"군인, PVP, 부관, 대신","v2":"군인, PVP, 부관"}
 {"t":1798361456520,"type":"title","r":"KimKohli","v":"&#b4f3fb원로","v2":"ㅣ 콜리"}
 {"t":1798361456520,"type":"title","r":"SNOW_TONIGHT","v":"&#FF9852재무부","v2":"ㅣ 똥"}
+{"t":1798362056659,"type":"nation_enemy","na":["로마_제국","Soviet_Union"]}
+{"t":1798362056659,"type":"nation_enemy","na":["로마_제국","대한"]}
+{"t":1798362056659,"type":"nation_enemy","na":["로마_제국","몽골제국"]}
+{"t":1798362056659,"type":"nation_unenemy","na":["Soviets","로마_제국"]}
+{"t":1798362056659,"type":"nation_unenemy","na":["대한","아르카디아"]}
+{"t":1798362056659,"type":"title","r":"angkimoti123","v":"&#B6F6FF원로","v2":"ㅣ 앙기모띠"}
+{"t":1798362056659,"type":"title","r":"Dominicus0830","v":"&6&l도미","v2":""}
+{"t":1798362056659,"type":"title","r":"gimkodakji","v":"&#FCFFAF행정부 장관","v2":"ㅣ 코딱지"}
+{"t":1798362056659,"type":"title","r":"Goducksu","v":"","v2":"&a 고덕수"}
+{"t":1798362056659,"type":"title","r":"haneol1126","v":"&#BD0000:crown:","v2":"ㅣ 한얼"}
+{"t":1798362056659,"type":"title","r":"Heo0430","v":"&#FCFFAF국방부 장관","v2":"ㅣ 쉬는시간"}
+{"t":1798362056659,"type":"title","r":"Hinggu_","v":"&#FCFFAF재무부 장관","v2":"ㅣ 힝구"}
+{"t":1798362056659,"type":"title","r":"jyj0819","v":"&#FF9852뉴관부","v2":"ㅣ 제와제"}
+{"t":1798362056659,"type":"nation_rank","r":"KimKohli","na":["인도_제국"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부관, 대신"}
+{"t":1798362056659,"type":"title","r":"you_to7777","v":"&#FF8514찌끄레기","v2":"ㅣ 유토 :tomato:"}
+{"t":1798362056659,"type":"nation_rank","r":"_Ceylon_Tea_","na":["인도_제국"],"v":"PVP, 군인","v2":"PVP, 부관, 군인"}
+{"t":1798362056659,"type":"title","r":"_Ceylon_Tea_","v":"&a","v2":"ㅣ 아딥"}
