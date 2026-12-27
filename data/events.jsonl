@@ -15661,3 +15661,12 @@
 {"t":1798381288126,"type":"title","r":"kreeczz","v":"&6위인","v2":""}
 {"t":1798382456916,"type":"nation_rank","r":"DonQuijote_Sanch","na":["일본"],"v":"군인, 대신, PVP","v2":"군인, 대신"}
 {"t":1798382456916,"type":"title","r":"minimini_umini","v":"&3 민유민","v2":"핑구"}
+{"t":1798383056387,"type":"town_mayor","tw":["Magadan"],"from":"MF_Mango","to":"ice_cream_mania"}
+{"t":1798383056387,"type":"title","r":"Ac_Glich","v":"{FFFFFF}&l백작(伯爵)","v2":""}
+{"t":1798383056387,"type":"title","r":"AC_Tony091213","v":"{FFFFFF}&l백작(伯爵)","v2":""}
+{"t":1798383056387,"type":"title","r":"Cla_77","v":"{DCC4FF}&l자작(子爵)","v2":""}
+{"t":1798383056387,"type":"resident_new","r":"daeu1234"}
+{"t":1798383056387,"type":"title","r":"qpqpkr","v":"{DCC4FF}&l후작(侯爵)","v2":""}
+{"t":1798383056387,"type":"title","r":"sola_L","v":"{DCC4FF}&l자작(子爵)","v2":""}
+{"t":1798383056387,"type":"town_join","r":"TownyAPI","tw":["Dev_Island"],"to":"Dev_Island"}
+{"t":1798383056387,"type":"nation_join","r":"TownyAPI","na":["Dev"],"to":"Dev"}
