@@ -2,7 +2,7 @@
 "n":{
 "Affinity":[
 "Verity_6",
-"",
+"프린스오브_웨일스_대공국",
 "",
 "96bd4bee7d6a"
 ],
@@ -98,43 +98,43 @@
 ],
 "Persian_Empire":[
 "minimini_umini",
-"",
+"Victoria,대한제국,동로마_제국,인도_제국",
 "",
 "d74323ea5619"
 ],
 "Soviet_Union":[
 "HexWrx2",
-"Asgard,Iris,UK_Canada,UK_Reino_Bolivar,고독한_황제펭귄왕국,대영제국,동로마_제국,아르헨티나,파나마_공화국",
+"The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
 "Persian_Empire,Soviets,Victoria,대한제국,로마_제국,오세아니아,오스만제국,인도_제국",
 "ae1b36a20b97"
 ],
 "Soviets":[
 "RF_June",
-"The_Covenant,Victoria,러시아_제국,로마_제국,몽골제국,불가리아_차르국,인도_제국",
+"",
 "Soviet_Union,U.S.A,UK_Reino_Bolivar,대영제국,대한,아르텔_학장국",
 "2a06a645319d"
 ],
 "The_Covenant":[
 "Ludwig_H",
-"Soviets,Victoria,러시아_제국,로마_제국,몽골제국,불가리아_차르국,인도_제국",
+"Soviet_Union,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
 "Persian_Empire,대한제국,동로마_제국,오세아니아,오스만제국",
 "81ae37fdd700"
 ],
 "U.S.A":[
 "White_lyxxng",
-"",
+"Soviet_Union,The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
 "Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,인도_제국",
 "e4874e284a13"
 ],
 "UK_Canada":[
 "WFD_Leon_yumi",
-"Asgard,Iris,Soviet_Union,UK_Reino_Bolivar,고독한_황제펭귄왕국,대영제국,동로마_제국,아르헨티나,파나마_공화국",
+"Soviet_Union,The_Covenant,U.S.A,UK_Reino_Bolivar,대영제국,몽골제국",
 "Persian_Empire,Soviets,Victoria,대한제국,로마_제국,오세아니아,오스만제국,인도_제국",
 "a1f88ee3d666"
 ],
 "UK_Reino_Bolivar":[
 "inteca2020",
-"",
+"Soviet_Union,The_Covenant,U.S.A,UK_Canada,대영제국,몽골제국",
 "로마_제국,오스만제국",
 "df8c86c16508"
 ],
@@ -146,7 +146,7 @@
 ],
 "Victoria":[
 "alskapdiakd",
-"",
+"Persian_Empire,대한제국,동로마_제국,인도_제국",
 "",
 "5c85fe42fa08"
 ],
@@ -206,25 +206,25 @@
 ],
 "대영제국":[
 "LeoShossa",
-"Asgard,Iris,Soviet_Union,UK_Canada,UK_Reino_Bolivar,고독한_황제펭귄왕국,동로마_제국,아르헨티나,파나마_공화국",
+"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,몽골제국",
 "Persian_Empire,Soviets,Victoria,대한제국,로마_제국,오세아니아,오스만제국,인도_제국",
 "c953feb1c853"
 ],
 "대한":[
 "Aemeath_01",
-"",
+"아르텔_학장국",
 "Soviets,Victoria,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국",
 "762d17f962f1"
 ],
 "대한제국":[
 "_KIUU",
-"Affinity,Persian_Empire,대한,백록제국,아르텔_학장국,이스라엘,조정",
+"Persian_Empire,Victoria,동로마_제국,인도_제국",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,곰국,대영제국,몽골제국",
 "5ec1c4131584"
 ],
 "동로마_제국":[
 "Mgong0212",
-"",
+"Persian_Empire,Victoria,대한제국,인도_제국",
 "The_Covenant,U.S.A,대한,몽골제국",
 "a99b127a03ff"
 ],
@@ -236,13 +236,13 @@
 ],
 "러시아_제국":[
 "22ow",
-"Soviets,The_Covenant,Victoria,로마_제국,몽골제국,불가리아_차르국,인도_제국",
+"이스라엘",
 "",
 "c39ad94247ec"
 ],
 "로마_제국":[
 "RM_dugary",
-"",
+"오세아니아,오스만제국",
 "Soviet_Union,대영제국,대한",
 "944ed12b540c"
 ],
@@ -260,7 +260,7 @@
 ],
 "몽골제국":[
 "ME_hillgeem",
-"Soviets,The_Covenant,Victoria,러시아_제국,로마_제국,불가리아_차르국,인도_제국",
+"Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국",
 "Persian_Empire,대한제국,동로마_제국,오세아니아,오스만제국",
 "df3882613a9a"
 ],
@@ -302,7 +302,7 @@
 ],
 "사나이클럽":[
 "Lenkue",
-"U.S.A,만두찐빵대마왕국,아르카디아,에르디아_제국,오세아니아,오스만제국,일본",
+"",
 "",
 "6a8823d381d4"
 ],
@@ -332,7 +332,7 @@
 ],
 "아르텔_학장국":[
 "FT_IGLOO",
-"",
+"대한",
 "Victoria,동로마_제국,인도_제국",
 "8e56b5e69981"
 ],
@@ -344,7 +344,7 @@
 ],
 "에르디아_제국":[
 "EL_sann55",
-"U.S.A,만두찐빵대마왕국,사나이클럽,아르카디아,오세아니아,오스만제국,일본",
+"조정",
 "",
 "25a364e91244"
 ],
@@ -356,13 +356,13 @@
 ],
 "오세아니아":[
 "ZXNM1295",
-"",
+"로마_제국,오스만제국",
 "Soviet_Union,The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국",
 "da0ca448fc1c"
 ],
 "오스만제국":[
 "GamePlay1004",
-"U.S.A,만두찐빵대마왕국,사나이클럽,아르카디아,에르디아_제국,오세아니아,일본",
+"로마_제국,오세아니아",
 "Soviet_Union,The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국",
 "ad21c48ff01b"
 ],
@@ -380,13 +380,13 @@
 ],
 "이스라엘":[
 "Glo_T",
-"",
+"러시아_제국",
 "",
 "2ec9e780005f"
 ],
 "인도_제국":[
 "you_to7777",
-"Soviets,The_Covenant,Victoria,러시아_제국,로마_제국,몽골제국,불가리아_차르국",
+"Persian_Empire,Victoria,대한제국,동로마_제국",
 "",
 "e9808e6cb5e6"
 ],
@@ -404,7 +404,7 @@
 ],
 "조정":[
 "TC_song2009",
-"",
+"에르디아_제국",
 "",
 "b7f5e104ac76"
 ],
@@ -440,7 +440,7 @@
 ],
 "프린스오브_웨일스_대공국":[
 "Jay_Lyra",
-"",
+"Affinity",
 "",
 "70753fe03b7c"
 ],
@@ -15679,8 +15679,8 @@
 "일본",
 "부시장",
 "PVP, 대신, 군인, 지휘관, 보급관, 총리",
-"&#506DAC❃중의원&#4C55CD의장&f",
-"&#6A16CA❁시마즈 츠네나오 &4백작",
+"&#506DAC❁중의원&#4C55CD의장&f",
+"&#550DDC❀시마즈 츠네나오 &4伯爵",
 "f31243226595"
 ],
 "Akrnl0920":[
@@ -49932,7 +49932,7 @@
 "Hokkaido[北海道]",
 "일본",
 "부시장",
-"군인",
+"군인, 대신",
 "&#506DAC❁중의원&#4C55CD의원&f",
 "토키치 카토쿠",
 "fd3f1b7e2148"
@@ -123641,7 +123641,7 @@
 "MF_yata":[
 "Magadan",
 "아르텔_학장국",
-"사무관",
+"사무관, 행정관",
 "PVP, 군인",
 "",
 "야랄타",
@@ -134079,10 +134079,10 @@
 "a0c897469d3e"
 ],
 "Ms_wkftodrla1024":[
+"Norilsk",
+"Soviet_Union",
 "",
-"",
-"",
-"",
+"군인, PVP",
 "",
 "",
 "d7867f20988d"
@@ -231660,7 +231660,7 @@
 "클라우드베리",
 "동로마_제국",
 "",
-"PVP",
+"PVP, 군인",
 "",
 "",
 "5b14f521e076"
@@ -431844,11 +431844,11 @@
 "fc89bf0b527b"
 ],
 "websb128":[
-"사하라",
+"리비아",
 "로마_제국",
 "",
 "군인, PVP",
-"&6&l미줄&r",
+"",
 "",
 "a87b060ee668"
 ],
