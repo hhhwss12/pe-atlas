@@ -15185,3 +15185,7 @@
 {"t":1798368689687,"type":"town_move","r":"Infamous_Bandit","tw":["RIOT","Chile"],"from":"RIOT","to":"Chile"}
 {"t":1798368689687,"type":"nation_move","r":"Infamous_Bandit","na":["대한제국","UK_Reino_Bolivar"],"from":"대한제국","to":"UK_Reino_Bolivar"}
 {"t":1798368689687,"type":"title","r":"ksy11262","v":"&#FFFFFF&l호빵","v2":""}
+{"t":1798369286653,"type":"town_move","r":"cutecutesim","tw":["RIOT","Maria"],"from":"RIOT","to":"Maria"}
+{"t":1798369286653,"type":"town_rank","r":"MF_yata","tw":["Magadan"],"v":"사무관","v2":""}
+{"t":1798369286653,"type":"resident_new","r":"RinTsukasa"}
+{"t":1798369286653,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"PVP, 군인, 지휘관, 대신, 보급관","v2":"PVP, 군인, 지휘관, 대신"}
