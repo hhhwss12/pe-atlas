@@ -103,7 +103,7 @@ def worker() -> None:
             set_state(phase="done", error=f"예약 작업 '{TASK}' 을 실행하지 못했습니다. install-task.ps1 을 먼저 실행해 주세요.\n{out}")
             return
     # 이번 실행의 progress.json 이 나타날 때까지 기다린다.
-    t = time.time()
+    t = asked = time.time()
     while True:
         p = read_progress()
         if p and p.get("started", 0) >= mine:
@@ -111,6 +111,9 @@ def worker() -> None:
         if time.time() - t > 60:
             set_state(phase="done", error="1분이 지나도 수집이 시작되지 않았습니다. publish.log 를 확인해 주세요.")
             return
+        if time.time() - asked > 8:  # 앞 회차가 저장소를 정리하는 중이면 Windows 가 실행 요청을 무시한다
+            asked = time.time()
+            subprocess.run(["schtasks", "/run", "/tn", TASK], capture_output=True, creationflags=NO_WINDOW)
         time.sleep(0.5)
     set_state(phase="running")
     while True:

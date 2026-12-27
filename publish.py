@@ -8,6 +8,7 @@ PlanetEarth API 는 데이터센터 IP(GitHub Actions 등)의 요청을 막기 �
 2. 누적 기록(data/)을 main 브랜치에 커밋하고 올린다.
 3. site/ 를 gh-pages 브랜치에 커밋하고 올린다. GitHub Pages 는 이 브랜치를 공개한다.
    gh-pages 는 만들어 낸 결과물이라 최신 것만 있으면 되므로 매번 부모 없는 커밋 하나로 덮어쓴다.
+4. 하루에 한 번 지난 사이트 파일 같은 쓰지 않는 git 객체를 지운다(.git 이 끝없이 커지지 않게).
 """
 from __future__ import annotations
 
@@ -15,12 +16,18 @@ import datetime as dt
 import os
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "site"
 LOG = ROOT / "publish.log"
 PAGES_BRANCH = "gh-pages"
+PAGES_REFS = (f"refs/heads/{PAGES_BRANCH}", f"refs/remotes/origin/{PAGES_BRANCH}")
+PRIVATE_REF = "refs/remotes/origin/private"  # 관리자 파일을 통째로 암호화해 매번 덮어쓰는 브랜치
+PAGES_INDEX = ROOT / ".git" / "pages-index"  # site/ 전용 인덱스
+TIDY_STAMP = ROOT / ".git" / "pe-tidy-day"  # 마지막으로 저장소를 정리한 날
+RUN_LOCK = ROOT / ".git" / "pe-run.lock"
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0  # 예약 실행 때 콘솔 창이 뜨지 않게
 
 
@@ -66,7 +73,7 @@ def save_history(stamp: str) -> None:
 
 def publish_site(stamp: str) -> bool:
     # main 의 작업 폴더/인덱스와 섞이지 않게 site/ 전용 인덱스로 트리를 만든다.
-    env = dict(os.environ, GIT_INDEX_FILE=str(ROOT / ".git" / "pages-index"))
+    env = dict(os.environ, GIT_INDEX_FILE=str(PAGES_INDEX))
     git("--work-tree", str(SITE), "add", "-A", "--", ".", env=env)
     tree = git("--work-tree", str(SITE), "write-tree", env=env).stdout.strip()
 
@@ -78,14 +85,72 @@ def publish_site(stamp: str) -> bool:
     # 하루 수백 MB 씩 쌓이므로 매번 부모 없는 커밋 하나로 만든다. 여러 PC 가 번갈아 올리면 이 PC 의
     # gh-pages 가 GitHub 것보다 뒤처져 있을 수 있으므로 항상 덮어쓴다.
     commit = git("commit-tree", tree, "-m", f"site: {stamp}").stdout.strip()
-    git("update-ref", f"refs/heads/{PAGES_BRANCH}", commit)
+    git("update-ref", PAGES_REFS[0], commit)
     push(f"+{PAGES_BRANCH}:{PAGES_BRANCH}")
+    # reflog 가 지난 커밋을 붙잡고 있으면 정리해도 지워지지 않는다.
+    git("reflog", "expire", "--expire=now", "--expire-unreachable=now", *PAGES_REFS, check=False)
     return True
+
+
+def only_one():
+    """이 폴더에서 publish.py 가 이미 돌고 있으면 None. 파일 잠금이라 프로세스가 끝나면 저절로 풀린다."""
+    f = open(RUN_LOCK, "ab")
+    try:
+        if os.name == "nt":
+            import msvcrt
+            f.seek(0)
+            msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        f.close()
+        return None
+    return f
+
+
+def repo_mb() -> float:
+    return sum(f.stat().st_size for f in (ROOT / ".git" / "objects").rglob("*") if f.is_file()) / 1e6
+
+
+def tidy_repo() -> None:
+    """하루에 한 번 쓰지 않는 git 객체(지난 사이트 파일, 이틀 지난 관리자 백업)를 지운다.
+    실패해도 수집에는 영향이 없고, 다음 날 다시 한다. only_one() 으로 잠근 상태에서만 부를 것:
+    다른 수집이 막 만든 객체까지 지울 수 있다."""
+    today = dt.date.today().isoformat()
+    try:
+        if TIDY_STAMP.read_text(encoding="utf-8").strip() == today:
+            return
+    except OSError:
+        pass
+    try:
+        TIDY_STAMP.write_text(today, encoding="utf-8")  # 먼저 적어서 실패해도 10분마다 다시 하지 않게
+        before, started = repo_mb(), time.time()
+        git("reflog", "expire", "--expire=now", "--expire-unreachable=now", *PAGES_REFS, check=False)
+        # 관리자 파일은 잘못됐을 때 되돌릴 수 있게 이틀 치를 남긴다.
+        git("reflog", "expire", "--expire=2.days.ago", "--expire-unreachable=2.days.ago", PRIVATE_REF, check=False)
+        # 이 인덱스에만 있던 객체는 지워지므로 다음에 새로 만들게 한다(안 그러면 올리기가 계속 실패할 수 있다).
+        PAGES_INDEX.unlink(missing_ok=True)
+        # 기간을 두고 지우면(--prune=1.hour.ago) 아무것도 안 지워진다: 수집할 때마다 묶음 파일의 시각이
+        # 새로 바뀌어서 그 안의 옛 객체가 모두 방금 만든 것으로 보인다. 예약 작업은 9분이면 끊긴다.
+        r = subprocess.run(["git", "gc", "--quiet", "--prune=now"], cwd=ROOT, capture_output=True, text=True,
+                           encoding="utf-8", errors="replace", timeout=300, creationflags=NO_WINDOW)
+        took = time.time() - started
+        if r.returncode == 0:
+            log(f"저장소 정리 완료 ({took:.0f}초, {before:,.0f}MB → {repo_mb():,.0f}MB)")
+        else:
+            log(f"저장소 정리 실패 ({took:.0f}초): {(r.stderr or r.stdout).strip()[:200]}")
+    except Exception as e:
+        log(f"저장소 정리 실패: {e}")
 
 
 def main() -> int:
     os.chdir(ROOT)
     sys.path.insert(0, str(ROOT))
+    lock = only_one()  # 끝날 때까지 쥐고 있는다
+    if lock is None:
+        log("이미 수집이 돌고 있어 이번 실행은 건너뜁니다")
+        return 0
     import progress
 
     progress.start()
@@ -115,6 +180,7 @@ def main() -> int:
         msg = f"다른 PC({sync.remote_name(git, info, collect.admin_password())})가 {busy[1] // 60}분 {busy[1] % 60}초 전에 업데이트해서 이번에는 건너뛰었습니다. 사이트는 이미 최신입니다."
         log(msg)
         progress.finish(True, msg)
+        tidy_repo()
         return 0
     try:
         sync.restore(git, info, collect.admin_password(), log)
@@ -153,6 +219,7 @@ def main() -> int:
         return 1
     log("올리기 완료")
     progress.finish(True)
+    tidy_repo()
     return 0
 
 
