@@ -34,21 +34,26 @@ def _rows(text: str) -> list[dict]:
     return out
 
 
-def merge(remote_hist, remote_events, local_hist, local_events):
-    """(차트, 활동, 이 PC 가 더 최근인지) 를 돌려준다."""
-    remote_hist = sorted(remote_hist, key=lambda r: r["t"])
-    times = [r["t"] for r in remote_hist]
-    last = times[-1] if times else 0
+def union(remote_rows, local_rows):
+    """GitHub 쪽 줄에, 이 PC 에만 있는 시각의 줄을 더해 시각순으로 돌려준다."""
+    remote_rows = sorted(remote_rows, key=lambda r: r["t"])
+    times = [r["t"] for r in remote_rows]
 
     def near(t):
         i = bisect.bisect_left(times, t)
         return any(abs(times[j] - t) <= SAME_MS for j in (i - 1, i) if 0 <= j < len(times))
 
+    seen: set[int] = set()
+    extra = [r for r in local_rows if not near(r["t"]) and not (r["t"] in seen or seen.add(r["t"]))]
+    return sorted(remote_rows + extra, key=lambda r: r["t"])
+
+
+def merge(remote_hist, remote_events, local_hist, local_events):
+    """(차트, 활동, 이 PC 가 더 최근인지) 를 돌려준다."""
+    last = max((r["t"] for r in remote_hist), default=0)
     # 차트는 GitHub 에 빈 시간대도 채운다. 활동은 GitHub 마지막 수집 뒤의 것만 붙인다
     # (그 전의 빈 시간대는 상대 PC 가 다음 비교에서 이미 잡았으므로 붙이면 두 번 나온다).
-    seen: set[int] = set()
-    extra = [r for r in local_hist if not near(r["t"]) and not (r["t"] in seen or seen.add(r["t"]))]
-    hist = sorted(remote_hist + extra, key=lambda r: r["t"])
+    hist = union(remote_hist, local_hist)
     events = remote_events + [e for e in local_events if e["t"] > last + SAME_MS]
     newer = any(r["t"] > last + SAME_MS for r in local_hist)
     return hist, events, newer
@@ -86,6 +91,7 @@ def commit_data(git, message: str) -> bool:
 def rebuild(git, log) -> None:
     """GitHub 의 main 을 기준으로 다시 맞추고 이 PC 에만 있는 기록과 코드 커밋을 얹는다. 먼저 fetch 해 둘 것."""
     local_hist, local_events = _rows(_read(DATA / "history.jsonl")), _rows(_read(DATA / "events.jsonl"))
+    local_trends = _rows(_read(DATA / "trends.jsonl"))
     local_snap = _read(DATA / "snapshot.json")
     try:
         json.loads(local_snap)
@@ -93,6 +99,8 @@ def rebuild(git, log) -> None:
         local_snap = git("show", "refs/heads/main:data/snapshot.json", check=False).stdout
     show = lambda name: git("show", f"{MAIN}:data/{name}").stdout
     hist, events, newer = merge(_rows(show("history.jsonl")), _rows(show("events.jsonl")), local_hist, local_events)
+    # 마을·국가 추이(trends.py). 아직 GitHub 에 없을 수 있다.
+    trends = union(_rows(git("show", f"{MAIN}:data/trends.jsonl", check=False).stdout), local_trends)
 
     old = git("rev-parse", "HEAD").stdout.strip()
     git("update-ref", "refs/backup/pre-sync", old)
@@ -117,10 +125,12 @@ def rebuild(git, log) -> None:
             log(f"코드 커밋 {c[:9]} 은 맞지 않아 뺐습니다(refs/backup/pre-sync 에 남아 있음)")
     _write_rows(DATA / "history.jsonl", hist)
     _write_rows(DATA / "events.jsonl", events)
+    if trends:
+        _write_rows(DATA / "trends.jsonl", trends)
     if newer and local_snap:
         (DATA / "snapshot.json").write_text(local_snap, encoding="utf-8")
     commit_data(git, "data: 여러 PC 기록 합침")
-    log(f"누적 기록을 GitHub 과 다시 맞췄습니다(차트 {len(hist)}, 활동 {len(events)})")
+    log(f"누적 기록을 GitHub 과 다시 맞췄습니다(차트 {len(hist)}, 활동 {len(events)}, 추이 {len(trends)})")
 
 
 def pull(git, log) -> bool:

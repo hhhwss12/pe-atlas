@@ -66,6 +66,23 @@ def split_list(s) -> list[str]:
     return [x.strip() for x in str(s).split(",") if x.strip()]
 
 
+def dedupe(rows: list) -> tuple[list, int]:
+    """업스트림이 같은 마을·국가를 두 번 주는 일이 있다(같은 uuid 인데 한쪽 잔고만 0 등).
+    하나만 남기고(잔고가 큰 쪽) 몇 개를 뺐는지 돌려준다. 그대로 두면 개수·합계가 부풀고
+    뒤에 온 잔고 0 짜리가 남아 국고가 0 으로 보인다."""
+    best: dict[str, dict] = {}
+    for r in rows:
+        if not isinstance(r, dict):
+            continue
+        key = str(r.get("uuid") or "") or (r.get("name") or "").lower()
+        if not key:
+            continue
+        cur = best.get(key)
+        if cur is None or num(r.get("balance")) > num(cur.get("balance")):
+            best[key] = r
+    return list(best.values()), len(rows) - len(best)
+
+
 def upstream_get(path: str, etag: str | None = None, timeout: int = 90):
     """업스트림 GET. (status, payload, etag, retry_after) 를 돌려준다. status 0 은 네트워크 오류."""
     headers = {"User-Agent": USER_AGENT, "Accept": "application/json", "Accept-Encoding": "gzip"}
@@ -463,7 +480,9 @@ class Store:
             log(f"/online 실패({st}), 이전 접속자 목록 유지")
 
         t = now_ms()
-        towns, nations, residents = lists["town"], lists["nation"], lists["resident"]
+        (towns, dt), (nations, dn), (residents, dr) = (dedupe(lists[k]) for k in ("town", "nation", "resident"))
+        if dt or dn or dr:
+            log(f"중복 항목 정리: 마을 {dt}, 국가 {dn}, 주민 {dr}")
         snap = Snapshot(towns, nations, residents, self.online, t)
         cur = compact_snapshot(towns, nations, residents)
 

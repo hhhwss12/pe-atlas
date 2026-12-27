@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import base64
+import datetime as dt
 import hashlib
 import hmac
 import json
@@ -27,6 +28,7 @@ import progress
 import renames as rn
 import spend
 import strategic
+import trends
 from core import Snapshot, log, num, split_list
 
 ROOT = Path(__file__).resolve().parent
@@ -199,7 +201,7 @@ def index_events(events: list[dict]):
     return by_r, by_t, by_n
 
 
-def town_detail(s: Snapshot, t: dict, events: list) -> dict:
+def town_detail(s: Snapshot, t: dict, events: list, trend: list | None = None) -> dict:
     key = t["name"].lower()
     members = s.town_members.get(key, [])
     nation = s.nations.get((t.get("nation") or "").lower())
@@ -216,10 +218,11 @@ def town_detail(s: Snapshot, t: dict, events: list) -> dict:
         "trusted": [s.uuid_to_name.get(x, x) for x in split_list(t.get("trustedResidents"))],
         "outlaws": [s.uuid_to_name.get(x, x) for x in split_list(t.get("outlaws"))],
         "events": events,
+        "trend": trend or [],  # [[t, 주민, 금고, 클레임], ...]
     }
 
 
-def nation_detail(s: Snapshot, n: dict, events: list) -> dict:
+def nation_detail(s: Snapshot, n: dict, events: list, trend: list | None = None) -> dict:
     key = n["name"].lower()
     towns = sorted(s.nation_towns.get(key, []), key=lambda t: -int(t.get("memberCount") or 0))
     members = [r for t in towns for r in s.town_members.get(t["name"].lower(), [])]
@@ -236,6 +239,7 @@ def nation_detail(s: Snapshot, n: dict, events: list) -> dict:
         "allies": split_list(n.get("allies")),
         "enemies": split_list(n.get("enemies")),
         "events": events,
+        "trend": trend or [],  # [[t, 주민, 국고, 클레임, 마을 수], ...]
     }
 
 
@@ -413,7 +417,37 @@ def resident_detail(s: Snapshot, r: dict, events: list) -> dict:
     }
 
 
-def online_payload(s: Snapshot) -> dict:
+def online_stats(history: list[dict], now: int) -> dict:
+    """최근 4주 접속자 수를 요일(월=0)·시각(한국 시간)별로 평균 내고, 최근 24시간/7일 최고 접속을 찾는다."""
+    kst = dt.timezone(dt.timedelta(hours=9))
+    sums = [[0.0] * 24 for _ in range(7)]
+    cnt = [[0] * 24 for _ in range(7)]
+    first, peak24, peak7 = None, None, None
+    for h in history:
+        t, v = h.get("t") or 0, h.get("online")
+        if v is None or t < now - 28 * DAY:
+            continue
+        first = t if first is None else min(first, t)
+        d = dt.datetime.fromtimestamp(t / 1000, kst)
+        sums[d.weekday()][d.hour] += v
+        cnt[d.weekday()][d.hour] += 1
+        if t >= now - 7 * DAY and (peak7 is None or v > peak7[1]):
+            peak7 = [t, v]
+        if t >= now - DAY and (peak24 is None or v > peak24[1]):
+            peak24 = [t, v]
+    avg = [[round(sums[w][h] / cnt[w][h], 1) if cnt[w][h] else None for h in range(24)] for w in range(7)]
+    return {"heat": {"since": first, "avg": avg}, "peak24h": peak24, "peak7d": peak7}
+
+
+def with_now(points: list | None, cur: list) -> list:
+    """추이 기록 끝에 이번 수집 값을 붙인다(한 시간에 한 번만 기록하므로)."""
+    pts = list(points or [])
+    if not pts or pts[-1][0] != cur[0]:
+        pts.append(cur)
+    return pts
+
+
+def online_payload(s: Snapshot, history: list[dict] | None = None) -> dict:
     players = []
     for name in s.online:
         r = s.residents.get(name.lower())
@@ -427,6 +461,7 @@ def online_payload(s: Snapshot) -> dict:
         "players": players,
         "byNation": sorted(([k, v] for k, v in by_nation.items()), key=lambda kv: -kv[1]),
         "fetchedAt": s.fetched_at,
+        **online_stats(history or [], s.fetched_at),
     }
 
 
@@ -457,9 +492,32 @@ def build_site(store: core.Store) -> None:
         write(d / f"history-{rng}.json", {"range": rng, "points": store.history_points(rng)})
     write(d / "events.json", {"events": list(reversed(store.events[-EVENTS_RECENT:]))})
     write(d / "rank-residents.json", {"items": [s.res_brief(r) for r in s.res_by_balance[:RES_RANK_TOP]]})
-    write(d / "towns.json", {"rows": [s.town_row(t) for t in s.towns.values()]})
-    write(d / "nations.json", {"rows": [s.nation_row(n) for n in s.nations.values()]})
-    write(d / "online.json", online_payload(s))
+
+    # 마을·국가 규모 추이. 실패해도 사이트는 만든다.
+    trend_rows: list[dict] = []
+    try:
+        trend_rows = trends.record(s)
+    except Exception as e:
+        log(f"추이 기록 실패: {e!r}")
+    n_series, t_series = trends.series(trend_rows)
+    since = trend_rows[0]["t"] if trend_rows else s.fetched_at
+    t_trend: dict[str, list] = {}
+    for key, t in s.towns.items():
+        cur = [s.fetched_at, int(t.get("memberCount") or 0), round(num(t.get("balance"))), int(t.get("claimSize") or 0)]
+        t_trend[key] = with_now(t_series.get(rn.sid(t.get("uuid"))), cur)
+    n_trend: dict[str, list] = {}
+    for key, n in s.nations.items():
+        st = s.nation_stats[key]
+        cur = [s.fetched_at, int(n.get("memberCount") or 0), round(num(n.get("balance"))), st["claims"], st["towns"]]
+        n_trend[key] = with_now(n_series.get(rn.sid(n.get("uuid"))), cur)
+
+    write(d / "towns.json", {"trendSince": since, "rows": [
+        {**s.town_row(t), "chg": trends.change(t_trend[k], s.fetched_at)} for k, t in s.towns.items()]})
+    write(d / "nations.json", {"trendSince": since, "rows": [
+        {**s.nation_row(n), "chg": trends.change(n_trend[k], s.fetched_at),
+         "allies": split_list(n.get("allies")), "enemies": split_list(n.get("enemies"))}
+        for k, n in s.nations.items()]})
+    write(d / "online.json", online_payload(s, store.history))
     by_r, by_t, by_n = index_events(store.events)
 
     # 관리자 페이지: 동맹체 현황. 비밀번호가 없으면 만들지 않는다.
@@ -508,8 +566,8 @@ def build_site(store: core.Store) -> None:
     })
 
     groups = {
-        "t": (s.towns, lambda o: town_detail(s, o, by_t.get(o["name"], []))),
-        "n": (s.nations, lambda o: nation_detail(s, o, by_n.get(o["name"], []))),
+        "t": (s.towns, lambda o: town_detail(s, o, by_t.get(o["name"], []), t_trend.get(o["name"].lower()))),
+        "n": (s.nations, lambda o: nation_detail(s, o, by_n.get(o["name"], []), n_trend.get(o["name"].lower()))),
         "r": (s.residents, lambda o: resident_detail(s, o, by_r.get(o["name"], []))),
     }
     for kind, (mapping, build) in groups.items():

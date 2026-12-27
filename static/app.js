@@ -2,7 +2,7 @@
 
 /* =========================================================================
    PE Atlas — 프론트엔드 (프레임워크 없이 동작하는 SPA)
-   데이터는 모두 같은 서버의 /api/* 에서 받습니다.
+   데이터는 수집 PC 가 10분마다 만들어 올리는 정적 JSON(data/*.json)을 읽습니다.
    ========================================================================= */
 
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -167,13 +167,17 @@ async function detail(kind, name) {
   return d;
 }
 
+// 증감(chg)은 collect.py 가 마을·국가 추이로 계산한 최근 7일 변화. 기록이 하루치도 없으면 없다.
+const growBy = (i) => (r) => (r.chg?.d[i] == null ? 1e18 : -r.chg.d[i]); // 모르면 맨 뒤로
 const TOWN_SORTS = {
   balance: (r) => -r.balance, members: (r) => -r.members, claims: (r) => -r.claims,
   assets: (r) => -r.assets, online: (r) => -r.online, age: (r) => r.registered || 1e18,
+  grow: growBy(0), gain: growBy(1),
 };
 const NATION_SORTS = {
   balance: (r) => -r.balance, members: (r) => -r.members, towns: (r) => -r.towns,
   claims: (r) => -r.claims, assets: (r) => -r.assets, age: (r) => r.registered || 1e18,
+  grow: growBy(0), gain: growBy(1),
 };
 const sortRows = (rows, fn) => rows.slice().sort((a, b) => fn(a) - fn(b));
 
@@ -298,18 +302,23 @@ async function api(path) {
     case 'events': {
       const all = (await getJSON('events.json')).events;
       const types = (q.get('types') || '').split(',').filter(Boolean);
-      const list = types.length ? all.filter((e) => types.includes(e.type)) : all;
+      const name = (q.get('q') || '').trim().toLowerCase();
+      let list = types.length ? all.filter((e) => types.includes(e.type)) : all;
+      if (name) list = list.filter((e) => eventNames(e).some((n) => n.toLowerCase().includes(name)));
       const off = num0('offset', 0), lim = num0('limit', 30);
-      return { events: list.slice(off, off + lim) };
+      return { events: list.slice(off, off + lim), total: list.length, all: all.length };
     }
     case 'rankings': {
       const kind = q.get('kind'), sort = q.get('sort') || 'balance';
       const off = num0('offset', 0), lim = num0('limit', 50);
-      let rows;
-      if (kind === 'town') rows = sortRows((await getJSON('towns.json')).rows, TOWN_SORTS[sort] || TOWN_SORTS.balance);
-      else if (kind === 'nation') rows = sortRows((await getJSON('nations.json')).rows, NATION_SORTS[sort] || NATION_SORTS.balance);
-      else rows = (await getJSON('rank-residents.json')).items;
-      return { total: rows.length, items: rows.slice(off, off + lim) };
+      let rows, hasChg = false;
+      if (kind === 'town' || kind === 'nation') {
+        const all = (await getJSON(kind === 'town' ? 'towns.json' : 'nations.json')).rows;
+        const sorts = kind === 'town' ? TOWN_SORTS : NATION_SORTS;
+        hasChg = all.some((r) => r.chg);
+        rows = sortRows(all, sorts[sort] || sorts.balance);
+      } else rows = (await getJSON('rank-residents.json')).items;
+      return { total: rows.length, items: rows.slice(off, off + lim), hasChg };
     }
     case 'online':
       return getJSON('online.json');
@@ -395,9 +404,29 @@ function eventRow(e) {
 
 function eventList(events, emptyMsg) {
   if (!events || !events.length) {
-    return `<div class="empty">${emptyMsg || '아직 기록된 활동이 없습니다.<br><span class="muted">트래커가 5분마다 데이터를 비교해 변화를 기록합니다.</span>'}</div>`;
+    return `<div class="empty">${emptyMsg || `아직 기록된 활동이 없습니다.<br><span class="muted">${intervalMin()}분마다 데이터를 비교해 변화를 기록합니다.</span>`}</div>`;
   }
   return `<div class="ev-list">${events.map(eventRow).join('')}</div>`;
+}
+
+/* 활동에 나오는 주민·마을·국가 이름(이름 검색용). 칭호 같은 값은 뺀다. */
+const eventNames = (e) => [e.r, e.from, e.to, ...(e.tw || []), ...(e.na || [])].filter((x) => typeof x === 'string' && x);
+
+const dayKey = (ms) => { const d = new Date(ms); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); };
+function dayLabel(ms) {
+  const k = dayKey(ms), now = Date.now();
+  const base = new Date(ms).toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', weekday: 'short' });
+  return k === dayKey(now) ? `오늘 · ${base}` : k === dayKey(now - 86400000) ? `어제 · ${base}` : base;
+}
+/* 날짜가 바뀔 때마다 머리줄을 넣는다. prevKey 는 앞서 그린 마지막 활동의 날짜(더 보기로 이어 붙일 때). */
+function eventRowsByDay(events, prevKey = null) {
+  let html = '', key = prevKey;
+  for (const e of events) {
+    const k = dayKey(e.t);
+    if (k !== key) { html += `<div class="ev-day">${esc(dayLabel(e.t))}</div>`; key = k; }
+    html += eventRow(e);
+  }
+  return { html, key };
 }
 
 /* 최근 7일 가입/탈퇴 막대 그래프 */
@@ -441,23 +470,28 @@ function flowChart(events, isJoin, isLeave) {
 const SERIES = {
   total: { label: '서버 총 현금', color: '#8b6dff', fmt: short, full: gold },
   res: { label: '주민 보유 현금', color: '#3ec6ff', fmt: short, full: gold },
-  online: { label: '접속자 수', color: '#34d399', fmt: (v) => int(v), full: (v) => int(v) + '명' },
-  residents: { label: '주민 수', color: '#fbbf24', fmt: short, full: (v) => int(v) + '명' },
+  online: { label: '접속자 수', color: '#34d399', int: true, fmt: (v) => int(v), full: (v) => int(v) + '명' },
+  residents: { label: '주민 수', color: '#fbbf24', int: true, fmt: (v) => int(v), full: (v) => int(v) + '명' },
 };
 
-function chartCard() {
-  return `<section class="card chart-card" id="econ">
+const SERVER_RANGES = [['24h', '24시간'], ['7d', '7일'], ['30d', '30일'], ['1y', '1년']];
+const RANGE_MS = { '24h': 864e5, '7d': 7 * 864e5, '30d': 30 * 864e5, '1y': 365 * 864e5 };
+
+/* 기간·지표 버튼이 달린 선 차트 카드. ranges: [[키, 이름]], series: {키: {label, color, fmt, full}} */
+function chartCard(id, title, sub, ranges, series, extra = '') {
+  return `<section class="card chart-card" id="${id}">
     <div class="card-head">
-      <div><h2 class="card-title">서버 경제 차트</h2><div class="card-sub">차트 영역을 드래그하면 확대, 더블클릭하면 원래대로 돌아갑니다.</div></div>
+      <div><h2 class="card-title">${title}</h2><div class="card-sub">${sub}</div></div>
       <div class="chart-tools">
         <div class="seg" role="group" aria-label="기간">
-          <button data-range="24h" class="on">24시간</button><button data-range="7d">7일</button><button data-range="30d">30일</button><button data-range="1y">1년</button>
+          ${ranges.map(([k, l], i) => `<button data-range="${k}" class="${i ? '' : 'on'}">${l}</button>`).join('')}
         </div>
         <div class="seg" role="group" aria-label="지표">
-          ${Object.entries(SERIES).map(([k, s], i) => `<button data-series="${k}" class="${i ? '' : 'on'}">${s.label}</button>`).join('')}
+          ${Object.entries(series).map(([k, s], i) => `<button data-series="${k}" class="${i ? '' : 'on'}">${s.label}</button>`).join('')}
         </div>
       </div>
     </div>
+    ${extra}
     <div class="chart-box"></div>
   </section>`;
 }
@@ -465,10 +499,20 @@ function chartCard() {
 let cleanups = [];
 function onCleanup(fn) { cleanups.push(fn); }
 
-function mountChart(root, intervalMin) {
+/* 1·2·5 단위로 떨어지는 세로축 눈금 간격. 사람 수처럼 정수인 지표는 1 보다 잘게 나누지 않는다. */
+function niceStep(raw, integer) {
+  const p = 10 ** Math.floor(Math.log10(raw));
+  const f = raw / p;
+  const step = (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p;
+  return integer ? Math.max(1, Math.round(step)) : step;
+}
+
+/* cfg: { series, load: async (기간 키) => [{t, 지표...}], note: 기록이 부족할 때 덧붙일 설명 } */
+function mountLineChart(root, cfg) {
   const box = $('.chart-box', root);
   const tip = $('#chart-tip');
-  let range = '24h', series = 'total', data = [], zoom = null, seq = 0, loading = true;
+  let range = $('[data-range].on', root)?.dataset.range, series = Object.keys(cfg.series)[0];
+  let data = [], zoom = null, seq = 0, loading = true;
 
   const setOn = (attr, btn) => $$(`[${attr}]`, root).forEach((b) => b.classList.toggle('on', b === btn));
   $$('[data-range]', root).forEach((b) => (b.onclick = () => { range = b.dataset.range; setOn('data-range', b); load(); }));
@@ -478,13 +522,14 @@ function mountChart(root, intervalMin) {
     const my = ++seq;
     loading = true;
     box.innerHTML = '<div class="chart-empty"><div class="loader"></div></div>';
+    let pts = [];
     try {
-      const d = await api('history?range=' + range);
-      if (my !== seq) return;
-      data = d.points || [];
+      pts = await cfg.load(range);
     } catch {
-      data = [];
+      pts = [];
     }
+    if (my !== seq) return;
+    data = pts || [];
     zoom = null;
     loading = false;
     draw();
@@ -500,13 +545,13 @@ function mountChart(root, intervalMin) {
 
   function draw() {
     tip.hidden = true;
-    const s = SERIES[series];
+    const s = cfg.series[series];
     let pts = data.filter((p) => p[series] != null);
     if (zoom) pts = pts.filter((p) => p.t >= zoom[0] && p.t <= zoom[1]);
     if (pts.length < 2) {
       box.innerHTML = `<div class="chart-empty"><div>
         ${zoom ? '이 구간에는 데이터가 부족합니다.' : '아직 차트에 그릴 기록이 부족합니다.'}<br>
-        <span class="muted">트래커가 ${intervalMin}분마다 한 포인트씩 기록합니다. 두 번째 기록부터 선이 그려집니다.</span>
+        <span class="muted">${cfg.note || ''}</span>
         ${zoom ? '<br><button class="btn" data-reset style="margin-top:10px">확대 초기화</button>' : ''}
       </div></div>`;
       const rb = $('[data-reset]', box);
@@ -521,15 +566,15 @@ function mountChart(root, intervalMin) {
     let v0 = Math.min(...vals), v1 = Math.max(...vals);
     if (v0 === v1) { const d = Math.abs(v0) * 0.01 || 1; v0 -= d; v1 += d; }
     const pad = (v1 - v0) * 0.08;
-    v0 -= pad; v1 += pad;
-    if (series !== 'total' && series !== 'res') v0 = Math.max(0, v0);
+    v0 = Math.max(0, v0 - pad); // 모든 지표가 0 이상
+    v1 += pad;
     const iw = W - m.l - m.r, ih = H - m.t - m.b;
     const X = (t) => m.l + ((t - t0) / (t1 - t0)) * iw;
     const Y = (v) => m.t + (1 - (v - v0) / (v1 - v0)) * ih;
 
     let axis = '';
-    for (let i = 0; i <= 4; i++) {
-      const v = v0 + ((v1 - v0) * i) / 4;
+    const step = niceStep((v1 - v0) / 4, s.int);
+    for (let v = Math.ceil(v0 / step) * step; v <= v1 + step * 1e-6; v += step) {
       const y = Y(v).toFixed(1);
       axis += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}"/><text x="${m.l - 8}" y="${+y + 4}" text-anchor="end">${s.fmt(v)}</text>`;
     }
@@ -541,13 +586,14 @@ function mountChart(root, intervalMin) {
     }
     const line = pts.map((p, i) => `${i ? 'L' : 'M'}${X(p.t).toFixed(1)},${Y(p[series]).toFixed(1)}`).join('');
     const area = `${line}L${X(t1).toFixed(1)},${m.t + ih}L${X(t0).toFixed(1)},${m.t + ih}Z`;
+    const gid = `fill-${root.id || 'chart'}`;
 
     box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${s.label} 추이">
-      <defs><linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1">
+      <defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="${s.color}" stop-opacity=".32"/><stop offset="1" stop-color="${s.color}" stop-opacity="0"/>
       </linearGradient></defs>
       <g class="axis">${axis}</g>
-      <path d="${area}" fill="url(#chart-fill)"/>
+      <path d="${area}" fill="url(#${gid})"/>
       <path d="${line}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <line class="xh" y1="${m.t}" y2="${m.t + ih}" stroke="#55556a" stroke-dasharray="3 3" visibility="hidden"/>
       <circle class="pt" r="4.5" fill="${s.color}" stroke="#050713" stroke-width="2" visibility="hidden"/>
@@ -616,15 +662,98 @@ function mountChart(root, intervalMin) {
   load();
 }
 
+/* 서버 경제 차트(대시보드) */
+function mountChart(root) {
+  mountLineChart(root, {
+    series: SERIES,
+    load: (r) => api('history?range=' + r).then((d) => d.points || []),
+    note: `${intervalMin()}분마다 한 포인트씩 기록합니다. 두 번째 기록부터 선이 그려집니다.`,
+  });
+}
+
+/* 마을·국가 성장 추이. collect.py 의 trends.py 가 한 시간마다 남긴 [[t, 주민, 금고, 클레임(, 마을 수)], ...] */
+const TREND_RANGES = [['7d', '7일'], ['30d', '30일'], ['all', '전체']];
+const countFmt = (unit) => ({ int: true, fmt: (v) => int(v), full: (v) => int(v) + unit });
+const TREND_SERIES = {
+  nation: {
+    members: { label: '주민 수', color: '#fbbf24', ...countFmt('명') },
+    balance: { label: '국고', color: '#8b6dff', fmt: short, full: gold },
+    claims: { label: '클레임', color: '#34d399', ...countFmt(' 청크') },
+    towns: { label: '마을 수', color: '#3ec6ff', ...countFmt('개') },
+  },
+  town: {
+    members: { label: '주민 수', color: '#fbbf24', ...countFmt('명') },
+    balance: { label: '금고', color: '#8b6dff', fmt: short, full: gold },
+    claims: { label: '클레임', color: '#34d399', ...countFmt(' 청크') },
+  },
+};
+function trendPoints(raw, kind) {
+  const keys = Object.keys(TREND_SERIES[kind]);
+  return (raw || []).map((p) => {
+    const o = { t: p[0] };
+    keys.forEach((k, i) => (o[k] = p[i + 1]));
+    return o;
+  });
+}
+/* 최근 7일(기록이 짧으면 처음부터)의 변화. 하루치 기록도 없으면 null. */
+function trendChange(pts) {
+  if (pts.length < 2) return null;
+  const last = pts[pts.length - 1];
+  const from = pts.find((p) => p.t >= last.t - 7 * 864e5) || pts[0];
+  if (last.t - from.t < 23 * 3600e3) return null;
+  const d = {};
+  for (const k of Object.keys(last)) {
+    if (k === 't') continue;
+    // 그때 값을 모르면 하루 반 안의 다음 값을 쓴다(trends.py 의 change 와 같은 규칙)
+    const b = pts.find((p) => p.t >= from.t && p[k] != null);
+    d[k] = last[k] != null && b && b.t - from.t <= 36 * 3600e3 && last.t - b.t >= 23 * 3600e3 ? last[k] - b[k] : null;
+  }
+  return { days: Math.round((last.t - from.t) / 864e5), d };
+}
+const signed = (v, fmt = int) => (v > 0 ? '+' : v < 0 ? '-' : '±') + fmt(Math.abs(v));
+const deltaSpan = (v, fmt = int) => (v == null ? '<span class="muted">-</span>' : `<span class="delta ${v > 0 ? 'up' : v < 0 ? 'down' : 'flat'}">${signed(v, fmt)}</span>`);
+
+function trendCard(kind, raw) {
+  const pts = trendPoints(raw, kind);
+  const series = TREND_SERIES[kind];
+  const chg = trendChange(pts);
+  const chips = chg
+    ? `<div class="trend-chg"><span class="muted">최근 ${chg.days}일</span>${Object.entries(series)
+      .map(([k, s]) => `<span>${s.label} ${deltaSpan(chg.d[k], k === 'balance' ? short : int)}</span>`).join('')}</div>`
+    : '';
+  const since = pts.length > 1 ? `${fullDate(pts[0].t)}부터 · ` : '';
+  return chartCard('trend', kind === 'nation' ? '국가 성장 추이' : '마을 성장 추이', `${since}한 시간마다 기록합니다`, TREND_RANGES, series, chips);
+}
+function mountTrend(kind, raw) {
+  const root = $('#trend');
+  if (!root) return;
+  const pts = trendPoints(raw, kind);
+  mountLineChart(root, {
+    series: TREND_SERIES[kind],
+    load: async (r) => (RANGE_MS[r] ? pts.filter((p) => p.t >= Date.now() - RANGE_MS[r]) : pts),
+    note: '추이는 한 시간마다 기록합니다. 기록이 쌓이면 선이 그려집니다.',
+  });
+}
+
 /* ---------------------------------------------------------------- 공통 조각 */
 
-function stat(icon, label, value, title, sub) {
+function stat(icon, label, value, title, sub, delta = '') {
   return `<div class="stat">
     <div class="stat-label"><span aria-hidden="true">${icon}</span>${label}</div>
     <div class="stat-value num" title="${esc(title || '')}">${value}</div>
+    ${delta}
     ${sub ? `<div class="stat-sub">${sub}</div>` : ''}
   </div>`;
 }
+/* 지표 카드 아래 '▲ 123명 24시간' 같은 변화 줄. base 를 주면 백분율도 붙인다. */
+function statDelta(v, fmt, label, base) {
+  if (v == null) return '';
+  const cls = v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
+  const pct = base ? ` (${v < 0 ? '-' : '+'}${Math.abs((v / base) * 100).toFixed(2)}%)` : '';
+  const txt = v ? `${v > 0 ? '▲' : '▼'} ${fmt(Math.abs(v))}${pct}` : '변화 없음';
+  return `<div class="stat-delta"><span class="delta ${cls}">${txt}</span><span class="muted">${label}</span></div>`;
+}
+const intervalMin = () => Math.round((statusCache?.interval || 600) / 60);
 function fact(k, v) {
   return `<div><div class="fact-k">${k}</div><div class="fact-v">${v}</div></div>`;
 }
@@ -640,9 +769,6 @@ function rankRows(items, nameFn, valFn) {
     .map((it, i) => `<div class="rank-row"><span class="rank-no${i < 3 ? ' top' : ''}">${i + 1}</span>${nameFn(it)}<span class="rank-val">${valFn(it)}</span></div>`)
     .join('')}</div>`;
 }
-// 정적 사이트라 '새로고침(실시간 조회)' 기능은 없다. 페이지 코드는 그대로 두고 빈 값으로 둔다.
-const refreshBtn = () => '';
-function wireRefresh() {}
 
 function wireFilter(inputSel, itemSel) {
   const input = $(inputSel);
@@ -658,14 +784,22 @@ function wireFilter(inputSel, itemSel) {
 let statusCache = null;
 
 async function pageDashboard() {
-  const [s, ev, rich, towns, nations] = await Promise.all([
+  const [s, ev, rich, towns, nations, h24] = await Promise.all([
     api('summary'),
     api('events?limit=20'),
     api('rankings?kind=resident&limit=10'),
     api('rankings?kind=town&sort=members&limit=10'),
     api('rankings?kind=nation&sort=members&limit=8'),
+    api('history?range=24h').catch(() => ({ points: [] })),
   ]);
-  const interval = Math.round((statusCache?.interval || 300) / 60);
+  const interval = intervalMin();
+  // 최근 24시간 변화와 최고 접속(기록이 6시간도 안 되면 변화는 보이지 않는다)
+  const pts = h24.points || [];
+  const first = pts[0], last = pts[pts.length - 1];
+  const span = first && last ? last.t - first.t : 0;
+  const d24 = (k) => (span > 6 * 3600e3 && first[k] != null && last[k] != null ? last[k] - first[k] : null);
+  const spanLabel = span > 20 * 3600e3 ? '24시간' : `${Math.round(span / 3600e3)}시간`;
+  const peak = pts.reduce((m, p) => (p.online != null && (!m || p.online > m.online) ? p : m), null);
   const html = `
   <section class="hero">
     <div class="hero-kicker">PlanetEarth 서버 지도책</div>
@@ -675,10 +809,13 @@ async function pageDashboard() {
 
   <div class="section-label">서버 현황</div>
   <div class="grid g4">
-    ${stat('👤', '플레이어', short(s.residents), int(s.residents) + '명', `<span class="dot on"></span> 현재 접속 <b>${int(s.online)}</b>명`)}
+    ${stat('👤', '플레이어', short(s.residents), int(s.residents) + '명',
+      `<span class="dot on"></span> 현재 접속 <b>${int(s.online)}</b>명${peak ? ` · 최고 <span title="${esc(fullDate(peak.t))}">${int(peak.online)}</span>명` : ''}`,
+      statDelta(d24('residents'), (v) => int(v) + '명', spanLabel))}
     ${stat('🏘️', '마을', int(s.towns), int(s.towns) + '개', `무소속 주민 ${short(s.townless)}명`)}
     ${stat('🏛️', '국가', int(s.nations), int(s.nations) + '개', `총 클레임 ${int(s.claims)} 청크`)}
-    ${stat('💰', '서버 총 현금', short(s.totalCash), gold(s.totalCash), `주민 ${short(s.residentCash)} · 마을 ${short(s.townCash)} · 국가 ${short(s.nationCash)}`)}
+    ${stat('💰', '서버 총 현금', short(s.totalCash), gold(s.totalCash), `주민 ${short(s.residentCash)} · 마을 ${short(s.townCash)} · 국가 ${short(s.nationCash)}`,
+      statDelta(d24('total'), short, spanLabel, first?.total))}
   </div>
 
   <div class="section-label">주민 경제 지표 (개인 기준)</div>
@@ -688,7 +825,7 @@ async function pageDashboard() {
     ${stat('📈', '최대 잔고', short(s.maxBalance), gold(s.maxBalance), s.richest ? `1위 ${lr(s.richest)}` : '')}
   </div>
 
-  ${chartCard()}
+  ${chartCard('econ', '서버 경제 차트', '차트 영역을 드래그하면 확대, 더블클릭하면 원래대로 돌아갑니다.', SERVER_RANGES, SERIES)}
 
   <div class="split">
     <section class="card">
@@ -713,57 +850,66 @@ async function pageDashboard() {
       </section>
     </div>
   </div>`;
-  return { html, title: '대시보드', mount: () => mountChart($('#econ'), interval) };
+  return { html, title: '대시보드', mount: () => mountChart($('#econ')) };
 }
 
 /* ---------------------------------------------------------------- 페이지: 순위 */
 
 const RANK_KINDS = {
   resident: { label: '주민', sorts: { balance: '잔고' } },
-  town: { label: '마을', sorts: { balance: '금고', assets: '총 자산', members: '주민 수', online: '접속 중', claims: '클레임', age: '오래된 순' } },
-  nation: { label: '국가', sorts: { balance: '국고', assets: '총 자산', members: '주민 수', towns: '마을 수', claims: '클레임', age: '오래된 순' } },
+  town: { label: '마을', sorts: { balance: '금고', assets: '총 자산', members: '주민 수', online: '접속 중', claims: '클레임', age: '오래된 순', grow: '주민 증가', gain: '금고 증가' } },
+  nation: { label: '국가', sorts: { balance: '국고', assets: '총 자산', members: '주민 수', towns: '마을 수', claims: '클레임', age: '오래된 순', grow: '주민 증가', gain: '국고 증가' } },
 };
+const GROW_SORTS = ['grow', 'gain'];
 const PAGE = 50;
 
 async function pageRankings() {
   const p = currentRoute().query;
   const kind = RANK_KINDS[p.get('kind')] ? p.get('kind') : 'resident';
   const sorts = RANK_KINDS[kind].sorts;
-  const sort = sorts[p.get('sort')] ? p.get('sort') : 'balance';
+  let sort = sorts[p.get('sort')] ? p.get('sort') : 'balance';
   const page = Math.max(1, parseInt(p.get('page'), 10) || 1);
-  const d = await api(`rankings?kind=${kind}&sort=${sort}&offset=${(page - 1) * PAGE}&limit=${PAGE}`);
+  let d = await api(`rankings?kind=${kind}&sort=${sort}&offset=${(page - 1) * PAGE}&limit=${PAGE}`);
+  if (!d.hasChg && GROW_SORTS.includes(sort)) { sort = 'balance'; d = await api(`rankings?kind=${kind}&offset=${(page - 1) * PAGE}&limit=${PAGE}`); }
+  // 값 아래 작은 증감(최근 7일)과 증가 정렬은 추이 기록이 하루치 이상 쌓인 뒤에 보인다. i: chg.d 의 자리
+  const chg = (r, i, fmt = int) => (r.chg?.d[i] ? `<div class="chg-sub" title="${esc(fullDate(r.chg.since))}부터">${deltaSpan(r.chg.d[i], fmt)}</div>` : '');
+  // 좁은 화면에서는 이름·주민·금고와 지금 정렬 기준인 열만 보인다
+  const sm = (k) => (k === sort ? '' : ' hide-sm');
+  const smBal = sort === 'age' || sort === 'assets' ? ' hide-sm' : ''; // 설립일·총 자산 자리를 낸다
+  const ageHead = sort === 'age' ? '<th class="r">설립일</th>' : '';
+  const age = (r) => (sort === 'age' ? `<td class="r num">${shortDate(r.registered)}</td>` : '');
   const pages = Math.max(1, Math.ceil(d.total / PAGE));
   const link = (k, s, pg) => `#/rankings?kind=${k}${s && s !== 'balance' ? `&sort=${s}` : ''}${pg > 1 ? `&page=${pg}` : ''}`;
   const n0 = (page - 1) * PAGE;
 
   let thead, rows;
   if (kind === 'resident') {
-    thead = '<th>#</th><th>주민</th><th>마을</th><th>국가</th><th class="r">잔고</th>';
+    thead = '<th>#</th><th>주민</th><th class="hide-sm">마을</th><th class="hide-sm">국가</th><th class="r">잔고</th>';
     rows = d.items.map((r, i) => `<tr><td class="num muted">${n0 + i + 1}</td>
-      <td><div class="cell-name">${dot(r.online)}${head(r.name, 20)}${lr(r.name)}</div></td>
-      <td>${lt(r.town)}</td><td>${ln(r.nation)}</td><td class="r num">${gold(r.balance)}</td></tr>`);
+      <td><div class="cell-name">${dot(r.online)}${head(r.name, 20)}${lr(r.name)}</div>${r.town ? `<div class="only-sm cell-sub">${lt(r.town)}</div>` : ''}</td>
+      <td class="hide-sm">${lt(r.town)}</td><td class="hide-sm">${ln(r.nation)}</td><td class="r num">${gold(r.balance)}</td></tr>`);
   } else if (kind === 'town') {
-    thead = '<th>#</th><th>마을</th><th>국가</th><th>시장</th><th class="r">주민</th><th class="r">접속</th><th class="r">클레임</th><th class="r">금고</th><th class="r">총 자산</th>';
+    thead = `<th>#</th><th>마을</th><th class="hide-sm">국가</th><th class="hide-sm">시장</th><th class="r">주민</th><th class="r${sm('online')}">접속</th><th class="r${sm('claims')}">클레임</th><th class="r${smBal}">금고</th><th class="r${sm('assets')}">총 자산</th>${ageHead}`;
     rows = d.items.map((t, i) => `<tr><td class="num muted">${n0 + i + 1}</td>
-      <td>${lt(t.name)}</td><td>${ln(t.nation)}</td><td>${lr(t.mayor)}</td>
-      <td class="r num">${int(t.members)}</td><td class="r num">${int(t.online)}</td><td class="r num">${int(t.claims)}</td>
-      <td class="r num">${gold(t.balance)}</td><td class="r num">${gold(t.assets)}</td></tr>`);
+      <td>${lt(t.name)}</td><td class="hide-sm">${ln(t.nation)}</td><td class="hide-sm">${lr(t.mayor)}</td>
+      <td class="r num">${int(t.members)}${chg(t, 0)}</td><td class="r num${sm('online')}">${int(t.online)}</td><td class="r num${sm('claims')}">${int(t.claims)}${chg(t, 2)}</td>
+      <td class="r num${smBal}">${gold(t.balance)}${chg(t, 1, short)}</td><td class="r num${sm('assets')}">${gold(t.assets)}</td>${age(t)}</tr>`);
   } else {
-    thead = '<th>#</th><th>국가</th><th>지도자</th><th>수도</th><th class="r">마을</th><th class="r">주민</th><th class="r">클레임</th><th class="r">국고</th><th class="r">총 자산</th>';
+    thead = `<th>#</th><th>국가</th><th class="hide-sm">지도자</th><th class="hide-sm">수도</th><th class="r${sm('towns')}">마을</th><th class="r">주민</th><th class="r${sm('claims')}">클레임</th><th class="r${smBal}">국고</th><th class="r${sm('assets')}">총 자산</th>${ageHead}`;
     rows = d.items.map((n, i) => `<tr><td class="num muted">${n0 + i + 1}</td>
-      <td>${ln(n.name)}</td><td>${lr(n.leader)}</td><td>${lt(n.capital)}</td>
-      <td class="r num">${int(n.towns)}</td><td class="r num">${int(n.members)}</td><td class="r num">${int(n.claims)}</td>
-      <td class="r num">${gold(n.balance)}</td><td class="r num">${gold(n.assets)}</td></tr>`);
+      <td>${ln(n.name)}</td><td class="hide-sm">${lr(n.leader)}</td><td class="hide-sm">${lt(n.capital)}</td>
+      <td class="r num${sm('towns')}">${int(n.towns)}${chg(n, 3)}</td><td class="r num">${int(n.members)}${chg(n, 0)}</td><td class="r num${sm('claims')}">${int(n.claims)}${chg(n, 2)}</td>
+      <td class="r num${smBal}">${gold(n.balance)}${chg(n, 1, short)}</td><td class="r num${sm('assets')}">${gold(n.assets)}</td>${age(n)}</tr>`);
   }
 
   const html = `
-  <section class="hero"><h1>순위</h1><p>총 자산은 금고에 소속 주민(국가는 소속 마을 포함)의 잔고를 더한 값입니다.${kind === 'resident' ? ' 주민 순위는 상위 1,000명까지 보여줍니다.' : ''}</p></section>
+  <section class="hero"><h1>순위</h1><p>총 자산은 금고에 소속 주민(국가는 소속 마을 포함)의 잔고를 더한 값입니다.${kind === 'resident' ? ' 주민 순위는 상위 1,000명까지 보여줍니다.' : d.hasChg ? ' 값 아래 숫자는 최근 7일(기록이 그보다 짧으면 기록 시작부터) 변화입니다.' : ''}</p></section>
   <div class="card" style="margin-top:22px">
     <div class="card-head">
       <div class="tabs">${Object.entries(RANK_KINDS).map(([k, v]) => `<a href="${link(k)}" class="${k === kind ? 'on' : ''}">${v.label}</a>`).join('')}</div>
-      <div class="seg">${Object.entries(sorts).map(([k, v]) => `<button data-href="${link(kind, k)}" class="${k === sort ? 'on' : ''}">${v}</button>`).join('')}</div>
+      <div class="seg">${Object.entries(sorts).filter(([k]) => d.hasChg || !GROW_SORTS.includes(k)).map(([k, v]) => `<button data-href="${link(kind, k)}" class="${k === sort ? 'on' : ''}">${v}</button>`).join('')}</div>
     </div>
-    <div class="table-wrap"><table class="tbl"><thead><tr>${thead}</tr></thead><tbody>${rows.join('')}</tbody></table></div>
+    <div class="table-wrap"><table class="tbl rank-tbl${kind === 'resident' ? '' : ' wrap-name'}"><thead><tr>${thead}</tr></thead><tbody>${rows.join('')}</tbody></table></div>
     ${pages > 1 ? `<div class="pager">
       ${page > 1 ? `<a class="btn" href="${link(kind, sort, page - 1)}">← 이전</a>` : ''}
       <span class="muted num">${page} / ${pages}</span>
@@ -779,11 +925,39 @@ async function pageRankings() {
 
 /* ---------------------------------------------------------------- 페이지: 접속자 */
 
+const WEEK = ['월', '화', '수', '목', '금', '토', '일'];
+
+/* 요일(월=0)×시각(한국 시간) 평균 접속자. collect.py 의 online_stats() */
+function heatmap(heat) {
+  const avg = heat?.avg;
+  const vals = (avg || []).flat().filter((v) => v != null);
+  if (!vals.length) return '<div class="empty">아직 시간대별 기록이 부족합니다.</div>';
+  const max = Math.max(1, ...vals);
+  const kst = new Date(Date.now() + 9 * 3600e3); // UTC 값으로 읽으면 한국 시간
+  const nowW = (kst.getUTCDay() + 6) % 7, nowH = kst.getUTCHours();
+  let cells = '<div></div>' + Array.from({ length: 24 }, (_, h) => `<div class="hm-h">${h % 3 ? '' : h}</div>`).join('');
+  const slots = [];
+  avg.forEach((row, w) => {
+    cells += `<div class="hm-d">${WEEK[w]}</div>`;
+    row.forEach((v, h) => {
+      if (v != null) slots.push([v, w, h]);
+      const a = v == null ? 0 : 0.07 + 0.93 * (v / max);
+      cells += `<div class="hm-c${v == null ? ' na' : ''}${w === nowW && h === nowH ? ' now' : ''}" style="--a:${a.toFixed(3)}" title="${WEEK[w]}요일 ${h}시 · ${v == null ? '기록 없음' : `평균 ${int(v)}명`}"></div>`;
+    });
+  });
+  slots.sort((a, b) => b[0] - a[0]);
+  const fmtSlot = ([v, w, h]) => `${WEEK[w]} ${h}시 <b class="num">${int(v)}</b>명`;
+  return `<div class="heatmap" role="img" aria-label="요일·시간대별 평균 접속자">${cells}</div>
+    <div class="hm-legend"><span>가장 붐빔: ${slots.slice(0, 3).map(fmtSlot).join(', ')}</span><span>${slots.length < 168 ? '기록된 시간 중 ' : ''}가장 한산: ${fmtSlot(slots[slots.length - 1])}</span>
+    <span class="hm-scale"><i style="--a:.07"></i>적음<i style="--a:.5"></i><i style="--a:1"></i>많음</span><span class="muted">테두리는 지금${slots.length < 168 ? ' · 점선 칸은 수집하는 PC 가 꺼져 있던 시간' : ''}</span></div>`;
+}
+
 async function pageOnline() {
   const d = await api('online');
+  const peaks = [d.peak24h && `24시간 최고 <b>${int(d.peak24h[1])}</b>명`, d.peak7d && `7일 최고 <b>${int(d.peak7d[1])}</b>명`].filter(Boolean);
   const html = `
   <section class="hero"><h1>현재 접속자 <span class="grad">${int(d.total)}</span>명</h1>
-    <p>${ago(d.fetchedAt)} 기준 · 서버 목록은 최대 5분 늦을 수 있습니다.</p></section>
+    <p>${ago(d.fetchedAt)} 기준 · 서버 목록은 최대 ${intervalMin()}분 늦을 수 있습니다.${peaks.length ? ' · ' + peaks.join(' · ') : ''}</p></section>
   <div class="split">
     <section class="card">
       <div class="card-head"><h2 class="card-title">플레이어</h2><input class="filter" id="online-filter" placeholder="이름, 마을, 국가로 거르기" aria-label="접속자 거르기"></div>
@@ -795,7 +969,12 @@ async function pageOnline() {
       <div class="card-head"><h2 class="card-title">국가별 접속</h2></div>
       ${rankRows(d.byNation.slice(0, 25), ([n]) => `<span class="rank-name">${n ? ln(n) : '<span class="muted">무소속</span>'}</span>`, ([, c]) => `${c}명`)}
     </section>
-  </div>`;
+  </div>
+  ${d.heat ? `<section class="card" style="margin-top:16px">
+    <div class="card-head"><div><h2 class="card-title">시간대별 평균 접속자</h2>
+      <div class="card-sub">최근 4주 · 한국 시간${d.heat.since ? ` · ${shortDate(d.heat.since)}부터 기록` : ''} · 색이 진할수록 접속자가 많습니다</div></div></div>
+    ${heatmap(d.heat)}
+  </section>` : ''}`;
   return { html, title: '접속자', mount: () => wireFilter('#online-filter', '.chip[data-name]') };
 }
 
@@ -816,31 +995,74 @@ const ACTIVITY_FILTERS = {
 async function pageActivity() {
   const p = currentRoute().query;
   const f = ACTIVITY_FILTERS[p.get('f')] ? p.get('f') : 'all';
+  let name = (p.get('q') || '').trim();
   const types = ACTIVITY_FILTERS[f][1];
-  const q = (offset) => `events?limit=50&offset=${offset}${types ? `&types=${types}` : ''}`;
-  const d = await api(q(0));
+  const q = (offset) => `events?limit=50&offset=${offset}${types ? `&types=${types}` : ''}${name ? `&q=${enc(name)}` : ''}`;
+  const href = (k) => {
+    const sp = new URLSearchParams();
+    if (k !== 'all') sp.set('f', k);
+    if (name) sp.set('q', name);
+    return `#/activity${sp.toString() ? '?' + sp : ''}`;
+  };
+  let d = await api(q(0));
+  let offset = 0, lastKey = null;
+
+  function body() {
+    const { html: rows, key } = eventRowsByDay(d.events);
+    offset = d.events.length;
+    lastKey = key;
+    const count = name || types ? `<div class="sub-note act-count">최근 ${int(d.all)}건 중 <b>${int(d.total)}</b>건${name ? ` · ‘${esc(name)}’` : ''}</div>` : '';
+    const list = d.events.length
+      ? `<div class="ev-list">${rows}</div>`
+      : eventList([], name ? `‘${esc(name)}’ 이(가) 나오는 활동이 최근 기록에 없습니다.<br><span class="muted">주민·마을·국가 페이지에는 더 오래된 기록도 있습니다.</span>` : undefined);
+    return `${count}${list}${d.events.length < d.total ? '<div class="pager"><button class="btn" id="act-more">더 보기</button></div>' : ''}`;
+  }
+
   const html = `
-  <section class="hero"><h1>활동 기록</h1><p>트래커가 데이터를 수집할 때마다 직전 상태와 비교해 생긴 변화입니다.</p></section>
+  <section class="hero"><h1>활동 기록</h1><p>${intervalMin()}분마다 수집할 때 직전 상태와 비교해 생긴 변화입니다.</p></section>
   <div class="card" style="margin-top:22px">
-    <div class="card-head"><div class="tabs">${Object.entries(ACTIVITY_FILTERS)
-      .map(([k, [label]]) => `<a href="#/activity${k === 'all' ? '' : `?f=${k}`}" class="${k === f ? 'on' : ''}">${label}</a>`).join('')}</div></div>
-    <div id="act-list">${eventList(d.events)}</div>
-    ${d.events.length === 50 ? '<div class="pager"><button class="btn" id="act-more">더 보기</button></div>' : ''}
+    <div class="card-head">
+      <div class="tabs">${Object.entries(ACTIVITY_FILTERS).map(([k, [label]]) => `<a href="${href(k)}" data-f="${k}" class="${k === f ? 'on' : ''}">${label}</a>`).join('')}</div>
+      <input class="filter act-q" id="act-q" type="search" value="${esc(name)}" placeholder="이름으로 찾기 (주민·마을·국가)" aria-label="이름으로 찾기" autocomplete="off" spellcheck="false">
+    </div>
+    <div id="act-body">${body()}</div>
   </div>`;
+
   return {
     html,
     title: '활동 기록',
     mount: () => {
-      let offset = d.events.length;
-      const more = $('#act-more');
-      if (!more) return;
-      more.onclick = async () => {
-        more.disabled = true;
-        const n = await api(q(offset)).catch(() => ({ events: [] }));
-        offset += n.events.length;
-        $('.ev-list', $('#act-list'))?.insertAdjacentHTML('beforeend', n.events.map(eventRow).join(''));
-        if (n.events.length < 50) more.parentElement.remove();
-        else more.disabled = false;
+      const bodyEl = $('#act-body'), input = $('#act-q');
+      const wireMore = () => {
+        const more = $('#act-more');
+        if (!more) return;
+        more.onclick = async () => {
+          more.disabled = true;
+          const n = await api(q(offset)).catch(() => ({ events: [], total: 0 }));
+          const { html: rows, key } = eventRowsByDay(n.events, lastKey);
+          lastKey = key;
+          offset += n.events.length;
+          $('.ev-list', bodyEl)?.insertAdjacentHTML('beforeend', rows);
+          if (!n.events.length || offset >= n.total) more.parentElement.remove();
+          else more.disabled = false;
+        };
+      };
+      wireMore();
+      let timer, seq = 0;
+      input.oninput = () => {
+        clearTimeout(timer);
+        timer = setTimeout(async () => {
+          name = input.value.trim();
+          // 주소만 바꾼다(hashchange 가 나지 않아 페이지를 다시 그리지 않음). 새로고침·공유하면 같은 검색이 열린다.
+          history.replaceState(null, '', href(f));
+          $$('.tabs a[data-f]').forEach((a) => (a.href = href(a.dataset.f)));
+          const my = ++seq;
+          const nd = await api(q(0)).catch(() => null);
+          if (!nd || my !== seq) return;
+          d = nd;
+          bodyEl.innerHTML = body();
+          wireMore();
+        }, 220);
       };
     },
   };
@@ -891,7 +1113,6 @@ async function pageTown(name) {
           ${fact('설립일', esc(fullDate(t.registered)))}
         </div>
       </div>
-      <div class="profile-actions">${refreshBtn()}</div>
     </div>
   </section>
 
@@ -932,6 +1153,8 @@ async function pageTown(name) {
     </section>
   </div>
 
+  ${trendCard('town', d.trend)}
+
   <div class="grid g2" style="margin-top:16px">
     <section class="card">
       <div class="card-head"><div><h2 class="card-title">주간 인구 흐름</h2><div class="card-sub">최근 7일간 추이</div></div>
@@ -957,7 +1180,7 @@ async function pageTown(name) {
   return {
     html,
     title: t.name,
-    mount: () => { wireRefresh('town', t.name); wireFilter('#member-filter', '.chip[data-name]'); },
+    mount: () => { wireFilter('#member-filter', '.chip[data-name]'); mountTrend('town', d.trend); },
   };
 }
 
@@ -999,7 +1222,6 @@ async function pageNation(name) {
           ${fact('설립일', esc(fullDate(n.registered)))}
         </div>
       </div>
-      <div class="profile-actions">${refreshBtn()}</div>
     </div>
   </section>
 
@@ -1013,14 +1235,17 @@ async function pageNation(name) {
   </div>
 
   <div class="split">
-    <section class="card">
-      <div class="card-head"><h2 class="card-title">소속 마을</h2><span class="pill">${d.towns.length}개</span></div>
-      <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>마을</th><th>시장</th><th class="r">주민</th><th class="r">클레임</th><th class="r">금고</th></tr></thead>
-      <tbody>${townRows.join('')}</tbody></table></div>
-    </section>
     <div class="stack">
       <section class="card">
-        <div class="card-head"><h2 class="card-title">외교</h2></div>
+        <div class="card-head"><h2 class="card-title">소속 마을</h2><span class="pill">${d.towns.length}개</span></div>
+        <div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>마을</th><th>시장</th><th class="r">주민</th><th class="r">클레임</th><th class="r">금고</th></tr></thead>
+        <tbody>${townRows.join('')}</tbody></table></div>
+      </section>
+      ${trendCard('nation', d.trend)}
+    </div>
+    <div class="stack">
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">외교</h2><a class="pill" href="#/diplomacy">관계도 →</a></div>
         <div class="box-k" style="margin-bottom:8px">동맹 <span class="tag tag-green">${d.allies.length}</span></div>
         <div class="chips">${d.allies.length ? d.allies.map((a) => `<span class="chip">${ln(a)}</span>`).join('') : '<span class="muted">없음</span>'}</div>
         <div class="box-k" style="margin:16px 0 8px">적대 <span class="tag tag-red">${d.enemies.length}</span></div>
@@ -1048,7 +1273,323 @@ async function pageNation(name) {
       <div class="chips-scroll">${eventList(evs, '기록된 활동이 없습니다')}</div>
     </section>
   </div>`;
-  return { html, title: n.name, mount: () => wireRefresh('nation', n.name) };
+  return { html, title: n.name, mount: () => mountTrend('nation', d.trend) };
+}
+
+/* ---------------------------------------------------------------- 페이지: 외교 관계도 */
+
+const BLOC_COLORS = ['#8b7bff', '#4fd1ff', '#34d399', '#fbbf24', '#f472b6', '#fb923c', '#a3e635', '#c4a1ff', '#60a5fa', '#2dd4bf'];
+const NO_BLOC = '#7c84b8';
+const DIPLO_TYPES = 'nation_ally,nation_unally,nation_enemy,nation_unenemy';
+const pairKey = (a, b) => (a < b ? `${a}\n${b}` : `${b}\n${a}`);
+
+/* nations.json 의 allies/enemies 로 동맹·적대 관계와 동맹 블록(동맹으로 이어진 국가 묶음)을 만든다. */
+function diplomacy(rows) {
+  const byName = new Map(rows.map((r) => [r.name, r]));
+  const allyMap = new Map(), enemies = [];
+  for (const r of rows) {
+    for (const x of r.allies || []) {
+      if (x === r.name || !byName.has(x)) continue;
+      const k = pairKey(r.name, x);
+      if (allyMap.has(k)) allyMap.get(k).mutual = true;
+      else allyMap.set(k, { a: r.name, b: x, mutual: false });
+    }
+    for (const x of r.enemies || []) {
+      if (x === r.name || !byName.has(x)) continue;
+      enemies.push({ a: r.name, b: x, mutual: (byName.get(x).enemies || []).includes(r.name) });
+    }
+  }
+  const allies = [...allyMap.values()];
+  const parent = new Map(rows.map((r) => [r.name, r.name]));
+  const find = (x) => {
+    while (parent.get(x) !== x) { parent.set(x, parent.get(parent.get(x))); x = parent.get(x); }
+    return x;
+  };
+  for (const { a, b } of allies) parent.set(find(a), find(b));
+  const groups = new Map();
+  for (const r of rows) {
+    const g = find(r.name);
+    if (!groups.has(g)) groups.set(g, []);
+    groups.get(g).push(r);
+  }
+  const sum = (ns, k) => ns.reduce((n, r) => n + (r[k] || 0), 0);
+  const blocs = [...groups.values()].filter((g) => g.length > 1).map((ns) => {
+    ns.sort((x, y) => y.members - x.members || x.name.localeCompare(y.name));
+    return { lead: ns[0].name, nations: ns, members: sum(ns, 'members'), towns: sum(ns, 'towns'), claims: sum(ns, 'claims'), assets: sum(ns, 'assets') };
+  }).sort((x, y) => y.members - x.members);
+  const blocOf = new Map();
+  blocs.forEach((b, i) => {
+    b.color = BLOC_COLORS[i % BLOC_COLORS.length];
+    b.nations.forEach((r) => blocOf.set(r.name, i));
+  });
+  const related = new Set();
+  for (const e of [...allies, ...enemies]) { related.add(e.a); related.add(e.b); }
+  return { byName, allies, enemies, blocs, blocOf, related };
+}
+
+/* 한 블록과 적대하는(어느 쪽이 선언했든) 바깥 국가를 블록 단위로 묶은 칩 */
+function blocFoes(dip, i) {
+  const mine = new Set(dip.blocs[i].nations.map((r) => r.name));
+  const foes = new Set();
+  for (const e of dip.enemies) {
+    if (mine.has(e.a) && !mine.has(e.b)) foes.add(e.b);
+    else if (mine.has(e.b) && !mine.has(e.a)) foes.add(e.a);
+  }
+  const byBloc = new Map(), lone = [];
+  for (const f of foes) {
+    const j = dip.blocOf.get(f);
+    if (j == null) lone.push(f);
+    else byBloc.set(j, (byBloc.get(j) || 0) + 1);
+  }
+  const dotc = (c) => `<i class="bloc-dot" style="--bc:${c}"></i>`;
+  return [
+    ...[...byBloc.entries()].sort((a, b) => a[0] - b[0])
+      .map(([j, c]) => `<span class="chip">${dotc(dip.blocs[j].color)}${esc(dip.blocs[j].lead)} 블록${c > 1 ? `<span class="num">${c}개국</span>` : ''}</span>`),
+    ...lone.sort().map((f) => `<span class="chip">${ln(f)}</span>`),
+  ];
+}
+
+function blocCard(dip, i) {
+  const b = dip.blocs[i];
+  const foes = blocFoes(dip, i);
+  return `<section class="card bloc-card" style="--bc:${b.color}">
+    <div class="card-head"><h3 class="card-title"><i class="bloc-dot" style="--bc:${b.color}"></i>${esc(b.lead)} 블록</h3><span class="pill">${b.nations.length}개국</span></div>
+    <div class="bloc-stats"><span>주민 <b>${int(b.members)}</b>명</span><span>마을 <b>${int(b.towns)}</b></span><span>클레임 <b>${int(b.claims)}</b></span><span>총 자산 <b>${short(b.assets)}</b></span></div>
+    <div class="chips">${b.nations.map((r) => `<a class="chip" href="#/nation/${enc(r.name)}">${esc(r.name)}<span class="num">${int(r.members)}명</span></a>`).join('')}</div>
+    ${foes.length ? `<div class="bloc-foes"><span class="muted">적대</span>${foes.join('')}</div>` : ''}
+  </section>`;
+}
+
+/* 힘 기반 배치(Fruchterman-Reingold). 동맹은 끌어당기고 적대는 조금 더 밀어낸다. 난수를 쓰지 않아
+   같은 데이터면 같은 그림이 나온다. nodes: {id, r, hw: 이름표까지 포함한 반너비, bloc} 에 x, y 를 채운다. */
+function layoutDiplo(nodes, ally, foe, W, H) {
+  const n = nodes.length;
+  const k = Math.sqrt((W * H) / Math.max(1, n)) * 0.6;
+  // 가운데로 끄는 힘: 화면 40% 지점에서 나머지 국가들이 미는 힘과 비슷해지도록 잡는다.
+  const gx = (n * k * k) / (0.4 * W) ** 2, gy = (n * k * k) / (0.4 * H) ** 2;
+  const nb = Math.max(1, ...nodes.map((d) => d.bloc + 1));
+  nodes.forEach((d) => {
+    const h = hue(d.id);
+    const ang = d.bloc >= 0 ? ((d.bloc + 0.5) / nb) * 2 * Math.PI + ((h % 41) - 20) / 60 : (h / 360) * 2 * Math.PI;
+    const rad = d.bloc >= 0 ? 0.24 : 0.38;
+    d.x = W / 2 + Math.cos(ang) * rad * W;
+    d.y = H / 2 + Math.sin(ang) * rad * H;
+  });
+  const pull = (a, b, f) => { // f > 0 이면 서로 끌고, f < 0 이면 민다
+    const dx = a.x - b.x, dy = a.y - b.y, dist = Math.hypot(dx, dy) || 0.01;
+    const q = f(dist) / dist;
+    a.dx -= dx * q; a.dy -= dy * q; b.dx += dx * q; b.dy += dy * q;
+  };
+  let temp = Math.min(W, H) / 5;
+  for (let it = 0; it < 420; it++) {
+    for (const d of nodes) { d.dx = -(d.x - W / 2) * gx; d.dy = -(d.y - H / 2) * gy; }
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) pull(nodes[i], nodes[j], (dist) => -(k * k) / dist);
+    for (const [a, b] of ally) pull(a, b, (dist) => (dist * dist) / k);
+    for (const [a, b] of foe) pull(a, b, (dist) => -(k * k * 0.35) / dist);
+    for (const d of nodes) {
+      const len = Math.hypot(d.dx, d.dy) || 1, step = Math.min(len, temp);
+      d.x += (d.dx / len) * step;
+      d.y += (d.dy / len) * step;
+    }
+    temp = Math.max(0.3, temp * 0.985);
+  }
+  const clamp = () => nodes.forEach((d) => {
+    d.x = Math.max(d.hw + 4, Math.min(W - d.hw - 4, d.x));
+    d.y = Math.max(d.r + 6, Math.min(H - d.r - 20, d.y));
+  });
+  // 그림이 화면을 채우도록 늘리거나 줄인다.
+  const x0 = Math.min(...nodes.map((d) => d.x - d.hw)), x1 = Math.max(...nodes.map((d) => d.x + d.hw));
+  const y0 = Math.min(...nodes.map((d) => d.y - d.r)), y1 = Math.max(...nodes.map((d) => d.y + d.r + 16));
+  const sx = Math.min(2.2, (W - 12) / Math.max(1, x1 - x0)), sy = Math.min(2.2, (H - 12) / Math.max(1, y1 - y0));
+  nodes.forEach((d) => { d.x = W / 2 + (d.x - (x0 + x1) / 2) * sx; d.y = H / 2 + (d.y - (y0 + y1) / 2) * sy; });
+  clamp();
+  // 원과 아래 이름표를 상자로 보고 겹친 상자를 서로 민다.
+  for (let it = 0; it < 240; it++) {
+    let moved = false;
+    for (let i = 0; i < n; i++) {
+      for (let j = i + 1; j < n; j++) {
+        const a = nodes[i], b = nodes[j];
+        const ox = a.hw + b.hw + 6 - Math.abs(a.x - b.x);
+        const oy = a.r + b.r + 20 - Math.abs(a.y - b.y);
+        if (ox <= 0 || oy <= 0) continue;
+        moved = true;
+        if (ox < oy) { const s = a.x < b.x ? -1 : 1; a.x += (s * ox) / 2; b.x -= (s * ox) / 2; }
+        else { const s = a.y < b.y ? -1 : 1; a.y += (s * oy) / 2; b.y -= (s * oy) / 2; }
+      }
+    }
+    clamp();
+    if (!moved) break;
+  }
+}
+
+let measureCtx;
+function textWidth(text, font) {
+  measureCtx = measureCtx || document.createElement('canvas').getContext('2d');
+  measureCtx.font = font;
+  return measureCtx.measureText(text).width;
+}
+
+function drawDiplo(box, dip) {
+  const W = Math.max(300, Math.round(box.clientWidth));
+  const narrow = W < 620;
+  const H = narrow ? Math.round(Math.min(680, W * 1.55)) : Math.round(Math.max(440, Math.min(680, W * 0.6)));
+  const sc = Math.max(0.62, Math.min(1, W / 1000));
+  const font = `600 ${narrow ? 10 : 11.5}px ${getComputedStyle(document.body).fontFamily}`;
+  const nodes = [...dip.related].map((name) => {
+    const r = dip.byName.get(name);
+    return { id: name, members: r.members, bloc: dip.blocOf.get(name) ?? -1, r: (5 + Math.sqrt(r.members) * 0.9) * sc };
+  }).sort((a, b) => b.members - a.members || a.id.localeCompare(b.id));
+  if (!nodes.length) { box.innerHTML = '<div class="empty">동맹·적대 관계가 없습니다.</div>'; return; }
+  // 좁은 화면에서는 큰 국가만 이름을 적고 나머지는 가리키거나 눌렀을 때 보인다.
+  nodes.forEach((d, i) => {
+    d.label = !narrow || i < 14;
+    d.hw = Math.max(d.r, d.label ? textWidth(d.id, font) / 2 + 2 : 0);
+  });
+  const at = new Map(nodes.map((d) => [d.id, d]));
+  const ally = dip.allies.map((e) => [at.get(e.a), at.get(e.b)]);
+  const foePairs = new Map();
+  for (const e of dip.enemies) foePairs.set(pairKey(e.a, e.b), [at.get(e.a), at.get(e.b)]);
+  layoutDiplo(nodes, ally, [...foePairs.values()], W, H);
+
+  const line = (cls, a, b, extra = '', pad = 0) => {
+    const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
+    const x1 = a.x + (dx / d) * a.r, y1 = a.y + (dy / d) * a.r;
+    const x2 = b.x - (dx / d) * (b.r + pad), y2 = b.y - (dy / d) * (b.r + pad);
+    return `<line class="${cls}" data-a="${esc(a.id)}" data-b="${esc(b.id)}" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"${extra}/>`;
+  };
+  let edges = '';
+  const seen = new Set();
+  for (const e of dip.enemies) {
+    const a = at.get(e.a), b = at.get(e.b);
+    if (!e.mutual) { edges += line('dg-foe one', a, b, ' marker-end="url(#dg-arrow)"', 2); continue; }
+    const k = pairKey(e.a, e.b);
+    if (!seen.has(k)) { seen.add(k); edges += line('dg-foe', a, b); }
+  }
+  for (const [a, b] of ally) edges += line('dg-ally', a, b);
+  const color = (d) => (d.bloc >= 0 ? dip.blocs[d.bloc].color : NO_BLOC);
+  const nodeSvg = nodes.map((d) => `<a class="dg-node" href="#/nation/${enc(d.id)}" data-id="${esc(d.id)}" transform="translate(${d.x.toFixed(1)},${d.y.toFixed(1)})">
+      <circle r="${d.r.toFixed(1)}" fill="${color(d)}" stroke="${color(d)}"/>
+      <text${d.label ? '' : ' class="mini"'} y="${(d.r + 13).toFixed(1)}" text-anchor="middle">${esc(d.id)}</text>
+      <title>${esc(d.id)} · 주민 ${int(d.members)}명${d.bloc >= 0 ? ` · ${esc(dip.blocs[d.bloc].lead)} 블록` : ''}</title></a>`).join('');
+  box.innerHTML = `<svg class="dg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="국가 동맹·적대 관계도">
+    <defs><marker id="dg-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#f87171"/></marker></defs>
+    <g>${edges}</g><g>${nodeSvg}</g></svg>`;
+
+  // 가리킨 국가와 이어진 국가·관계만 또렷하게
+  const svg = $('svg', box);
+  const near = new Map(nodes.map((d) => [d.id, new Set([d.id])]));
+  for (const e of [...dip.allies, ...dip.enemies]) { near.get(e.a).add(e.b); near.get(e.b).add(e.a); }
+  const focus = (id) => {
+    const set = near.get(id);
+    svg.classList.toggle('focus', !!set);
+    if (!set) return;
+    $$('.dg-node', svg).forEach((x) => x.classList.toggle('hl', set.has(x.dataset.id)));
+    $$('line', svg).forEach((l) => l.classList.toggle('hl', l.dataset.a === id || l.dataset.b === id));
+  };
+  const nodeId = (t) => t?.closest?.('.dg-node')?.dataset.id;
+  let touch = false, picked = null;
+  svg.addEventListener('pointerdown', (ev) => { touch = ev.pointerType === 'touch'; });
+  svg.addEventListener('pointerover', (ev) => { if (ev.pointerType !== 'touch' && nodeId(ev.target)) focus(nodeId(ev.target)); });
+  svg.addEventListener('pointerout', (ev) => { if (ev.pointerType !== 'touch' && !nodeId(ev.relatedTarget)) focus(null); });
+  svg.addEventListener('focusin', (ev) => { if (ev.target.matches(':focus-visible')) focus(nodeId(ev.target)); });
+  svg.addEventListener('focusout', () => { if (!touch) focus(null); });
+  // 터치 화면에서는 가리킬 수 없으니 첫 번째 누르기로 강조하고, 같은 국가를 한 번 더 누르면 이동한다
+  svg.addEventListener('click', (ev) => {
+    if (!touch) return;
+    touch = false;
+    const id = nodeId(ev.target) || null;
+    if (id && id === picked) return;
+    ev.preventDefault();
+    picked = id;
+    focus(id);
+  });
+}
+
+function mountDiplo(root, dip) {
+  if (!root) return;
+  const box = $('.dg-box', root);
+  $$('[data-mode]', root).forEach((b) => (b.onclick = () => {
+    $$('[data-mode]', root).forEach((x) => x.classList.toggle('on', x === b));
+    box.classList.remove('only-ally', 'only-foe');
+    if (b.dataset.mode) box.classList.add(b.dataset.mode);
+  }));
+  let lastW = 0, raf = 0;
+  const draw = () => {
+    const w = box.clientWidth;
+    if (w && Math.abs(w - lastW) > 40) { lastW = w; drawDiplo(box, dip); }
+  };
+  const ro = new ResizeObserver(() => { cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); });
+  ro.observe(box);
+  onCleanup(() => ro.disconnect());
+  draw();
+}
+
+async function pageDiplomacy() {
+  const [nj, evd] = await Promise.all([getJSON('nations.json'), api(`events?limit=20&types=${DIPLO_TYPES}`)]);
+  const rows = nj.rows;
+  if (!rows.some((r) => Array.isArray(r.allies))) {
+    return { html: stateHTML('외교 정보를 준비하는 중입니다', `다음 수집(최대 ${intervalMin()}분) 뒤에 표시됩니다.`), title: '외교 관계도' };
+  }
+  const dip = diplomacy(rows);
+  const mutualFoes = dip.enemies.filter((e) => e.mutual).length / 2;
+  const neutral = rows.filter((r) => !dip.related.has(r.name)).sort((a, b) => b.members - a.members);
+  const hated = new Map();
+  for (const e of dip.enemies) hated.set(e.b, (hated.get(e.b) || 0) + 1);
+  const hatedTop = [...hated.entries()].sort((a, b) => b[1] - a[1] || dip.byName.get(b[0]).members - dip.byName.get(a[0]).members).slice(0, 10);
+  const foeRows = [], seen = new Set();
+  for (const e of dip.enemies) {
+    if (e.mutual) {
+      const k = pairKey(e.a, e.b);
+      if (seen.has(k)) continue;
+      seen.add(k);
+    }
+    foeRows.push(e);
+  }
+  const size = (e) => dip.byName.get(e.a).members + dip.byName.get(e.b).members;
+  foeRows.sort((x, y) => size(y) - size(x));
+  const dotc = (c) => `<i class="bloc-dot" style="--bc:${c}"></i>`;
+
+  const html = `
+  <section class="hero"><h1>외교 관계도</h1><p>국가들이 맺은 동맹과 적대 관계입니다. 동맹으로 이어진 국가들을 한 블록으로 묶어 색으로 나눴습니다.</p></section>
+  <div class="grid g4" style="margin-top:22px">
+    ${stat('🤝', '동맹 블록', int(dip.blocs.length), '', `${int(dip.blocs.reduce((n, b) => n + b.nations.length, 0))}개국이 속함`)}
+    ${stat('🔗', '동맹 관계', int(dip.allies.length), '', '서로 맺은 동맹')}
+    ${stat('⚔️', '적대 선언', int(dip.enemies.length), '', `서로 적대 ${int(mutualFoes)}쌍`)}
+    ${stat('🕊️', '관계 없는 국가', int(neutral.length), '', `전체 ${int(rows.length)}개국 중`)}
+  </div>
+  <section class="card" style="margin-top:16px" id="dg">
+    <div class="card-head">
+      <div><h2 class="card-title">관계도</h2><div class="card-sub">원 크기는 주민 수 · ${matchMedia('(hover: none)').matches ? '국가를 누르면 관계가 강조되고, 한 번 더 누르면' : '국가를 가리키면 관계가 강조되고, 누르면'} 국가 페이지로 갑니다</div></div>
+      <div class="seg" role="group" aria-label="보기"><button data-mode="" class="on">동맹 + 적대</button><button data-mode="only-ally">동맹만</button><button data-mode="only-foe">적대만</button></div>
+    </div>
+    <div class="dg-box"></div>
+    <div class="dg-legend">
+      <span><i class="lg-line ally"></i>동맹</span><span><i class="lg-line foe"></i>서로 적대</span><span><i class="lg-line foe one"></i>한쪽만 적대 선언(화살표 쪽이 대상)</span>
+      ${dip.blocs.map((b) => `<span>${dotc(b.color)}${esc(b.lead)} 블록</span>`).join('')}<span>${dotc(NO_BLOC)}동맹 없음</span>
+    </div>
+  </section>
+  ${dip.blocs.length ? `<div class="section-label">동맹 블록 · 주민 수 순</div><div class="grid g2">${dip.blocs.map((b, i) => blocCard(dip, i)).join('')}</div>` : ''}
+  <div class="split">
+    <section class="card">
+      <div class="card-head"><h2 class="card-title">적대 관계</h2><span class="pill">${int(foeRows.length)}건</span></div>
+      ${foeRows.length ? `<div class="chips-scroll foe-list">${foeRows.map((e) => `<div class="foe-row">${ln(e.a)}<span class="arrow">${e.mutual ? '⇄' : '→'}</span>${ln(e.b)}${e.mutual ? '<span class="tag tag-red tag-xs">서로 적대</span>' : ''}</div>`).join('')}</div>` : '<div class="empty">적대 관계가 없습니다.</div>'}
+    </section>
+    <div class="stack">
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">적대 선언을 많이 받은 국가</h2></div>
+        ${rankRows(hatedTop, ([n]) => `<span class="rank-name">${ln(n)}</span>`, ([, c]) => `${c}개국`)}
+      </section>
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">관계 없는 국가</h2><span class="pill">${neutral.length}개국</span></div>
+        ${neutral.length ? `<div class="chips chips-scroll">${neutral.map((r) => `<a class="chip" href="#/nation/${enc(r.name)}">${esc(r.name)}<span class="num">${int(r.members)}명</span></a>`).join('')}</div>` : '<div class="empty">모든 국가가 관계를 맺고 있습니다.</div>'}
+      </section>
+    </div>
+  </div>
+  <section class="card" style="margin-top:16px">
+    <div class="card-head"><div><h2 class="card-title">최근 외교 변화</h2><div class="card-sub">동맹 체결·해제, 적대 선언·해제</div></div><a class="pill" href="#/activity?f=diplo">전체 보기 →</a></div>
+    ${eventList(evd.events, '최근 기록에 외교 변화가 없습니다.')}
+  </section>`;
+  return { html, title: '외교 관계도', mount: () => mountDiplo($('#dg'), dip) };
 }
 
 /* ---------------------------------------------------------------- 페이지: 관리자 · 동맹체 */
@@ -1588,6 +2129,11 @@ async function pageAlliance(name) {
 
 /* ---------------------------------------------------------------- 페이지: 주민 */
 
+function topPct(rank, total) {
+  const p = Math.max(0.01, (rank / Math.max(1, total)) * 100);
+  return p < 1 ? p.toFixed(2) : p < 10 ? p.toFixed(1) : String(Math.round(p));
+}
+
 async function pageResident(name) {
   const d = await api('resident?name=' + enc(name));
   const r = d.resident, b = d.brief;
@@ -1610,12 +2156,11 @@ async function pageResident(name) {
           ${fact('마을', lt(r.town))}
           ${fact('국가', ln(r.nation))}
           ${fact('잔고', `<span class="num">${gold(r.balance)}</span>`)}
-          ${fact('잔고 순위', d.balanceRank ? `#${int(d.balanceRank)} <span class="muted">/ ${short(d.totalResidents)}</span>` : '-')}
+          ${fact('잔고 순위', d.balanceRank ? `#${int(d.balanceRank)} <span class="muted">/ ${short(d.totalResidents)} · 상위 ${topPct(d.balanceRank, d.totalResidents)}%</span>` : '-')}
           ${fact('마을 랭크', esc(r.townRanks) || '<span class="muted">없음</span>')}
           ${fact('국가 랭크', esc(r.nationRanks) || '<span class="muted">없음</span>')}
         </div>
       </div>
-      <div class="profile-actions">${refreshBtn()}</div>
     </div>
   </section>
 
@@ -1635,7 +2180,7 @@ async function pageResident(name) {
       <div class="chips-scroll">${eventList(d.events, '기록된 활동이 없습니다')}</div>
     </section>
   </div>`;
-  return { html, title: r.name, mount: () => wireRefresh('resident', r.name) };
+  return { html, title: r.name };
 }
 
 /* ---------------------------------------------------------------- 라우터 */
@@ -1645,6 +2190,7 @@ const routes = [
   [/^\/rankings\/?$/, pageRankings],
   [/^\/online\/?$/, pageOnline],
   [/^\/activity\/?$/, pageActivity],
+  [/^\/diplomacy\/?$/, pageDiplomacy],
   [/^\/town\/([^/]+)\/?$/, pageTown],
   [/^\/nation\/([^/]+)\/?$/, pageNation],
   [/^\/resident\/([^/]+)\/?$/, pageResident],
@@ -1689,6 +2235,8 @@ async function route(opts = {}) {
     const y = window.scrollY;
     app.innerHTML = page.html;
     document.title = page.title ? `${page.title} · PE Atlas` : 'PE Atlas';
+    shownVersion = dataVersion;
+    $('#fresh').hidden = true;
     page.mount?.();
     if (opts.keepScroll) window.scrollTo(0, y);
   } catch (e) {
@@ -1790,16 +2338,34 @@ document.addEventListener('keydown', (e) => {
 
 /* ---------------------------------------------------------------- 하단 상태 */
 
+let shownVersion = ''; // 지금 화면을 그린 데이터의 수집 시각
+const STALE_MS = 30 * 60 * 1000;
+
+/* 수집이 오래 멈췄으면(수집하는 PC 가 모두 꺼짐) 위쪽에 알린다. */
+function showStale(fetchedAt) {
+  const bar = $('#stale');
+  if (!fetchedAt || Date.now() - fetchedAt < STALE_MS) { bar.hidden = true; return; }
+  bar.innerHTML = `<div class="container">⚠️ 마지막 수집이 <b>${esc(ago(fetchedAt))}</b>입니다. 수집하는 PC 가 모두 꺼져 있으면 갱신이 멈추고, 켜지면 자동으로 이어집니다.</div>`;
+  bar.hidden = false;
+}
+
 async function updateStatus() {
   try {
     statusCache = await api('status');
     const el = $('#footer-status');
     if (!statusCache.ready) el.textContent = '첫 데이터 수집 중…';
     else el.textContent = `마지막 갱신 ${ago(statusCache.fetchedAt)}${statusCache.lastError ? ' · 최근 수집 오류 있음' : ''}`;
+    showStale(statusCache.fetchedAt);
+    if (shownVersion && dataVersion !== shownVersion) $('#fresh').hidden = false;
   } catch {
-    $('#footer-status').textContent = '트래커 서버 연결 끊김';
+    $('#footer-status').textContent = '데이터 상태를 확인하지 못했습니다';
   }
 }
+
+$('#fresh').onclick = () => {
+  $('#fresh').hidden = true;
+  route({ keepScroll: true });
+};
 
 updateStatus().finally(() => route());
 setInterval(updateStatus, 60000);

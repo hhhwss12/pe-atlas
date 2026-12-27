@@ -7,6 +7,13 @@
 <meta name="theme-color" content="#050713">
 <title>PE Atlas</title>
 <meta name="description" content="PE Atlas — PlanetEarth 서버의 주민, 마을, 국가, 경제 지표를 한눈에 보는 지도책">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PE Atlas">
+<meta property="og:title" content="PE Atlas — PlanetEarth 서버 지도책">
+<meta property="og:description" content="주민·마을·국가 순위, 접속자, 활동 기록, 외교 관계도와 서버 경제 흐름을 한눈에">
+<meta property="og:image" content="https://hhhwss12.github.io/pe-atlas/static/icon-256.png">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="static/manifest.webmanifest">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b7bff'/%3E%3Cstop offset='1' stop-color='%234fd1ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ccircle cx='16' cy='16' r='7' fill='white'/%3E%3Cellipse cx='16' cy='16' rx='13' ry='4.5' fill='none' stroke='white' stroke-width='2' stroke-opacity='.8' transform='rotate(-22 16 16)'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="static/icon-192.png">
 <link rel="stylesheet" href="static/style.css">
@@ -27,6 +34,7 @@
       <a href="#/" data-nav="/">대시보드</a>
       <a href="#/rankings" data-nav="/rankings">순위</a>
       <a href="#/online" data-nav="/online">접속자</a>
+      <a href="#/diplomacy" data-nav="/diplomacy">외교</a>
       <a href="#/activity" data-nav="/activity">활동 기록</a>
     </nav>
     <button class="menu-btn" id="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false">
@@ -34,6 +42,7 @@
     </button>
   </div>
 </header>
+<div id="stale" class="stale-bar" role="status" hidden></div>
 
 <main id="app" class="container"></main>
 
@@ -47,6 +56,7 @@
 
 <div id="chart-tip" class="chart-tip" hidden></div>
 <div id="toast" class="toast" hidden></div>
+<button id="fresh" class="fresh-pill" type="button" hidden>↻ 새 데이터가 있습니다 · 눌러서 보기</button>
 <script src="static/app.js"></script>
 </body>
 </html>

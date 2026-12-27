@@ -7,7 +7,7 @@ PlanetEarth API 는 데이터센터 IP(GitHub Actions 등)의 요청을 막기 �
 1. collect.py 로 한 번 수집하고 site/ 를 만든다.
 2. 누적 기록(data/)을 main 브랜치에 커밋하고 올린다.
 3. site/ 를 gh-pages 브랜치에 커밋하고 올린다. GitHub Pages 는 이 브랜치를 공개한다.
-   저장소가 커지지 않도록 날짜가 바뀌면 gh-pages 이력을 한 커밋으로 새로 시작한다.
+   gh-pages 는 만들어 낸 결과물이라 최신 것만 있으면 되므로 매번 부모 없는 커밋 하나로 덮어쓴다.
 """
 from __future__ import annotations
 
@@ -74,16 +74,10 @@ def publish_site(stamp: str) -> bool:
     if parent and git("rev-parse", f"{parent}^{{tree}}").stdout.strip() == tree:
         log("사이트 변경 없음")
         return False
-    today = dt.date.today().isoformat()
-    parent_day = git("log", "-1", "--format=%cs", parent).stdout.strip() if parent else ""
-    fresh = parent_day != today  # 하루에 한 번 이력을 새로 시작
-    # gh-pages 는 만들어 낸 결과물이라 가장 최근 것이 정답이다. 여러 PC 가 번갈아 올리면 이 PC 의
+    # gh-pages 는 만들어 낸 결과물이라 가장 최근 것이 정답이다. 이력을 이어 붙이면 지난 사이트 파일이
+    # 하루 수백 MB 씩 쌓이므로 매번 부모 없는 커밋 하나로 만든다. 여러 PC 가 번갈아 올리면 이 PC 의
     # gh-pages 가 GitHub 것보다 뒤처져 있을 수 있으므로 항상 덮어쓴다.
-
-    args = ["commit-tree", tree, "-m", f"site: {stamp}"]
-    if not fresh:
-        args += ["-p", parent]
-    commit = git(*args).stdout.strip()
+    commit = git("commit-tree", tree, "-m", f"site: {stamp}").stdout.strip()
     git("update-ref", f"refs/heads/{PAGES_BRANCH}", commit)
     push(f"+{PAGES_BRANCH}:{PAGES_BRANCH}")
     return True
