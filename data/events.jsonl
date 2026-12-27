@@ -10274,7 +10274,7 @@
 {"t":1797658255428,"type":"nation_gone","na":["멕시코"]}
 {"t":1797658255428,"type":"town_nation","tw":["유카탄"],"na":["멕시코","파나마_공화국"],"from":"멕시코","to":"파나마_공화국"}
 {"t":1797658255428,"type":"town_nation","tw":["쿠미니카"],"na":["멕시코"],"from":"멕시코","to":""}
-{"t":1797658255428,"type":"nation_rank","r":"dbstn11","na":["동로마_제국"],"v":"PVP","v2":""}
+{"t":1797658255428,"type":"nation_rank","r":"Y1ons","na":["동로마_제국"],"v":"PVP","v2":""}
 {"t":1797658255428,"type":"title","r":"J00B1","v":"주비","v2":""}
 {"t":1797658255428,"type":"town_leave","r":"remine_","tw":["모스크바"],"from":"모스크바"}
 {"t":1797658255428,"type":"nation_leave","r":"remine_","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
@@ -13287,7 +13287,7 @@
 {"t":1798173055414,"type":"town_join","r":"CircusHime","tw":["Spain"],"to":"Spain"}
 {"t":1798173055414,"type":"nation_join","r":"CircusHime","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1798173055414,"type":"title","r":"CircusHime","v":"<#A42424>おかしい&f","v2":""}
-{"t":1798173055414,"type":"nation_rank","r":"dbstn11","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798173055414,"type":"nation_rank","r":"Y1ons","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798173055414,"type":"resident_new","r":"Smin05070","tw":["Stellive"],"na":["아르텔_학장국"]}
 {"t":1798174265032,"type":"town_join","r":"nnaammuu","tw":["백야"],"to":"백야"}
 {"t":1798174265032,"type":"nation_join","r":"nnaammuu","na":["대한"],"to":"대한"}
@@ -15029,3 +15029,6 @@
 {"t":1798345858189,"type":"town_rank","r":"henry__2","tw":["Norilsk"],"v":"부시장","v2":""}
 {"t":1798345858189,"type":"town_move","r":"MA5O","tw":["피라미드","Dev_Island"],"from":"피라미드","to":"Dev_Island"}
 {"t":1798345858189,"type":"nation_move","r":"MA5O","na":["보물사냥꾼","Dev"],"from":"보물사냥꾼","to":"Dev"}
+{"t":1798346456117,"type":"resident_rename","from":"dbstn11","to":"Y1ons","r":"Y1ons"}
+{"t":1798346456117,"type":"town_join","r":"t1xture","tw":["Helsinki"],"to":"Helsinki"}
+{"t":1798346456117,"type":"nation_join","r":"t1xture","na":["Finland_Kingdom"],"to":"Finland_Kingdom"}
