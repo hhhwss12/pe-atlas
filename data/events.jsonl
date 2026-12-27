@@ -15146,3 +15146,6 @@
 {"t":1798365099640,"type":"title","r":"DonQuijote_Sanch","v":"&#506DAC❁중의원&#4C55CD의원&f","v2":"나 깡패다"}
 {"t":1798365099640,"type":"town_join","r":"websb128","tw":["사하라"],"to":"사하라"}
 {"t":1798365099640,"type":"nation_join","r":"websb128","na":["로마_제국"],"to":"로마_제국"}
+{"t":1798365459885,"type":"title","r":"DonQuijote_Sanch","v":"&#506DAC❁중의원&#4C55CD의원&f","v2":"토키치 카토쿠 &4병신"}
+{"t":1798365459885,"type":"town_leave","r":"_L0verly","tw":["Moscow"],"from":"Moscow"}
+{"t":1798365459885,"type":"nation_leave","r":"_L0verly","na":["Soviets"],"from":"Soviets"}
