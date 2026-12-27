@@ -83,6 +83,29 @@ def dedupe(rows: list) -> tuple[list, int]:
     return list(best.values()), len(rows) - len(best)
 
 
+def fix_towns(towns: list, residents: list, prev: dict | None) -> int:
+    """주민의 소속 마을이 마을 목록에 없는 이름이면 마을의 주민 명단을 보고 바로잡는다. 고친 수를 돌려준다.
+    업스트림이 악센트를 구분하지 않아 'Brasília' 주민에게 해체된 마을 'Brasilia' 가 적혀 오는 일이 있다.
+    직전 스냅샷에도 같은 잘못이 적혀 있으면(그때도 없던 마을) 함께 고쳐서 '마을 이동' 활동이 잘못 생기지
+    않게 한다. 그때는 있던 마을이면 진짜로 옮겼거나 이름이 바뀐 것이므로 그대로 두고 비교에 맡긴다."""
+    known = {t["name"].lower() for t in towns if t.get("name")}
+    lost = {r["name"]: r for r in residents if r.get("name") and r.get("town") and r["town"].lower() not in known}
+    before = (prev or {}).get("r") or {}
+    prev_towns = {k.lower() for k in (prev or {}).get("t") or {}}
+    fixed = 0
+    for t in towns if lost else ():
+        for name in split_list(t.get("residents")):
+            r = lost.get(name)
+            if r is None or not t.get("name"):
+                continue
+            old = before.get(name)
+            if old and old[0] == r["town"] and old[0].lower() not in prev_towns:
+                old[0] = t["name"]
+            r["town"] = t["name"]
+            fixed += 1
+    return fixed
+
+
 def upstream_get(path: str, etag: str | None = None, timeout: int = 90):
     """업스트림 GET. (status, payload, etag, retry_after) 를 돌려준다. status 0 은 네트워크 오류."""
     headers = {"User-Agent": USER_AGENT, "Accept": "application/json", "Accept-Encoding": "gzip"}
@@ -483,6 +506,9 @@ class Store:
         (towns, dt), (nations, dn), (residents, dr) = (dedupe(lists[k]) for k in ("town", "nation", "resident"))
         if dt or dn or dr:
             log(f"중복 항목 정리: 마을 {dt}, 국가 {dn}, 주민 {dr}")
+        fixed = fix_towns(towns, residents, self.prev)
+        if fixed:
+            log(f"소속 마을 이름을 바로잡은 주민 {fixed}명")
         snap = Snapshot(towns, nations, residents, self.online, t)
         cur = compact_snapshot(towns, nations, residents)
 
