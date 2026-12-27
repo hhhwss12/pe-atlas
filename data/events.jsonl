@@ -15064,3 +15064,5 @@
 {"t":1798353056273,"type":"town_move","r":"YoRuha_","tw":["New_Sealand","Ruha"],"from":"New_Sealand","to":"Ruha"}
 {"t":1798353056273,"type":"nation_leave","r":"YoRuha_","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1798353056273,"type":"title","r":"YoRuha_","v":"","v2":""}
+{"t":1798353656199,"type":"nation_rank","r":"JUNGMOJUNG","na":["로마_제국"],"v":"PVP","v2":""}
+{"t":1798353656199,"type":"title","r":"kasya1","v":"카샤","v2":""}
