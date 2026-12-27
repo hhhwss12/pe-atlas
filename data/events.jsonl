@@ -15389,3 +15389,7 @@
 {"t":1798371686782,"type":"title","r":"soa3si","v":"{00AAAA}&l융","v2":"빈떨오"}
 {"t":1798371686782,"type":"resident_new","r":"Sylt_BS"}
 {"t":1798371686782,"type":"title","r":"ttagttaguti123","v":"","v2":"&7&l딱따구리"}
+{"t":1798372288729,"type":"town_join","r":"Sylt_BS","tw":["에소스"],"to":"에소스"}
+{"t":1798372288729,"type":"nation_join","r":"Sylt_BS","na":["동로마_제국"],"to":"동로마_제국"}
+{"t":1798372288729,"type":"town_move","r":"TownyAPI","tw":["Dev_Island","오만"],"from":"Dev_Island","to":"오만"}
+{"t":1798372288729,"type":"nation_move","r":"TownyAPI","na":["Dev","오스만제국"],"from":"Dev","to":"오스만제국"}
