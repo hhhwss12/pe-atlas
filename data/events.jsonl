@@ -15058,3 +15058,9 @@
 {"t":1798351256729,"type":"town_leave","r":"NPC150","tw":["2"],"from":"2"}
 {"t":1798351856113,"type":"nation_rank","r":"jeju_0226","na":["러시아_제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798352464137,"type":"town_move","r":"rkatlrdl","tw":["Katanka","Salekhard"],"from":"Katanka","to":"Salekhard"}
+{"t":1798353056273,"type":"town_new","r":"YoRuha_","tw":["Ruha"]}
+{"t":1798353056273,"type":"town_join","r":"kasya1","tw":["Oregon"],"to":"Oregon"}
+{"t":1798353056273,"type":"nation_join","r":"kasya1","na":["U.S.A"],"to":"U.S.A"}
+{"t":1798353056273,"type":"town_move","r":"YoRuha_","tw":["New_Sealand","Ruha"],"from":"New_Sealand","to":"Ruha"}
+{"t":1798353056273,"type":"nation_leave","r":"YoRuha_","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1798353056273,"type":"title","r":"YoRuha_","v":"","v2":""}
