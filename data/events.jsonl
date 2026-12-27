@@ -15066,3 +15066,9 @@
 {"t":1798353056273,"type":"title","r":"YoRuha_","v":"","v2":""}
 {"t":1798353656199,"type":"nation_rank","r":"JUNGMOJUNG","na":["로마_제국"],"v":"PVP","v2":""}
 {"t":1798353656199,"type":"title","r":"kasya1","v":"카샤","v2":""}
+{"t":1798354256512,"type":"town_gone","tw":["Ruha"]}
+{"t":1798354256512,"type":"resident_new","r":"Devil_XxXxX"}
+{"t":1798354256512,"type":"nation_rank","r":"engiNO1","na":["오세아니아"],"v":"PVP, 군인","v2":"PVP, 군인, 부관"}
+{"t":1798354256512,"type":"resident_new","r":"NPC153"}
+{"t":1798354256512,"type":"nation_rank","r":"shwya123","na":["아르텔_학장국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798354256512,"type":"town_leave","r":"YoRuha_","tw":["Ruha"],"from":"Ruha"}
