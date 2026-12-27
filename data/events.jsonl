@@ -15393,3 +15393,5 @@
 {"t":1798372288729,"type":"nation_join","r":"Sylt_BS","na":["동로마_제국"],"to":"동로마_제국"}
 {"t":1798372288729,"type":"town_move","r":"TownyAPI","tw":["Dev_Island","오만"],"from":"Dev_Island","to":"오만"}
 {"t":1798372288729,"type":"nation_move","r":"TownyAPI","na":["Dev","오스만제국"],"from":"Dev","to":"오스만제국"}
+{"t":1798372886672,"type":"title","r":"pwudpdh","v":"피","v2":""}
+{"t":1798372886672,"type":"title","r":"RinTsukasa","v":"린츠카사","v2":""}
