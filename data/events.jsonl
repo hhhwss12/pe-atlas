@@ -15143,3 +15143,6 @@
 {"t":1798364475632,"type":"town_rank","r":"Hiez11","tw":["Novosibirsk"],"v":"행정관","v2":""}
 {"t":1798364475632,"type":"town_join","r":"ksy11262","tw":["마고특별시"],"to":"마고특별시"}
 {"t":1798364475632,"type":"nation_join","r":"ksy11262","na":["조정"],"to":"조정"}
+{"t":1798365099640,"type":"title","r":"DonQuijote_Sanch","v":"&#506DAC❁중의원&#4C55CD의원&f","v2":"나 깡패다"}
+{"t":1798365099640,"type":"town_join","r":"websb128","tw":["사하라"],"to":"사하라"}
+{"t":1798365099640,"type":"nation_join","r":"websb128","na":["로마_제국"],"to":"로마_제국"}
