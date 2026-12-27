@@ -15057,3 +15057,4 @@
 {"t":1798351256729,"type":"title","r":"lunshine","v":"&e&l샤인&f","v2":""}
 {"t":1798351256729,"type":"town_leave","r":"NPC150","tw":["2"],"from":"2"}
 {"t":1798351856113,"type":"nation_rank","r":"jeju_0226","na":["러시아_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798352464137,"type":"town_move","r":"rkatlrdl","tw":["Katanka","Salekhard"],"from":"Katanka","to":"Salekhard"}
