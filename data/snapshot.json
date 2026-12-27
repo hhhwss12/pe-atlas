@@ -105,7 +105,7 @@
 "Soviet_Union":[
 "HexWrx2",
 "The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,몽골제국",
-"Persian_Empire,Soviets,Victoria,대한제국,로마_제국,오세아니아,오스만제국,인도_제국",
+"Persian_Empire,Soviets,Victoria,대한,대한제국,로마_제국,오세아니아,오스만제국,인도_제국",
 "ae1b36a20b97"
 ],
 "Soviets":[
@@ -213,7 +213,7 @@
 "대한":[
 "Aemeath_01",
 "아르텔_학장국",
-"Soviets,Victoria,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국",
+"Soviet_Union,Soviets,Victoria,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국",
 "762d17f962f1"
 ],
 "대한제국":[
@@ -261,7 +261,7 @@
 "몽골제국":[
 "ME_hillgeem",
 "Soviet_Union,The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국",
-"Persian_Empire,대한제국,동로마_제국,오세아니아,오스만제국",
+"",
 "df3882613a9a"
 ],
 "무역":[
@@ -9168,7 +9168,7 @@
 "ebb910fd2bfc"
 ],
 "5telLive":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -17799,7 +17799,7 @@
 "7c03f04371bb"
 ],
 "AppleMengo":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "행정관, 부시장",
 "군인, PVP, 대신",
@@ -19779,7 +19779,7 @@
 "86720242e457"
 ],
 "Axol0t1_":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -21750,7 +21750,7 @@
 "dff6a052b9ab"
 ],
 "BLOCKYMAGMA_":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -28329,7 +28329,7 @@
 "2f88c56009a2"
 ],
 "BotlleGod0418":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "군인, PVP",
@@ -28509,7 +28509,7 @@
 "fe4cc0bdc674"
 ],
 "BrainFullAccel_":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "부시장",
 "PVP, 군인, 지휘관, 부관, 대신",
@@ -38247,7 +38247,7 @@
 "99bd23aad1f0"
 ],
 "Craft_Primo":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "",
@@ -42072,7 +42072,7 @@
 "79774232729d"
 ],
 "DENIAF":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -42207,7 +42207,7 @@
 "0162a1d041a4"
 ],
 "DEVoRA25":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -48084,7 +48084,7 @@
 "97c3b2b2ceb1"
 ],
 "Diana_7":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "행정관",
 "PVP",
@@ -48516,7 +48516,7 @@
 "6c00d7da7089"
 ],
 "DirtyGame":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -51765,7 +51765,7 @@
 "386ba4354683"
 ],
 "Dubedubab":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -61791,7 +61791,7 @@
 "74f54b38ffdb"
 ],
 "GA_CANARY":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "부시장",
 "군인, PVP, 대신",
@@ -71025,7 +71025,7 @@
 "dc5e76c81e2a"
 ],
 "Gymrat_Cha":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -78731,7 +78731,7 @@
 "Heo0430":[
 "페르시아",
 "인도_제국",
-"행정관",
+"",
 "군인, PVP, 대신",
 "&#FCFFAF국방부 장관",
 "ㅣ 쉬는시간",
@@ -83148,7 +83148,7 @@
 "89cfe4056f40"
 ],
 "Hyeonbeom08":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -84903,7 +84903,7 @@
 "47b130c67ee6"
 ],
 "IMPoolMine_":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -85353,7 +85353,7 @@
 "a43c8be67552"
 ],
 "IRONMOSA":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "",
@@ -93057,7 +93057,7 @@
 "8b8841d9cee0"
 ],
 "JUSTEICE":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -94029,7 +94029,7 @@
 "e78019aca55c"
 ],
 "Jae_G_Ni":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -94299,7 +94299,7 @@
 "ef987f3e875e"
 ],
 "Jajaea":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -95190,11 +95190,11 @@
 "ef613aa0ce06"
 ],
 "JeeZIIEE":[
+"Poland",
+"The_Covenant",
 "",
 "",
-"",
-"",
-"",
+"&6&l리브",
 "",
 "c6f296036b00"
 ],
@@ -97566,7 +97566,7 @@
 "9159f805a03b"
 ],
 "Johnny_Cage12":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "",
@@ -98457,7 +98457,7 @@
 "261d84c66998"
 ],
 "Julygamez":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -99276,7 +99276,7 @@
 "4e3aa212c6bf"
 ],
 "Junhyeok00000":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -101580,7 +101580,7 @@
 "a43b443ba83c"
 ],
 "KIMTH2015":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "군인, PVP",
@@ -109401,7 +109401,7 @@
 "2265ea399a6b"
 ],
 "Kingspace124":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -109473,7 +109473,7 @@
 "a2d0db46a61d"
 ],
 "Kirima_Syaro":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP, 군인",
@@ -112191,10 +112191,10 @@
 "e32dd5a018ce"
 ],
 "KyunVonSurrey":[
+"소피아",
+"불가리아_차르국",
 "",
-"",
-"",
-"",
+"군인, PVP",
 "",
 "",
 "4378598d4aff"
@@ -113145,7 +113145,7 @@
 "82b10bc6a399"
 ],
 "LEO06307":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -115683,7 +115683,7 @@
 "5236931a7627"
 ],
 "Lazy_komq":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -117555,7 +117555,7 @@
 "4757a81f3ec7"
 ],
 "LeoShossa":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "군인, 대신, PVP",
@@ -128481,7 +128481,7 @@
 "f0e748d4e5a4"
 ],
 "Mc_whale1":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -131559,7 +131559,7 @@
 "2fe85b92d32e"
 ],
 "MinpE":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -136239,7 +136239,7 @@
 "b3e7a4890097"
 ],
 "NIUMMAKPALI":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -140111,7 +140111,7 @@
 "NekoHapum_":[
 "펭귄마을",
 "고독한_황제펭귄왕국",
-"부시장",
+"",
 "PVP, 군인",
 "각설탕",
 "",
@@ -140298,7 +140298,7 @@
 "e17e004f8ae2"
 ],
 "Neoguri1003":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -147588,7 +147588,7 @@
 "0a81b6b52326"
 ],
 "P2PER":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -152241,7 +152241,7 @@
 "413f13e60a3f"
 ],
 "Peranir":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -153798,7 +153798,7 @@
 "2bebc81378dc"
 ],
 "Plus_pls":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -168261,7 +168261,7 @@
 "048d2556c0c7"
 ],
 "SISINZZ":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "",
@@ -173346,7 +173346,7 @@
 "c78c5261c861"
 ],
 "SecretRecipe2":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -178782,7 +178782,7 @@
 "3dd0a032c579"
 ],
 "Sno_79":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -180906,7 +180906,7 @@
 "4135f9ef707e"
 ],
 "Sponge2341":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -183048,7 +183048,7 @@
 "a04c30720451"
 ],
 "SuenSoon":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -184677,7 +184677,7 @@
 "52dc82d4e8a2"
 ],
 "Syringa_oblata":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP, 군인",
@@ -192372,7 +192372,7 @@
 "cb14570af047"
 ],
 "UKA_77":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -195423,7 +195423,7 @@
 "063e8e2002ce"
 ],
 "VerticalMaple8":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -195963,7 +195963,7 @@
 "d931a2c248ba"
 ],
 "VnzlMe":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -201210,7 +201210,7 @@
 "431c491213bf"
 ],
 "Xephyr_":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -208014,7 +208014,7 @@
 "0a1bebaea6c2"
 ],
 "ZUSAE":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -218643,7 +218643,7 @@
 "7168d9285a46"
 ],
 "_mabol":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -218976,7 +218976,7 @@
 "867982163722"
 ],
 "_ojhkz5":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -235320,7 +235320,7 @@
 "43d0af286203"
 ],
 "blung128":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -236472,7 +236472,7 @@
 "df6ed63601b6"
 ],
 "boree0821":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -243096,7 +243096,7 @@
 "93a99db6c94e"
 ],
 "chltndk219":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -243213,7 +243213,7 @@
 "3afb9ba50032"
 ],
 "chn9y_":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -254976,7 +254976,7 @@
 "5cbeb50e4f3e"
 ],
 "delta141":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -257289,7 +257289,7 @@
 "783c7506e69c"
 ],
 "dkghq":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -286827,12 +286827,12 @@
 "994f76773598"
 ],
 "haneol1126":[
-"페르시아",
+"뭄바이",
 "인도_제국",
 "",
-"군인, PVP, 대신, 총리",
-"&#BD0000:crown:",
-"ㅣ 한얼",
+"군인",
+"",
+"",
 "b28808bd209b"
 ],
 "haneol22":[
@@ -292650,7 +292650,7 @@
 "8dcd1735378d"
 ],
 "hjh0331":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -297735,7 +297735,7 @@
 "87bb0c9a7d66"
 ],
 "hyeon_W5":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -302217,7 +302217,7 @@
 "f1a20c42862b"
 ],
 "imhungry_1":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP, 군인",
@@ -305862,7 +305862,7 @@
 "d44980cadb1d"
 ],
 "jaeyoon0605":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -306213,7 +306213,7 @@
 "820c032ba714"
 ],
 "jamesxujin":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -307041,7 +307041,7 @@
 "e2aed3311165"
 ],
 "jason120917":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -311730,7 +311730,7 @@
 "773f1825d1ff"
 ],
 "jioh_1223":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -320010,7 +320010,7 @@
 "0eb3ed1f3831"
 ],
 "jv5gn":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -320334,7 +320334,7 @@
 "a8a8f803e1ee"
 ],
 "jxexjxx_":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -320766,7 +320766,7 @@
 "c02f948eac8e"
 ],
 "k1wwwi":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -323088,7 +323088,7 @@
 "18a17836e811"
 ],
 "kdh0405":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -326940,7 +326940,7 @@
 "e74572a5b4a5"
 ],
 "kimgeun_ho":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -338307,7 +338307,7 @@
 "dc1518fdda89"
 ],
 "lannur1":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -338721,7 +338721,7 @@
 "0fc1a733f135"
 ],
 "lcy101121":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "행정관",
 "PVP, 대신",
@@ -350169,7 +350169,7 @@
 "bcb53b26f7f2"
 ],
 "meggootv":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -356280,7 +356280,7 @@
 "5032fe676079"
 ],
 "mmiddle900":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -357963,7 +357963,7 @@
 "a5d946b47ee7"
 ],
 "moondall":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -358152,7 +358152,7 @@
 "34c1d65eae1c"
 ],
 "moonju17171":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -358683,7 +358683,7 @@
 "1861542512e3"
 ],
 "motchama":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -359241,7 +359241,7 @@
 "2c6b2a47ac7c"
 ],
 "msk_12":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -365019,7 +365019,7 @@
 "e1b8398278f2"
 ],
 "noah0805":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -376026,7 +376026,7 @@
 "2de6a650c257"
 ],
 "pinkpiggy64":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -378645,7 +378645,7 @@
 "066383c1ca1b"
 ],
 "powder_just":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -379185,7 +379185,7 @@
 "9ac83603e65b"
 ],
 "premouse":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -381777,7 +381777,7 @@
 "96a814a2b08a"
 ],
 "qmsdf1":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -395151,7 +395151,7 @@
 "7cfaeba805de"
 ],
 "se2014lee":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "군인, PVP",
@@ -395421,7 +395421,7 @@
 "c8a2d313d417"
 ],
 "seashell_7":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -399741,7 +399741,7 @@
 "35a503021350"
 ],
 "shanesky":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -407697,7 +407697,7 @@
 "417e7443702f"
 ],
 "snow_two2":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -412494,7 +412494,7 @@
 "d88bf136d15c"
 ],
 "sshxon":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -417264,7 +417264,7 @@
 "657aef925b07"
 ],
 "superGame2":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -419370,7 +419370,7 @@
 "44fcf5234510"
 ],
 "tadataxy":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -420333,7 +420333,7 @@
 "b8b50221bbff"
 ],
 "tak_k1011":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -421062,7 +421062,7 @@
 "e9a2346fc393"
 ],
 "tem1t":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -423487,7 +423487,7 @@
 "The_Covenant",
 "",
 "PVP, 군인, 대신",
-"&6몬드",
+"&6&l몬~드",
 "",
 "b05d8ee72e04"
 ],
@@ -426885,7 +426885,7 @@
 "604414b3cdc8"
 ],
 "tyxx77":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -428361,7 +428361,7 @@
 "c0cdfde59e8a"
 ],
 "unknown_032":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -430080,7 +430080,7 @@
 "c9fe8de3aff4"
 ],
 "vjfngklsdnfdkln":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -432636,7 +432636,7 @@
 "e9ee506e3964"
 ],
 "whenify":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -432672,7 +432672,7 @@
 "cb3c5d199603"
 ],
 "whghwls123":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -435255,7 +435255,7 @@
 "cea92105711d"
 ],
 "wlgns0516":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "",
@@ -436848,7 +436848,7 @@
 "32bfa0aba78c"
 ],
 "wonj0908":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -437874,7 +437874,7 @@
 "46fd9547e470"
 ],
 "wooksswookss":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -439655,6 +439655,15 @@
 "",
 "682c671157ea"
 ],
+"xC1over":[
+"",
+"",
+"",
+"",
+"",
+"",
+"dd63afae74bb"
+],
 "xD4viZx":[
 "",
 "",
@@ -440547,7 +440556,7 @@
 "273aa746c7da"
 ],
 "xmandux0518":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP, 군인",
@@ -442342,7 +442351,7 @@
 "오세아니아",
 "부시장",
 "PVP, 군인",
-"&L&6연호",
+"하늘님 싫어 청년:<",
 "짭천재",
 "4a3d7ab9af4f"
 ],
@@ -442689,7 +442698,7 @@
 "2840840984dd"
 ],
 "yeahinyeol":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -443013,7 +443022,7 @@
 "cd9e8d5205b7"
 ],
 "yeine_sep":[
-"CANARYLAND",
+"Yumi_Empire",
 "대영제국",
 "",
 "PVP",
@@ -453772,11 +453781,6 @@
 "아르카디아",
 "b79f418ef4cf"
 ],
-"CANARYLAND":[
-"LeoShossa",
-"대영제국",
-"5f9d44222f08"
-],
 "COIN":[
 "lil0ri",
 "DOGE",
@@ -454176,6 +454180,11 @@
 "NPC1",
 "KOTH",
 "b5d040f8b002"
+],
+"Yumi_Empire":[
+"LeoShossa",
+"대영제국",
+"5f9d44222f08"
 ],
 "[홀케이크_아일랜드]":[
 "BIGMOM_YONKO",
@@ -455183,7 +455192,7 @@
 "0dfdd9b3514c"
 ],
 "페르시아":[
-"haneol1126",
+"Heo0430",
 "인도_제국",
 "02fb22edf714"
 ],
