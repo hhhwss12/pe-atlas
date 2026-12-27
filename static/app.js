@@ -875,7 +875,7 @@ async function pageRankings() {
   const chg = (r, i, fmt = int) => (r.chg?.d[i] ? `<div class="chg-sub" title="${esc(fullDate(r.chg.since))}부터">${deltaSpan(r.chg.d[i], fmt)}</div>` : '');
   // 좁은 화면에서는 이름·주민·금고와 지금 정렬 기준인 열만 보인다
   const sm = (k) => (k === sort ? '' : ' hide-sm');
-  const smBal = sort === 'age' || sort === 'assets' ? ' hide-sm' : ''; // 설립일·총 자산 자리를 낸다
+  const smBal = sort === 'age' || sort === 'assets' || (kind === 'nation' && sort === 'claims') ? ' hide-sm' : ''; // 정렬 기준 열 자리를 낸다
   const ageHead = sort === 'age' ? '<th class="r">설립일</th>' : '';
   const age = (r) => (sort === 'age' ? `<td class="r num">${shortDate(r.registered)}</td>` : '');
   const pages = Math.max(1, Math.ceil(d.total / PAGE));
