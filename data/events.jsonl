@@ -15659,3 +15659,5 @@
 {"t":1798380688255,"type":"nation_rank","r":"QuanMang","na":["일본"],"v":"외교관, 대신, PVP, 군인, 지휘관, 총리","v2":"외교관, 대신, PVP, 군인, 지휘관"}
 {"t":1798381288126,"type":"town_rename","from":"서남아프리카","to":"Not_Town","tw":["Not_Town"]}
 {"t":1798381288126,"type":"title","r":"kreeczz","v":"&6위인","v2":""}
+{"t":1798382456916,"type":"nation_rank","r":"DonQuijote_Sanch","na":["일본"],"v":"군인, 대신, PVP","v2":"군인, 대신"}
+{"t":1798382456916,"type":"title","r":"minimini_umini","v":"&3 민유민","v2":"핑구"}
