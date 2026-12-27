@@ -15605,3 +15605,6 @@
 {"t":1798377686007,"type":"town_join","r":"TC_mandoo","tw":["멸공"],"to":"멸공"}
 {"t":1798377686007,"type":"nation_join","r":"TC_mandoo","na":["몽골제국"],"to":"몽골제국"}
 {"t":1798377686007,"type":"title","r":"TC_mandoo","v":"","v2":"만두"}
+{"t":1798378288030,"type":"title","r":"EL_coco_Lover","v":"EL코코냥이다냥~","v2":"호철이"}
+{"t":1798378288030,"type":"town_leave","r":"radioash95","tw":["Los_Angeles"],"from":"Los_Angeles"}
+{"t":1798378288030,"type":"nation_leave","r":"radioash95","na":["U.S.A"],"from":"U.S.A"}
