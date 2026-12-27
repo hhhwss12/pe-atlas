@@ -15149,3 +15149,7 @@
 {"t":1798365459885,"type":"title","r":"DonQuijote_Sanch","v":"&#506DAC❁중의원&#4C55CD의원&f","v2":"토키치 카토쿠 &4병신"}
 {"t":1798365459885,"type":"town_leave","r":"_L0verly","tw":["Moscow"],"from":"Moscow"}
 {"t":1798365459885,"type":"nation_leave","r":"_L0verly","na":["Soviets"],"from":"Soviets"}
+{"t":1798365675497,"type":"title","r":"Goducksu","v":"","v2":"&a고덕수"}
+{"t":1798365675497,"type":"town_leave","r":"S1ash_1","tw":["Wrigley"],"from":"Wrigley"}
+{"t":1798365675497,"type":"nation_leave","r":"S1ash_1","na":["North_American_Union"],"from":"North_American_Union"}
+{"t":1798365675497,"type":"resident_new","r":"valo0909"}
