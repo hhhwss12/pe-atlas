@@ -15180,3 +15180,8 @@
 {"t":1798368075876,"type":"title","r":"QuanMang","v":"&#078FFF&l내각총&#0984FD&l리대신&f&l&o","v2":"&9❀나카모리 아키나 &4伯爵"}
 {"t":1798368075876,"type":"town_leave","r":"TaeMini_S2","tw":["RIOT"],"from":"RIOT"}
 {"t":1798368075876,"type":"nation_leave","r":"TaeMini_S2","na":["대한제국"],"from":"대한제국"}
+{"t":1798368689687,"type":"resident_new","r":"cutecutesim","tw":["RIOT"],"na":["대한제국"]}
+{"t":1798368689687,"type":"resident_new","r":"gkagus","tw":["Maria"],"na":["대한제국"]}
+{"t":1798368689687,"type":"town_move","r":"Infamous_Bandit","tw":["RIOT","Chile"],"from":"RIOT","to":"Chile"}
+{"t":1798368689687,"type":"nation_move","r":"Infamous_Bandit","na":["대한제국","UK_Reino_Bolivar"],"from":"대한제국","to":"UK_Reino_Bolivar"}
+{"t":1798368689687,"type":"title","r":"ksy11262","v":"&#FFFFFF&l호빵","v2":""}
