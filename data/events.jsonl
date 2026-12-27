@@ -15044,3 +15044,6 @@
 {"t":1798348866652,"type":"town_rank","r":"ME_ppvpdrnls","tw":["마왕성"],"v":"부시장","v2":"사무관, 행정관, 부시장"}
 {"t":1798348866652,"type":"nation_rank","r":"mingming0103","na":["오세아니아"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798348866652,"type":"resident_new","r":"PixelForge_12"}
+{"t":1798349456298,"type":"resident_new","r":"gimdmom"}
+{"t":1798349456298,"type":"town_join","r":"PixelForge_12","tw":["클라우드베리"],"to":"클라우드베리"}
+{"t":1798349456298,"type":"nation_join","r":"PixelForge_12","na":["동로마_제국"],"to":"동로마_제국"}
