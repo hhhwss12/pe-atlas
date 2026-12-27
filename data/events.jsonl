@@ -15050,3 +15050,9 @@
 {"t":1798350656558,"type":"nation_rank","r":"leezuhhhh","na":["U.S.A"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798350656558,"type":"town_move","r":"lunshine","tw":["코스탄티니예","카르타고"],"from":"코스탄티니예","to":"카르타고"}
 {"t":1798350656558,"type":"title","r":"lunshine","v":"","v2":""}
+{"t":1798351256729,"type":"town_gone","tw":["2"]}
+{"t":1798351256729,"type":"town_join","r":"gimdmom","tw":["백야"],"to":"백야"}
+{"t":1798351256729,"type":"nation_join","r":"gimdmom","na":["대한"],"to":"대한"}
+{"t":1798351256729,"type":"town_move","r":"lunshine","tw":["카르타고","코스탄티니예"],"from":"카르타고","to":"코스탄티니예"}
+{"t":1798351256729,"type":"title","r":"lunshine","v":"&e&l샤인&f","v2":""}
+{"t":1798351256729,"type":"town_leave","r":"NPC150","tw":["2"],"from":"2"}
