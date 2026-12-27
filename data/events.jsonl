@@ -15072,3 +15072,8 @@
 {"t":1798354256512,"type":"resident_new","r":"NPC153"}
 {"t":1798354256512,"type":"nation_rank","r":"shwya123","na":["아르텔_학장국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798354256512,"type":"town_leave","r":"YoRuha_","tw":["Ruha"],"from":"Ruha"}
+{"t":1798354856308,"type":"town_join","r":"Devil_XxXxX","tw":["시간시나"],"to":"시간시나"}
+{"t":1798354856308,"type":"nation_join","r":"Devil_XxXxX","na":["에르디아_제국"],"to":"에르디아_제국"}
+{"t":1798354856308,"type":"title","r":"khj9548","v":"","v2":"자유시간"}
+{"t":1798354856308,"type":"town_join","r":"YoRuha_","tw":["New_Sealand"],"to":"New_Sealand"}
+{"t":1798354856308,"type":"nation_join","r":"YoRuha_","na":["The_Covenant"],"to":"The_Covenant"}
