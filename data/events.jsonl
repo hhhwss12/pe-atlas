@@ -15098,3 +15098,10 @@
 {"t":1798359663745,"type":"nation_rank","r":"Melian","na":["U.S.A"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798360256440,"type":"resident_new","r":"Dominicus0830"}
 {"t":1798360856963,"type":"nation_enemy","na":["Soviets","로마_제국"]}
+{"t":1798361456520,"type":"town_join","r":"Dominicus0830","tw":["카르타고"],"to":"카르타고"}
+{"t":1798361456520,"type":"nation_join","r":"Dominicus0830","na":["오스만제국"],"to":"오스만제국"}
+{"t":1798361456520,"type":"nation_rank","r":"Eric_Jp","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798361456520,"type":"resident_new","r":"Goducksu","tw":["Moscow"],"na":["Soviets"]}
+{"t":1798361456520,"type":"nation_rank","r":"KimKohli","na":["인도_제국"],"v":"군인, PVP, 부관, 대신","v2":"군인, PVP, 부관"}
+{"t":1798361456520,"type":"title","r":"KimKohli","v":"&#b4f3fb원로","v2":"ㅣ 콜리"}
+{"t":1798361456520,"type":"title","r":"SNOW_TONIGHT","v":"&#FF9852재무부","v2":"ㅣ 똥"}
