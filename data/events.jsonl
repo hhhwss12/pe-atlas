@@ -15032,3 +15032,5 @@
 {"t":1798346456117,"type":"resident_rename","from":"dbstn11","to":"Y1ons","r":"Y1ons"}
 {"t":1798346456117,"type":"town_join","r":"t1xture","tw":["Helsinki"],"to":"Helsinki"}
 {"t":1798346456117,"type":"nation_join","r":"t1xture","na":["Finland_Kingdom"],"to":"Finland_Kingdom"}
+{"t":1798347056191,"type":"title","r":"KIMTH2015","v":"&7김쓰","v2":""}
+{"t":1798347056191,"type":"resident_new","r":"s1n_w0o"}
