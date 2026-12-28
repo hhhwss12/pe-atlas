@@ -7040,9 +7040,9 @@
 {"t":1797303055749,"type":"title","r":"dnflqq112","v":"버그","v2":""}
 {"t":1797303055749,"type":"town_move","r":"dongha120215","tw":["마우교_시국","인도네시아"],"from":"마우교_시국","to":"인도네시아"}
 {"t":1797303055749,"type":"town_move","r":"dsadwadaqvv","tw":["마우교_시국","인도네시아"],"from":"마우교_시국","to":"인도네시아"}
-{"t":1797303055749,"type":"town_move","r":"DuelSol_U","tw":["자카멘스크","Katanka"],"from":"자카멘스크","to":"Katanka"}
-{"t":1797303055749,"type":"nation_move","r":"DuelSol_U","na":["몽골제국","Soviet_Union"],"from":"몽골제국","to":"Soviet_Union"}
-{"t":1797303055749,"type":"title","r":"DuelSol_U","v":"","v2":""}
+{"t":1797303055749,"type":"town_move","r":"CSK_SOlU","tw":["자카멘스크","Katanka"],"from":"자카멘스크","to":"Katanka"}
+{"t":1797303055749,"type":"nation_move","r":"CSK_SOlU","na":["몽골제국","Soviet_Union"],"from":"몽골제국","to":"Soviet_Union"}
+{"t":1797303055749,"type":"title","r":"CSK_SOlU","v":"","v2":""}
 {"t":1797303055749,"type":"town_move","r":"DUYONING","tw":["마우교_시국","인도네시아"],"from":"마우교_시국","to":"인도네시아"}
 {"t":1797303055749,"type":"town_move","r":"EKGKArP6413","tw":["마우교_시국","인도네시아"],"from":"마우교_시국","to":"인도네시아"}
 {"t":1797303055749,"type":"town_move","r":"elijoly","tw":["마우교_시국","인도네시아"],"from":"마우교_시국","to":"인도네시아"}
@@ -7491,7 +7491,7 @@
 {"t":1797334263708,"type":"town_leave","r":"DDUKKONG","tw":["크림"],"from":"크림"}
 {"t":1797334263708,"type":"nation_leave","r":"DDUKKONG","na":["오스만제국"],"from":"오스만제국"}
 {"t":1797334263708,"type":"title","r":"DDUKKONG","v":"","v2":""}
-{"t":1797334263708,"type":"title","r":"DuelSol_U","v":"&5&l 솔유","v2":""}
+{"t":1797334263708,"type":"title","r":"CSK_SOlU","v":"&5&l 솔유","v2":""}
 {"t":1797334263708,"type":"title","r":"fal1h","v":"&x&F&F&F&F&F&F&l&nR&l&nI&l&nC&l&nE","v2":"치밀이"}
 {"t":1797334263708,"type":"town_leave","r":"fwada123","tw":["크림"],"from":"크림"}
 {"t":1797334263708,"type":"nation_leave","r":"fwada123","na":["오스만제국"],"from":"오스만제국"}
@@ -7881,7 +7881,7 @@
 {"t":1797387668125,"type":"resident_new","r":"bback2233","tw":["Katanka"],"na":["Soviet_Union"]}
 {"t":1797387668125,"type":"town_rank","r":"Cla_77","tw":["연의"],"v":"부시장","v2":""}
 {"t":1797387668125,"type":"nation_rank","r":"DANNY102846","na":["오스만제국"],"v":"PVP","v2":""}
-{"t":1797387668125,"type":"town_rank","r":"DuelSol_U","tw":["Katanka"],"v":"부시장","v2":""}
+{"t":1797387668125,"type":"town_rank","r":"CSK_SOlU","tw":["Katanka"],"v":"부시장","v2":""}
 {"t":1797387668125,"type":"title","r":"fal1h","v":"<#F54A4A>치밀이","v2":""}
 {"t":1797387668125,"type":"town_join","r":"omegi_dduck","tw":["Novosibirsk"],"to":"Novosibirsk"}
 {"t":1797387668125,"type":"nation_join","r":"omegi_dduck","na":["Soviet_Union"],"to":"Soviet_Union"}
@@ -11359,7 +11359,7 @@
 {"t":1797815158366,"type":"nation_rank","r":"doumpe_JOKER","na":["이스라엘"],"v":"PVP","v2":"대신, PVP, 군인"}
 {"t":1797815158366,"type":"title","r":"doumpe_JOKER","v":"","v2":""}
 {"t":1797815158366,"type":"nation_rank","r":"doyuun7","na":["이스라엘"],"v":"","v2":"PVP"}
-{"t":1797815158366,"type":"nation_rank","r":"DuelSol_U","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1797815158366,"type":"nation_rank","r":"CSK_SOlU","na":["Soviet_Union"],"v":"PVP","v2":""}
 {"t":1797815158366,"type":"town_move","r":"edbaje","tw":["Taiga","Katanka"],"from":"Taiga","to":"Katanka"}
 {"t":1797815158366,"type":"nation_rank","r":"edbaje","na":["Soviet_Union"],"v":"","v2":"PVP"}
 {"t":1797815158366,"type":"title","r":"edbaje","v":"","v2":""}
@@ -14682,7 +14682,7 @@
 {"t":1798290689612,"type":"nation_rank","r":"dto3","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"duck13241","na":["Finland_Kingdom"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"Dudagy","na":["대한제국"],"v":"PVP, 군인","v2":"PVP"}
-{"t":1798290689612,"type":"nation_rank","r":"DuelSol_U","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798290689612,"type":"nation_rank","r":"CSK_SOlU","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"dyddnr21","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"edbaje","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"ehowl99","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
@@ -15793,3 +15793,4 @@
 {"t":1798422689398,"type":"town_move","r":"juram258","tw":["제임스타운","한양"],"from":"제임스타운","to":"한양"}
 {"t":1798422689398,"type":"nation_move","r":"juram258","na":["세인트헬레나","대한"],"from":"세인트헬레나","to":"대한"}
 {"t":1798422689398,"type":"resident_new","r":"NPC150","tw":["제임스타운"]}
+{"t":1798423291672,"type":"resident_rename","from":"DuelSol_U","to":"CSK_SOlU","r":"CSK_SOlU"}
