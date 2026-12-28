@@ -15835,3 +15835,7 @@
 {"t":1798447860584,"type":"town_join","r":"yongsik0225","tw":["New_Sealand"],"to":"New_Sealand"}
 {"t":1798447860584,"type":"nation_join","r":"yongsik0225","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1798448459648,"type":"resident_new","r":"Rada2014"}
+{"t":1798449060102,"type":"resident_new","r":"hynjhar107"}
+{"t":1798449060102,"type":"resident_new","r":"oddcake"}
+{"t":1798449060102,"type":"town_join","r":"Rada2014","tw":["노보로시스크"],"to":"노보로시스크"}
+{"t":1798449060102,"type":"nation_join","r":"Rada2014","na":["오스만제국"],"to":"오스만제국"}
