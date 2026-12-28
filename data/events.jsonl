@@ -15816,3 +15816,4 @@
 {"t":1798443091646,"type":"title","r":"TC_mandoo","v":"","v2":""}
 {"t":1798444748471,"type":"resident_new","r":"Donjabar","tw":["France"],"na":["The_Covenant"]}
 {"t":1798444856028,"type":"town_rename","from":"롬따","to":"사하라","tw":["사하라"]}
+{"t":1798445456750,"type":"nation_enemy","na":["The_Covenant","Victoria"]}
