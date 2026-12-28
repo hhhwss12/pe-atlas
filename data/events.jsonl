@@ -15848,3 +15848,7 @@
 {"t":1798450259767,"type":"title","r":"Iwhite_rabbitI","v":"백토끼","v2":""}
 {"t":1798450259767,"type":"town_leave","r":"Ms_wkftodrla1024","tw":["레벨리오"],"from":"레벨리오"}
 {"t":1798450259767,"type":"nation_leave","r":"Ms_wkftodrla1024","na":["에르디아_제국"],"from":"에르디아_제국"}
+{"t":1798451459671,"type":"nation_unenemy","na":["오세아니아","몽골제국"]}
+{"t":1798451459671,"type":"nation_rank","r":"Angry_Taehyun","na":["오스만제국"],"v":"PVP","v2":""}
+{"t":1798451459671,"type":"town_leave","r":"Rada2014","tw":["노보로시스크"],"from":"노보로시스크"}
+{"t":1798451459671,"type":"nation_leave","r":"Rada2014","na":["오스만제국"],"from":"오스만제국"}
