@@ -15794,3 +15794,6 @@
 {"t":1798422689398,"type":"nation_move","r":"juram258","na":["세인트헬레나","대한"],"from":"세인트헬레나","to":"대한"}
 {"t":1798422689398,"type":"resident_new","r":"NPC150","tw":["제임스타운"]}
 {"t":1798423291672,"type":"resident_rename","from":"DuelSol_U","to":"CSK_SOlU","r":"CSK_SOlU"}
+{"t":1798428100532,"type":"resident_rename","from":"ALLDAY_PROJECT","to":"n_yxra","r":"n_yxra"}
+{"t":1798428100532,"type":"town_move","r":"YongJa28","tw":["Spain","펭귄마을"],"from":"Spain","to":"펭귄마을"}
+{"t":1798428100532,"type":"nation_move","r":"YongJa28","na":["The_Covenant","고독한_황제펭귄왕국"],"from":"The_Covenant","to":"고독한_황제펭귄왕국"}
