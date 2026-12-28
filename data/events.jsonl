@@ -15944,3 +15944,7 @@
 {"t":1798461060647,"type":"title","r":"ThefirstRondo","v":"&4&l론도","v2":""}
 {"t":1798461060647,"type":"town_join","r":"Whitenight_0928","tw":["송령직할시"],"to":"송령직할시"}
 {"t":1798461060647,"type":"nation_join","r":"Whitenight_0928","na":["조정"],"to":"조정"}
+{"t":1798461660667,"type":"title","r":"HexHam9","v":"&c&l햄구","v2":""}
+{"t":1798461660667,"type":"town_join","r":"qaristp","tw":["백야"],"to":"백야"}
+{"t":1798461660667,"type":"nation_join","r":"qaristp","na":["대한"],"to":"대한"}
+{"t":1798461660667,"type":"title","r":"taco28","v":"&8&l타코","v2":""}
