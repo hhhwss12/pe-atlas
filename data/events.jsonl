@@ -15829,3 +15829,8 @@
 {"t":1798447256262,"type":"town_leave","r":"yongsik0225","tw":["Germany"],"from":"Germany"}
 {"t":1798447256262,"type":"nation_leave","r":"yongsik0225","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1798447256262,"type":"title","r":"yongsik0225","v":"","v2":""}
+{"t":1798447860584,"type":"town_rank","r":"Butterchip_","tw":["바이칼-호수"],"v":"행정관","v2":""}
+{"t":1798447860584,"type":"title","r":"diqocowqs2","v":"&6&l하라&r","v2":"&4노예"}
+{"t":1798447860584,"type":"resident_new","r":"RSC0612"}
+{"t":1798447860584,"type":"town_join","r":"yongsik0225","tw":["New_Sealand"],"to":"New_Sealand"}
+{"t":1798447860584,"type":"nation_join","r":"yongsik0225","na":["The_Covenant"],"to":"The_Covenant"}
