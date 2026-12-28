@@ -15852,3 +15852,11 @@
 {"t":1798451459671,"type":"nation_rank","r":"Angry_Taehyun","na":["오스만제국"],"v":"PVP","v2":""}
 {"t":1798451459671,"type":"town_leave","r":"Rada2014","tw":["노보로시스크"],"from":"노보로시스크"}
 {"t":1798451459671,"type":"nation_leave","r":"Rada2014","na":["오스만제국"],"from":"오스만제국"}
+{"t":1798452059920,"type":"town_rank","r":"IskraYoon","tw":["France"],"v":"사무관","v2":"사무관, 부시장"}
+{"t":1798452059920,"type":"town_leave","r":"Labsis_1010","tw":["상해"],"from":"상해"}
+{"t":1798452059920,"type":"nation_leave","r":"Labsis_1010","na":["대한"],"from":"대한"}
+{"t":1798452059920,"type":"town_leave","r":"mafildu","tw":["아이슬란드"],"from":"아이슬란드"}
+{"t":1798452059920,"type":"nation_leave","r":"mafildu","na":["대영제국"],"from":"대영제국"}
+{"t":1798452059920,"type":"title","r":"mafildu","v":"","v2":""}
+{"t":1798452059920,"type":"town_rank","r":"PowerSJYO","tw":["Moscow"],"v":"","v2":"행정관"}
+{"t":1798452059920,"type":"nation_rank","r":"PowerSJYO","na":["Soviets"],"v":"PVP, 군인","v2":"PVP, 군인, 부관"}
