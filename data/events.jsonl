@@ -15377,8 +15377,8 @@
 {"t":1798371098314,"type":"title","r":"infoy","v":"","v2":"인포이"}
 {"t":1798371098314,"type":"town_join","r":"Kh4xl","tw":["전역일까지479일전"],"to":"전역일까지479일전"}
 {"t":1798371098314,"type":"title","r":"Leo_075","v":"","v2":"&a레오"}
-{"t":1798371098314,"type":"town_join","r":"Ms_jounwoo1720","tw":["France"],"to":"France"}
-{"t":1798371098314,"type":"nation_join","r":"Ms_jounwoo1720","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798371098314,"type":"town_join","r":"PiLayone1","tw":["France"],"to":"France"}
+{"t":1798371098314,"type":"nation_join","r":"PiLayone1","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1798371098314,"type":"title","r":"pwudpdh","v":"p","v2":""}
 {"t":1798371098314,"type":"title","r":"SolsticeK2","v":"&x&9&6&3&F&D&6쓱","v2":""}
 {"t":1798371098314,"type":"title","r":"tuna0211","v":"&x&4&B&5&E&A&A참치","v2":"&x&B&6&B&F&E&3칠레 참치특품"}
@@ -15460,8 +15460,8 @@
 {"t":1798374696090,"type":"title","r":"0Violetwizard0","v":"","v2":""}
 {"t":1798374696090,"type":"town_leave","r":"JeeZIIEE","tw":["연의"],"from":"연의"}
 {"t":1798374696090,"type":"nation_leave","r":"JeeZIIEE","na":["대한"],"from":"대한"}
-{"t":1798374696090,"type":"town_leave","r":"Ms_jounwoo1720","tw":["France"],"from":"France"}
-{"t":1798374696090,"type":"nation_leave","r":"Ms_jounwoo1720","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1798374696090,"type":"town_leave","r":"PiLayone1","tw":["France"],"from":"France"}
+{"t":1798374696090,"type":"nation_leave","r":"PiLayone1","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1798374696090,"type":"town_leave","r":"Ms_wkftodrla1024","tw":["France"],"from":"France"}
 {"t":1798374696090,"type":"nation_leave","r":"Ms_wkftodrla1024","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1798375286568,"type":"nation_ally","na":["Affinity","프린스오브_웨일스_대공국"]}
@@ -15652,8 +15652,8 @@
 {"t":1798380688255,"type":"nation_rank","r":"IskraHyxn","na":["The_Covenant"],"v":"군인, PVP, 대신, 총리","v2":"군인, PVP, 대신"}
 {"t":1798380688255,"type":"town_rank","r":"koi__","tw":["Moscow"],"v":"사무관, 행정관, 부시장","v2":"사무관, 행정관"}
 {"t":1798380688255,"type":"title","r":"kreeczz","v":"닌자","v2":""}
-{"t":1798380688255,"type":"town_join","r":"Ms_jounwoo1720","tw":["레벨리오"],"to":"레벨리오"}
-{"t":1798380688255,"type":"nation_join","r":"Ms_jounwoo1720","na":["에르디아_제국"],"to":"에르디아_제국"}
+{"t":1798380688255,"type":"town_join","r":"PiLayone1","tw":["레벨리오"],"to":"레벨리오"}
+{"t":1798380688255,"type":"nation_join","r":"PiLayone1","na":["에르디아_제국"],"to":"에르디아_제국"}
 {"t":1798380688255,"type":"town_move","r":"Ms_wkftodrla1024","tw":["미트라스","레벨리오"],"from":"미트라스","to":"레벨리오"}
 {"t":1798380688255,"type":"title","r":"Ms_wkftodrla1024","v":"","v2":""}
 {"t":1798380688255,"type":"nation_rank","r":"QuanMang","na":["일본"],"v":"외교관, 대신, PVP, 군인, 지휘관, 총리","v2":"외교관, 대신, PVP, 군인, 지휘관"}
@@ -15739,7 +15739,7 @@
 {"t":1798417515551,"type":"town_leave","r":"minvit","tw":["한양"],"from":"한양"}
 {"t":1798417515551,"type":"nation_leave","r":"minvit","na":["대한"],"from":"대한"}
 {"t":1798417515551,"type":"title","r":"minvit","v":"","v2":""}
-{"t":1798417515551,"type":"title","r":"Ms_jounwoo1720","v":"&x&6&9&E&F&8&8훈련병단","v2":"은우"}
+{"t":1798417515551,"type":"title","r":"PiLayone1","v":"&x&6&9&E&F&8&8훈련병단","v2":"은우"}
 {"t":1798417515551,"type":"town_leave","r":"Ping_9s","tw":["한양"],"from":"한양"}
 {"t":1798417515551,"type":"nation_leave","r":"Ping_9s","na":["대한"],"from":"대한"}
 {"t":1798417515551,"type":"title","r":"Ping_9s","v":"","v2":""}
@@ -15817,3 +15817,7 @@
 {"t":1798444748471,"type":"resident_new","r":"Donjabar","tw":["France"],"na":["The_Covenant"]}
 {"t":1798444856028,"type":"town_rename","from":"롬따","to":"사하라","tw":["사하라"]}
 {"t":1798445456750,"type":"nation_enemy","na":["The_Covenant","Victoria"]}
+{"t":1798446056320,"type":"resident_rename","from":"Ms_jounwoo1720","to":"PiLayone1","r":"PiLayone1"}
+{"t":1798446056320,"type":"title","r":"Ex1u","v":"&#F6FB00&l엑&#F7EB00&l스 &#FACA00&l[","v2":"&#FAC200&l] &#FCA600&l엑&#FD9800&l스"}
+{"t":1798446056320,"type":"title","r":"E_JIHO","v":"지호","v2":""}
+{"t":1798446056320,"type":"title","r":"zerocline","v":"","v2":""}
