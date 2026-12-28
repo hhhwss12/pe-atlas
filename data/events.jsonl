@@ -15822,3 +15822,10 @@
 {"t":1798446056320,"type":"title","r":"E_JIHO","v":"지호","v2":""}
 {"t":1798446056320,"type":"title","r":"zerocline","v":"","v2":""}
 {"t":1798446655731,"type":"title","r":"noneunge","v":"&x&6&D&4&F&0&0노네기","v2":"[총리]"}
+{"t":1798447256262,"type":"town_leave","r":"Hiez11","tw":["Novosibirsk"],"from":"Novosibirsk"}
+{"t":1798447256262,"type":"nation_leave","r":"Hiez11","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1798447256262,"type":"title","r":"Hiez11","v":"","v2":""}
+{"t":1798447256262,"type":"title","r":"yasbrain","v":"코코냥이장인꼬까","v2":"짭천재"}
+{"t":1798447256262,"type":"town_leave","r":"yongsik0225","tw":["Germany"],"from":"Germany"}
+{"t":1798447256262,"type":"nation_leave","r":"yongsik0225","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1798447256262,"type":"title","r":"yongsik0225","v":"","v2":""}
