@@ -15892,3 +15892,8 @@
 {"t":1798455060473,"type":"title","r":"KOAS2","v":"","v2":""}
 {"t":1798455660857,"type":"town_move","r":"KOAS2","tw":["Dream","송령직할시"],"from":"Dream","to":"송령직할시"}
 {"t":1798455660857,"type":"nation_move","r":"KOAS2","na":["Iris","조정"],"from":"Iris","to":"조정"}
+{"t":1798456262566,"type":"town_rank","r":"0wn0","tw":["백야"],"v":"","v2":"부시장"}
+{"t":1798456262566,"type":"town_rank","r":"Ac_dohyun","tw":["백야"],"v":"부시장","v2":""}
+{"t":1798456262566,"type":"town_leave","r":"KOAS2","tw":["송령직할시"],"from":"송령직할시"}
+{"t":1798456262566,"type":"nation_leave","r":"KOAS2","na":["조정"],"from":"조정"}
+{"t":1798456262566,"type":"title","r":"RSC0612","v":"&6&l 알에스씨","v2":""}
