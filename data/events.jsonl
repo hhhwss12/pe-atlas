@@ -16008,3 +16008,10 @@
 {"t":1798466485924,"type":"nation_join","r":"KRjammin","na":["Soviets"],"to":"Soviets"}
 {"t":1798466485924,"type":"resident_new","r":"NPC153","tw":["모두_새해복_많이받으세요"]}
 {"t":1798466485924,"type":"resident_new","r":"NPC156","tw":["Lunar"]}
+{"t":1798467087514,"type":"title","r":"alvin130525","v":"","v2":"조현정"}
+{"t":1798467087514,"type":"resident_new","r":"bbubbu98"}
+{"t":1798467087514,"type":"town_leave","r":"KRjammin","tw":["Moscow"],"from":"Moscow"}
+{"t":1798467087514,"type":"nation_leave","r":"KRjammin","na":["Soviets"],"from":"Soviets"}
+{"t":1798467087514,"type":"town_leave","r":"oiuesse_10","tw":["모두_새해복_많이받으세요"],"from":"모두_새해복_많이받으세요"}
+{"t":1798467087514,"type":"title","r":"oiuesse_10","v":"","v2":""}
+{"t":1798467087514,"type":"resident_new","r":"QRTSU123"}
