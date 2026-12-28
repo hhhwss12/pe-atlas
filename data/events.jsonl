@@ -15884,3 +15884,9 @@
 {"t":1798454456684,"type":"title","r":"KOAS2","v":"&6코A스","v2":""}
 {"t":1798454456684,"type":"town_join","r":"Labsis_1010","tw":["예루살렘"],"to":"예루살렘"}
 {"t":1798454456684,"type":"nation_join","r":"Labsis_1010","na":["이스라엘"],"to":"이스라엘"}
+{"t":1798455060473,"type":"nation_enemy","na":["몽골제국","대한"]}
+{"t":1798455060473,"type":"nation_enemy","na":["오스만제국","U.S.A"]}
+{"t":1798455060473,"type":"nation_unenemy","na":["DOGE","Asgard"]}
+{"t":1798455060473,"type":"town_move","r":"KOAS2","tw":["노보로시스크","Dream"],"from":"노보로시스크","to":"Dream"}
+{"t":1798455060473,"type":"nation_move","r":"KOAS2","na":["오스만제국","Iris"],"from":"오스만제국","to":"Iris"}
+{"t":1798455060473,"type":"title","r":"KOAS2","v":"","v2":""}
