@@ -15811,3 +15811,6 @@
 {"t":1798438887095,"type":"nation_rank","r":"Iwhite_rabbitI","na":["오스만제국"],"v":"PVP","v2":""}
 {"t":1798441891452,"type":"nation_enemy","na":["The_Covenant","대한"]}
 {"t":1798442490318,"type":"nation_unenemy","na":["The_Covenant","대한"]}
+{"t":1798443091646,"type":"town_move","r":"TC_mandoo","tw":["멸공","예루살렘"],"from":"멸공","to":"예루살렘"}
+{"t":1798443091646,"type":"nation_move","r":"TC_mandoo","na":["몽골제국","이스라엘"],"from":"몽골제국","to":"이스라엘"}
+{"t":1798443091646,"type":"title","r":"TC_mandoo","v":"","v2":""}
