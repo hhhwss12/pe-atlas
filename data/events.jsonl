@@ -1394,7 +1394,7 @@
 {"t":1796687459594,"type":"town_move","r":"Pasdaran","tw":["붸빌론","이라크"],"from":"붸빌론","to":"이라크"}
 {"t":1796687459594,"type":"town_move","r":"pasilovepolska","tw":["Persia","페르시아"],"from":"Persia","to":"페르시아"}
 {"t":1796687459594,"type":"nation_move","r":"pasilovepolska","na":["Empire_Of_India","인도_제국"],"from":"Empire_Of_India","to":"인도_제국"}
-{"t":1796687459594,"type":"town_move","r":"Ag_kumor1n","tw":["Dream","벨가르디아"],"from":"Dream","to":"벨가르디아"}
+{"t":1796687459594,"type":"town_move","r":"Ag_kumor1n","tw":["Dream","Vardheim"],"from":"Dream","to":"Vardheim"}
 {"t":1796687459594,"type":"nation_move","r":"Ag_kumor1n","na":["Iris","Asgard"],"from":"Iris","to":"Asgard"}
 {"t":1796687459594,"type":"title","r":"Ag_kumor1n","v":"&0&l전쟁 망한 이유 원인&f","v2":"&x&C&2&E&D&F&3&l✧ 𝒫𝒶𝓈𝓉𝑒𝓁 ✧"}
 {"t":1796687459594,"type":"resident_new","r":"Pepe_Kim","tw":["Oregon"],"na":["U.S.A"]}
@@ -1517,7 +1517,7 @@
 {"t":1796687459594,"type":"resident_new","r":"tak5tak","tw":["코러산트"],"na":["대한제국"]}
 {"t":1796687459594,"type":"resident_new","r":"TaxingSeal","tw":["Los_Angeles"],"na":["U.S.A"]}
 {"t":1796687459594,"type":"town_move","r":"teago019814","tw":["별무리","아르카나"],"from":"별무리","to":"아르카나"}
-{"t":1796687459594,"type":"resident_new","r":"Teakung0","tw":["벨가르디아"],"na":["Asgard"]}
+{"t":1796687459594,"type":"resident_new","r":"Teakung0","tw":["Vardheim"],"na":["Asgard"]}
 {"t":1796687459594,"type":"town_move","r":"ThefirstRondo","tw":["Mumbai","뭄바이"],"from":"Mumbai","to":"뭄바이"}
 {"t":1796687459594,"type":"nation_move","r":"ThefirstRondo","na":["Empire_Of_India","인도_제국"],"from":"Empire_Of_India","to":"인도_제국"}
 {"t":1796687459594,"type":"town_move","r":"tjfxd","tw":["Persia","페르시아"],"from":"Persia","to":"페르시아"}
@@ -3421,15 +3421,15 @@
 {"t":1797004256051,"type":"nation_leave","r":"Korea_1004","na":["AURA_Parming"],"from":"AURA_Parming"}
 {"t":1797004256051,"type":"title","r":"Korea_1004","v":"","v2":""}
 {"t":1797004256051,"type":"resident_new","r":"NPC144","tw":["화준이와_친구들"]}
-{"t":1797004854760,"type":"town_join","r":"Korea_1004","tw":["벨가르디아"],"to":"벨가르디아"}
+{"t":1797004854760,"type":"town_join","r":"Korea_1004","tw":["Vardheim"],"to":"Vardheim"}
 {"t":1797004854760,"type":"nation_join","r":"Korea_1004","na":["Asgard"],"to":"Asgard"}
 {"t":1797005455114,"type":"town_mayor","tw":["Ottawa"],"from":"GyeoulBalm","to":"Upbok"}
-{"t":1797005455114,"type":"town_join","r":"bonelaphy","tw":["벨가르디아"],"to":"벨가르디아"}
+{"t":1797005455114,"type":"town_join","r":"bonelaphy","tw":["Vardheim"],"to":"Vardheim"}
 {"t":1797005455114,"type":"nation_join","r":"bonelaphy","na":["Asgard"],"to":"Asgard"}
-{"t":1797005455114,"type":"town_leave","r":"Korea_1004","tw":["벨가르디아"],"from":"벨가르디아"}
+{"t":1797005455114,"type":"town_leave","r":"Korea_1004","tw":["Vardheim"],"from":"Vardheim"}
 {"t":1797005455114,"type":"nation_leave","r":"Korea_1004","na":["Asgard"],"from":"Asgard"}
 {"t":1797006054827,"type":"town_new","r":"bonelaphy","tw":["화준이와친구들"]}
-{"t":1797006054827,"type":"town_move","r":"bonelaphy","tw":["벨가르디아","화준이와친구들"],"from":"벨가르디아","to":"화준이와친구들"}
+{"t":1797006054827,"type":"town_move","r":"bonelaphy","tw":["Vardheim","화준이와친구들"],"from":"Vardheim","to":"화준이와친구들"}
 {"t":1797006054827,"type":"nation_leave","r":"bonelaphy","na":["Asgard"],"from":"Asgard"}
 {"t":1797006054827,"type":"town_move","r":"GyeoulBalm","tw":["Ottawa","Hawaii"],"from":"Ottawa","to":"Hawaii"}
 {"t":1797006054827,"type":"nation_move","r":"GyeoulBalm","na":["UK_Canada","하와이_제국"],"from":"UK_Canada","to":"하와이_제국"}
@@ -5855,7 +5855,7 @@
 {"t":1797225055919,"type":"town_rank","r":"Ag_hwangbhin","tw":["화룡"],"v":"부시장, 행정관","v2":"부시장, 부관"}
 {"t":1797225055919,"type":"nation_rank","r":"Ag_hwangbhin","na":["Asgard"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"Ag_jinho1213","na":["Asgard"],"v":"PVP, 군인, 대신, 총리","v2":"PVP, 군인, 부왕, 총리"}
-{"t":1797225055919,"type":"town_rank","r":"Ag_LUCK","tw":["벨가르디아"],"v":"행정관","v2":"부관"}
+{"t":1797225055919,"type":"town_rank","r":"Ag_LUCK","tw":["Vardheim"],"v":"행정관","v2":"부관"}
 {"t":1797225055919,"type":"nation_rank","r":"Ag_LUCK","na":["Asgard"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"Ag_MANGO","na":["Asgard"],"v":"PVP, 군인, 대신","v2":"PVP, 군인, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"Ag_pig","na":["Asgard"],"v":"PVP, 대신, 군인","v2":"PVP, 부왕, 군인"}
@@ -9894,7 +9894,7 @@
 {"t":1797598855235,"type":"nation_unenemy","na":["대한","곰국"]}
 {"t":1797598855235,"type":"nation_unenemy","na":["에르디아_제국","Affinity"]}
 {"t":1797598855235,"type":"resident_new","r":"jay2016oliver"}
-{"t":1797598855235,"type":"town_join","r":"ksc0418","tw":["벨가르디아"],"to":"벨가르디아"}
+{"t":1797598855235,"type":"town_join","r":"ksc0418","tw":["Vardheim"],"to":"Vardheim"}
 {"t":1797598855235,"type":"nation_join","r":"ksc0418","na":["Asgard"],"to":"Asgard"}
 {"t":1797598855235,"type":"title","r":"lnpg","v":"치순","v2":"카와"}
 {"t":1797598855235,"type":"nation_rank","r":"RTZ_Dangerous","na":["오스만제국"],"v":"PVP, 부관","v2":"PVP"}
@@ -10755,7 +10755,7 @@
 {"t":1797733856213,"type":"nation_leave","r":"appletv0307","na":["오스만제국"],"from":"오스만제국"}
 {"t":1797733856213,"type":"title","r":"appletv0307","v":"","v2":""}
 {"t":1797733856213,"type":"town_move","r":"Arambi","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
-{"t":1797733856213,"type":"town_leave","r":"BBBBIIIII","tw":["벨가르디아"],"from":"벨가르디아"}
+{"t":1797733856213,"type":"town_leave","r":"BBBBIIIII","tw":["Vardheim"],"from":"Vardheim"}
 {"t":1797733856213,"type":"nation_leave","r":"BBBBIIIII","na":["Asgard"],"from":"Asgard"}
 {"t":1797733856213,"type":"town_move","r":"bigpond714","tw":["라크아","시간시나"],"from":"라크아","to":"시간시나"}
 {"t":1797733856213,"type":"town_move","r":"bottlegod0","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
@@ -10768,7 +10768,7 @@
 {"t":1797733856213,"type":"town_move","r":"COLINSSSSSSSSSS","tw":["북천축","히말라야"],"from":"북천축","to":"히말라야"}
 {"t":1797733856213,"type":"town_move","r":"Craft_wpwkr18","tw":["스프링필드령_시칠리아_식민지","로마"],"from":"스프링필드령_시칠리아_식민지","to":"로마"}
 {"t":1797733856213,"type":"town_move","r":"Cree_shark","tw":["스프링필드령_시칠리아_식민지","로마"],"from":"스프링필드령_시칠리아_식민지","to":"로마"}
-{"t":1797733856213,"type":"town_leave","r":"DABONGEI","tw":["벨가르디아"],"from":"벨가르디아"}
+{"t":1797733856213,"type":"town_leave","r":"DABONGEI","tw":["Vardheim"],"from":"Vardheim"}
 {"t":1797733856213,"type":"nation_leave","r":"DABONGEI","na":["Asgard"],"from":"Asgard"}
 {"t":1797733856213,"type":"town_move","r":"DARK_metal","tw":["라크아","시간시나"],"from":"라크아","to":"시간시나"}
 {"t":1797733856213,"type":"town_move","r":"day_Legon","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
@@ -10782,7 +10782,7 @@
 {"t":1797733856213,"type":"title","r":"dto3","v":"","v2":"입두껍 청년"}
 {"t":1797733856213,"type":"town_move","r":"ehdtksdnjswns","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
 {"t":1797733856213,"type":"town_move","r":"ehhfjeaw1664","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
-{"t":1797733856213,"type":"town_leave","r":"EHkuni","tw":["벨가르디아"],"from":"벨가르디아"}
+{"t":1797733856213,"type":"town_leave","r":"EHkuni","tw":["Vardheim"],"from":"Vardheim"}
 {"t":1797733856213,"type":"nation_leave","r":"EHkuni","na":["Asgard"],"from":"Asgard"}
 {"t":1797733856213,"type":"title","r":"EHkuni","v":"","v2":""}
 {"t":1797733856213,"type":"town_move","r":"eletric817chair","tw":["오로라","뮌헨"],"from":"오로라","to":"뮌헨"}
@@ -10793,7 +10793,7 @@
 {"t":1797733856213,"type":"town_move","r":"FangLas","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
 {"t":1797733856213,"type":"title","r":"firechicken0714","v":"{00AAAA}&l불닭","v2":""}
 {"t":1797733856213,"type":"town_move","r":"fire_dol","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
-{"t":1797733856213,"type":"town_leave","r":"Flapper4879","tw":["벨가르디아"],"from":"벨가르디아"}
+{"t":1797733856213,"type":"town_leave","r":"Flapper4879","tw":["Vardheim"],"from":"Vardheim"}
 {"t":1797733856213,"type":"nation_leave","r":"Flapper4879","na":["Asgard"],"from":"Asgard"}
 {"t":1797733856213,"type":"town_move","r":"FURSSY","tw":["오로라","뮌헨"],"from":"오로라","to":"뮌헨"}
 {"t":1797733856213,"type":"nation_move","r":"FURSSY","na":["하치노스","신성로마제국"],"from":"하치노스","to":"신성로마제국"}
@@ -10911,7 +10911,7 @@
 {"t":1797733856213,"type":"town_move","r":"SMBELA","tw":["북천축","히말라야"],"from":"북천축","to":"히말라야"}
 {"t":1797733856213,"type":"resident_new","r":"Snnile","tw":["백하"],"na":["백록제국"]}
 {"t":1797733856213,"type":"town_move","r":"soon_sal","tw":["스프링필드","Port_Moresby"],"from":"스프링필드","to":"Port_Moresby"}
-{"t":1797733856213,"type":"town_leave","r":"soungwb","tw":["벨가르디아"],"from":"벨가르디아"}
+{"t":1797733856213,"type":"town_leave","r":"soungwb","tw":["Vardheim"],"from":"Vardheim"}
 {"t":1797733856213,"type":"nation_leave","r":"soungwb","na":["Asgard"],"from":"Asgard"}
 {"t":1797733856213,"type":"town_move","r":"space_099","tw":["오로라","뮌헨"],"from":"오로라","to":"뮌헨"}
 {"t":1797733856213,"type":"nation_move","r":"space_099","na":["하치노스","신성로마제국"],"from":"하치노스","to":"신성로마제국"}
@@ -12518,7 +12518,7 @@
 {"t":1798069521506,"type":"nation_move","r":"matsa14","na":["ONE_PIECE","Victoria"],"from":"ONE_PIECE","to":"Victoria"}
 {"t":1798069521506,"type":"town_move","r":"mchyunjae1","tw":["DEATH_METAL","Luca"],"from":"DEATH_METAL","to":"Luca"}
 {"t":1798069521506,"type":"nation_move","r":"mchyunjae1","na":["ONE_PIECE","Victoria"],"from":"ONE_PIECE","to":"Victoria"}
-{"t":1798069521506,"type":"town_move","r":"Miko__1","tw":["페르세폴리스","벨가르디아"],"from":"페르세폴리스","to":"벨가르디아"}
+{"t":1798069521506,"type":"town_move","r":"Miko__1","tw":["페르세폴리스","Vardheim"],"from":"페르세폴리스","to":"Vardheim"}
 {"t":1798069521506,"type":"nation_move","r":"Miko__1","na":["Persian_Empire","Asgard"],"from":"Persian_Empire","to":"Asgard"}
 {"t":1798069521506,"type":"town_leave","r":"MINECRAFT677","tw":["포트모르즈비"],"from":"포트모르즈비"}
 {"t":1798069521506,"type":"nation_leave","r":"MINECRAFT677","na":["오세아니아"],"from":"오세아니아"}
@@ -13507,7 +13507,7 @@
 {"t":1798198856321,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
 {"t":1798198856321,"type":"nation_rank","r":"EL_coco_Lover","na":["오세아니아"],"v":"PVP","v2":""}
 {"t":1798198856321,"type":"town_rank","r":"jsh110614","tw":["Oregon"],"v":"부시장","v2":""}
-{"t":1798198856321,"type":"town_rank","r":"Ag_kumor1n","tw":["벨가르디아"],"v":"사무관","v2":""}
+{"t":1798198856321,"type":"town_rank","r":"Ag_kumor1n","tw":["Vardheim"],"v":"사무관","v2":""}
 {"t":1798198856321,"type":"resident_new","r":"suun_ae"}
 {"t":1798198856321,"type":"town_rank","r":"_ManchesterIsRed","tw":["Luca"],"v":"","v2":"부시장"}
 {"t":1798199456772,"type":"town_mayor","tw":["셰륨없는셰륨과친구들"],"from":"He2f","to":"NPC156"}
@@ -13861,7 +13861,7 @@
 {"t":1798261256310,"type":"town_gone","tw":["편자백월_[片白紫月]"]}
 {"t":1798261256310,"type":"town_gone","tw":["편홍토월_[片紅兔月]"]}
 {"t":1798261256310,"type":"town_rank","r":"MINGOD","tw":["Spain"],"v":"행정관, 부시장","v2":"행정관"}
-{"t":1798261256310,"type":"town_move","r":"TC_mandoo","tw":["에소스","벨가르디아"],"from":"에소스","to":"벨가르디아"}
+{"t":1798261256310,"type":"town_move","r":"TC_mandoo","tw":["에소스","Vardheim"],"from":"에소스","to":"Vardheim"}
 {"t":1798261256310,"type":"nation_move","r":"TC_mandoo","na":["동로마_제국","Asgard"],"from":"동로마_제국","to":"Asgard"}
 {"t":1798261256310,"type":"title","r":"TC_mandoo","v":"","v2":""}
 {"t":1798261856293,"type":"town_move","r":"k1ssmES0mebOdY","tw":["Spain","Davis"],"from":"Spain","to":"Davis"}
@@ -13875,7 +13875,7 @@
 {"t":1798261856293,"type":"town_leave","r":"ohtaejun","tw":["Katanka"],"from":"Katanka"}
 {"t":1798261856293,"type":"nation_leave","r":"ohtaejun","na":["Soviet_Union"],"from":"Soviet_Union"}
 {"t":1798261856293,"type":"title","r":"RunamiYachiyo","v":"&9&l스이","v2":""}
-{"t":1798261856293,"type":"town_move","r":"TC_mandoo","tw":["벨가르디아","예루살렘"],"from":"벨가르디아","to":"예루살렘"}
+{"t":1798261856293,"type":"town_move","r":"TC_mandoo","tw":["Vardheim","예루살렘"],"from":"Vardheim","to":"예루살렘"}
 {"t":1798261856293,"type":"nation_move","r":"TC_mandoo","na":["Asgard","이스라엘"],"from":"Asgard","to":"이스라엘"}
 {"t":1798262456457,"type":"nation_rank","r":"henry__2","na":["Soviet_Union"],"v":"PVP","v2":""}
 {"t":1798262456457,"type":"resident_new","r":"Parkjungin0048","tw":["Norilsk"],"na":["Soviet_Union"]}
@@ -15994,3 +15994,17 @@
 {"t":1798465892044,"type":"title","r":"HexHo22","v":"&l&c게&6이&e헬&a로&9아&1저&d씨&f","v2":"&l&c어&6흐&e어&a흐&9어&1흐&f"}
 {"t":1798465892044,"type":"title","r":"hihi0602","v":"&c&l응애","v2":"&f&l헬로아저씨 감시자"}
 {"t":1798465892044,"type":"resident_new","r":"KRjammin"}
+{"t":1798466485924,"type":"town_rename","from":"벨가르디아","to":"Vardheim","tw":["Vardheim"]}
+{"t":1798466485924,"type":"town_mayor","tw":["Lunar"],"from":"ghostsheep11","to":"NPC156"}
+{"t":1798466485924,"type":"town_mayor","tw":["모두_새해복_많이받으세요"],"from":"oiuesse_10","to":"NPC153"}
+{"t":1798466485924,"type":"town_gone","tw":["노스"]}
+{"t":1798466485924,"type":"town_gone","tw":["성우라이칸"]}
+{"t":1798466485924,"type":"town_join","r":"alvin130525","tw":["Brasília"],"to":"Brasília"}
+{"t":1798466485924,"type":"nation_join","r":"alvin130525","na":["아르카디아"],"to":"아르카디아"}
+{"t":1798466485924,"type":"town_leave","r":"CorkShuriken","tw":["성우라이칸"],"from":"성우라이칸"}
+{"t":1798466485924,"type":"town_leave","r":"IM_SO_CUTY","tw":["노스"],"from":"노스"}
+{"t":1798466485924,"type":"town_leave","r":"jung110331","tw":["성우라이칸"],"from":"성우라이칸"}
+{"t":1798466485924,"type":"town_join","r":"KRjammin","tw":["Moscow"],"to":"Moscow"}
+{"t":1798466485924,"type":"nation_join","r":"KRjammin","na":["Soviets"],"to":"Soviets"}
+{"t":1798466485924,"type":"resident_new","r":"NPC153","tw":["모두_새해복_많이받으세요"]}
+{"t":1798466485924,"type":"resident_new","r":"NPC156","tw":["Lunar"]}
