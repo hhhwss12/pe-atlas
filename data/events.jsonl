@@ -15801,3 +15801,5 @@
 {"t":1798428695143,"type":"nation_join","r":"n_yxra","na":["고독한_황제펭귄왕국"],"to":"고독한_황제펭귄왕국"}
 {"t":1798432289758,"type":"resident_new","r":"wsd1205"}
 {"t":1798432289758,"type":"town_rank","r":"_Naml","tw":["브리즈번"],"v":"","v2":"부시장"}
+{"t":1798433488160,"type":"town_join","r":"MiniManager8931","tw":["상해"],"to":"상해"}
+{"t":1798433488160,"type":"nation_join","r":"MiniManager8931","na":["대한"],"to":"대한"}
