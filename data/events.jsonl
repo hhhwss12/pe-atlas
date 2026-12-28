@@ -15803,3 +15803,4 @@
 {"t":1798432289758,"type":"town_rank","r":"_Naml","tw":["브리즈번"],"v":"","v2":"부시장"}
 {"t":1798433488160,"type":"town_join","r":"MiniManager8931","tw":["상해"],"to":"상해"}
 {"t":1798433488160,"type":"nation_join","r":"MiniManager8931","na":["대한"],"to":"대한"}
+{"t":1798434803876,"type":"title","r":"MiniManager8931","v":"{FFAA00}&l미니","v2":""}
