@@ -15890,3 +15890,5 @@
 {"t":1798455060473,"type":"town_move","r":"KOAS2","tw":["노보로시스크","Dream"],"from":"노보로시스크","to":"Dream"}
 {"t":1798455060473,"type":"nation_move","r":"KOAS2","na":["오스만제국","Iris"],"from":"오스만제국","to":"Iris"}
 {"t":1798455060473,"type":"title","r":"KOAS2","v":"","v2":""}
+{"t":1798455660857,"type":"town_move","r":"KOAS2","tw":["Dream","송령직할시"],"from":"Dream","to":"송령직할시"}
+{"t":1798455660857,"type":"nation_move","r":"KOAS2","na":["Iris","조정"],"from":"Iris","to":"조정"}
