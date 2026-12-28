@@ -15879,3 +15879,8 @@
 {"t":1798453860820,"type":"title","r":"RSC0612","v":"알에스씨","v2":""}
 {"t":1798453860820,"type":"resident_new","r":"tjtwnsdl"}
 {"t":1798453860820,"type":"resident_new","r":"yunburgerrrr"}
+{"t":1798454456684,"type":"town_move","r":"KOAS2","tw":["멸공","노보로시스크"],"from":"멸공","to":"노보로시스크"}
+{"t":1798454456684,"type":"nation_move","r":"KOAS2","na":["몽골제국","오스만제국"],"from":"몽골제국","to":"오스만제국"}
+{"t":1798454456684,"type":"title","r":"KOAS2","v":"&6코A스","v2":""}
+{"t":1798454456684,"type":"town_join","r":"Labsis_1010","tw":["예루살렘"],"to":"예루살렘"}
+{"t":1798454456684,"type":"nation_join","r":"Labsis_1010","na":["이스라엘"],"to":"이스라엘"}
