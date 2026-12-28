@@ -15988,3 +15988,9 @@
 {"t":1798465290801,"type":"town_rename","from":"고려대학교_삿포로캠퍼스","to":"Hokkaido[北海道]","tw":["Hokkaido[北海道]"]}
 {"t":1798465290801,"type":"title","r":"saytotaesan","v":"&l&c게&6이&e태&a산&9아&1저&d씨&f","v2":"&f&l"}
 {"t":1798465290801,"type":"title","r":"_Naml","v":"&6&l나미리&f","v2":""}
+{"t":1798465892044,"type":"nation_enemy","na":["Soviets","The_Covenant"]}
+{"t":1798465892044,"type":"nation_enemy","na":["Soviets","몽골제국"]}
+{"t":1798465892044,"type":"resident_new","r":"alvin130525"}
+{"t":1798465892044,"type":"title","r":"HexHo22","v":"&l&c게&6이&e헬&a로&9아&1저&d씨&f","v2":"&l&c어&6흐&e어&a흐&9어&1흐&f"}
+{"t":1798465892044,"type":"title","r":"hihi0602","v":"&c&l응애","v2":"&f&l헬로아저씨 감시자"}
+{"t":1798465892044,"type":"resident_new","r":"KRjammin"}
