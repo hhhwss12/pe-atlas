@@ -2226,7 +2226,7 @@
 {"t":1796859842668,"type":"town_move","r":"NamiDumi","tw":["Ragnarok","화룡"],"from":"Ragnarok","to":"화룡"}
 {"t":1796859842668,"type":"town_move","r":"nangman1117","tw":["Ragnarok","화룡"],"from":"Ragnarok","to":"화룡"}
 {"t":1796859842668,"type":"town_move","r":"ND_SEAL","tw":["Ragnarok","화룡"],"from":"Ragnarok","to":"화룡"}
-{"t":1796859842668,"type":"town_move","r":"Neow_neow","tw":["Ragnarok","화룡"],"from":"Ragnarok","to":"화룡"}
+{"t":1796859842668,"type":"town_move","r":"valo_sage","tw":["Ragnarok","화룡"],"from":"Ragnarok","to":"화룡"}
 {"t":1796859842668,"type":"town_leave","r":"nnaammuu","tw":["Zaun"],"from":"Zaun"}
 {"t":1796859842668,"type":"town_move","r":"nohminzizon","tw":["Ragnarok","화룡"],"from":"Ragnarok","to":"화룡"}
 {"t":1796859842668,"type":"town_move","r":"Noqux_R","tw":["알제리","사하_라"],"from":"알제리","to":"사하_라"}
@@ -7347,7 +7347,7 @@
 {"t":1797328255722,"type":"town_move","r":"NamiDumi","tw":["화룡","StokCity보유마을"],"from":"화룡","to":"StokCity보유마을"}
 {"t":1797328255722,"type":"town_move","r":"nangman1117","tw":["화룡","StokCity보유마을"],"from":"화룡","to":"StokCity보유마을"}
 {"t":1797328255722,"type":"town_move","r":"ND_SEAL","tw":["화룡","StokCity보유마을"],"from":"화룡","to":"StokCity보유마을"}
-{"t":1797328255722,"type":"town_move","r":"Neow_neow","tw":["화룡","StokCity보유마을"],"from":"화룡","to":"StokCity보유마을"}
+{"t":1797328255722,"type":"town_move","r":"valo_sage","tw":["화룡","StokCity보유마을"],"from":"화룡","to":"StokCity보유마을"}
 {"t":1797328255722,"type":"town_move","r":"nohminzizon","tw":["화룡","StokCity보유마을"],"from":"화룡","to":"StokCity보유마을"}
 {"t":1797328255722,"type":"town_move","r":"Pineaple0103","tw":["화룡","StokCity보유마을"],"from":"화룡","to":"StokCity보유마을"}
 {"t":1797328255722,"type":"town_move","r":"PizzaPig71","tw":["화룡","StokCity보유마을"],"from":"화룡","to":"StokCity보유마을"}
@@ -7429,7 +7429,7 @@
 {"t":1797328855934,"type":"town_move","r":"NamiDumi","tw":["StokCity보유마을","화룡"],"from":"StokCity보유마을","to":"화룡"}
 {"t":1797328855934,"type":"town_move","r":"nangman1117","tw":["StokCity보유마을","화룡"],"from":"StokCity보유마을","to":"화룡"}
 {"t":1797328855934,"type":"town_move","r":"ND_SEAL","tw":["StokCity보유마을","화룡"],"from":"StokCity보유마을","to":"화룡"}
-{"t":1797328855934,"type":"town_move","r":"Neow_neow","tw":["StokCity보유마을","화룡"],"from":"StokCity보유마을","to":"화룡"}
+{"t":1797328855934,"type":"town_move","r":"valo_sage","tw":["StokCity보유마을","화룡"],"from":"StokCity보유마을","to":"화룡"}
 {"t":1797328855934,"type":"town_move","r":"nohminzizon","tw":["StokCity보유마을","화룡"],"from":"StokCity보유마을","to":"화룡"}
 {"t":1797328855934,"type":"town_move","r":"Pineaple0103","tw":["StokCity보유마을","화룡"],"from":"StokCity보유마을","to":"화룡"}
 {"t":1797328855934,"type":"town_move","r":"PizzaPig71","tw":["StokCity보유마을","화룡"],"from":"StokCity보유마을","to":"화룡"}
@@ -12763,7 +12763,7 @@
 {"t":1798108289473,"type":"town_move","r":"NamiDumi","tw":["화룡","솔로모임"],"from":"화룡","to":"솔로모임"}
 {"t":1798108289473,"type":"town_move","r":"nangman1117","tw":["화룡","솔로모임"],"from":"화룡","to":"솔로모임"}
 {"t":1798108289473,"type":"town_move","r":"ND_SEAL","tw":["화룡","솔로모임"],"from":"화룡","to":"솔로모임"}
-{"t":1798108289473,"type":"town_move","r":"Neow_neow","tw":["화룡","솔로모임"],"from":"화룡","to":"솔로모임"}
+{"t":1798108289473,"type":"town_move","r":"valo_sage","tw":["화룡","솔로모임"],"from":"화룡","to":"솔로모임"}
 {"t":1798108289473,"type":"town_move","r":"nohminzizon","tw":["화룡","솔로모임"],"from":"화룡","to":"솔로모임"}
 {"t":1798108289473,"type":"town_move","r":"NyxA72","tw":["화룡","솔로모임"],"from":"화룡","to":"솔로모임"}
 {"t":1798108289473,"type":"town_move","r":"Pineaple0103","tw":["화룡","솔로모임"],"from":"화룡","to":"솔로모임"}
@@ -13031,7 +13031,7 @@
 {"t":1798123872974,"type":"town_move","r":"NamiDumi","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
 {"t":1798123872974,"type":"town_move","r":"nangman1117","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
 {"t":1798123872974,"type":"town_move","r":"ND_SEAL","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
-{"t":1798123872974,"type":"town_move","r":"Neow_neow","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
+{"t":1798123872974,"type":"town_move","r":"valo_sage","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
 {"t":1798123872974,"type":"town_move","r":"nohminzizon","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
 {"t":1798123872974,"type":"town_move","r":"NyxA72","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
 {"t":1798123872974,"type":"town_move","r":"Pineaple0103","tw":["솔로모임","모쏠모임"],"from":"솔로모임","to":"모쏠모임"}
@@ -13164,7 +13164,7 @@
 {"t":1798165864982,"type":"town_leave","r":"nemosemoo","tw":["필리핀"],"from":"필리핀"}
 {"t":1798165864982,"type":"nation_leave","r":"nemosemoo","na":["오세아니아"],"from":"오세아니아"}
 {"t":1798165864982,"type":"title","r":"nemosemoo","v":"","v2":""}
-{"t":1798165864982,"type":"town_move","r":"Neow_neow","tw":["모쏠모임","대마법사_모임"],"from":"모쏠모임","to":"대마법사_모임"}
+{"t":1798165864982,"type":"town_move","r":"valo_sage","tw":["모쏠모임","대마법사_모임"],"from":"모쏠모임","to":"대마법사_모임"}
 {"t":1798165864982,"type":"town_move","r":"nohminzizon","tw":["모쏠모임","대마법사_모임"],"from":"모쏠모임","to":"대마법사_모임"}
 {"t":1798165864982,"type":"town_move","r":"NyxA72","tw":["모쏠모임","대마법사_모임"],"from":"모쏠모임","to":"대마법사_모임"}
 {"t":1798165864982,"type":"town_move","r":"Pineaple0103","tw":["모쏠모임","대마법사_모임"],"from":"모쏠모임","to":"대마법사_모임"}
@@ -13255,7 +13255,7 @@
 {"t":1798168855657,"type":"town_move","r":"NamiDumi","tw":["대마법사_모임","화룡"],"from":"대마법사_모임","to":"화룡"}
 {"t":1798168855657,"type":"town_move","r":"nangman1117","tw":["대마법사_모임","화룡"],"from":"대마법사_모임","to":"화룡"}
 {"t":1798168855657,"type":"town_move","r":"ND_SEAL","tw":["대마법사_모임","화룡"],"from":"대마법사_모임","to":"화룡"}
-{"t":1798168855657,"type":"town_move","r":"Neow_neow","tw":["대마법사_모임","화룡"],"from":"대마법사_모임","to":"화룡"}
+{"t":1798168855657,"type":"town_move","r":"valo_sage","tw":["대마법사_모임","화룡"],"from":"대마법사_모임","to":"화룡"}
 {"t":1798168855657,"type":"town_move","r":"nohminzizon","tw":["대마법사_모임","화룡"],"from":"대마법사_모임","to":"화룡"}
 {"t":1798168855657,"type":"town_move","r":"NyxA72","tw":["대마법사_모임","화룡"],"from":"대마법사_모임","to":"화룡"}
 {"t":1798168855657,"type":"town_move","r":"Pineaple0103","tw":["대마법사_모임","화룡"],"from":"대마법사_모임","to":"화룡"}
@@ -15909,3 +15909,12 @@
 {"t":1798458062476,"type":"title","r":"_KIUU","v":":flga_kr:","v2":""}
 {"t":1798458661068,"type":"title","r":"LC_LUNAR","v":":kr:&c&l바코드","v2":""}
 {"t":1798458661068,"type":"title","r":"_KIUU","v":":kr:&4&l국회의장","v2":""}
+{"t":1798459260869,"type":"resident_rename","from":"Neow_neow","to":"valo_sage","r":"valo_sage"}
+{"t":1798459260869,"type":"title","r":"mashimaro_rabbit","v":"&b엽기토끼&b","v2":"쌀토"}
+{"t":1798459260869,"type":"title","r":"Ma_Woo","v":"&#9036DB&l마우&f","v2":""}
+{"t":1798459260869,"type":"title","r":"PM_Lide","v":"&6&l라이드","v2":"&f&l0호"}
+{"t":1798459260869,"type":"title","r":"RED_AORI","v":"<#FF0404>빨간<#34A200>사과","v2":"아오리"}
+{"t":1798459260869,"type":"title","r":"skys7048","v":"&a&l하늘","v2":""}
+{"t":1798459260869,"type":"nation_rank","r":"SNgengs24","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1798459260869,"type":"nation_rank","r":"Sp_NU_NU","na":["오세아니아"],"v":"PVP, 군인, 부관, 보급관, 지휘관","v2":"PVP, 군인, 부관, 보급관, 지휘관, 대신"}
+{"t":1798459260869,"type":"title","r":"Sp_NU_NU","v":"&l노예","v2":"1호"}
