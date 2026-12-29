@@ -16277,3 +16277,13 @@
 {"t":1798539078112,"type":"nation_rank","r":"koi__","na":["Soviets"],"v":"PVP","v2":""}
 {"t":1798539078112,"type":"town_join","r":"wldn0915","tw":["알제리"],"to":"알제리"}
 {"t":1798539078112,"type":"nation_join","r":"wldn0915","na":["로마_제국"],"to":"로마_제국"}
+{"t":1798542006101,"type":"town_new","r":"CH_minjun","tw":["엔트레리오스"],"na":["아르헨티나"]}
+{"t":1798542006101,"type":"town_move","r":"CH_minjun","tw":["로사리오","엔트레리오스"],"from":"로사리오","to":"엔트레리오스"}
+{"t":1798542006101,"type":"nation_rank","r":"CH_minjun","na":["아르헨티나"],"v":"총리","v2":"대신, 지휘관, 총리, PVP, 군인"}
+{"t":1798542006101,"type":"title","r":"JUNGMOJUNG","v":"&6&l통깡&f","v2":"&3&l드디어 배송된 택배"}
+{"t":1798542006101,"type":"resident_new","r":"night1217","tw":["[홀케이크_아일랜드]"]}
+{"t":1798542006101,"type":"town_move","r":"sillang14","tw":["COIN","송령직할시"],"from":"COIN","to":"송령직할시"}
+{"t":1798542006101,"type":"nation_move","r":"sillang14","na":["DOGE","조정"],"from":"DOGE","to":"조정"}
+{"t":1798542006101,"type":"title","r":"sillang14","v":"&6&l실랑","v2":""}
+{"t":1798542006101,"type":"title","r":"wldn0915","v":"&6&l김치 &f","v2":""}
+{"t":1798542006101,"type":"title","r":"_FemmeSoule","v":"&4&lMF_","v2":""}
