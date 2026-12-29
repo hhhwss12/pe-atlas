@@ -16267,3 +16267,7 @@
 {"t":1798536318468,"type":"town_move","r":"_m1njun","tw":["경성","한양"],"from":"경성","to":"한양"}
 {"t":1798536318468,"type":"town_leave","r":"__MINE__CRAFT__","tw":["경성"],"from":"경성"}
 {"t":1798536318468,"type":"nation_leave","r":"__MINE__CRAFT__","na":["대한"],"from":"대한"}
+{"t":1798536679407,"type":"town_mayor","tw":["안녕하세욪ㅇㅁㄴㅇㅁ댕"],"from":"Imhuman0923","to":"NPC155"}
+{"t":1798536679407,"type":"town_move","r":"Imhuman0923","tw":["안녕하세욪ㅇㅁㄴㅇㅁ댕","로사리오"],"from":"안녕하세욪ㅇㅁㄴㅇㅁ댕","to":"로사리오"}
+{"t":1798536679407,"type":"nation_join","r":"Imhuman0923","na":["아르헨티나"],"to":"아르헨티나"}
+{"t":1798536679407,"type":"resident_new","r":"NPC155","tw":["안녕하세욪ㅇㅁㄴㅇㅁ댕"]}
