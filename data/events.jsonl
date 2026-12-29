@@ -16307,3 +16307,7 @@
 {"t":1798545090051,"type":"title","r":"night1217","v":"샬롯 카운터","v2":""}
 {"t":1798545700753,"type":"town_rank","r":"Ex1u","tw":["The_Citadel"],"v":"사무관, 부시장","v2":"사무관"}
 {"t":1798545700753,"type":"resident_new","r":"kimoyi_kr1"}
+{"t":1798548089429,"type":"nation_ally","na":["Asgard","DOGE"]}
+{"t":1798548089429,"type":"nation_enemy","na":["The_Covenant","Soviets"]}
+{"t":1798548089429,"type":"nation_unenemy","na":["Asgard","DOGE"]}
+{"t":1798548089429,"type":"title","r":"0OO0OO000O","v":"전세계 팬들과 함께하는 글로벌 유튜버! 원더재빈이야","v2":""}
