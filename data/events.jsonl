@@ -16305,3 +16305,5 @@
 {"t":1798545090051,"type":"town_join","r":"greg3558","tw":["Maria"],"to":"Maria"}
 {"t":1798545090051,"type":"nation_join","r":"greg3558","na":["대한제국"],"to":"대한제국"}
 {"t":1798545090051,"type":"title","r":"night1217","v":"샬롯 카운터","v2":""}
+{"t":1798545700753,"type":"town_rank","r":"Ex1u","tw":["The_Citadel"],"v":"사무관, 부시장","v2":"사무관"}
+{"t":1798545700753,"type":"resident_new","r":"kimoyi_kr1"}
