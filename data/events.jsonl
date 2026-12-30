@@ -16571,3 +16571,6 @@
 {"t":1798640455789,"type":"town_move","r":"The_wild_CaNaDa","tw":["코스탄티니예","에소스"],"from":"코스탄티니예","to":"에소스"}
 {"t":1798640455789,"type":"nation_move","r":"The_wild_CaNaDa","na":["오스만제국","동로마_제국"],"from":"오스만제국","to":"동로마_제국"}
 {"t":1798640455789,"type":"title","r":"The_wild_CaNaDa","v":"","v2":""}
+{"t":1798641060504,"type":"town_join","r":"alien_710","tw":["에소스"],"to":"에소스"}
+{"t":1798641060504,"type":"nation_join","r":"alien_710","na":["동로마_제국"],"to":"동로마_제국"}
+{"t":1798641060504,"type":"nation_rank","r":"Yapablanca","na":["백록제국"],"v":"PVP","v2":""}
