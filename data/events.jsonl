@@ -16601,3 +16601,6 @@
 {"t":1798644055749,"type":"town_leave","r":"KR_UNDER","tw":["하바롭스크"],"from":"하바롭스크"}
 {"t":1798644055749,"type":"nation_leave","r":"KR_UNDER","na":["대청"],"from":"대청"}
 {"t":1798644055749,"type":"resident_new","r":"lweodx_"}
+{"t":1798644656001,"type":"title","r":"IMGALU","v":"&#0337F7&l[🔰국민]","v2":"가루"}
+{"t":1798644656001,"type":"town_rank","r":"RIfmr112","tw":["연의"],"v":"부시장","v2":""}
+{"t":1798644656001,"type":"title","r":"zerocline","v":"","v2":""}
