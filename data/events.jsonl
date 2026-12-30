@@ -16595,3 +16595,9 @@
 {"t":1798643456187,"type":"town_rank","r":"sky_yuhangnang","tw":["세인트라"],"v":"행정관","v2":""}
 {"t":1798643456187,"type":"title","r":"The_wild_CaNaDa","v":"","v2":"와일드캐나다"}
 {"t":1798643456187,"type":"town_rank","r":"_sacabam_","tw":["세인트라"],"v":"부시장","v2":""}
+{"t":1798644055749,"type":"town_leave","r":"DAY___FOMR","tw":["리비아"],"from":"리비아"}
+{"t":1798644055749,"type":"nation_leave","r":"DAY___FOMR","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798644055749,"type":"resident_new","r":"KimCurly"}
+{"t":1798644055749,"type":"town_leave","r":"KR_UNDER","tw":["하바롭스크"],"from":"하바롭스크"}
+{"t":1798644055749,"type":"nation_leave","r":"KR_UNDER","na":["대청"],"from":"대청"}
+{"t":1798644055749,"type":"resident_new","r":"lweodx_"}
