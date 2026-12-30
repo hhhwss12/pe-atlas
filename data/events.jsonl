@@ -1052,7 +1052,7 @@
 {"t":1796687459594,"type":"town_move","r":"77L_77L","tw":["신_곰국","백야"],"from":"신_곰국","to":"백야"}
 {"t":1796687459594,"type":"resident_new","r":"aaaaaa12345678","tw":["Salekhard"],"na":["Soviet_Union"]}
 {"t":1796687459594,"type":"town_move","r":"Ac_BOSSASDW","tw":["신_곰국","백야"],"from":"신_곰국","to":"백야"}
-{"t":1796687459594,"type":"town_move","r":"Ac_dohyun","tw":["신_곰국","백야"],"from":"신_곰국","to":"백야"}
+{"t":1796687459594,"type":"town_move","r":"Dohyeoni_","tw":["신_곰국","백야"],"from":"신_곰국","to":"백야"}
 {"t":1796687459594,"type":"town_move","r":"Ac_Glich","tw":["신_곰국","백야"],"from":"신_곰국","to":"백야"}
 {"t":1796687459594,"type":"town_move","r":"Ac_Kannabi","tw":["신_곰국","백야"],"from":"신_곰국","to":"백야"}
 {"t":1796687459594,"type":"town_move","r":"Pup3_","tw":["신_곰국","백야"],"from":"신_곰국","to":"백야"}
@@ -1887,7 +1887,7 @@
 {"t":1796859842668,"type":"town_move","r":"6676jm","tw":["자유아르텔","NDK_영구동토"],"from":"자유아르텔","to":"NDK_영구동토"}
 {"t":1796859842668,"type":"title","r":"77L_77L","v":"{FFFFFF}&l슈카","v2":""}
 {"t":1796859842668,"type":"town_move","r":"ABC156","tw":["Ragnarok","화룡"],"from":"Ragnarok","to":"화룡"}
-{"t":1796859842668,"type":"title","r":"Ac_dohyun","v":"{FFFFFF}&l도현","v2":""}
+{"t":1796859842668,"type":"title","r":"Dohyeoni_","v":"{FFFFFF}&l도현","v2":""}
 {"t":1796859842668,"type":"title","r":"Ac_Glich","v":"{FFFFFF}&l자작(子爵)","v2":""}
 {"t":1796859842668,"type":"town_leave","r":"Ac_PS","tw":["Zaun"],"from":"Zaun"}
 {"t":1796859842668,"type":"nation_rank","r":"Pup3_","na":["대한"],"v":"PVP","v2":""}
@@ -2464,7 +2464,7 @@
 {"t":1796946598353,"type":"town_move","r":"Aconisbest","tw":["스프링필드","시칠리아령_스프링필드_식민지"],"from":"스프링필드","to":"시칠리아령_스프링필드_식민지"}
 {"t":1796946598353,"type":"nation_rank","r":"Ac_BOSSASDW","na":["대한"],"v":"PVP","v2":""}
 {"t":1796946598353,"type":"title","r":"Ac_BOSSASDW","v":"{FFFFFF}&l사람","v2":""}
-{"t":1796946598353,"type":"nation_rank","r":"Ac_dohyun","na":["대한"],"v":"PVP","v2":""}
+{"t":1796946598353,"type":"nation_rank","r":"Dohyeoni_","na":["대한"],"v":"PVP","v2":""}
 {"t":1796946598353,"type":"nation_rank","r":"Ac_Glich","na":["대한"],"v":"PVP","v2":""}
 {"t":1796946598353,"type":"nation_rank","r":"AC_Tony091213","na":["대한"],"v":"PVP","v2":""}
 {"t":1796946598353,"type":"town_move","r":"aeweeee","tw":["스프링필드","시칠리아령_스프링필드_식민지"],"from":"스프링필드","to":"시칠리아령_스프링필드_식민지"}
@@ -6074,7 +6074,7 @@
 {"t":1797225055919,"type":"nation_rank","r":"Little_Lucas_","na":["U.S.A"],"v":"PVP, 군인, 대신","v2":"PVP, 군인, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"lnpg","na":["Iris"],"v":"대신, PVP, 군인","v2":"부왕, PVP, 군인"}
 {"t":1797225055919,"type":"town_rank","r":"looeoan","tw":["소피아"],"v":"행정관","v2":"부관"}
-{"t":1797225055919,"type":"nation_rank","r":"Lostout_JackS0n","na":["아르카디아"],"v":"대신, PVP, 군인","v2":"부왕, PVP, 군인"}
+{"t":1797225055919,"type":"nation_rank","r":"5_5m","na":["아르카디아"],"v":"대신, PVP, 군인","v2":"부왕, PVP, 군인"}
 {"t":1797225055919,"type":"town_rank","r":"lottttteee","tw":["바이칼-호수"],"v":"행정관","v2":"부관"}
 {"t":1797225055919,"type":"town_rank","r":"Love_Changmin","tw":["뉴질랜드"],"v":"행정관, 부시장","v2":"부관, 부시장"}
 {"t":1797225055919,"type":"nation_rank","r":"Lucky7jdy","na":["대영제국"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
@@ -8027,7 +8027,7 @@
 {"t":1797405664913,"type":"town_move","r":"Oc_dkcy","tw":["필리핀","빅토리아"],"from":"필리핀","to":"빅토리아"}
 {"t":1797405664913,"type":"town_move","r":"Oc_qerasfzx","tw":["카라타","다윈"],"from":"카라타","to":"다윈"}
 {"t":1797405664913,"type":"town_move","r":"Oc_syu2500","tw":["다윈","필리핀"],"from":"다윈","to":"필리핀"}
-{"t":1797405664913,"type":"town_move","r":"Oc_WePrCh_KR","tw":["필리핀","빅토리아"],"from":"필리핀","to":"빅토리아"}
+{"t":1797405664913,"type":"town_move","r":"HAMIN_KR","tw":["필리핀","빅토리아"],"from":"필리핀","to":"빅토리아"}
 {"t":1797405664913,"type":"town_move","r":"Oc_XD","tw":["빅토리아","카라타"],"from":"빅토리아","to":"카라타"}
 {"t":1797405664913,"type":"town_move","r":"oijoij17","tw":["다윈","필리핀"],"from":"다윈","to":"필리핀"}
 {"t":1797405664913,"type":"town_move","r":"PANGDAN_SMALLWAR","tw":["빅토리아","카라타"],"from":"빅토리아","to":"카라타"}
@@ -8225,7 +8225,7 @@
 {"t":1797406255370,"type":"town_move","r":"Oc_dkcy","tw":["빅토리아","인도네시아"],"from":"빅토리아","to":"인도네시아"}
 {"t":1797406255370,"type":"town_move","r":"Oc_qerasfzx","tw":["다윈","인도넷아"],"from":"다윈","to":"인도넷아"}
 {"t":1797406255370,"type":"town_move","r":"Oc_syu2500","tw":["필리핀","Darwin"],"from":"필리핀","to":"Darwin"}
-{"t":1797406255370,"type":"town_move","r":"Oc_WePrCh_KR","tw":["빅토리아","인도네시아"],"from":"빅토리아","to":"인도네시아"}
+{"t":1797406255370,"type":"town_move","r":"HAMIN_KR","tw":["빅토리아","인도네시아"],"from":"빅토리아","to":"인도네시아"}
 {"t":1797406255370,"type":"town_move","r":"oefiroifrirpo","tw":["인도네시아","마자파힛"],"from":"인도네시아","to":"마자파힛"}
 {"t":1797406255370,"type":"town_move","r":"offiel","tw":["인도네시아","마자파힛"],"from":"인도네시아","to":"마자파힛"}
 {"t":1797406255370,"type":"town_move","r":"oijoij17","tw":["필리핀","Darwin"],"from":"필리핀","to":"Darwin"}
@@ -9206,7 +9206,7 @@
 {"t":1797512456262,"type":"town_move","r":"Nano0121","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
 {"t":1797512456262,"type":"town_move","r":"nemosemoo","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
 {"t":1797512456262,"type":"town_move","r":"Oc_dkcy","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
-{"t":1797512456262,"type":"town_move","r":"Oc_WePrCh_KR","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
+{"t":1797512456262,"type":"town_move","r":"HAMIN_KR","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
 {"t":1797512456262,"type":"town_move","r":"Pinkpig3220","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
 {"t":1797512456262,"type":"town_move","r":"seohe0427","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
 {"t":1797512456262,"type":"town_move","r":"siwook1234234","tw":["인도네시아","Honeyj0301"],"from":"인도네시아","to":"Honeyj0301"}
@@ -9296,7 +9296,7 @@
 {"t":1797515465120,"type":"town_move","r":"nemosemoo","tw":["Honeyj0301","쌀숭이_치밀제이"],"from":"Honeyj0301","to":"쌀숭이_치밀제이"}
 {"t":1797515465120,"type":"town_move","r":"Noqux_R","tw":["알제리","신성로마제국"],"from":"알제리","to":"신성로마제국"}
 {"t":1797515465120,"type":"town_move","r":"Oc_dkcy","tw":["Honeyj0301","쌀숭이_치밀제이"],"from":"Honeyj0301","to":"쌀숭이_치밀제이"}
-{"t":1797515465120,"type":"town_move","r":"Oc_WePrCh_KR","tw":["Honeyj0301","쌀숭이_치밀제이"],"from":"Honeyj0301","to":"쌀숭이_치밀제이"}
+{"t":1797515465120,"type":"town_move","r":"HAMIN_KR","tw":["Honeyj0301","쌀숭이_치밀제이"],"from":"Honeyj0301","to":"쌀숭이_치밀제이"}
 {"t":1797515465120,"type":"town_move","r":"Pengdol29","tw":["알제리","신성로마제국"],"from":"알제리","to":"신성로마제국"}
 {"t":1797515465120,"type":"town_move","r":"Pinkpig3220","tw":["Honeyj0301","쌀숭이_치밀제이"],"from":"Honeyj0301","to":"쌀숭이_치밀제이"}
 {"t":1797515465120,"type":"town_move","r":"Rm_Kaya","tw":["알제리","신성로마제국"],"from":"알제리","to":"신성로마제국"}
@@ -10027,7 +10027,7 @@
 {"t":1797606655250,"type":"town_move","r":"Klyckz","tw":["스프링필드령_시칠리아_식민지","모스크바"],"from":"스프링필드령_시칠리아_식민지","to":"모스크바"}
 {"t":1797606655250,"type":"nation_move","r":"Klyckz","na":["오스만제국","소비에트_주권_공화국_연방"],"from":"오스만제국","to":"소비에트_주권_공화국_연방"}
 {"t":1797606655250,"type":"title","r":"Klyckz","v":"","v2":""}
-{"t":1797607855375,"type":"town_new","r":"Lostout_JackS0n","tw":["Brasília"],"na":["아르카디아"]}
+{"t":1797607855375,"type":"town_new","r":"5_5m","tw":["Brasília"],"na":["아르카디아"]}
 {"t":1797607855375,"type":"town_gone","tw":["Azure_Dem"]}
 {"t":1797607855375,"type":"town_gone","tw":["Brasilia"]}
 {"t":1797607855375,"type":"town_move","r":"1dxnwo","tw":["Azure_Dem","Brasília"],"from":"Azure_Dem","to":"Brasília"}
@@ -10055,7 +10055,7 @@
 {"t":1797607855375,"type":"title","r":"Klyckz","v":"","v2":"&a김종원"}
 {"t":1797607855375,"type":"resident_new","r":"kuaku_"}
 {"t":1797607855375,"type":"nation_join","r":"kzm1n","na":["아르카디아"],"to":"아르카디아"}
-{"t":1797607855375,"type":"town_move","r":"Lostout_JackS0n","tw":["Azure_Dem","Brasília"],"from":"Azure_Dem","to":"Brasília"}
+{"t":1797607855375,"type":"town_move","r":"5_5m","tw":["Azure_Dem","Brasília"],"from":"Azure_Dem","to":"Brasília"}
 {"t":1797607855375,"type":"nation_join","r":"mninarl","na":["아르카디아"],"to":"아르카디아"}
 {"t":1797607855375,"type":"town_move","r":"MOCHA1_1","tw":["Azure_Dem","Brasília"],"from":"Azure_Dem","to":"Brasília"}
 {"t":1797607855375,"type":"town_move","r":"my_caaaaaaaaaaat","tw":["Azure_Dem","Brasília"],"from":"Azure_Dem","to":"Brasília"}
@@ -10227,7 +10227,7 @@
 {"t":1797647455217,"type":"town_move","r":"Nano0121","tw":["쌀숭이_치밀제이","필리핀"],"from":"쌀숭이_치밀제이","to":"필리핀"}
 {"t":1797647455217,"type":"town_move","r":"nemosemoo","tw":["쌀숭이_치밀제이","필리핀"],"from":"쌀숭이_치밀제이","to":"필리핀"}
 {"t":1797647455217,"type":"town_move","r":"Oc_dkcy","tw":["쌀숭이_치밀제이","필리핀"],"from":"쌀숭이_치밀제이","to":"필리핀"}
-{"t":1797647455217,"type":"town_move","r":"Oc_WePrCh_KR","tw":["쌀숭이_치밀제이","필리핀"],"from":"쌀숭이_치밀제이","to":"필리핀"}
+{"t":1797647455217,"type":"town_move","r":"HAMIN_KR","tw":["쌀숭이_치밀제이","필리핀"],"from":"쌀숭이_치밀제이","to":"필리핀"}
 {"t":1797647455217,"type":"town_move","r":"Pinkpig3220","tw":["쌀숭이_치밀제이","필리핀"],"from":"쌀숭이_치밀제이","to":"필리핀"}
 {"t":1797647455217,"type":"town_move","r":"seohe0427","tw":["쌀숭이_치밀제이","필리핀"],"from":"쌀숭이_치밀제이","to":"필리핀"}
 {"t":1797647455217,"type":"town_move","r":"siwook1234234","tw":["쌀숭이_치밀제이","필리핀"],"from":"쌀숭이_치밀제이","to":"필리핀"}
@@ -10316,8 +10316,8 @@
 {"t":1797663655207,"type":"title","r":"Klyczk","v":"&c『 소련 장관회의 』 : &f","v2":"&a서누"}
 {"t":1797663655207,"type":"town_leave","r":"laspaopda","tw":["마왕성"],"from":"마왕성"}
 {"t":1797663655207,"type":"nation_leave","r":"laspaopda","na":["몽골제국"],"from":"몽골제국"}
-{"t":1797663655207,"type":"town_join","r":"mn55","tw":["Poland"],"to":"Poland"}
-{"t":1797663655207,"type":"nation_join","r":"mn55","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1797663655207,"type":"town_join","r":"dhkEkakwnrdlsp","tw":["Poland"],"to":"Poland"}
+{"t":1797663655207,"type":"nation_join","r":"dhkEkakwnrdlsp","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1797663655207,"type":"town_leave","r":"pandamusic0831","tw":["마왕성"],"from":"마왕성"}
 {"t":1797663655207,"type":"nation_leave","r":"pandamusic0831","na":["몽골제국"],"from":"몽골제국"}
 {"t":1797663655207,"type":"title","r":"pandamusic0831","v":"","v2":""}
@@ -11899,14 +11899,14 @@
 {"t":1797934288972,"type":"town_move","r":"HelloSoha","tw":["모스크바","연화"],"from":"모스크바","to":"연화"}
 {"t":1797934288972,"type":"nation_move","r":"HelloSoha","na":["소비에트_주권_공화국_연방","백록제국"],"from":"소비에트_주권_공화국_연방","to":"백록제국"}
 {"t":1797934288972,"type":"title","r":"HelloSoha","v":"","v2":""}
-{"t":1797934288972,"type":"nation_rank","r":"mn55","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1797934288972,"type":"nation_rank","r":"dhkEkakwnrdlsp","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1797934888611,"type":"title","r":"HelloSoha","v":"소하","v2":""}
 {"t":1797934888611,"type":"title","r":"seotae1245","v":"","v2":"도적"}
 {"t":1797935487417,"type":"title","r":"Oliver_010","v":"&#8B3A62&l고구마","v2":""}
 {"t":1797936687813,"type":"resident_new","r":"adsl7778"}
 {"t":1797936687813,"type":"town_leave","r":"FgExn","tw":["Norilsk"],"from":"Norilsk"}
 {"t":1797936687813,"type":"nation_leave","r":"FgExn","na":["Soviet_Union"],"from":"Soviet_Union"}
-{"t":1797936687813,"type":"title","r":"mn55","v":"&6&l풉엣지","v2":""}
+{"t":1797936687813,"type":"title","r":"dhkEkakwnrdlsp","v":"&6&l풉엣지","v2":""}
 {"t":1797936687813,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"부관","v2":""}
 {"t":1797937289175,"type":"nation_rank","r":"HexNw0","na":["Soviet_Union"],"v":"군인, 부관, 대신, PVP","v2":"군인, 부관, 대신"}
 {"t":1797937898053,"type":"town_join","r":"henry__2","tw":["Norilsk"],"to":"Norilsk"}
@@ -13329,7 +13329,7 @@
 {"t":1798177255711,"type":"town_move","r":"Macemaster_1203","tw":["필리핀","The_LunarFix"],"from":"필리핀","to":"The_LunarFix"}
 {"t":1798177255711,"type":"town_move","r":"masconm","tw":["필리핀","The_LunarFix"],"from":"필리핀","to":"The_LunarFix"}
 {"t":1798177255711,"type":"town_move","r":"Nano0121","tw":["필리핀","The_LunarFix"],"from":"필리핀","to":"The_LunarFix"}
-{"t":1798177255711,"type":"town_move","r":"Oc_WePrCh_KR","tw":["필리핀","The_LunarFix"],"from":"필리핀","to":"The_LunarFix"}
+{"t":1798177255711,"type":"town_move","r":"HAMIN_KR","tw":["필리핀","The_LunarFix"],"from":"필리핀","to":"The_LunarFix"}
 {"t":1798177255711,"type":"town_move","r":"Pinkpig3220","tw":["필리핀","The_LunarFix"],"from":"필리핀","to":"The_LunarFix"}
 {"t":1798177255711,"type":"town_move","r":"seohe0427","tw":["필리핀","The_LunarFix"],"from":"필리핀","to":"The_LunarFix"}
 {"t":1798177255711,"type":"town_move","r":"siwook1234234","tw":["필리핀","The_LunarFix"],"from":"필리핀","to":"The_LunarFix"}
@@ -14640,7 +14640,7 @@
 {"t":1798290689612,"type":"nation_rank","r":"77L_77L","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"acteve","na":["오세아니아"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"Ac_BOSSASDW","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
-{"t":1798290689612,"type":"nation_rank","r":"Ac_dohyun","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798290689612,"type":"nation_rank","r":"Dohyeoni_","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"Ac_Glich","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"Ac_Kannabi","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"Pup3_","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
@@ -14772,7 +14772,7 @@
 {"t":1798290689612,"type":"nation_rank","r":"MF_yata","na":["아르텔_학장국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"minecraftJIN","na":["아르텔_학장국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"Min_2min1","na":["Soviets"],"v":"PVP, 군인","v2":"PVP"}
-{"t":1798290689612,"type":"nation_rank","r":"mn55","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798290689612,"type":"nation_rank","r":"dhkEkakwnrdlsp","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"Moka_Coffee","na":["U.S.A"],"v":"PVP, 부관, 군인","v2":"PVP, 부관"}
 {"t":1798290689612,"type":"nation_rank","r":"MoMupziyong","na":["Persian_Empire"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290689612,"type":"nation_rank","r":"mong_22","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
@@ -15893,7 +15893,7 @@
 {"t":1798455660857,"type":"town_move","r":"KOAS2","tw":["Dream","송령직할시"],"from":"Dream","to":"송령직할시"}
 {"t":1798455660857,"type":"nation_move","r":"KOAS2","na":["Iris","조정"],"from":"Iris","to":"조정"}
 {"t":1798456262566,"type":"town_rank","r":"0wn0","tw":["백야"],"v":"","v2":"부시장"}
-{"t":1798456262566,"type":"town_rank","r":"Ac_dohyun","tw":["백야"],"v":"부시장","v2":""}
+{"t":1798456262566,"type":"town_rank","r":"Dohyeoni_","tw":["백야"],"v":"부시장","v2":""}
 {"t":1798456262566,"type":"town_leave","r":"KOAS2","tw":["송령직할시"],"from":"송령직할시"}
 {"t":1798456262566,"type":"nation_leave","r":"KOAS2","na":["조정"],"from":"조정"}
 {"t":1798456262566,"type":"title","r":"RSC0612","v":"&6&l 알에스씨","v2":""}
@@ -16311,3 +16311,217 @@
 {"t":1798548089429,"type":"nation_enemy","na":["The_Covenant","Soviets"]}
 {"t":1798548089429,"type":"nation_unenemy","na":["Asgard","DOGE"]}
 {"t":1798548089429,"type":"title","r":"0OO0OO000O","v":"전세계 팬들과 함께하는 글로벌 유튜버! 원더재빈이야","v2":""}
+{"t":1798637466201,"type":"resident_rename","from":"0Sooyeon0","to":"suyeon0","r":"suyeon0"}
+{"t":1798637466201,"type":"resident_rename","from":"Ac_dohyun","to":"Dohyeoni_","r":"Dohyeoni_"}
+{"t":1798637466201,"type":"resident_rename","from":"EightInk5991460","to":"Omen_Reaper","r":"Omen_Reaper"}
+{"t":1798637466201,"type":"resident_rename","from":"K1mMing","to":"126213621","r":"126213621"}
+{"t":1798637466201,"type":"resident_rename","from":"Lostout_JackS0n","to":"5_5m","r":"5_5m"}
+{"t":1798637466201,"type":"resident_rename","from":"Oc_WePrCh_KR","to":"HAMIN_KR","r":"HAMIN_KR"}
+{"t":1798637466201,"type":"resident_rename","from":"Yubeom_","to":"mo3buy","r":"mo3buy"}
+{"t":1798637466201,"type":"resident_rename","from":"mn55","to":"dhkEkakwnrdlsp","r":"dhkEkakwnrdlsp"}
+{"t":1798637466201,"type":"nation_new","r":"TC_Yustin","na":["대청"]}
+{"t":1798637466201,"type":"nation_leader","na":["로마_제국"],"from":"RM_dugary","to":"Rm_Kaya"}
+{"t":1798637466201,"type":"nation_leader","na":["인도_제국"],"from":"you_to7777","to":"haneol1126"}
+{"t":1798637466201,"type":"nation_unally","na":["Soviet_Union","The_Covenant"]}
+{"t":1798637466201,"type":"nation_unally","na":["Soviet_Union","U.S.A"]}
+{"t":1798637466201,"type":"nation_unally","na":["Soviet_Union","UK_Canada"]}
+{"t":1798637466201,"type":"nation_unally","na":["Soviet_Union","UK_Reino_Bolivar"]}
+{"t":1798637466201,"type":"nation_unally","na":["Soviet_Union","대영제국"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["Soviet_Union","Persian_Empire"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["Soviet_Union","Soviets"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["Soviet_Union","Victoria"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["Soviet_Union","대한제국"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["Soviet_Union","동로마_제국"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["Soviet_Union","로마_제국"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["Soviet_Union","오세아니아"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["Soviet_Union","오스만제국"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["Soviet_Union","인도_제국"]}
+{"t":1798637466201,"type":"nation_unenemy","na":["오스만제국","Soviet_Union"]}
+{"t":1798637466201,"type":"town_mayor","tw":["Astana"],"from":"chhsma11","to":"NPC157"}
+{"t":1798637466201,"type":"town_mayor","tw":["롱위에아르뷔엔"],"from":"_CMI","to":"NPC158"}
+{"t":1798637466201,"type":"town_mayor","tw":["뭄바이"],"from":"you_to7777","to":"haneol1126"}
+{"t":1798637466201,"type":"town_mayor","tw":["뮌헨"],"from":"NZ10203040","to":"NPC159"}
+{"t":1798637466201,"type":"town_mayor","tw":["백운군관구"],"from":"TC_Yustin","to":"vipnoobva"}
+{"t":1798637466201,"type":"town_new","r":"TC_Yustin","tw":["하바롭스크"],"na":["대청"]}
+{"t":1798637466201,"type":"town_gone","tw":["Lunar"]}
+{"t":1798637466201,"type":"town_gone","tw":["모두_새해복_많이받으세요"]}
+{"t":1798637466201,"type":"town_gone","tw":["안녕하세욪ㅇㅁㄴㅇㅁ댕"]}
+{"t":1798637466201,"type":"town_gone","tw":["홍염특별자치시"]}
+{"t":1798637466201,"type":"nation_rank","r":"0_lee","na":["Soviet_Union"],"v":"군인, PVP","v2":"군인"}
+{"t":1798637466201,"type":"resident_new","r":"2027_Seoul"}
+{"t":1798637466201,"type":"title","r":"3NMa_","v":"","v2":"&a프로즌"}
+{"t":1798637466201,"type":"town_leave","r":"4128l","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"4128l","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"nation_rank","r":"Ag_Deho","na":["Asgard"],"v":"PVP, 군인, 대신","v2":"PVP, 군인"}
+{"t":1798637466201,"type":"nation_rank","r":"BAE_pig2","na":["이스라엘"],"v":"부관, PVP","v2":"부관"}
+{"t":1798637466201,"type":"town_leave","r":"bbazizizick","tw":["Lunar"],"from":"Lunar"}
+{"t":1798637466201,"type":"resident_new","r":"CelD_HT","tw":["브리즈번"],"na":["오세아니아"]}
+{"t":1798637466201,"type":"title","r":"Climetrixs","v":"&4&l핑맨","v2":"&4&l음란마귀"}
+{"t":1798637466201,"type":"resident_new","r":"coconut0104","tw":["백하"],"na":["백록제국"]}
+{"t":1798637466201,"type":"town_leave","r":"Cos_susi","tw":["에세키보"],"from":"에세키보"}
+{"t":1798637466201,"type":"nation_leave","r":"Cos_susi","na":["아르카디아"],"from":"아르카디아"}
+{"t":1798637466201,"type":"title","r":"Cos_susi","v":"","v2":""}
+{"t":1798637466201,"type":"town_leave","r":"daqkzz","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"daqkzz","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"nation_rank","r":"dhflRHor","na":["대한제국"],"v":"PVP, 군인","v2":"PVP, 군인, 대신"}
+{"t":1798637466201,"type":"town_leave","r":"Dimo77","tw":["Eloa"],"from":"Eloa"}
+{"t":1798637466201,"type":"nation_leave","r":"Dimo77","na":["Affinity"],"from":"Affinity"}
+{"t":1798637466201,"type":"title","r":"Dimo77","v":"","v2":""}
+{"t":1798637466201,"type":"town_leave","r":"Drive_Manual","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"Drive_Manual","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"resident_new","r":"DUPER_MON","tw":["노보로시스크"],"na":["오스만제국"]}
+{"t":1798637466201,"type":"resident_new","r":"dydxFx"}
+{"t":1798637466201,"type":"town_leave","r":"EFALE","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"EFALE","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"town_leave","r":"EUZ_","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"EUZ_","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"town_move","r":"foodfestival","tw":["마고특별시","시드니"],"from":"마고특별시","to":"시드니"}
+{"t":1798637466201,"type":"nation_move","r":"foodfestival","na":["조정","오세아니아"],"from":"조정","to":"오세아니아"}
+{"t":1798637466201,"type":"title","r":"foodfestival","v":"","v2":""}
+{"t":1798637466201,"type":"town_move","r":"GaeNoDap_Sur","tw":["사하라","프리토리아"],"from":"사하라","to":"프리토리아"}
+{"t":1798637466201,"type":"nation_rank","r":"GaeNoDap_Sur","na":["로마_제국"],"v":"","v2":"PVP"}
+{"t":1798637466201,"type":"nation_rank","r":"gangur","na":["Asgard"],"v":"PVP, 군인, 대신","v2":"PVP, 군인"}
+{"t":1798637466201,"type":"town_leave","r":"ghostsheep11","tw":["Lunar"],"from":"Lunar"}
+{"t":1798637466201,"type":"town_move","r":"HANYOUNG0725","tw":["Moscow","France"],"from":"Moscow","to":"France"}
+{"t":1798637466201,"type":"nation_move","r":"HANYOUNG0725","na":["Soviets","The_Covenant"],"from":"Soviets","to":"The_Covenant"}
+{"t":1798637466201,"type":"title","r":"HANYOUNG0725","v":"다다","v2":""}
+{"t":1798637466201,"type":"nation_rank","r":"happy__0","na":["오세아니아"],"v":"PVP","v2":""}
+{"t":1798637466201,"type":"title","r":"Heo0430","v":"&#f8fbad군수부 장관","v2":"ㅣ 쉬는시간"}
+{"t":1798637466201,"type":"nation_rank","r":"HexWrx2","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP, 군인, 총리"}
+{"t":1798637466201,"type":"town_join","r":"Hiez11","tw":["예루살렘"],"to":"예루살렘"}
+{"t":1798637466201,"type":"nation_join","r":"Hiez11","na":["이스라엘"],"to":"이스라엘"}
+{"t":1798637466201,"type":"title","r":"Hiez11","v":"&5&l러비","v2":""}
+{"t":1798637466201,"type":"town_leave","r":"ikanaria","tw":["Lunar"],"from":"Lunar"}
+{"t":1798637466201,"type":"town_move","r":"Imhuman0923","tw":["로사리오","연화"],"from":"로사리오","to":"연화"}
+{"t":1798637466201,"type":"nation_move","r":"Imhuman0923","na":["아르헨티나","백록제국"],"from":"아르헨티나","to":"백록제국"}
+{"t":1798637466201,"type":"town_move","r":"iuge2222","tw":["백운군관구","하바롭스크"],"from":"백운군관구","to":"하바롭스크"}
+{"t":1798637466201,"type":"nation_move","r":"iuge2222","na":["조정","대청"],"from":"조정","to":"대청"}
+{"t":1798637466201,"type":"title","r":"iuge2222","v":"","v2":""}
+{"t":1798637466201,"type":"nation_rank","r":"Jaewon_Ee","na":["Soviet_Union"],"v":"PVP, 군인, 대신, 총리","v2":"PVP, 군인, 대신"}
+{"t":1798637466201,"type":"title","r":"jana6066","v":"&6&l자나&f","v2":"&#FF0000&l반포티 D-2"}
+{"t":1798637466201,"type":"town_leave","r":"JH9899","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"JH9899","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"town_leave","r":"Jix25","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"Jix25","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"title","r":"Jix25","v":"","v2":""}
+{"t":1798637466201,"type":"town_move","r":"Junbang_Rotation","tw":["백운군관구","하바롭스크"],"from":"백운군관구","to":"하바롭스크"}
+{"t":1798637466201,"type":"nation_move","r":"Junbang_Rotation","na":["조정","대청"],"from":"조정","to":"대청"}
+{"t":1798637466201,"type":"title","r":"Junbang_Rotation","v":"","v2":""}
+{"t":1798637466201,"type":"town_rank","r":"JUNGMOJUNG","tw":["알제리"],"v":"행정관","v2":""}
+{"t":1798637466201,"type":"town_leave","r":"jungwoo12120","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"jungwoo12120","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"town_leave","r":"KDDONG2","tw":["미트라스"],"from":"미트라스"}
+{"t":1798637466201,"type":"nation_leave","r":"KDDONG2","na":["에르디아_제국"],"from":"에르디아_제국"}
+{"t":1798637466201,"type":"title","r":"KDDONG2","v":"","v2":""}
+{"t":1798637466201,"type":"town_rank","r":"Kevisi_","tw":["카르타고"],"v":"행정관","v2":""}
+{"t":1798637466201,"type":"nation_rank","r":"Ko2r","na":["North_American_Union"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798637466201,"type":"town_move","r":"KoreaNight","tw":["백운군관구","하바롭스크"],"from":"백운군관구","to":"하바롭스크"}
+{"t":1798637466201,"type":"nation_move","r":"KoreaNight","na":["조정","대청"],"from":"조정","to":"대청"}
+{"t":1798637466201,"type":"title","r":"KoreaNight","v":"","v2":""}
+{"t":1798637466201,"type":"nation_rank","r":"ksy11262","na":["조정"],"v":"PVP","v2":""}
+{"t":1798637466201,"type":"nation_rank","r":"leemoban","na":["대한제국"],"v":"군인, PVP","v2":"군인, PVP, 대신"}
+{"t":1798637466201,"type":"town_leave","r":"LG_ChatBot","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"LG_ChatBot","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"town_leave","r":"llllkmi","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"llllkmi","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"town_move","r":"MA5O","tw":["Dev_Island","피라미드"],"from":"Dev_Island","to":"피라미드"}
+{"t":1798637466201,"type":"nation_move","r":"MA5O","na":["Dev","보물사냥꾼"],"from":"Dev","to":"보물사냥꾼"}
+{"t":1798637466201,"type":"nation_rank","r":"MF_Quckoobird","na":["아르텔_학장국"],"v":"군인, PVP","v2":"군인, 대신, 외교관, PVP, 지휘관"}
+{"t":1798637466201,"type":"town_join","r":"mo3buy","tw":["뉴질랜드"],"to":"뉴질랜드"}
+{"t":1798637466201,"type":"nation_join","r":"mo3buy","na":["오세아니아"],"to":"오세아니아"}
+{"t":1798637466201,"type":"title","r":"mo3buy","v":"모버이","v2":""}
+{"t":1798637466201,"type":"town_leave","r":"MoKa_3224","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"MoKa_3224","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"title","r":"Monoranto","v":"캐나다","v2":"생선부장"}
+{"t":1798637466201,"type":"town_leave","r":"NeatQuill000412","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"NeatQuill000412","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"title","r":"NeatQuill000412","v":"","v2":""}
+{"t":1798637466201,"type":"town_join","r":"nobobe","tw":["비키니시티"],"to":"비키니시티"}
+{"t":1798637466201,"type":"nation_join","r":"nobobe","na":["사나이클럽"],"to":"사나이클럽"}
+{"t":1798637466201,"type":"title","r":"nobobe","v":"","v2":"&b보블리"}
+{"t":1798637466201,"type":"town_rank","r":"None_0","tw":["한양"],"v":"부시장","v2":""}
+{"t":1798637466201,"type":"town_leave","r":"NPC154","tw":["홍염특별자치시"],"from":"홍염특별자치시"}
+{"t":1798637466201,"type":"town_leave","r":"NPC155","tw":["안녕하세욪ㅇㅁㄴㅇㅁ댕"],"from":"안녕하세욪ㅇㅁㄴㅇㅁ댕"}
+{"t":1798637466201,"type":"resident_new","r":"NPC157","tw":["Astana"]}
+{"t":1798637466201,"type":"resident_new","r":"NPC158","tw":["롱위에아르뷔엔"]}
+{"t":1798637466201,"type":"resident_new","r":"NPC159","tw":["뮌헨"]}
+{"t":1798637466201,"type":"town_leave","r":"N_Dion","tw":["콜로네스"],"from":"콜로네스"}
+{"t":1798637466201,"type":"nation_leave","r":"N_Dion","na":["동로마_제국"],"from":"동로마_제국"}
+{"t":1798637466201,"type":"title","r":"N_Dion","v":"","v2":""}
+{"t":1798637466201,"type":"town_join","r":"oiuesse_10","tw":["Panama"],"to":"Panama"}
+{"t":1798637466201,"type":"nation_join","r":"oiuesse_10","na":["파나마_공화국"],"to":"파나마_공화국"}
+{"t":1798637466201,"type":"nation_rank","r":"Ongoingjuni13","na":["대한제국"],"v":"PVP, 군인","v2":"대신, PVP, 군인"}
+{"t":1798637466201,"type":"town_leave","r":"PD_MINE","tw":["Katanka"],"from":"Katanka"}
+{"t":1798637466201,"type":"nation_leave","r":"PD_MINE","na":["Soviet_Union"],"from":"Soviet_Union"}
+{"t":1798637466201,"type":"title","r":"PD_MINE","v":"","v2":""}
+{"t":1798637466201,"type":"town_move","r":"PengPingu","tw":["백운군관구","하바롭스크"],"from":"백운군관구","to":"하바롭스크"}
+{"t":1798637466201,"type":"nation_move","r":"PengPingu","na":["조정","대청"],"from":"조정","to":"대청"}
+{"t":1798637466201,"type":"title","r":"PengPingu","v":"","v2":""}
+{"t":1798637466201,"type":"resident_new","r":"Pla2r","tw":["레벨리오"],"na":["에르디아_제국"]}
+{"t":1798637466201,"type":"town_leave","r":"PowerSJYO","tw":["Moscow"],"from":"Moscow"}
+{"t":1798637466201,"type":"nation_leave","r":"PowerSJYO","na":["Soviets"],"from":"Soviets"}
+{"t":1798637466201,"type":"title","r":"PowerSJYO","v":"","v2":""}
+{"t":1798637466201,"type":"town_leave","r":"qunyang_","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"qunyang_","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"title","r":"RF_Star","v":"&e『 전쟁부 』 : &f","v2":"&a 별"}
+{"t":1798637466201,"type":"town_join","r":"rjaeod","tw":["리비아"],"to":"리비아"}
+{"t":1798637466201,"type":"nation_join","r":"rjaeod","na":["로마_제국"],"to":"로마_제국"}
+{"t":1798637466201,"type":"title","r":"RK_Dohwa","v":"&a&l겜안분&b&l","v2":""}
+{"t":1798637466201,"type":"nation_rank","r":"RM_dugary","na":["로마_제국"],"v":"군인, PVP, 보급관","v2":"군인, PVP, 대신, 보급관"}
+{"t":1798637466201,"type":"town_rank","r":"rover71","tw":["Wrigley"],"v":"부시장","v2":""}
+{"t":1798637466201,"type":"title","r":"rover71","v":"","v2":"&l로버"}
+{"t":1798637466201,"type":"town_join","r":"Rtgopsha","tw":["Moscow"],"to":"Moscow"}
+{"t":1798637466201,"type":"nation_join","r":"Rtgopsha","na":["Soviets"],"to":"Soviets"}
+{"t":1798637466201,"type":"town_leave","r":"RTZ_Diamond","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"RTZ_Diamond","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"town_leave","r":"RTZ_Rogue__King","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"RTZ_Rogue__King","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"town_leave","r":"RTZ_UU","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"RTZ_UU","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"title","r":"saytotaesan","v":"관심병사","v2":"&c게&6이&e태&a산&9아&1저&d씨"}
+{"t":1798637466201,"type":"nation_rank","r":"seung5ck","na":["동로마_제국"],"v":"PVP","v2":""}
+{"t":1798637466201,"type":"town_leave","r":"sic__07","tw":["미트라스"],"from":"미트라스"}
+{"t":1798637466201,"type":"nation_leave","r":"sic__07","na":["에르디아_제국"],"from":"에르디아_제국"}
+{"t":1798637466201,"type":"resident_new","r":"sieonieon"}
+{"t":1798637466201,"type":"resident_new","r":"simdoisbest"}
+{"t":1798637466201,"type":"town_leave","r":"smartchaemin","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"smartchaemin","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"town_move","r":"snowsugar","tw":["마딱도란","헤자즈"],"from":"마딱도란","to":"헤자즈"}
+{"t":1798637466201,"type":"title","r":"sohyung_min","v":"&x&F&D&A&F&3&5&l소형민","v2":"코검 온도 전문가"}
+{"t":1798637466201,"type":"town_join","r":"SoonDuBu_No1","tw":["Taiga"],"to":"Taiga"}
+{"t":1798637466201,"type":"nation_join","r":"SoonDuBu_No1","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1798637466201,"type":"town_leave","r":"Soso1255","tw":["Lunar"],"from":"Lunar"}
+{"t":1798637466201,"type":"town_leave","r":"SRKR_kt","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"SRKR_kt","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"title","r":"St_Firepotion","v":"&6&l화저&f","v2":"&#FF0000&l반포티 D-367"}
+{"t":1798637466201,"type":"title","r":"SUGAR82","v":"&6&l슈가&f","v2":"&#FF0000&l반포티 D-2"}
+{"t":1798637466201,"type":"nation_rank","r":"suyeon0","na":["곰국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798637466201,"type":"town_move","r":"T1_hideonbush","tw":["트로스트","레벨리오"],"from":"트로스트","to":"레벨리오"}
+{"t":1798637466201,"type":"nation_rank","r":"T1_hideonbush","na":["에르디아_제국"],"v":"군인","v2":"군인, PVP"}
+{"t":1798637466201,"type":"title","r":"T1_hideonbush","v":"&x&9&2&D&1&E&F주둔병단","v2":"라피 남편"}
+{"t":1798637466201,"type":"town_leave","r":"TaeGeuk_2","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"TaeGeuk_2","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"title","r":"TC_mandoo","v":"{4498DB}&l만두","v2":""}
+{"t":1798637466201,"type":"town_move","r":"TC_Yustin","tw":["백운군관구","하바롭스크"],"from":"백운군관구","to":"하바롭스크"}
+{"t":1798637466201,"type":"nation_move","r":"TC_Yustin","na":["조정","대청"],"from":"조정","to":"대청"}
+{"t":1798637466201,"type":"title","r":"TC_Yustin","v":"","v2":""}
+{"t":1798637466201,"type":"town_move","r":"tjmb0201","tw":["백운군관구","하바롭스크"],"from":"백운군관구","to":"하바롭스크"}
+{"t":1798637466201,"type":"nation_move","r":"tjmb0201","na":["조정","대청"],"from":"조정","to":"대청"}
+{"t":1798637466201,"type":"title","r":"tjmb0201","v":"","v2":""}
+{"t":1798637466201,"type":"title","r":"Torque_23","v":"&6&l무먕&f","v2":"&#FF0000&l반포티 D-2"}
+{"t":1798637466201,"type":"town_join","r":"twojoons","tw":["Davis"],"to":"Davis"}
+{"t":1798637466201,"type":"nation_join","r":"twojoons","na":["Dracovia"],"to":"Dracovia"}
+{"t":1798637466201,"type":"resident_new","r":"wnsalschl_80"}
+{"t":1798637466201,"type":"title","r":"xxxkmnyn","v":"&6&l좌나윤&f","v2":"&#FF0000&l반포티 D-2"}
+{"t":1798637466201,"type":"title","r":"yasbrain","v":"야스브레인","v2":"짭천재"}
+{"t":1798637466201,"type":"town_leave","r":"yongfruit616","tw":["리비아"],"from":"리비아"}
+{"t":1798637466201,"type":"nation_leave","r":"yongfruit616","na":["로마_제국"],"from":"로마_제국"}
+{"t":1798637466201,"type":"nation_rank","r":"YoRuha_","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1798637466201,"type":"town_rank","r":"you_to7777","tw":["뭄바이"],"v":"부시장","v2":""}
+{"t":1798637466201,"type":"nation_rank","r":"you_to7777","na":["인도_제국"],"v":"PVP, 군인, 총리","v2":"PVP, 군인"}
+{"t":1798637466201,"type":"title","r":"zerocline","v":"","v2":"11시 30분"}
+{"t":1798637466201,"type":"nation_rank","r":"zhtmak","na":["대한"],"v":"PVP","v2":""}
+{"t":1798637466201,"type":"nation_rank","r":"_growl_","na":["U.S.A"],"v":"PVP","v2":""}
+{"t":1798637466201,"type":"town_move","r":"_jaebin","tw":["백운군관구","하바롭스크"],"from":"백운군관구","to":"하바롭스크"}
+{"t":1798637466201,"type":"nation_move","r":"_jaebin","na":["조정","대청"],"from":"조정","to":"대청"}
+{"t":1798637466201,"type":"title","r":"_jaebin","v":"","v2":""}
