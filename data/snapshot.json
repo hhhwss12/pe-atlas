@@ -345,7 +345,7 @@
 "오세아니아":[
 "ZXNM1295",
 "로마_제국,오스만제국",
-"Soviet_Union,The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,대한,아르텔_학장국",
+"The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,대한,아르텔_학장국",
 "da0ca448fc1c"
 ],
 "오스만제국":[
@@ -265359,10 +265359,10 @@
 "f5d50258f058"
 ],
 "dydxFx":[
+"Fx",
 "",
 "",
-"",
-"",
+"군인",
 "",
 "",
 "10797b766884"
@@ -454129,6 +454129,11 @@
 "IskraMin",
 "The_Covenant",
 "c4ea1df20625"
+],
+"Fx":[
+"dydxFx",
+"",
+"7808fe41daf2"
 ],
 "Germany":[
 "J9u_",

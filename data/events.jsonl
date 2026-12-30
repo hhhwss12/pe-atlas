@@ -16525,3 +16525,6 @@
 {"t":1798637466201,"type":"town_move","r":"_jaebin","tw":["백운군관구","하바롭스크"],"from":"백운군관구","to":"하바롭스크"}
 {"t":1798637466201,"type":"nation_move","r":"_jaebin","na":["조정","대청"],"from":"조정","to":"대청"}
 {"t":1798637466201,"type":"title","r":"_jaebin","v":"","v2":""}
+{"t":1798638655936,"type":"nation_unenemy","na":["오세아니아","Soviet_Union"]}
+{"t":1798638655936,"type":"town_new","r":"dydxFx","tw":["Fx"]}
+{"t":1798638655936,"type":"town_join","r":"dydxFx","tw":["Fx"],"to":"Fx"}
