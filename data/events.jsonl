@@ -16580,3 +16580,18 @@
 {"t":1798642258984,"type":"town_rank","r":"haneol1126","tw":["뭄바이"],"v":"","v2":"부시장"}
 {"t":1798642258984,"type":"resident_new","r":"jjung_su","tw":["Ottawa"],"na":["UK_Canada"]}
 {"t":1798642258984,"type":"title","r":"mong_22","v":"{AA0000}&l몽","v2":""}
+{"t":1798643456187,"type":"town_new","r":"AiriKanna__","tw":["승우네마을"]}
+{"t":1798643456187,"type":"town_new","r":"PizzaKingDoni","tw":["피자킹"]}
+{"t":1798643456187,"type":"town_move","r":"AiriKanna__","tw":["페르세폴리스","승우네마을"],"from":"페르세폴리스","to":"승우네마을"}
+{"t":1798643456187,"type":"nation_leave","r":"AiriKanna__","na":["Persian_Empire"],"from":"Persian_Empire"}
+{"t":1798643456187,"type":"title","r":"AiriKanna__","v":"","v2":""}
+{"t":1798643456187,"type":"nation_rank","r":"Ex1u","na":["The_Covenant"],"v":"PVP, 군인, 지휘관, 부관","v2":"PVP, 군인, 지휘관, 보급관, 부관"}
+{"t":1798643456187,"type":"resident_new","r":"hang_jae"}
+{"t":1798643456187,"type":"town_join","r":"IMGALU","tw":["Eloa"],"to":"Eloa"}
+{"t":1798643456187,"type":"nation_join","r":"IMGALU","na":["Affinity"],"to":"Affinity"}
+{"t":1798643456187,"type":"town_move","r":"PizzaKingDoni","tw":["페르세폴리스","피자킹"],"from":"페르세폴리스","to":"피자킹"}
+{"t":1798643456187,"type":"nation_leave","r":"PizzaKingDoni","na":["Persian_Empire"],"from":"Persian_Empire"}
+{"t":1798643456187,"type":"title","r":"PizzaKingDoni","v":"","v2":""}
+{"t":1798643456187,"type":"town_rank","r":"sky_yuhangnang","tw":["세인트라"],"v":"행정관","v2":""}
+{"t":1798643456187,"type":"title","r":"The_wild_CaNaDa","v":"","v2":"와일드캐나다"}
+{"t":1798643456187,"type":"town_rank","r":"_sacabam_","tw":["세인트라"],"v":"부시장","v2":""}
