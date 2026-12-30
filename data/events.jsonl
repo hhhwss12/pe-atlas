@@ -16554,3 +16554,13 @@
 {"t":1798639255874,"type":"town_leave","r":"TEN_ALAM","tw":["뮌헨"],"from":"뮌헨"}
 {"t":1798639255874,"type":"title","r":"TEN_ALAM","v":"","v2":""}
 {"t":1798639255874,"type":"town_leave","r":"_CMI","tw":["롱위에아르뷔엔"],"from":"롱위에아르뷔엔"}
+{"t":1798639856569,"type":"resident_rename","from":"jaebin_wonder","to":"Gao_Ippai","r":"Gao_Ippai"}
+{"t":1798639856569,"type":"nation_unenemy","na":["대한제국","Soviet_Union"]}
+{"t":1798639856569,"type":"town_move","r":"dodanto_12","tw":["화룡","상해"],"from":"화룡","to":"상해"}
+{"t":1798639856569,"type":"nation_move","r":"dodanto_12","na":["Asgard","대한"],"from":"Asgard","to":"대한"}
+{"t":1798639856569,"type":"town_leave","r":"PapoBox","tw":["Spain"],"from":"Spain"}
+{"t":1798639856569,"type":"nation_leave","r":"PapoBox","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1798639856569,"type":"title","r":"PapoBox","v":"","v2":""}
+{"t":1798639856569,"type":"town_move","r":"The_wild_CaNaDa","tw":["사하라","코스탄티니예"],"from":"사하라","to":"코스탄티니예"}
+{"t":1798639856569,"type":"nation_move","r":"The_wild_CaNaDa","na":["로마_제국","오스만제국"],"from":"로마_제국","to":"오스만제국"}
+{"t":1798639856569,"type":"title","r":"The_wild_CaNaDa","v":"퍼커션","v2":""}
