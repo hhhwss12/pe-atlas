@@ -2489,8 +2489,8 @@
 {"t":1796946598353,"type":"title","r":"biyu_0","v":"","v2":""}
 {"t":1796946598353,"type":"town_leave","r":"Blackman1738","tw":["이라크"],"from":"이라크"}
 {"t":1796946598353,"type":"nation_leave","r":"Blackman1738","na":["오스만제국"],"from":"오스만제국"}
-{"t":1796946598353,"type":"town_join","r":"boctor11","tw":["RIOT"],"to":"RIOT"}
-{"t":1796946598353,"type":"nation_join","r":"boctor11","na":["대한제국"],"to":"대한제국"}
+{"t":1796946598353,"type":"town_join","r":"Fade_13","tw":["RIOT"],"to":"RIOT"}
+{"t":1796946598353,"type":"nation_join","r":"Fade_13","na":["대한제국"],"to":"대한제국"}
 {"t":1796946598353,"type":"town_move","r":"bonelaphy","tw":["France","Germany"],"from":"France","to":"Germany"}
 {"t":1796946598353,"type":"title","r":"bonelaphy","v":"","v2":""}
 {"t":1796946598353,"type":"nation_rank","r":"Bopang_07","na":["대한"],"v":"PVP","v2":""}
@@ -14190,7 +14190,7 @@
 {"t":1798290087143,"type":"nation_rank","r":"Black_c4t_NeRo","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"Bnmk7p","na":["곰국"],"v":"PVP","v2":"군인, PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"bobo33ff","na":["미소녀국"],"v":"PVP","v2":"군인, PVP"}
-{"t":1798290087143,"type":"nation_rank","r":"boctor11","na":["대한제국"],"v":"PVP","v2":"군인, PVP"}
+{"t":1798290087143,"type":"nation_rank","r":"Fade_13","na":["대한제국"],"v":"PVP","v2":"군인, PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"boksilboksilTimo","na":["U.S.A"],"v":"PVP","v2":"군인, PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"bom1ng","na":["Soviets"],"v":"PVP","v2":"군인, PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"Bopang_07","na":["대한"],"v":"PVP, 군인","v2":"PVP"}
@@ -16672,3 +16672,6 @@
 {"t":1798701086871,"type":"resident_new","r":"jkhall"}
 {"t":1798702293404,"type":"town_join","r":"jkhall","tw":["Dream"],"to":"Dream"}
 {"t":1798702293404,"type":"nation_join","r":"jkhall","na":["Iris"],"to":"Iris"}
+{"t":1798702898575,"type":"resident_rename","from":"boctor11","to":"Fade_13","r":"Fade_13"}
+{"t":1798702898575,"type":"title","r":"HexHo22","v":"&l&c게&6이&e헬&a로&9아&1저&d씨&f","v2":"노예"}
+{"t":1798702898575,"type":"resident_new","r":"ssssss_ssssss"}
