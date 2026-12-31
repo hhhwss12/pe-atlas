@@ -16950,3 +16950,6 @@
 {"t":1798729855500,"type":"town_rank","r":"kes0414","tw":["화룡"],"v":"사무관","v2":""}
 {"t":1798729855500,"type":"town_move","r":"YiRam_","tw":["Katanka","시드니"],"from":"Katanka","to":"시드니"}
 {"t":1798729855500,"type":"nation_move","r":"YiRam_","na":["Soviet_Union","오세아니아"],"from":"Soviet_Union","to":"오세아니아"}
+{"t":1798730455699,"type":"nation_leader","na":["사나이클럽"],"from":"Lenkue","to":"zian7732"}
+{"t":1798730455699,"type":"town_mayor","tw":["비키니시티"],"from":"Lenkue","to":"zian7732"}
+{"t":1798730455699,"type":"town_rank","r":"YiRam_","tw":["시드니"],"v":"부시장","v2":""}
