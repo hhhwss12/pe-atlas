@@ -16580,9 +16580,9 @@
 {"t":1798642258984,"type":"town_rank","r":"haneol1126","tw":["뭄바이"],"v":"","v2":"부시장"}
 {"t":1798642258984,"type":"resident_new","r":"jjung_su","tw":["Ottawa"],"na":["UK_Canada"]}
 {"t":1798642258984,"type":"title","r":"mong_22","v":"{AA0000}&l몽","v2":""}
-{"t":1798643456187,"type":"town_new","r":"AiriKanna__","tw":["승우네마을"]}
+{"t":1798643456187,"type":"town_new","r":"AiriKanna__","tw":["XXL피자"]}
 {"t":1798643456187,"type":"town_new","r":"PizzaKingDoni","tw":["3XL_Pizza"]}
-{"t":1798643456187,"type":"town_move","r":"AiriKanna__","tw":["페르세폴리스","승우네마을"],"from":"페르세폴리스","to":"승우네마을"}
+{"t":1798643456187,"type":"town_move","r":"AiriKanna__","tw":["페르세폴리스","XXL피자"],"from":"페르세폴리스","to":"XXL피자"}
 {"t":1798643456187,"type":"nation_leave","r":"AiriKanna__","na":["Persian_Empire"],"from":"Persian_Empire"}
 {"t":1798643456187,"type":"title","r":"AiriKanna__","v":"","v2":""}
 {"t":1798643456187,"type":"nation_rank","r":"Ex1u","na":["The_Covenant"],"v":"PVP, 군인, 지휘관, 부관","v2":"PVP, 군인, 지휘관, 보급관, 부관"}
@@ -16869,7 +16869,7 @@
 {"t":1798726260038,"type":"town_rename","from":"로마","to":"이탈리안_비엠티","tw":["이탈리안_비엠티"]}
 {"t":1798726260038,"type":"nation_new","r":"AiriKanna__","na":["피자킹"]}
 {"t":1798726260038,"type":"nation_ally","na":["Soviet_Union","백록제국"]}
-{"t":1798726260038,"type":"town_nation","tw":["승우네마을"],"na":["피자킹"],"from":"","to":"피자킹"}
+{"t":1798726260038,"type":"town_nation","tw":["XXL피자"],"na":["피자킹"],"from":"","to":"피자킹"}
 {"t":1798726260038,"type":"nation_leave","r":"alfdjaa","na":["유만라이칸"],"from":"유만라이칸"}
 {"t":1798726260038,"type":"nation_leave","r":"Ch02Sean","na":["조정"],"from":"조정"}
 {"t":1798726260038,"type":"town_move","r":"Craft_Agoo","tw":["Novosibirsk","Poland"],"from":"Novosibirsk","to":"Poland"}
@@ -16965,3 +16965,11 @@
 {"t":1798732255382,"type":"nation_move","r":"Juhoping","na":["Persian_Empire","Asgard"],"from":"Persian_Empire","to":"Asgard"}
 {"t":1798732255382,"type":"title","r":"Juhoping","v":"","v2":""}
 {"t":1798732255382,"type":"title","r":"Tak_The_Beggar","v":"&l&c[&r &e&lH &l&c]&r &f&o정일탁&r","v2":"&d이쁜이 &5♡"}
+{"t":1798732855839,"type":"town_rename","from":"승우네마을","to":"XXL피자","tw":["XXL피자"]}
+{"t":1798732855839,"type":"town_move","r":"Dorona_Virus","tw":["페르세폴리스","화룡"],"from":"페르세폴리스","to":"화룡"}
+{"t":1798732855839,"type":"nation_move","r":"Dorona_Virus","na":["Persian_Empire","Asgard"],"from":"Persian_Empire","to":"Asgard"}
+{"t":1798732855839,"type":"title","r":"Dorona_Virus","v":"","v2":""}
+{"t":1798732855839,"type":"town_move","r":"eunhyukping","tw":["페르세폴리스","화룡"],"from":"페르세폴리스","to":"화룡"}
+{"t":1798732855839,"type":"nation_move","r":"eunhyukping","na":["Persian_Empire","Asgard"],"from":"Persian_Empire","to":"Asgard"}
+{"t":1798732855839,"type":"title","r":"eunhyukping","v":"","v2":""}
+{"t":1798732855839,"type":"nation_rank","r":"MybestofSJ","na":["로마_제국"],"v":"PVP, 군인","v2":"PVP"}
