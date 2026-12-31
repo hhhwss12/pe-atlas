@@ -16675,3 +16675,11 @@
 {"t":1798702898575,"type":"resident_rename","from":"boctor11","to":"Fade_13","r":"Fade_13"}
 {"t":1798702898575,"type":"title","r":"HexHo22","v":"&l&c게&6이&e헬&a로&9아&1저&d씨&f","v2":"노예"}
 {"t":1798702898575,"type":"resident_new","r":"ssssss_ssssss"}
+{"t":1798703475188,"type":"town_move","r":"duanruf","tw":["백운군관구","송령직할시"],"from":"백운군관구","to":"송령직할시"}
+{"t":1798703475188,"type":"nation_rank","r":"duanruf","na":["조정"],"v":"","v2":"PVP"}
+{"t":1798703475188,"type":"title","r":"duanruf","v":"","v2":""}
+{"t":1798703475188,"type":"nation_rank","r":"gamrober","na":["UK_Reino_Bolivar"],"v":"PVP","v2":""}
+{"t":1798703475188,"type":"town_leave","r":"singoon","tw":["Poland"],"from":"Poland"}
+{"t":1798703475188,"type":"nation_leave","r":"singoon","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1798703475188,"type":"title","r":"singoon","v":"","v2":""}
+{"t":1798703475188,"type":"title","r":"wg12","v":"","v2":""}
