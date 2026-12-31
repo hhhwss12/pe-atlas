@@ -16812,3 +16812,12 @@
 {"t":1798722659990,"type":"nation_enemy","na":["몽골제국","대한"]}
 {"t":1798722659990,"type":"town_move","r":"SANGSUNKASI","tw":["Poland","Novosibirsk"],"from":"Poland","to":"Novosibirsk"}
 {"t":1798722659990,"type":"nation_move","r":"SANGSUNKASI","na":["The_Covenant","Soviet_Union"],"from":"The_Covenant","to":"Soviet_Union"}
+{"t":1798723259737,"type":"nation_enemy","na":["로마_제국","Soviet_Union"]}
+{"t":1798723259737,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
+{"t":1798723259737,"type":"nation_unenemy","na":["몽골제국","대한"]}
+{"t":1798723259737,"type":"town_move","r":"jn_wxo12","tw":["Novosibirsk","Poland"],"from":"Novosibirsk","to":"Poland"}
+{"t":1798723259737,"type":"nation_move","r":"jn_wxo12","na":["Soviet_Union","The_Covenant"],"from":"Soviet_Union","to":"The_Covenant"}
+{"t":1798723259737,"type":"title","r":"jn_wxo12","v":"","v2":""}
+{"t":1798723259737,"type":"town_join","r":"MANDU_GAY","tw":["에소스"],"to":"에소스"}
+{"t":1798723259737,"type":"nation_join","r":"MANDU_GAY","na":["동로마_제국"],"to":"동로마_제국"}
+{"t":1798723259737,"type":"nation_rank","r":"ThefirstRondo","na":["이스라엘"],"v":"대신, PVP","v2":"대신"}
