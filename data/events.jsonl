@@ -5612,8 +5612,8 @@
 {"t":1797168055008,"type":"town_nation","tw":["에스토니아"],"na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방","to":""}
 {"t":1797168055008,"type":"title","r":"Ag_pig","v":"d","v2":"&x&F&8&C&3&F&0&l✧ 송하영 ✧"}
 {"t":1797168055008,"type":"title","r":"ASDQPR1","v":"","v2":""}
-{"t":1797168055008,"type":"town_move","r":"Black_c4t_NeRo","tw":["제트","Balti"],"from":"제트","to":"Balti"}
-{"t":1797168055008,"type":"nation_join","r":"Black_c4t_NeRo","na":["Cupid"],"to":"Cupid"}
+{"t":1797168055008,"type":"town_move","r":"Hanbin0315","tw":["제트","Balti"],"from":"제트","to":"Balti"}
+{"t":1797168055008,"type":"nation_join","r":"Hanbin0315","na":["Cupid"],"to":"Cupid"}
 {"t":1797168055008,"type":"title","r":"GGR_Panda","v":"","v2":""}
 {"t":1797168055008,"type":"town_move","r":"hheeh","tw":["카르타고","크림"],"from":"카르타고","to":"크림"}
 {"t":1797168055008,"type":"nation_rank","r":"hheeh","na":["오스만제국"],"v":"군인","v2":"군인, PVP, 부관"}
@@ -8888,7 +8888,7 @@
 {"t":1797429655483,"type":"nation_move","r":"Antaruta","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
 {"t":1797429655483,"type":"nation_move","r":"Auanz","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
 {"t":1797429655483,"type":"nation_move","r":"bayconn","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
-{"t":1797429655483,"type":"nation_move","r":"Black_c4t_NeRo","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
+{"t":1797429655483,"type":"nation_move","r":"Hanbin0315","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
 {"t":1797429655483,"type":"nation_move","r":"BOKZAS","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
 {"t":1797429655483,"type":"nation_move","r":"Careom","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
 {"t":1797429655483,"type":"nation_move","r":"CasotiId","na":["Cupid","The_Arkelia"],"from":"Cupid","to":"The_Arkelia"}
@@ -8956,7 +8956,7 @@
 {"t":1797432662756,"type":"town_leave","r":"Beavirrr22","tw":["바이칼-호수"],"from":"바이칼-호수"}
 {"t":1797432662756,"type":"nation_leave","r":"Beavirrr22","na":["몽골제국"],"from":"몽골제국"}
 {"t":1797432662756,"type":"title","r":"Beavirrr22","v":"","v2":""}
-{"t":1797432662756,"type":"nation_rank","r":"Black_c4t_NeRo","na":["The_Arkelia"],"v":"PVP","v2":""}
+{"t":1797432662756,"type":"nation_rank","r":"Hanbin0315","na":["The_Arkelia"],"v":"PVP","v2":""}
 {"t":1797432662756,"type":"town_leave","r":"iamreal1203","tw":["바이칼-호수"],"from":"바이칼-호수"}
 {"t":1797432662756,"type":"nation_leave","r":"iamreal1203","na":["몽골제국"],"from":"몽골제국"}
 {"t":1797432662756,"type":"title","r":"iamreal1203","v":"","v2":""}
@@ -12050,7 +12050,7 @@
 {"t":1798011686685,"type":"nation_rank","r":"dto3","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1798012293405,"type":"title","r":"_Run2","v":"","v2":"마 하다"}
 {"t":1798013491732,"type":"nation_rank","r":"0OO0OO000O","na":["The_Covenant"],"v":"PVP","v2":""}
-{"t":1798013491732,"type":"nation_rank","r":"Black_c4t_NeRo","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1798013491732,"type":"nation_rank","r":"Hanbin0315","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1798013491732,"type":"town_rank","r":"HexKa4","tw":["모스크바"],"v":"부시장","v2":""}
 {"t":1798014091775,"type":"nation_new","r":"RF_June","na":["Soviets"]}
 {"t":1798014091775,"type":"nation_gone","na":["소비에트_주권_공화국_연방"]}
@@ -14187,7 +14187,7 @@
 {"t":1798290087143,"type":"nation_rank","r":"beto0710","na":["U.S.A"],"v":"PVP","v2":"군인, PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"big_Luck777","na":["에르디아_제국"],"v":"PVP","v2":"PVP, 군인"}
 {"t":1798290087143,"type":"nation_rank","r":"BLACKSUGAR_","na":["Asgard"],"v":"PVP","v2":"군인, PVP"}
-{"t":1798290087143,"type":"nation_rank","r":"Black_c4t_NeRo","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798290087143,"type":"nation_rank","r":"Hanbin0315","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"Bnmk7p","na":["곰국"],"v":"PVP","v2":"군인, PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"bobo33ff","na":["미소녀국"],"v":"PVP","v2":"군인, PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"Fade_13","na":["대한제국"],"v":"PVP","v2":"군인, PVP"}
@@ -15128,7 +15128,7 @@
 {"t":1798362663327,"type":"title","r":"HexPb10","v":"<#A42424>おかしい&f","v2":"&l플래닛"}
 {"t":1798362663327,"type":"title","r":"you_to7777","v":"&#FF1414:india:","v2":"ㅣ 유토 :tomato:"}
 {"t":1798363256909,"type":"resident_new","r":"blackTea0406"}
-{"t":1798363256909,"type":"title","r":"Black_c4t_NeRo","v":"&x&8&E&5&1&E&B&l&o한빈","v2":""}
+{"t":1798363256909,"type":"title","r":"Hanbin0315","v":"&x&8&E&5&1&E&B&l&o한빈","v2":""}
 {"t":1798363256909,"type":"nation_rank","r":"charlesbronxs","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798363256909,"type":"title","r":"dto3","v":"&b&n&o 마초","v2":""}
 {"t":1798363875916,"type":"title","r":"0OO0OO000O","v":"키 80cm에 몸무게 130kg","v2":""}
@@ -16782,3 +16782,4 @@
 {"t":1798719660139,"type":"title","r":"hxundxm","v":"&e&l현담 (뉴비)","v2":""}
 {"t":1798719660139,"type":"town_join","r":"Mayu0618","tw":["Luca"],"to":"Luca"}
 {"t":1798719660139,"type":"nation_join","r":"Mayu0618","na":["Victoria"],"to":"Victoria"}
+{"t":1798720259802,"type":"resident_rename","from":"Black_c4t_NeRo","to":"Hanbin0315","r":"Hanbin0315"}
