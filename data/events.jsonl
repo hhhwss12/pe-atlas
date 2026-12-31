@@ -16654,3 +16654,5 @@
 {"t":1798692089742,"type":"town_join","r":"Delicious_cream7","tw":["리비아"],"to":"리비아"}
 {"t":1798692089742,"type":"nation_join","r":"Delicious_cream7","na":["로마_제국"],"to":"로마_제국"}
 {"t":1798692089742,"type":"title","r":"Delicious_cream7","v":"&6&l크림&r","v2":""}
+{"t":1798693884451,"type":"resident_rename","from":"TwitchXanvlrt","to":"NyJL","r":"NyJL"}
+{"t":1798693884451,"type":"title","r":"victory_go","v":"&f 뉴올리언스","v2":"생산부장"}
