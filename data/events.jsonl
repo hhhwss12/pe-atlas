@@ -16790,3 +16790,13 @@
 {"t":1798720860151,"type":"town_leave","r":"RunamiYachiyo","tw":["예루살렘"],"from":"예루살렘"}
 {"t":1798720860151,"type":"nation_leave","r":"RunamiYachiyo","na":["이스라엘"],"from":"이스라엘"}
 {"t":1798720860151,"type":"title","r":"RunamiYachiyo","v":"","v2":""}
+{"t":1798721460350,"type":"resident_new","r":"102jw28"}
+{"t":1798721460350,"type":"town_join","r":"Ducky_030_","tw":["Katanka"],"to":"Katanka"}
+{"t":1798721460350,"type":"nation_join","r":"Ducky_030_","na":["Soviet_Union"],"to":"Soviet_Union"}
+{"t":1798721460350,"type":"town_move","r":"InhaMC","tw":["Dream","Poland"],"from":"Dream","to":"Poland"}
+{"t":1798721460350,"type":"nation_move","r":"InhaMC","na":["Iris","The_Covenant"],"from":"Iris","to":"The_Covenant"}
+{"t":1798721460350,"type":"title","r":"InhaMC","v":"&9&l인하","v2":""}
+{"t":1798721460350,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-4","v2":""}
+{"t":1798721460350,"type":"title","r":"PL_lemon","v":"&9playground","v2":"&2[\"일꺽\"군인]"}
+{"t":1798721460350,"type":"town_join","r":"sidungi","tw":["멸공"],"to":"멸공"}
+{"t":1798721460350,"type":"nation_join","r":"sidungi","na":["몽골제국"],"to":"몽골제국"}
