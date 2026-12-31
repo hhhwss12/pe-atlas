@@ -16721,3 +16721,7 @@
 {"t":1798711292602,"type":"town_leave","r":"Zzen_ta","tw":["이엔의마왕성"],"from":"이엔의마왕성"}
 {"t":1798711292602,"type":"nation_leave","r":"Zzen_ta","na":["만두찐빵대마왕국"],"from":"만두찐빵대마왕국"}
 {"t":1798711292602,"type":"title","r":"Zzen_ta","v":"","v2":""}
+{"t":1798711886880,"type":"town_leave","r":"chlwlsdns","tw":["빅토리아"],"from":"빅토리아"}
+{"t":1798711886880,"type":"nation_leave","r":"chlwlsdns","na":["오세아니아"],"from":"오세아니아"}
+{"t":1798711886880,"type":"title","r":"chlwlsdns","v":"","v2":""}
+{"t":1798711886880,"type":"title","r":"HexHo22","v":"&l&c게&6이&e헬&a로&9아&1저&d씨&f","v2":"&f&l어~흐~"}
