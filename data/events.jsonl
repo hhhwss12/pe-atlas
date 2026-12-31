@@ -16683,3 +16683,5 @@
 {"t":1798703475188,"type":"nation_leave","r":"singoon","na":["The_Covenant"],"from":"The_Covenant"}
 {"t":1798703475188,"type":"title","r":"singoon","v":"","v2":""}
 {"t":1798703475188,"type":"title","r":"wg12","v":"","v2":""}
+{"t":1798704091090,"type":"town_leave","r":"gamrober","tw":["부에노스아이레스"],"from":"부에노스아이레스"}
+{"t":1798704091090,"type":"nation_leave","r":"gamrober","na":["UK_Reino_Bolivar"],"from":"UK_Reino_Bolivar"}
