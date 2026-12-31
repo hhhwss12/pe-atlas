@@ -16703,3 +16703,7 @@
 {"t":1798708708917,"type":"nation_rank","r":"Toa_Buma","na":["Soviet_Union"],"v":"PVP","v2":""}
 {"t":1798708905056,"type":"resident_new","r":"ezcc12"}
 {"t":1798708905056,"type":"nation_rank","r":"yongsik0225","na":["The_Covenant"],"v":"군인, PVP","v2":"군인"}
+{"t":1798709484342,"type":"town_join","r":"ezcc12","tw":["RIOT"],"to":"RIOT"}
+{"t":1798709484342,"type":"nation_join","r":"ezcc12","na":["대한제국"],"to":"대한제국"}
+{"t":1798709484342,"type":"town_leave","r":"Pygmy_Chicken","tw":["RIOT"],"from":"RIOT"}
+{"t":1798709484342,"type":"nation_leave","r":"Pygmy_Chicken","na":["대한제국"],"from":"대한제국"}
