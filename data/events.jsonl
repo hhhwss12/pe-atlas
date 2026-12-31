@@ -16725,3 +16725,6 @@
 {"t":1798711886880,"type":"nation_leave","r":"chlwlsdns","na":["오세아니아"],"from":"오세아니아"}
 {"t":1798711886880,"type":"title","r":"chlwlsdns","v":"","v2":""}
 {"t":1798711886880,"type":"title","r":"HexHo22","v":"&l&c게&6이&e헬&a로&9아&1저&d씨&f","v2":"&f&l어~흐~"}
+{"t":1798713085975,"type":"town_join","r":"chlwlsdns","tw":["Davis"],"to":"Davis"}
+{"t":1798713085975,"type":"nation_join","r":"chlwlsdns","na":["Dracovia"],"to":"Dracovia"}
+{"t":1798713085975,"type":"title","r":"chlwlsdns","v":"","v2":"&a&l최진운"}
