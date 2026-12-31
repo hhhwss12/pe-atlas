@@ -16821,3 +16821,11 @@
 {"t":1798723259737,"type":"town_join","r":"MANDU_GAY","tw":["에소스"],"to":"에소스"}
 {"t":1798723259737,"type":"nation_join","r":"MANDU_GAY","na":["동로마_제국"],"to":"동로마_제국"}
 {"t":1798723259737,"type":"nation_rank","r":"ThefirstRondo","na":["이스라엘"],"v":"대신, PVP","v2":"대신"}
+{"t":1798723859896,"type":"resident_rename","from":"Cos_david","to":"SYSTEMDAVID","r":"SYSTEMDAVID"}
+{"t":1798723859896,"type":"nation_unenemy","na":["로마_제국","Soviet_Union"]}
+{"t":1798723859896,"type":"nation_unenemy","na":["인도_제국","오스만제국"]}
+{"t":1798723859896,"type":"resident_new","r":"dwffq"}
+{"t":1798723859896,"type":"town_move","r":"SANGSUNKASI","tw":["Novosibirsk","Poland"],"from":"Novosibirsk","to":"Poland"}
+{"t":1798723859896,"type":"nation_move","r":"SANGSUNKASI","na":["Soviet_Union","The_Covenant"],"from":"Soviet_Union","to":"The_Covenant"}
+{"t":1798723859896,"type":"town_move","r":"yuail0722","tw":["Novosibirsk","Poland"],"from":"Novosibirsk","to":"Poland"}
+{"t":1798723859896,"type":"nation_move","r":"yuail0722","na":["Soviet_Union","The_Covenant"],"from":"Soviet_Union","to":"The_Covenant"}
