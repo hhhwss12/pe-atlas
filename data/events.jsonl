@@ -16800,3 +16800,12 @@
 {"t":1798721460350,"type":"title","r":"PL_lemon","v":"&9playground","v2":"&2[\"일꺽\"군인]"}
 {"t":1798721460350,"type":"town_join","r":"sidungi","tw":["멸공"],"to":"멸공"}
 {"t":1798721460350,"type":"nation_join","r":"sidungi","na":["몽골제국"],"to":"몽골제국"}
+{"t":1798722059965,"type":"town_join","r":"102jw28","tw":["Washington_D.C."],"to":"Washington_D.C."}
+{"t":1798722059965,"type":"nation_join","r":"102jw28","na":["U.S.A"],"to":"U.S.A"}
+{"t":1798722059965,"type":"town_move","r":"Ducky_030_","tw":["Katanka","Salekhard"],"from":"Katanka","to":"Salekhard"}
+{"t":1798722059965,"type":"title","r":"Ducky_030_","v":"&d&l더키","v2":""}
+{"t":1798722059965,"type":"town_move","r":"hxundxm","tw":["New_Sealand","Spain"],"from":"New_Sealand","to":"Spain"}
+{"t":1798722059965,"type":"resident_new","r":"MANDU_GAY"}
+{"t":1798722059965,"type":"resident_new","r":"Nemo_on_top","tw":["엔트레리오스"],"na":["아르헨티나"]}
+{"t":1798722059965,"type":"resident_new","r":"SANGSUNKASI","tw":["Poland"],"na":["The_Covenant"]}
+{"t":1798722059965,"type":"title","r":"sidungi","v":"","v2":"시덩이"}
