@@ -11255,7 +11255,7 @@
 {"t":1797757265031,"type":"title","r":"KINGS00","v":"","v2":"&a킹스"}
 {"t":1797757265031,"type":"title","r":"sungi0902","v":"&l선지&c","v2":""}
 {"t":1797757855978,"type":"town_join","r":"castella_era","tw":["Kardel"],"to":"Kardel"}
-{"t":1797757855978,"type":"nation_join","r":"castella_era","na":["Valkyria"],"to":"Valkyria"}
+{"t":1797757855978,"type":"nation_join","r":"castella_era","na":["Lunar_Fix"],"to":"Lunar_Fix"}
 {"t":1797757855978,"type":"title","r":"sungi0902","v":"선지&l&c","v2":""}
 {"t":1797758456008,"type":"title","r":"castella_era","v":"&2[군인] 카스테라","v2":""}
 {"t":1797758456008,"type":"title","r":"ehowl99","v":"{DCC4FF}&l찔찔이","v2":""}
@@ -11693,7 +11693,7 @@
 {"t":1797851491624,"type":"nation_rank","r":"GC_gorgeous0622","na":["오세아니아"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1797852091750,"type":"resident_new","r":"ktj110520","tw":["뉴올리언스"],"na":["UK_Canada"]}
 {"t":1797852692241,"type":"town_leave","r":"castella_era","tw":["Kardel"],"from":"Kardel"}
-{"t":1797852692241,"type":"nation_leave","r":"castella_era","na":["Valkyria"],"from":"Valkyria"}
+{"t":1797852692241,"type":"nation_leave","r":"castella_era","na":["Lunar_Fix"],"from":"Lunar_Fix"}
 {"t":1797852692241,"type":"title","r":"castella_era","v":"","v2":""}
 {"t":1797852692241,"type":"title","r":"ktj110520","v":"스위트 홈","v2":"따듯한 집"}
 {"t":1797852692241,"type":"town_rank","r":"lnlp","tw":["한양"],"v":"부시장","v2":""}
@@ -14221,7 +14221,7 @@
 {"t":1798290087143,"type":"nation_rank","r":"Craft_IM","na":["로마_제국"],"v":"PVP","v2":"PVP, 군인"}
 {"t":1798290087143,"type":"nation_rank","r":"Craft_Rynox","na":["Soviet_Union"],"v":"PVP","v2":"군인, PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"Craft_XoNs","na":["대한"],"v":"PVP","v2":"군인, PVP"}
-{"t":1798290087143,"type":"nation_rank","r":"crepina_00","na":["Valkyria"],"v":"PVP","v2":"군인, PVP"}
+{"t":1798290087143,"type":"nation_rank","r":"crepina_00","na":["Lunar_Fix"],"v":"PVP","v2":"군인, PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"Crexian_Lows","na":["UK_Reino_Bolivar"],"v":"PVP","v2":"PVP, 군인"}
 {"t":1798290087143,"type":"nation_rank","r":"cutedanby","na":["백록제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798290087143,"type":"nation_rank","r":"daiw123466","na":["UK_Canada"],"v":"PVP","v2":"PVP, 군인"}
@@ -15012,7 +15012,7 @@
 {"t":1798344450607,"type":"nation_rank","r":"ljs0302","na":["조정"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798344450607,"type":"title","r":"MF_Quckoobird","v":"","v2":""}
 {"t":1798344450607,"type":"town_join","r":"Packed_Stone","tw":["Kardel"],"to":"Kardel"}
-{"t":1798344450607,"type":"nation_join","r":"Packed_Stone","na":["Valkyria"],"to":"Valkyria"}
+{"t":1798344450607,"type":"nation_join","r":"Packed_Stone","na":["Lunar_Fix"],"to":"Lunar_Fix"}
 {"t":1798344450607,"type":"nation_rank","r":"RIfmr111","na":["대한"],"v":"군인, PVP, 총리","v2":"군인, 총리"}
 {"t":1798344450607,"type":"town_rank","r":"RIfmr112","tw":["연의"],"v":"부시장","v2":""}
 {"t":1798344450607,"type":"nation_rank","r":"RIfmr112","na":["대한"],"v":"군인, PVP, 대신","v2":"군인"}
@@ -15037,7 +15037,7 @@
 {"t":1798347656681,"type":"nation_rank","r":"EVER_MORPH","na":["Soviet_Union"],"v":"군인, 대신","v2":"군인"}
 {"t":1798347656681,"type":"nation_rank","r":"RIPJUWON","na":["대한제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798347656681,"type":"town_join","r":"s1n_w0o","tw":["Kardel"],"to":"Kardel"}
-{"t":1798347656681,"type":"nation_join","r":"s1n_w0o","na":["Valkyria"],"to":"Valkyria"}
+{"t":1798347656681,"type":"nation_join","r":"s1n_w0o","na":["Lunar_Fix"],"to":"Lunar_Fix"}
 {"t":1798347656681,"type":"title","r":"s1n_w0o","v":"&2 [군인] 신우","v2":""}
 {"t":1798348256231,"type":"resident_new","r":"S1ash_1","tw":["Wrigley"],"na":["North_American_Union"]}
 {"t":1798348866652,"type":"resident_rename","from":"chaeu1210","to":"cladio2474","r":"cladio2474"}
@@ -16625,7 +16625,7 @@
 {"t":1798677235360,"type":"resident_new","r":"lolK1493"}
 {"t":1798677235360,"type":"title","r":"mines_mines_","v":"<#FF5D00>&l이스<#FF8C00>&l크&6&l라에디","v2":"&6&l카운실"}
 {"t":1798677235360,"type":"nation_rank","r":"nnksn2n","na":["이스라엘"],"v":"PVP","v2":""}
-{"t":1798677235360,"type":"nation_rank","r":"Packed_Stone","na":["Valkyria"],"v":"대신, PVP","v2":"대신"}
+{"t":1798677235360,"type":"nation_rank","r":"Packed_Stone","na":["Lunar_Fix"],"v":"대신, PVP","v2":"대신"}
 {"t":1798678887493,"type":"title","r":"10toprock","v":"&#8a2be2✦ &7탑락","v2":"바보탑락이라서 성 바보임"}
 {"t":1798678887493,"type":"title","r":"St_jinwoo","v":"<#A677AB>&l진<#DBCDF0>&l우&r","v2":"겁쟁이래여"}
 {"t":1798679492441,"type":"resident_new","r":"kjimn3744","tw":["COIN"],"na":["DOGE"]}
@@ -16909,3 +16909,14 @@
 {"t":1798726260038,"type":"title","r":"YiRam_","v":"","v2":""}
 {"t":1798726260038,"type":"nation_leave","r":"_HazelNUTs","na":["조정"],"from":"조정"}
 {"t":1798726260038,"type":"title","r":"_HazelNUTs","v":"","v2":""}
+{"t":1798726859767,"type":"nation_rename","from":"Valkyria","to":"Lunar_Fix","na":["Lunar_Fix"]}
+{"t":1798726859767,"type":"town_nation","tw":["피자킹"],"na":["."],"from":"","to":"."}
+{"t":1798726859767,"type":"title","r":"Craft_Agoo","v":"&l태우","v2":""}
+{"t":1798726859767,"type":"title","r":"diddygate","v":"&l다건","v2":""}
+{"t":1798726859767,"type":"title","r":"InhaMC","v":"인하","v2":""}
+{"t":1798726859767,"type":"title","r":"Li2nA","v":"&l하윤","v2":""}
+{"t":1798726859767,"type":"town_leave","r":"Napol1","tw":["D.U._시라토리구"],"from":"D.U._시라토리구"}
+{"t":1798726859767,"type":"title","r":"Napol1","v":"","v2":""}
+{"t":1798726859767,"type":"title","r":"RIfmr112","v":"{DCC4FF}&l공작(公爵)","v2":"꺄륵"}
+{"t":1798726859767,"type":"town_move","r":"YiRam_","tw":["Stellive","Katanka"],"from":"Stellive","to":"Katanka"}
+{"t":1798726859767,"type":"nation_move","r":"YiRam_","na":["아르텔_학장국","Soviet_Union"],"from":"아르텔_학장국","to":"Soviet_Union"}
