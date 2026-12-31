@@ -16670,3 +16670,5 @@
 {"t":1798698691881,"type":"title","r":"son1027","v":"","v2":"손"}
 {"t":1798699287526,"type":"title","r":"diqocowqs2","v":"&6&l하라&f","v2":"&4&l베트남 평균&f"}
 {"t":1798701086871,"type":"resident_new","r":"jkhall"}
+{"t":1798702293404,"type":"town_join","r":"jkhall","tw":["Dream"],"to":"Dream"}
+{"t":1798702293404,"type":"nation_join","r":"jkhall","na":["Iris"],"to":"Iris"}
