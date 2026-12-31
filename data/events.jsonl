@@ -9999,7 +9999,7 @@
 {"t":1797603655835,"type":"title","r":"shinbal4","v":"&2&l신발","v2":""}
 {"t":1797603655835,"type":"resident_new","r":"_Fobi_","tw":["France"],"na":["The_Covenant"]}
 {"t":1797604255567,"type":"title","r":"GJ_504B","v":"","v2":"세균"}
-{"t":1797604255567,"type":"town_rank","r":"IskraXin","tw":["Poland"],"v":"사무관","v2":"사무관, 부시장"}
+{"t":1797604255567,"type":"town_rank","r":"IskraSou","tw":["Poland"],"v":"사무관","v2":"사무관, 부시장"}
 {"t":1797604255567,"type":"title","r":"I_love_youHeyste","v":"","v2":"승빈"}
 {"t":1797604255567,"type":"title","r":"PL_gamja","v":"&6동성애자&마조히스트","v2":"&6감자"}
 {"t":1797604255567,"type":"nation_rank","r":"Szoboszlaii","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
@@ -10321,7 +10321,7 @@
 {"t":1797663655207,"type":"town_leave","r":"pandamusic0831","tw":["마왕성"],"from":"마왕성"}
 {"t":1797663655207,"type":"nation_leave","r":"pandamusic0831","na":["몽골제국"],"from":"몽골제국"}
 {"t":1797663655207,"type":"title","r":"pandamusic0831","v":"","v2":""}
-{"t":1797664255845,"type":"town_rank","r":"IskraXin","tw":["Poland"],"v":"사무관, 부시장","v2":"사무관"}
+{"t":1797664255845,"type":"town_rank","r":"IskraSou","tw":["Poland"],"v":"사무관, 부시장","v2":"사무관"}
 {"t":1797664255845,"type":"town_join","r":"Kh4xl","tw":["노보로시스크"],"to":"노보로시스크"}
 {"t":1797664255845,"type":"nation_join","r":"Kh4xl","na":["오스만제국"],"to":"오스만제국"}
 {"t":1797664255845,"type":"resident_new","r":"pctic"}
@@ -11746,7 +11746,7 @@
 {"t":1797896986694,"type":"title","r":"hqp1p1p1","v":"&b&l하쿠","v2":""}
 {"t":1797896986694,"type":"nation_rank","r":"idontknowthats","na":["고독한_황제펭귄왕국"],"v":"PVP","v2":""}
 {"t":1797896986694,"type":"title","r":"Iskrani","v":"프루니","v2":"칵테일공연"}
-{"t":1797896986694,"type":"title","r":"IskraXin","v":"&#FCB5E3&l히나","v2":"맥주공연"}
+{"t":1797896986694,"type":"title","r":"IskraSou","v":"&#FCB5E3&l히나","v2":"맥주공연"}
 {"t":1797896986694,"type":"resident_new","r":"june_19","tw":["한양"],"na":["대한"]}
 {"t":1797896986694,"type":"title","r":"k1ssmES0mebOdY","v":"<#A42424>おかしい&f","v2":"과실주공연"}
 {"t":1797896986694,"type":"title","r":"killerMrKim","v":"&b&l덴펄이","v2":""}
@@ -16922,11 +16922,11 @@
 {"t":1798726859767,"type":"nation_move","r":"YiRam_","na":["아르텔_학장국","Soviet_Union"],"from":"아르텔_학장국","to":"Soviet_Union"}
 {"t":1798727459887,"type":"nation_rename","from":"Lunar_Fix","to":"Valkyria","na":["Valkyria"]}
 {"t":1798727459887,"type":"nation_rank","r":"_Injik_","na":["오세아니아"],"v":"PVP","v2":""}
-{"t":1798728058932,"type":"title","r":"IskraXin","v":"&l&6소유","v2":"맥주공연"}
+{"t":1798728058932,"type":"title","r":"IskraSou","v":"&l&6소유","v2":"맥주공연"}
 {"t":1798728058932,"type":"nation_rank","r":"japgoga","na":["오스만제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798728659137,"type":"resident_new","r":"El_ruty"}
 {"t":1798728659137,"type":"nation_rank","r":"GodDaiwoong","na":["The_Covenant"],"v":"PVP, 군인, 부관","v2":"PVP, 군인"}
-{"t":1798728659137,"type":"title","r":"IskraXin","v":"&l&#FCB5E3&l히나","v2":"맥주공연"}
+{"t":1798728659137,"type":"title","r":"IskraSou","v":"&l&#FCB5E3&l히나","v2":"맥주공연"}
 {"t":1798728659137,"type":"town_move","r":"_Hanbe2","tw":["The_LunarFix","Ohio"],"from":"The_LunarFix","to":"Ohio"}
 {"t":1798728659137,"type":"nation_move","r":"_Hanbe2","na":["오세아니아","U.S.A"],"from":"오세아니아","to":"U.S.A"}
 {"t":1798728659137,"type":"title","r":"_Hanbe2","v":"","v2":""}
@@ -16939,3 +16939,14 @@
 {"t":1798729259064,"type":"town_join","r":"legendary21420","tw":["NDK_영구동토"],"to":"NDK_영구동토"}
 {"t":1798729259064,"type":"nation_join","r":"legendary21420","na":["아르텔_학장국"],"to":"아르텔_학장국"}
 {"t":1798729259064,"type":"title","r":"legendary21420","v":"&#FFD941&l&o레젠","v2":""}
+{"t":1798729855500,"type":"resident_rename","from":"00PPA","to":"mynameisironman","r":"mynameisironman"}
+{"t":1798729855500,"type":"resident_rename","from":"IskraXin","to":"IskraSou","r":"IskraSou"}
+{"t":1798729855500,"type":"town_join","r":"Craft_Jiyunping","tw":["화룡"],"to":"화룡"}
+{"t":1798729855500,"type":"nation_join","r":"Craft_Jiyunping","na":["Asgard"],"to":"Asgard"}
+{"t":1798729855500,"type":"town_move","r":"gksxkrrb7","tw":["백운군관구","마고특별시"],"from":"백운군관구","to":"마고특별시"}
+{"t":1798729855500,"type":"nation_join","r":"gksxkrrb7","na":["조정"],"to":"조정"}
+{"t":1798729855500,"type":"title","r":"IskraSou","v":"&#FCB5E3&l&l소유","v2":"맥주공연"}
+{"t":1798729855500,"type":"title","r":"JUNGMOJUNG","v":"정노정","v2":""}
+{"t":1798729855500,"type":"town_rank","r":"kes0414","tw":["화룡"],"v":"사무관","v2":""}
+{"t":1798729855500,"type":"town_move","r":"YiRam_","tw":["Katanka","시드니"],"from":"Katanka","to":"시드니"}
+{"t":1798729855500,"type":"nation_move","r":"YiRam_","na":["Soviet_Union","오세아니아"],"from":"Soviet_Union","to":"오세아니아"}
