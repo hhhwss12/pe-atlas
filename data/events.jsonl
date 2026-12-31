@@ -16924,3 +16924,9 @@
 {"t":1798727459887,"type":"nation_rank","r":"_Injik_","na":["오세아니아"],"v":"PVP","v2":""}
 {"t":1798728058932,"type":"title","r":"IskraXin","v":"&l&6소유","v2":"맥주공연"}
 {"t":1798728058932,"type":"nation_rank","r":"japgoga","na":["오스만제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798728659137,"type":"resident_new","r":"El_ruty"}
+{"t":1798728659137,"type":"nation_rank","r":"GodDaiwoong","na":["The_Covenant"],"v":"PVP, 군인, 부관","v2":"PVP, 군인"}
+{"t":1798728659137,"type":"title","r":"IskraXin","v":"&l&#FCB5E3&l히나","v2":"맥주공연"}
+{"t":1798728659137,"type":"town_move","r":"_Hanbe2","tw":["The_LunarFix","Ohio"],"from":"The_LunarFix","to":"Ohio"}
+{"t":1798728659137,"type":"nation_move","r":"_Hanbe2","na":["오세아니아","U.S.A"],"from":"오세아니아","to":"U.S.A"}
+{"t":1798728659137,"type":"title","r":"_Hanbe2","v":"","v2":""}
