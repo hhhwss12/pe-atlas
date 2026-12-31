@@ -16631,3 +16631,7 @@
 {"t":1798679492441,"type":"resident_new","r":"kjimn3744","tw":["COIN"],"na":["DOGE"]}
 {"t":1798684891450,"type":"resident_rename","from":"ribbit_0228gg","to":"oPEo_ribbit","r":"oPEo_ribbit"}
 {"t":1798684891450,"type":"nation_rank","r":"_kuro1","na":["대영제국"],"v":"PVP","v2":""}
+{"t":1798685488463,"type":"resident_rename","from":"hotang_","to":"KRU1X","r":"KRU1X"}
+{"t":1798685488463,"type":"nation_rank","r":"oPEo_ribbit","na":["The_Covenant"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798685488463,"type":"town_join","r":"WhiteOwl_Dino","tw":["Helsinki"],"to":"Helsinki"}
+{"t":1798685488463,"type":"nation_join","r":"WhiteOwl_Dino","na":["Finland_Kingdom"],"to":"Finland_Kingdom"}
