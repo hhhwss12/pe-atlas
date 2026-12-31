@@ -16953,3 +16953,5 @@
 {"t":1798730455699,"type":"nation_leader","na":["사나이클럽"],"from":"Lenkue","to":"zian7732"}
 {"t":1798730455699,"type":"town_mayor","tw":["비키니시티"],"from":"Lenkue","to":"zian7732"}
 {"t":1798730455699,"type":"town_rank","r":"YiRam_","tw":["시드니"],"v":"부시장","v2":""}
+{"t":1798731055877,"type":"town_move","r":"molaping","tw":["한옥마을","화룡"],"from":"한옥마을","to":"화룡"}
+{"t":1798731055877,"type":"nation_move","r":"molaping","na":["Persian_Empire","Asgard"],"from":"Persian_Empire","to":"Asgard"}
