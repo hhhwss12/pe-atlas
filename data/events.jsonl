@@ -16922,3 +16922,5 @@
 {"t":1798726859767,"type":"nation_move","r":"YiRam_","na":["아르텔_학장국","Soviet_Union"],"from":"아르텔_학장국","to":"Soviet_Union"}
 {"t":1798727459887,"type":"nation_rename","from":"Lunar_Fix","to":"Valkyria","na":["Valkyria"]}
 {"t":1798727459887,"type":"nation_rank","r":"_Injik_","na":["오세아니아"],"v":"PVP","v2":""}
+{"t":1798728058932,"type":"title","r":"IskraXin","v":"&l&6소유","v2":"맥주공연"}
+{"t":1798728058932,"type":"nation_rank","r":"japgoga","na":["오스만제국"],"v":"PVP, 군인","v2":"PVP"}
