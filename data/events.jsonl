@@ -16983,3 +16983,6 @@
 {"t":1798740659308,"type":"nation_move","r":"Lenkue","na":["사나이클럽","The_Covenant"],"from":"사나이클럽","to":"The_Covenant"}
 {"t":1798740659308,"type":"title","r":"Lenkue","v":"","v2":""}
 {"t":1798741259163,"type":"resident_new","r":"RazL7"}
+{"t":1798741859175,"type":"title","r":"El_ruty","v":"&x&6&C&A&6&C&D&l『주둔병단 단장』","v2":"루트"}
+{"t":1798741859175,"type":"town_join","r":"RazL7","tw":["Dream"],"to":"Dream"}
+{"t":1798741859175,"type":"nation_join","r":"RazL7","na":["Iris"],"to":"Iris"}
