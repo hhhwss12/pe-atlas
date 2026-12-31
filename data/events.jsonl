@@ -16685,3 +16685,11 @@
 {"t":1798703475188,"type":"title","r":"wg12","v":"","v2":""}
 {"t":1798704091090,"type":"town_leave","r":"gamrober","tw":["부에노스아이레스"],"from":"부에노스아이레스"}
 {"t":1798704091090,"type":"nation_leave","r":"gamrober","na":["UK_Reino_Bolivar"],"from":"UK_Reino_Bolivar"}
+{"t":1798704688166,"type":"nation_enemy","na":["Victoria","오세아니아"]}
+{"t":1798704688166,"type":"nation_enemy","na":["동로마_제국","오세아니아"]}
+{"t":1798704688166,"type":"town_join","r":"gamrober","tw":["하바롭스크"],"to":"하바롭스크"}
+{"t":1798704688166,"type":"nation_join","r":"gamrober","na":["대청"],"to":"대청"}
+{"t":1798704688166,"type":"title","r":"jkhall","v":"&b&l강현","v2":""}
+{"t":1798704688166,"type":"town_rank","r":"soa3si","tw":["한양"],"v":"부시장","v2":""}
+{"t":1798704688166,"type":"town_join","r":"ssssss_ssssss","tw":["Dream"],"to":"Dream"}
+{"t":1798704688166,"type":"nation_join","r":"ssssss_ssssss","na":["Iris"],"to":"Iris"}
