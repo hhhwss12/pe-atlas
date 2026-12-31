@@ -16665,3 +16665,6 @@
 {"t":1798696284180,"type":"nation_join","r":"specter_zl","na":["로마_제국"],"to":"로마_제국"}
 {"t":1798696284180,"type":"title","r":"specter_zl","v":"&6&l스펙터&r","v2":""}
 {"t":1798696884978,"type":"title","r":"PotatoDory","v":"{AA0000}&l감자","v2":""}
+{"t":1798698691881,"type":"town_move","r":"He2f","tw":["Oregon","Los_Angeles"],"from":"Oregon","to":"Los_Angeles"}
+{"t":1798698691881,"type":"title","r":"He2f","v":"바부","v2":"&a히프"}
+{"t":1798698691881,"type":"title","r":"son1027","v":"","v2":"손"}
