@@ -16930,3 +16930,12 @@
 {"t":1798728659137,"type":"town_move","r":"_Hanbe2","tw":["The_LunarFix","Ohio"],"from":"The_LunarFix","to":"Ohio"}
 {"t":1798728659137,"type":"nation_move","r":"_Hanbe2","na":["오세아니아","U.S.A"],"from":"오세아니아","to":"U.S.A"}
 {"t":1798728659137,"type":"title","r":"_Hanbe2","v":"","v2":""}
+{"t":1798729259064,"type":"town_leave","r":"Craft_Jiyunping","tw":["Luca"],"from":"Luca"}
+{"t":1798729259064,"type":"nation_leave","r":"Craft_Jiyunping","na":["Victoria"],"from":"Victoria"}
+{"t":1798729259064,"type":"title","r":"Craft_Jiyunping","v":"","v2":""}
+{"t":1798729259064,"type":"town_move","r":"kes0414","tw":["Luca","화룡"],"from":"Luca","to":"화룡"}
+{"t":1798729259064,"type":"nation_move","r":"kes0414","na":["Victoria","Asgard"],"from":"Victoria","to":"Asgard"}
+{"t":1798729259064,"type":"title","r":"kes0414","v":"","v2":""}
+{"t":1798729259064,"type":"town_join","r":"legendary21420","tw":["NDK_영구동토"],"to":"NDK_영구동토"}
+{"t":1798729259064,"type":"nation_join","r":"legendary21420","na":["아르텔_학장국"],"to":"아르텔_학장국"}
+{"t":1798729259064,"type":"title","r":"legendary21420","v":"&#FFD941&l&o레젠","v2":""}
