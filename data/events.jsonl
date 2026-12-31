@@ -3530,8 +3530,8 @@
 {"t":1797038684355,"type":"nation_leave","r":"pongpong20","na":["소비에트_주권_공화국_연방"],"from":"소비에트_주권_공화국_연방"}
 {"t":1797038684355,"type":"town_move","r":"PowerSJYO","tw":["아르한겔스크","모스크바"],"from":"아르한겔스크","to":"모스크바"}
 {"t":1797038684355,"type":"title","r":"PowerSJYO","v":"","v2":""}
-{"t":1797038684355,"type":"town_move","r":"RF_Star","tw":["아르한겔스크","모스크바"],"from":"아르한겔스크","to":"모스크바"}
-{"t":1797038684355,"type":"title","r":"RF_Star","v":"","v2":""}
+{"t":1797038684355,"type":"town_move","r":"Starl1n","tw":["아르한겔스크","모스크바"],"from":"아르한겔스크","to":"모스크바"}
+{"t":1797038684355,"type":"title","r":"Starl1n","v":"","v2":""}
 {"t":1797038684355,"type":"town_move","r":"ruffle_matggal","tw":["아르한겔스크","모스크바"],"from":"아르한겔스크","to":"모스크바"}
 {"t":1797038684355,"type":"title","r":"ruffle_matggal","v":"","v2":""}
 {"t":1797038684355,"type":"town_move","r":"RYDERTONY0706","tw":["아르한겔스크","모스크바"],"from":"아르한겔스크","to":"모스크바"}
@@ -3744,7 +3744,7 @@
 {"t":1797051655691,"type":"town_move","r":"PowerSJYO","tw":["모스크바","러시아"],"from":"모스크바","to":"러시아"}
 {"t":1797051655691,"type":"town_move","r":"RF_June","tw":["모스크바","러시아"],"from":"모스크바","to":"러시아"}
 {"t":1797051655691,"type":"town_move","r":"RF_Pumpk1n","tw":["모스크바","러시아"],"from":"모스크바","to":"러시아"}
-{"t":1797051655691,"type":"town_move","r":"RF_Star","tw":["모스크바","러시아"],"from":"모스크바","to":"러시아"}
+{"t":1797051655691,"type":"town_move","r":"Starl1n","tw":["모스크바","러시아"],"from":"모스크바","to":"러시아"}
 {"t":1797051655691,"type":"town_move","r":"Rt_hnd_Broken","tw":["모스크바","러시아"],"from":"모스크바","to":"러시아"}
 {"t":1797051655691,"type":"town_move","r":"ruffle_matggal","tw":["모스크바","러시아"],"from":"모스크바","to":"러시아"}
 {"t":1797051655691,"type":"town_move","r":"RYDERTONY0706","tw":["모스크바","러시아"],"from":"모스크바","to":"러시아"}
@@ -3837,7 +3837,7 @@
 {"t":1797052255762,"type":"town_move","r":"PowerSJYO","tw":["러시아","러시아_SFSR"],"from":"러시아","to":"러시아_SFSR"}
 {"t":1797052255762,"type":"town_move","r":"RF_June","tw":["러시아","러시아_SFSR"],"from":"러시아","to":"러시아_SFSR"}
 {"t":1797052255762,"type":"town_move","r":"RF_Pumpk1n","tw":["러시아","러시아_SFSR"],"from":"러시아","to":"러시아_SFSR"}
-{"t":1797052255762,"type":"town_move","r":"RF_Star","tw":["러시아","러시아_SFSR"],"from":"러시아","to":"러시아_SFSR"}
+{"t":1797052255762,"type":"town_move","r":"Starl1n","tw":["러시아","러시아_SFSR"],"from":"러시아","to":"러시아_SFSR"}
 {"t":1797052255762,"type":"town_move","r":"Rt_hnd_Broken","tw":["러시아","러시아_SFSR"],"from":"러시아","to":"러시아_SFSR"}
 {"t":1797052255762,"type":"town_move","r":"ruffle_matggal","tw":["러시아","러시아_SFSR"],"from":"러시아","to":"러시아_SFSR"}
 {"t":1797052255762,"type":"town_move","r":"RYDERTONY0706","tw":["러시아","러시아_SFSR"],"from":"러시아","to":"러시아_SFSR"}
@@ -3865,7 +3865,7 @@
 {"t":1797053455808,"type":"nation_rank","r":"GANGMEMBERWATTI","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1797053455808,"type":"title","r":"z4ox","v":"&4『 중앙집행위원회 』 : &f","v2":"&a이한별"}
 {"t":1797054055702,"type":"nation_rank","r":"minjuneeo","na":["Argentina"],"v":"부왕, 지휘관, 총리","v2":"부왕"}
-{"t":1797054055702,"type":"title","r":"RF_Star","v":"&e『 전쟁부 』 : &f","v2":"&a별"}
+{"t":1797054055702,"type":"title","r":"Starl1n","v":"&e『 전쟁부 』 : &f","v2":"&a별"}
 {"t":1797054055702,"type":"nation_rank","r":"taekwonboy7","na":["Argentina"],"v":"PVP, 군인","v2":"총리, PVP, 군인"}
 {"t":1797054655692,"type":"resident_new","r":"Ctrl141130"}
 {"t":1797054655692,"type":"town_join","r":"DANNY102846","tw":["다낭"],"to":"다낭"}
@@ -6160,7 +6160,7 @@
 {"t":1797225055919,"type":"nation_rank","r":"Reti726","na":["오세아니아"],"v":"대신, PVP","v2":"부왕, PVP"}
 {"t":1797225055919,"type":"town_rank","r":"REV_LIA","tw":["유실상사"],"v":"행정관","v2":"부관"}
 {"t":1797225055919,"type":"nation_rank","r":"rew195","na":["아르텔_학장국"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
-{"t":1797225055919,"type":"town_rank","r":"RF_Star","tw":["러시아_SFSR"],"v":"행정관","v2":"부관"}
+{"t":1797225055919,"type":"town_rank","r":"Starl1n","tw":["러시아_SFSR"],"v":"행정관","v2":"부관"}
 {"t":1797225055919,"type":"nation_rank","r":"RIfmr123","na":["대한"],"v":"PVP, 군인, 대신","v2":"PVP, 군인, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"RK_Dohwa","na":["Soviet_Union"],"v":"부관, PVP, 대신","v2":"부관, PVP, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"RM_dugary","na":["로마_제국"],"v":"군인, PVP, 대신, 보급관","v2":"군인, PVP, 부왕, 보급관"}
@@ -6457,7 +6457,7 @@
 {"t":1797249656385,"type":"town_move","r":"podong11727","tw":["러시아_SFSR","모스크바"],"from":"러시아_SFSR","to":"모스크바"}
 {"t":1797249656385,"type":"town_move","r":"PowerSJYO","tw":["러시아_SFSR","모스크바"],"from":"러시아_SFSR","to":"모스크바"}
 {"t":1797249656385,"type":"town_move","r":"RF_June","tw":["러시아_SFSR","모스크바"],"from":"러시아_SFSR","to":"모스크바"}
-{"t":1797249656385,"type":"town_move","r":"RF_Star","tw":["러시아_SFSR","모스크바"],"from":"러시아_SFSR","to":"모스크바"}
+{"t":1797249656385,"type":"town_move","r":"Starl1n","tw":["러시아_SFSR","모스크바"],"from":"러시아_SFSR","to":"모스크바"}
 {"t":1797249656385,"type":"town_move","r":"Rt_hnd_Broken","tw":["러시아_SFSR","모스크바"],"from":"러시아_SFSR","to":"모스크바"}
 {"t":1797249656385,"type":"town_move","r":"ruffle_matggal","tw":["러시아_SFSR","모스크바"],"from":"러시아_SFSR","to":"모스크바"}
 {"t":1797249656385,"type":"town_move","r":"RYDERTONY0706","tw":["러시아_SFSR","모스크바"],"from":"러시아_SFSR","to":"모스크바"}
@@ -10152,7 +10152,7 @@
 {"t":1797642062778,"type":"resident_new","r":"NPC160","tw":["보급소"],"na":["무역"]}
 {"t":1797642062778,"type":"resident_new","r":"PICO_ianLover","tw":["California"],"na":["U.S.A"]}
 {"t":1797642062778,"type":"nation_rank","r":"rew195","na":["아르텔_학장국"],"v":"군인, 대신, PVP","v2":"군인, 대신"}
-{"t":1797642062778,"type":"town_rank","r":"RF_Star","tw":["모스크바"],"v":"행정관, 부시장","v2":"행정관"}
+{"t":1797642062778,"type":"town_rank","r":"Starl1n","tw":["모스크바"],"v":"행정관, 부시장","v2":"행정관"}
 {"t":1797642062778,"type":"title","r":"shy10_29","v":"&e『 특수작전대 』 : &f","v2":"&a리퍼냥"}
 {"t":1797642062778,"type":"town_rank","r":"Siciumt777","tw":["세베라보스토크"],"v":"","v2":"부시장"}
 {"t":1797642062778,"type":"town_join","r":"Szoboszlaii","tw":["펭귄마을"],"to":"펭귄마을"}
@@ -10974,7 +10974,7 @@
 {"t":1797735063895,"type":"resident_new","r":"FgExn"}
 {"t":1797735063895,"type":"title","r":"Galicien_4ever","v":"","v2":"&a갈리치엔"}
 {"t":1797735063895,"type":"town_rank","r":"HexNw0","tw":["Katanka"],"v":"부시장","v2":""}
-{"t":1797735063895,"type":"town_rank","r":"RF_Star","tw":["모스크바"],"v":"부시장","v2":"행정관, 부시장"}
+{"t":1797735063895,"type":"town_rank","r":"Starl1n","tw":["모스크바"],"v":"부시장","v2":"행정관, 부시장"}
 {"t":1797735063895,"type":"title","r":"ruffle_matggal","v":"","v2":"&a러플"}
 {"t":1797735063895,"type":"title","r":"yiancha","v":"","v2":"&a이안"}
 {"t":1797735655774,"type":"town_move","r":"ASNR903","tw":["Spain","France"],"from":"Spain","to":"France"}
@@ -12205,8 +12205,8 @@
 {"t":1798014091775,"type":"nation_move","r":"PowerSJYO","na":["소비에트_주권_공화국_연방","Soviets"],"from":"소비에트_주권_공화국_연방","to":"Soviets"}
 {"t":1798014091775,"type":"town_move","r":"RF_June","tw":["모스크바","Moscow"],"from":"모스크바","to":"Moscow"}
 {"t":1798014091775,"type":"nation_move","r":"RF_June","na":["소비에트_주권_공화국_연방","Soviets"],"from":"소비에트_주권_공화국_연방","to":"Soviets"}
-{"t":1798014091775,"type":"town_move","r":"RF_Star","tw":["모스크바","Moscow"],"from":"모스크바","to":"Moscow"}
-{"t":1798014091775,"type":"nation_move","r":"RF_Star","na":["소비에트_주권_공화국_연방","Soviets"],"from":"소비에트_주권_공화국_연방","to":"Soviets"}
+{"t":1798014091775,"type":"town_move","r":"Starl1n","tw":["모스크바","Moscow"],"from":"모스크바","to":"Moscow"}
+{"t":1798014091775,"type":"nation_move","r":"Starl1n","na":["소비에트_주권_공화국_연방","Soviets"],"from":"소비에트_주권_공화국_연방","to":"Soviets"}
 {"t":1798014091775,"type":"town_move","r":"Rt_hnd_Broken","tw":["모스크바","Moscow"],"from":"모스크바","to":"Moscow"}
 {"t":1798014091775,"type":"nation_move","r":"Rt_hnd_Broken","na":["소비에트_주권_공화국_연방","Soviets"],"from":"소비에트_주권_공화국_연방","to":"Soviets"}
 {"t":1798014091775,"type":"town_move","r":"ruffle_matggal","tw":["모스크바","Moscow"],"from":"모스크바","to":"Moscow"}
@@ -13195,7 +13195,7 @@
 {"t":1798165864982,"type":"town_move","r":"_COMMABC","tw":["모쏠모임","대마법사_모임"],"from":"모쏠모임","to":"대마법사_모임"}
 {"t":1798165864982,"type":"town_move","r":"_HAAAM_","tw":["모쏠모임","대마법사_모임"],"from":"모쏠모임","to":"대마법사_모임"}
 {"t":1798167656809,"type":"title","r":"minjy0505","v":"&6&l고스트&f","v2":""}
-{"t":1798167656809,"type":"nation_rank","r":"RF_Star","na":["Soviets"],"v":"군인, PVP, 부관, 지휘관","v2":"군인, PVP, 부관"}
+{"t":1798167656809,"type":"nation_rank","r":"Starl1n","na":["Soviets"],"v":"군인, PVP, 부관, 지휘관","v2":"군인, PVP, 부관"}
 {"t":1798168855657,"type":"town_new","r":"Ag_jinjin","tw":["화룡"],"na":["Asgard"]}
 {"t":1798168855657,"type":"town_gone","tw":["대마법사_모임"]}
 {"t":1798168855657,"type":"town_move","r":"00ooooo00","tw":["대마법사_모임","화룡"],"from":"대마법사_모임","to":"화룡"}
@@ -16463,7 +16463,7 @@
 {"t":1798637466201,"type":"title","r":"PowerSJYO","v":"","v2":""}
 {"t":1798637466201,"type":"town_leave","r":"qunyang_","tw":["리비아"],"from":"리비아"}
 {"t":1798637466201,"type":"nation_leave","r":"qunyang_","na":["로마_제국"],"from":"로마_제국"}
-{"t":1798637466201,"type":"title","r":"RF_Star","v":"&e『 전쟁부 』 : &f","v2":"&a 별"}
+{"t":1798637466201,"type":"title","r":"Starl1n","v":"&e『 전쟁부 』 : &f","v2":"&a 별"}
 {"t":1798637466201,"type":"town_join","r":"rjaeod","tw":["리비아"],"to":"리비아"}
 {"t":1798637466201,"type":"nation_join","r":"rjaeod","na":["로마_제국"],"to":"로마_제국"}
 {"t":1798637466201,"type":"title","r":"RK_Dohwa","v":"&a&l겜안분&b&l","v2":""}
@@ -16763,3 +16763,14 @@
 {"t":1798717860325,"type":"town_leave","r":"eksof","tw":["프리토리아"],"from":"프리토리아"}
 {"t":1798717860325,"type":"nation_leave","r":"eksof","na":["로마_제국"],"from":"로마_제국"}
 {"t":1798717860325,"type":"title","r":"eksof","v":"","v2":""}
+{"t":1798718459974,"type":"resident_rename","from":"RF_Star","to":"Starl1n","r":"Starl1n"}
+{"t":1798718459974,"type":"resident_new","r":"A0998a"}
+{"t":1798718459974,"type":"nation_rank","r":"bokdog","na":["이스라엘"],"v":"PVP","v2":""}
+{"t":1798718459974,"type":"title","r":"iuge2222","v":"&#9ab0ea&l사여","v2":""}
+{"t":1798718459974,"type":"resident_new","r":"JANGj0121","tw":["세인트라"],"na":["미크로네시아_연방"]}
+{"t":1798718459974,"type":"title","r":"Junbang_Rotation","v":"&#9ab0ea&l준방","v2":""}
+{"t":1798718459974,"type":"title","r":"KoreaNight","v":"&#9ab0ea&l소드","v2":""}
+{"t":1798718459974,"type":"title","r":"lcukyLeo","v":"&#9ab0ea&l레오","v2":""}
+{"t":1798718459974,"type":"title","r":"PengPingu","v":"&#9ab0ea&l핑구","v2":""}
+{"t":1798718459974,"type":"title","r":"tjmb0201","v":"&#9ab0ea&l목따","v2":""}
+{"t":1798718459974,"type":"title","r":"_jaebin","v":"&#9ab0ea&l재빈","v2":""}
