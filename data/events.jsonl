@@ -4678,12 +4678,12 @@
 {"t":1797133255963,"type":"town_move","r":"xeziii","tw":["짬봉시키면군만두서비스3","에스토니아"],"from":"짬봉시키면군만두서비스3","to":"에스토니아"}
 {"t":1797133255963,"type":"town_move","r":"YHS_EZEZ","tw":["짬봉시키면군만두서비스3","에스토니아"],"from":"짬봉시키면군만두서비스3","to":"에스토니아"}
 {"t":1797133255963,"type":"town_move","r":"_ice_star","tw":["짬봉시키면군만두서비스3","에스토니아"],"from":"짬봉시키면군만두서비스3","to":"에스토니아"}
-{"t":1797133864492,"type":"resident_new","r":"korea_piemc"}
+{"t":1797133864492,"type":"resident_new","r":"GOATnodongpidong"}
 {"t":1797133864492,"type":"town_leave","r":"Lacchiato","tw":["청화랑"],"from":"청화랑"}
 {"t":1797133864492,"type":"title","r":"_Kkui","v":"&#FFBC00&l꾸이","v2":"&#11806a&l[이조참의]"}
 {"t":1797134455468,"type":"resident_new","r":"lordlee9"}
-{"t":1797135055805,"type":"town_join","r":"korea_piemc","tw":["Karafuto[樺太]"],"to":"Karafuto[樺太]"}
-{"t":1797135055805,"type":"nation_join","r":"korea_piemc","na":["일본"],"to":"일본"}
+{"t":1797135055805,"type":"town_join","r":"GOATnodongpidong","tw":["Karafuto[樺太]"],"to":"Karafuto[樺太]"}
+{"t":1797135055805,"type":"nation_join","r":"GOATnodongpidong","na":["일본"],"to":"일본"}
 {"t":1797135055805,"type":"town_join","r":"lordlee9","tw":["Karafuto[樺太]"],"to":"Karafuto[樺太]"}
 {"t":1797135055805,"type":"nation_join","r":"lordlee9","na":["일본"],"to":"일본"}
 {"t":1797135655540,"type":"nation_unenemy","na":["필리핀_연방","곰국"]}
@@ -8532,7 +8532,7 @@
 {"t":1797410455121,"type":"nation_rank","r":"Min_2min1","na":["소비에트_주권_공화국_연방"],"v":"PVP","v2":""}
 {"t":1797410455121,"type":"town_join","r":"Mondrian_","tw":["사하라"],"to":"사하라"}
 {"t":1797410455121,"type":"nation_join","r":"Mondrian_","na":["로마_제국"],"to":"로마_제국"}
-{"t":1797411055599,"type":"title","r":"korea_piemc","v":"","v2":"타노베 나오히데"}
+{"t":1797411055599,"type":"title","r":"GOATnodongpidong","v":"","v2":"타노베 나오히데"}
 {"t":1797411055599,"type":"nation_rank","r":"squidward0701","na":["소비에트_주권_공화국_연방"],"v":"군인, PVP","v2":"군인"}
 {"t":1797411661051,"type":"nation_rank","r":"Checkmate0717","na":["Asgard"],"v":"PVP","v2":""}
 {"t":1797412855229,"type":"town_leave","r":"Crozah","tw":["Balti"],"from":"Balti"}
@@ -15169,7 +15169,7 @@
 {"t":1798367488023,"type":"title","r":"Faruma_51","v":"&#0EBFEE🐴가라후토&#1682DE총독&7","v2":"모리 시게루"}
 {"t":1798367488023,"type":"title","r":"FT_kamenrider","v":"&#62E5FF&o가면&#FFFFFF&o라이더","v2":""}
 {"t":1798367488023,"type":"resident_new","r":"Infamous_Bandit"}
-{"t":1798367488023,"type":"title","r":"korea_piemc","v":"","v2":"모리 나오히데 &1侯爵"}
+{"t":1798367488023,"type":"title","r":"GOATnodongpidong","v":"","v2":"모리 나오히데 &1侯爵"}
 {"t":1798367488023,"type":"nation_rank","r":"xopetpl","na":["동로마_제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798368075876,"type":"resident_rename","from":"Bilifys","to":"infoy","r":"infoy"}
 {"t":1798368075876,"type":"title","r":"all4u0404","v":"&x&B&3&F&9&E&D&L&O제곱근&R","v2":"&l🚽"}
@@ -16853,3 +16853,15 @@
 {"t":1798725061021,"type":"nation_move","r":"YiRam_","na":["오스만제국","아르카디아"],"from":"오스만제국","to":"아르카디아"}
 {"t":1798725061021,"type":"title","r":"YiRam_","v":"","v2":""}
 {"t":1798725061021,"type":"title","r":"yuail0722","v":"&l아일","v2":""}
+{"t":1798725660223,"type":"resident_rename","from":"korea_piemc","to":"GOATnodongpidong","r":"GOATnodongpidong"}
+{"t":1798725660223,"type":"nation_gone","na":["유만라이칸"]}
+{"t":1798725660223,"type":"town_mayor","tw":["로비"],"from":"dorodorodon","to":"NPC155"}
+{"t":1798725660223,"type":"town_mayor","tw":["백운군관구"],"from":"vipnoobva","to":"NPC154"}
+{"t":1798725660223,"type":"town_nation","tw":["백운군관구"],"na":["조정"],"from":"조정","to":""}
+{"t":1798725660223,"type":"town_nation","tw":["우비라이칸"],"na":["유만라이칸"],"from":"유만라이칸","to":""}
+{"t":1798725660223,"type":"town_mayor","tw":["전역일까지479일전"],"from":"Kh4xl","to":"NPC153"}
+{"t":1798725660223,"type":"town_gone","tw":["제트"]}
+{"t":1798725660223,"type":"resident_new","r":"Li2nA"}
+{"t":1798725660223,"type":"town_move","r":"YiRam_","tw":["Cult","핑란트"],"from":"Cult","to":"핑란트"}
+{"t":1798725660223,"type":"nation_move","r":"YiRam_","na":["아르카디아","아르텔_학장국"],"from":"아르카디아","to":"아르텔_학장국"}
+{"t":1798725660223,"type":"title","r":"YiRam_","v":"섹시이람공주","v2":""}
