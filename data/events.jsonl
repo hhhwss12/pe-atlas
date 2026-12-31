@@ -2494,8 +2494,8 @@
 {"t":1796946598353,"type":"town_move","r":"bonelaphy","tw":["France","Germany"],"from":"France","to":"Germany"}
 {"t":1796946598353,"type":"title","r":"bonelaphy","v":"","v2":""}
 {"t":1796946598353,"type":"nation_rank","r":"Bopang_07","na":["대한"],"v":"PVP","v2":""}
-{"t":1796946598353,"type":"town_move","r":"borry9_","tw":["NDK_영구동토","Novosibirsk"],"from":"NDK_영구동토","to":"Novosibirsk"}
-{"t":1796946598353,"type":"nation_move","r":"borry9_","na":["아르텔_학장국","Soviet_Union"],"from":"아르텔_학장국","to":"Soviet_Union"}
+{"t":1796946598353,"type":"town_move","r":"jn_wxo12","tw":["NDK_영구동토","Novosibirsk"],"from":"NDK_영구동토","to":"Novosibirsk"}
+{"t":1796946598353,"type":"nation_move","r":"jn_wxo12","na":["아르텔_학장국","Soviet_Union"],"from":"아르텔_학장국","to":"Soviet_Union"}
 {"t":1796946598353,"type":"town_move","r":"bottlegod0","tw":["스프링필드","시칠리아령_스프링필드_식민지"],"from":"스프링필드","to":"시칠리아령_스프링필드_식민지"}
 {"t":1796946598353,"type":"town_move","r":"bulbuldy","tw":["사하_라","알제리"],"from":"사하_라","to":"알제리"}
 {"t":1796946598353,"type":"town_leave","r":"buttercookie9088","tw":["미트라스"],"from":"미트라스"}
@@ -15647,7 +15647,7 @@
 {"t":1798380688255,"type":"resident_rename","from":"3xiu","to":"Ex1u","r":"Ex1u"}
 {"t":1798380688255,"type":"town_rename","from":"적도_기니","to":"서남아프리카","tw":["서남아프리카"]}
 {"t":1798380688255,"type":"nation_rank","r":"Akrgu","na":["일본"],"v":"PVP, 대신, 군인, 지휘관, 보급관","v2":"PVP, 대신, 군인, 지휘관, 보급관, 총리"}
-{"t":1798380688255,"type":"title","r":"borry9_","v":"&l준우","v2":""}
+{"t":1798380688255,"type":"title","r":"jn_wxo12","v":"&l준우","v2":""}
 {"t":1798380688255,"type":"nation_rank","r":"Dahyxn","na":["The_Covenant"],"v":"PVP, 군인, 대신","v2":"PVP, 군인, 대신, 총리"}
 {"t":1798380688255,"type":"nation_rank","r":"IskraHyxn","na":["The_Covenant"],"v":"군인, PVP, 대신, 총리","v2":"군인, PVP, 대신"}
 {"t":1798380688255,"type":"town_rank","r":"koi__","tw":["Moscow"],"v":"사무관, 행정관, 부시장","v2":"사무관, 행정관"}
@@ -16774,3 +16774,8 @@
 {"t":1798718459974,"type":"title","r":"PengPingu","v":"&#9ab0ea&l핑구","v2":""}
 {"t":1798718459974,"type":"title","r":"tjmb0201","v":"&#9ab0ea&l목따","v2":""}
 {"t":1798718459974,"type":"title","r":"_jaebin","v":"&#9ab0ea&l재빈","v2":""}
+{"t":1798719060272,"type":"resident_rename","from":"borry9_","to":"jn_wxo12","r":"jn_wxo12"}
+{"t":1798719060272,"type":"town_join","r":"KR_UNDER","tw":["Texas"],"to":"Texas"}
+{"t":1798719060272,"type":"nation_join","r":"KR_UNDER","na":["U.S.A"],"to":"U.S.A"}
+{"t":1798719060272,"type":"title","r":"KR_UNDER","v":"&5&l언더","v2":""}
+{"t":1798719060272,"type":"resident_new","r":"Mayu0618"}
