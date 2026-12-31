@@ -66,12 +66,6 @@
 "",
 "2cc6a4cc45f6"
 ],
-"Lunar_Fix":[
-"Impaping",
-"극동연방공화국",
-"",
-"b48ef632167f"
-],
 "Navira":[
 "IrisAsa",
 "",
@@ -144,6 +138,12 @@
 "로마_제국,오스만제국",
 "df8c86c16508"
 ],
+"Valkyria":[
+"Impaping",
+"극동연방공화국",
+"",
+"b48ef632167f"
+],
 "Victoria":[
 "alskapdiakd",
 "Persian_Empire,대한제국,동로마_제국,인도_제국",
@@ -176,7 +176,7 @@
 ],
 "극동연방공화국":[
 "SR_Metallah",
-"Valkyria",
+"Lunar_Fix",
 "",
 "89a914a32374"
 ],
@@ -87826,7 +87826,7 @@
 ],
 "Impaping":[
 "Kardel",
-"Lunar_Fix",
+"Valkyria",
 "",
 "PVP, 군인",
 "&#ffc5c5[⭐⭐⭐⭐⭐] 임파시블",
@@ -150664,7 +150664,7 @@
 ],
 "Packed_Stone":[
 "Kardel",
-"Lunar_Fix",
+"Valkyria",
 "부시장",
 "대신, PVP",
 "&a[✶] 스톤",
@@ -212019,7 +212019,7 @@
 "시드니",
 "오세아니아",
 "",
-"",
+"PVP",
 "",
 "",
 "559c52891d49"
@@ -249079,7 +249079,7 @@
 ],
 "crepina_00":[
 "Kardel",
-"Lunar_Fix",
+"Valkyria",
 "사무관",
 "PVP",
 "&2[군인] 티백",
@@ -391981,7 +391981,7 @@
 ],
 "s1n_w0o":[
 "Kardel",
-"Lunar_Fix",
+"Valkyria",
 "",
 "군인, PVP",
 "&2 [군인] 신우",
@@ -454382,7 +454382,7 @@
 ],
 "Kardel":[
 "Impaping",
-"Lunar_Fix",
+"Valkyria",
 "79e49aef72fa"
 ],
 "Katanka":[
