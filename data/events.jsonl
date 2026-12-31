@@ -16955,3 +16955,6 @@
 {"t":1798730455699,"type":"town_rank","r":"YiRam_","tw":["시드니"],"v":"부시장","v2":""}
 {"t":1798731055877,"type":"town_move","r":"molaping","tw":["한옥마을","화룡"],"from":"한옥마을","to":"화룡"}
 {"t":1798731055877,"type":"nation_move","r":"molaping","na":["Persian_Empire","Asgard"],"from":"Persian_Empire","to":"Asgard"}
+{"t":1798731655653,"type":"title","r":"Tak_The_Beggar","v":"&l&c[&r &e&lH &l&c]&r &f&o정일탁&r","v2":"이쁜이"}
+{"t":1798731655653,"type":"town_rank","r":"zian7732","tw":["비키니시티"],"v":"","v2":"부시장"}
+{"t":1798731655653,"type":"nation_rank","r":"zian7732","na":["사나이클럽"],"v":"PVP, 군인","v2":"총리, PVP, 군인"}
