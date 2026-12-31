@@ -16846,3 +16846,10 @@
 {"t":1798724459854,"type":"nation_rank","r":"yuail0722","na":["The_Covenant"],"v":"군인, PVP","v2":""}
 {"t":1798724459854,"type":"town_move","r":"_zzang_","tw":["마데이라","다윈"],"from":"마데이라","to":"다윈"}
 {"t":1798724459854,"type":"nation_move","r":"_zzang_","na":["김밥천국","오세아니아"],"from":"김밥천국","to":"오세아니아"}
+{"t":1798725061021,"type":"town_move","r":"JUNGMOJUNG","tw":["알제리","알레포"],"from":"알제리","to":"알레포"}
+{"t":1798725061021,"type":"nation_move","r":"JUNGMOJUNG","na":["로마_제국","이스라엘"],"from":"로마_제국","to":"이스라엘"}
+{"t":1798725061021,"type":"title","r":"JUNGMOJUNG","v":"","v2":""}
+{"t":1798725061021,"type":"town_move","r":"YiRam_","tw":["노보로시스크","Cult"],"from":"노보로시스크","to":"Cult"}
+{"t":1798725061021,"type":"nation_move","r":"YiRam_","na":["오스만제국","아르카디아"],"from":"오스만제국","to":"아르카디아"}
+{"t":1798725061021,"type":"title","r":"YiRam_","v":"","v2":""}
+{"t":1798725061021,"type":"title","r":"yuail0722","v":"&l아일","v2":""}
