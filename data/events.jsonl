@@ -16978,3 +16978,7 @@
 {"t":1798733459744,"type":"town_leave","r":"rutysd12214","tw":["시간시나"],"from":"시간시나"}
 {"t":1798733459744,"type":"nation_leave","r":"rutysd12214","na":["에르디아_제국"],"from":"에르디아_제국"}
 {"t":1798733459744,"type":"title","r":"rutysd12214","v":"","v2":""}
+{"t":1798740659308,"type":"title","r":"El_ruty","v":"&x&4&4&C&0&E&0주둔병단 단장","v2":"루트"}
+{"t":1798740659308,"type":"town_move","r":"Lenkue","tw":["비키니시티","New_Sealand"],"from":"비키니시티","to":"New_Sealand"}
+{"t":1798740659308,"type":"nation_move","r":"Lenkue","na":["사나이클럽","The_Covenant"],"from":"사나이클럽","to":"The_Covenant"}
+{"t":1798740659308,"type":"title","r":"Lenkue","v":"","v2":""}
