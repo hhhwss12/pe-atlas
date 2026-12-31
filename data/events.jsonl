@@ -16809,3 +16809,6 @@
 {"t":1798722059965,"type":"resident_new","r":"Nemo_on_top","tw":["엔트레리오스"],"na":["아르헨티나"]}
 {"t":1798722059965,"type":"resident_new","r":"SANGSUNKASI","tw":["Poland"],"na":["The_Covenant"]}
 {"t":1798722059965,"type":"title","r":"sidungi","v":"","v2":"시덩이"}
+{"t":1798722659990,"type":"nation_enemy","na":["몽골제국","대한"]}
+{"t":1798722659990,"type":"town_move","r":"SANGSUNKASI","tw":["Poland","Novosibirsk"],"from":"Poland","to":"Novosibirsk"}
+{"t":1798722659990,"type":"nation_move","r":"SANGSUNKASI","na":["The_Covenant","Soviet_Union"],"from":"The_Covenant","to":"Soviet_Union"}
