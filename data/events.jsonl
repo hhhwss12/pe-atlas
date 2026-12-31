@@ -16643,3 +16643,9 @@
 {"t":1798687891765,"type":"nation_join","r":"lcukyLeo","na":["대청"],"to":"대청"}
 {"t":1798687891765,"type":"title","r":"TC_Yustin","v":"&#ffd700&l유스틴","v2":"&#ffd700&l[황제]"}
 {"t":1798687891765,"type":"title","r":"tjmb0201","v":"&#182ef8&l목따","v2":""}
+{"t":1798688487193,"type":"resident_rename","from":"MF_Jeongdino1","to":"_Jndi","r":"_Jndi"}
+{"t":1798688487193,"type":"title","r":"Junbang_Rotation","v":"&#182ef8&l준방","v2":""}
+{"t":1798688487193,"type":"title","r":"KoreaNight","v":"&#182ef8&l소드","v2":""}
+{"t":1798688487193,"type":"title","r":"lcukyLeo","v":"&#182ef8&l레오","v2":""}
+{"t":1798688487193,"type":"title","r":"PengPingu","v":"&#182ef8&l펭구","v2":""}
+{"t":1798688487193,"type":"title","r":"_jaebin","v":"&#182ef8&l재빈","v2":""}
