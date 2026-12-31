@@ -16638,3 +16638,8 @@
 {"t":1798686089304,"type":"title","r":"WhiteOwl_Dino","v":"&l리칸","v2":""}
 {"t":1798686687385,"type":"resident_new","r":"lcukyLeo"}
 {"t":1798687300805,"type":"title","r":"TC_Yustin","v":"&#ffd700&l유스틴","v2":""}
+{"t":1798687891765,"type":"title","r":"iuge2222","v":"&#182ef8&l사여","v2":""}
+{"t":1798687891765,"type":"town_join","r":"lcukyLeo","tw":["하바롭스크"],"to":"하바롭스크"}
+{"t":1798687891765,"type":"nation_join","r":"lcukyLeo","na":["대청"],"to":"대청"}
+{"t":1798687891765,"type":"title","r":"TC_Yustin","v":"&#ffd700&l유스틴","v2":"&#ffd700&l[황제]"}
+{"t":1798687891765,"type":"title","r":"tjmb0201","v":"&#182ef8&l목따","v2":""}
