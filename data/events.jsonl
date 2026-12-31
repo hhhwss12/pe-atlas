@@ -16707,3 +16707,6 @@
 {"t":1798709484342,"type":"nation_join","r":"ezcc12","na":["대한제국"],"to":"대한제국"}
 {"t":1798709484342,"type":"town_leave","r":"Pygmy_Chicken","tw":["RIOT"],"from":"RIOT"}
 {"t":1798709484342,"type":"nation_leave","r":"Pygmy_Chicken","na":["대한제국"],"from":"대한제국"}
+{"t":1798710676868,"type":"resident_new","r":"Karina_santa"}
+{"t":1798710676868,"type":"nation_rank","r":"TC_mandoo","na":["이스라엘"],"v":"PVP","v2":""}
+{"t":1798710676868,"type":"resident_new","r":"Wont0n_"}
