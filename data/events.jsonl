@@ -16973,3 +16973,8 @@
 {"t":1798732855839,"type":"nation_move","r":"eunhyukping","na":["Persian_Empire","Asgard"],"from":"Persian_Empire","to":"Asgard"}
 {"t":1798732855839,"type":"title","r":"eunhyukping","v":"","v2":""}
 {"t":1798732855839,"type":"nation_rank","r":"MybestofSJ","na":["로마_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798733459744,"type":"town_join","r":"El_ruty","tw":["시간시나"],"to":"시간시나"}
+{"t":1798733459744,"type":"nation_join","r":"El_ruty","na":["에르디아_제국"],"to":"에르디아_제국"}
+{"t":1798733459744,"type":"town_leave","r":"rutysd12214","tw":["시간시나"],"from":"시간시나"}
+{"t":1798733459744,"type":"nation_leave","r":"rutysd12214","na":["에르디아_제국"],"from":"에르디아_제국"}
+{"t":1798733459744,"type":"title","r":"rutysd12214","v":"","v2":""}
