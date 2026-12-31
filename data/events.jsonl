@@ -16829,3 +16829,20 @@
 {"t":1798723859896,"type":"nation_move","r":"SANGSUNKASI","na":["Soviet_Union","The_Covenant"],"from":"Soviet_Union","to":"The_Covenant"}
 {"t":1798723859896,"type":"town_move","r":"yuail0722","tw":["Novosibirsk","Poland"],"from":"Novosibirsk","to":"Poland"}
 {"t":1798723859896,"type":"nation_move","r":"yuail0722","na":["Soviet_Union","The_Covenant"],"from":"Soviet_Union","to":"The_Covenant"}
+{"t":1798724459854,"type":"town_rank","r":"brimstone1004","tw":["시드니"],"v":"행정관","v2":""}
+{"t":1798724459854,"type":"town_join","r":"dwffq","tw":["다윈"],"to":"다윈"}
+{"t":1798724459854,"type":"nation_join","r":"dwffq","na":["오세아니아"],"to":"오세아니아"}
+{"t":1798724459854,"type":"town_move","r":"InhaMC","tw":["Poland","Luca"],"from":"Poland","to":"Luca"}
+{"t":1798724459854,"type":"nation_move","r":"InhaMC","na":["The_Covenant","Victoria"],"from":"The_Covenant","to":"Victoria"}
+{"t":1798724459854,"type":"title","r":"InhaMC","v":"","v2":""}
+{"t":1798724459854,"type":"title","r":"jn_wxo12","v":"&l준우","v2":""}
+{"t":1798724459854,"type":"title","r":"Koreanfirefly","v":"캐나다","v2":"가공목생산부장"}
+{"t":1798724459854,"type":"town_leave","r":"MANDU_GAY","tw":["에소스"],"from":"에소스"}
+{"t":1798724459854,"type":"nation_leave","r":"MANDU_GAY","na":["동로마_제국"],"from":"동로마_제국"}
+{"t":1798724459854,"type":"town_join","r":"oink_0504","tw":["알제리"],"to":"알제리"}
+{"t":1798724459854,"type":"nation_join","r":"oink_0504","na":["로마_제국"],"to":"로마_제국"}
+{"t":1798724459854,"type":"title","r":"SANGSUNKASI","v":"&l생선까시","v2":""}
+{"t":1798724459854,"type":"town_rank","r":"totoro8871","tw":["한양"],"v":"부시장","v2":""}
+{"t":1798724459854,"type":"nation_rank","r":"yuail0722","na":["The_Covenant"],"v":"군인, PVP","v2":""}
+{"t":1798724459854,"type":"town_move","r":"_zzang_","tw":["마데이라","다윈"],"from":"마데이라","to":"다윈"}
+{"t":1798724459854,"type":"nation_move","r":"_zzang_","na":["김밥천국","오세아니아"],"from":"김밥천국","to":"오세아니아"}
