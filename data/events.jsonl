@@ -5883,7 +5883,7 @@
 {"t":1797225055919,"type":"nation_rank","r":"BBACKDANCE","na":["대영제국"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"bbumbum","na":["UK_Reino_Bolivar"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"BF_2000WON","na":["대한"],"v":"PVP, 대신, 군인","v2":"PVP, 부왕, 군인"}
-{"t":1797225055919,"type":"nation_rank","r":"BF_ROON","na":["대한제국"],"v":"PVP, 대신, 군인","v2":"PVP, 부왕, 군인"}
+{"t":1797225055919,"type":"nation_rank","r":"09X_Merrit","na":["대한제국"],"v":"PVP, 대신, 군인","v2":"PVP, 부왕, 군인"}
 {"t":1797225055919,"type":"town_rank","r":"Bitter_Vanilla","tw":["France"],"v":"사무관, 행정관","v2":"사무관, 부관"}
 {"t":1797225055919,"type":"nation_rank","r":"BlackKoKoNut","na":["동로마_제국"],"v":"군인, 대신, PVP","v2":"군인, 부왕, PVP"}
 {"t":1797225055919,"type":"nation_rank","r":"borimaru0827","na":["정우제국"],"v":"PVP, 대신","v2":"PVP, 부왕"}
@@ -17854,3 +17854,36 @@
 {"t":1798811487596,"type":"title","r":"HAHAUPJA","v":"","v2":""}
 {"t":1798811487596,"type":"town_rank","r":"StokCity","tw":["Wrigley"],"v":"","v2":"부시장"}
 {"t":1798811487596,"type":"title","r":"_FemmeSoule","v":"&4&lESC","v2":""}
+{"t":1798812086810,"type":"resident_rename","from":"BF_ROON","to":"09X_Merrit","r":"09X_Merrit"}
+{"t":1798812086810,"type":"nation_gone","na":["미소녀국"]}
+{"t":1798812086810,"type":"town_mayor","tw":["Los_Angeles"],"from":"_growl_","to":"Shinkaisyozyo"}
+{"t":1798812086810,"type":"town_mayor","tw":["Oregon"],"from":"Shinkaisyozyo","to":"jsh110614"}
+{"t":1798812086810,"type":"town_mayor","tw":["미소녀들"],"from":"burgunkingg","to":"NPC156"}
+{"t":1798812086810,"type":"town_nation","tw":["미소녀들"],"na":["미소녀국"],"from":"미소녀국","to":""}
+{"t":1798812086810,"type":"town_mayor","tw":["지하마을"],"from":"people21","to":"NPC150"}
+{"t":1798812086810,"type":"town_gone","tw":["로비"]}
+{"t":1798812086810,"type":"town_gone","tw":["백운군관구"]}
+{"t":1798812086810,"type":"town_gone","tw":["전역일까지479일전"]}
+{"t":1798812086810,"type":"town_leave","r":"Ch02Sean","tw":["백운군관구"],"from":"백운군관구"}
+{"t":1798812086810,"type":"town_leave","r":"dear_09","tw":["백운군관구"],"from":"백운군관구"}
+{"t":1798812086810,"type":"town_leave","r":"dorodorodon","tw":["로비"],"from":"로비"}
+{"t":1798812086810,"type":"town_leave","r":"IAMCUTE80","tw":["로비"],"from":"로비"}
+{"t":1798812086810,"type":"town_rank","r":"jsh110614","tw":["Oregon"],"v":"","v2":"부시장"}
+{"t":1798812086810,"type":"town_leave","r":"mooncw0622","tw":["코러산트"],"from":"코러산트"}
+{"t":1798812086810,"type":"nation_leave","r":"mooncw0622","na":["대한제국"],"from":"대한제국"}
+{"t":1798812086810,"type":"title","r":"mooncw0622","v":"","v2":""}
+{"t":1798812086810,"type":"resident_new","r":"NPC150","tw":["지하마을"]}
+{"t":1798812086810,"type":"resident_new","r":"NPC156","tw":["미소녀들"]}
+{"t":1798812086810,"type":"town_leave","r":"ParkJW1234","tw":["로비"],"from":"로비"}
+{"t":1798812086810,"type":"town_move","r":"Shinkaisyozyo","tw":["Oregon","Los_Angeles"],"from":"Oregon","to":"Los_Angeles"}
+{"t":1798812086810,"type":"nation_rank","r":"Shinkaisyozyo","na":["U.S.A"],"v":"군인","v2":"PVP, 군인, 대신"}
+{"t":1798812086810,"type":"title","r":"Shinkaisyozyo","v":"","v2":""}
+{"t":1798812086810,"type":"town_leave","r":"start12021","tw":["로비"],"from":"로비"}
+{"t":1798812086810,"type":"town_leave","r":"taetae_t","tw":["백운군관구"],"from":"백운군관구"}
+{"t":1798812086810,"type":"town_leave","r":"vipnoobva","tw":["백운군관구"],"from":"백운군관구"}
+{"t":1798812086810,"type":"town_leave","r":"wave__r","tw":["백운군관구"],"from":"백운군관구"}
+{"t":1798812086810,"type":"nation_rank","r":"White_lyxxng","na":["U.S.A"],"v":"군인, PVP","v2":"군인"}
+{"t":1798812086810,"type":"town_rank","r":"White_wooseok","tw":["Los_Angeles"],"v":"부시장","v2":""}
+{"t":1798812086810,"type":"resident_new","r":"znzl1234"}
+{"t":1798812086810,"type":"town_rank","r":"_growl_","tw":["Los_Angeles"],"v":"부시장","v2":""}
+{"t":1798812086810,"type":"town_leave","r":"_HazelNUTs","tw":["백운군관구"],"from":"백운군관구"}
