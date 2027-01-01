@@ -17249,3 +17249,5 @@
 {"t":1798782687843,"type":"nation_join","r":"yj140622","na":["인도_제국"],"to":"인도_제국"}
 {"t":1798783887745,"type":"nation_ally","na":["Dracovia","Soviet_Union"]}
 {"t":1798783887745,"type":"nation_enemy","na":["Dracovia","백록제국"]}
+{"t":1798785087512,"type":"resident_new","r":"gwanh0000"}
+{"t":1798785087512,"type":"resident_new","r":"ksw2014"}
