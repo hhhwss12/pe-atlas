@@ -17400,3 +17400,11 @@
 {"t":1798800686904,"type":"resident_new","r":"chanonno"}
 {"t":1798800686904,"type":"nation_rank","r":"sillang14","na":["조정"],"v":"PVP","v2":""}
 {"t":1798800686904,"type":"nation_rank","r":"White_whxle","na":["U.S.A"],"v":"군인, 부관, 지휘관, PVP, 보급관","v2":"군인, 부관, 지휘관, PVP"}
+{"t":1798801288454,"type":"town_join","r":"chanonno","tw":["COIN"],"to":"COIN"}
+{"t":1798801288454,"type":"nation_join","r":"chanonno","na":["DOGE"],"to":"DOGE"}
+{"t":1798801288454,"type":"nation_rank","r":"CrowxN","na":["Soviet_Union"],"v":"PVP","v2":""}
+{"t":1798801288454,"type":"resident_new","r":"gimjae"}
+{"t":1798801288454,"type":"resident_new","r":"jun1130","tw":["부에노스아이레스"],"na":["UK_Reino_Bolivar"]}
+{"t":1798801288454,"type":"resident_new","r":"rlatjdbf111"}
+{"t":1798801288454,"type":"resident_new","r":"shxxd_12"}
+{"t":1798801288454,"type":"resident_new","r":"woojin0118"}
