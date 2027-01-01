@@ -17825,3 +17825,13 @@
 {"t":1798808487555,"type":"title","r":"Yongsan2","v":"정착관리청","v2":"용산"}
 {"t":1798808487555,"type":"resident_new","r":"yoonguahn","tw":["Eloa"],"na":["Affinity"]}
 {"t":1798808487555,"type":"title","r":"you_to7777","v":"&c상왕","v2":"ㅣ 유토 :tomato:"}
+{"t":1798809076014,"type":"nation_enemy","na":["U.S.A","Soviets"]}
+{"t":1798809076014,"type":"nation_enemy","na":["U.S.A","동로마_제국"]}
+{"t":1798809076014,"type":"nation_enemy","na":["U.S.A","오스만제국"]}
+{"t":1798809076014,"type":"town_join","r":"A0998a","tw":["엔트레리오스"],"to":"엔트레리오스"}
+{"t":1798809076014,"type":"nation_join","r":"A0998a","na":["아르헨티나"],"to":"아르헨티나"}
+{"t":1798809076014,"type":"nation_rank","r":"Cry_jammine","na":["오세아니아"],"v":"PVP, 지휘관, 군인","v2":"PVP, 지휘관, 군인, 대신"}
+{"t":1798809076014,"type":"nation_rank","r":"mines_mines_","na":["오세아니아"],"v":"보급관, PVP, 군인, 지휘관","v2":"보급관, PVP, 군인, 대신"}
+{"t":1798809076014,"type":"nation_rank","r":"Sp_NU_NU","na":["오세아니아"],"v":"PVP, 군인, 부관, 보급관, 지휘관","v2":"PVP, 군인, 부관, 보급관, 지휘관, 대신"}
+{"t":1798809076014,"type":"nation_rank","r":"wedsteam2169324","na":["오세아니아"],"v":"부관, 지휘관, PVP, 군인","v2":"부관, 지휘관, PVP, 군인, 대신"}
+{"t":1798809076014,"type":"nation_rank","r":"_growl_","na":["U.S.A"],"v":"PVP, 부관","v2":"PVP"}
