@@ -17643,3 +17643,16 @@
 {"t":1798806688070,"type":"title","r":"Charmna2","v":"정착관리청","v2":"참나"}
 {"t":1798806688070,"type":"title","r":"huntedwatermelon","v":"국세청","v2":"수박"}
 {"t":1798806688070,"type":"title","r":"KimJW1208","v":"군수청","v2":"킴"}
+{"t":1798807285515,"type":"nation_leader","na":["U.S.A"],"from":"White_lyxxng","to":"lily_chise14"}
+{"t":1798807285515,"type":"town_mayor","tw":["Los_Angeles"],"from":"White_ru","to":"White_wooseok"}
+{"t":1798807285515,"type":"town_mayor","tw":["Washington_D.C."],"from":"White_lyxxng","to":"lily_chise14"}
+{"t":1798807285515,"type":"title","r":"coxopis3777","v":"","v2":"&a&l피쓰"}
+{"t":1798807285515,"type":"town_rank","r":"lily_chise14","tw":["Washington_D.C."],"v":"","v2":"부시장"}
+{"t":1798807285515,"type":"title","r":"mines_mines_","v":"<#FF5D00>&l이스<#FF8C00>&l크&6&l라에디","v2":"&6&l카운실"}
+{"t":1798807285515,"type":"town_move","r":"Napol1","tw":["사하라","리비아"],"from":"사하라","to":"리비아"}
+{"t":1798807285515,"type":"nation_rank","r":"Napol1","na":["로마_제국"],"v":"군인","v2":"군인, PVP"}
+{"t":1798807285515,"type":"title","r":"Napol1","v":"&6&l춘식이&r","v2":""}
+{"t":1798807285515,"type":"town_leave","r":"White_lyxxng","tw":["Washington_D.C."],"from":"Washington_D.C."}
+{"t":1798807285515,"type":"nation_leave","r":"White_lyxxng","na":["U.S.A"],"from":"U.S.A"}
+{"t":1798807285515,"type":"title","r":"White_lyxxng","v":"","v2":""}
+{"t":1798807285515,"type":"town_rank","r":"White_wooseok","tw":["Los_Angeles"],"v":"","v2":"부시장"}
