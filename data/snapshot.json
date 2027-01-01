@@ -2,7 +2,7 @@
 "n":{
 "Affinity":[
 "Verity_6",
-"프린스오브_웨일스_대공국",
+"",
 "",
 "96bd4bee7d6a"
 ],
@@ -14,26 +14,26 @@
 ],
 "Asgard":[
 "Ag_jinjin",
-"DOGE",
+"DOGE,곰국,대한,로마_제국,아르카디아,아르텔_학장국,에르디아_제국",
 "",
 "1b94b9dc4255"
 ],
 "DOGE":[
 "lil0ri",
-"Asgard",
+"Asgard,곰국,대한,로마_제국,아르카디아,아르텔_학장국,에르디아_제국",
 "",
 "19e6ad71ca44"
 ],
 "Dev":[
 "Heiz",
-"",
+"New_Scotland,The_Covenant,고독한_황제펭귄왕국,러시아_제국,오세아니아,이스라엘,인도_제국,조정",
 "文",
 "6bcf7309d828"
 ],
 "Dracovia":[
 "Klyckz",
-"Soviet_Union",
-"백록제국",
+"Soviets,U.S.A,동로마_제국,백록제국,오스만제국,일본",
+"",
 "7b87e488c4c4"
 ],
 "Dreamless":[
@@ -50,7 +50,7 @@
 ],
 "Iris":[
 "_MuMMu_",
-"",
+"Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
 "아르카디아",
 "eb9b553f7a8e"
 ],
@@ -80,7 +80,7 @@
 ],
 "New_Scotland":[
 "yulwooJ",
-"",
+"Dev,The_Covenant,고독한_황제펭귄왕국,러시아_제국,오세아니아,이스라엘,인도_제국,조정",
 "",
 "7a851fd2957c"
 ],
@@ -98,43 +98,43 @@
 ],
 "Persian_Empire":[
 "minimini_umini",
-"Victoria,대한제국,동로마_제국,인도_제국",
+"Iris,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
 "",
 "d74323ea5619"
 ],
 "Soviet_Union":[
 "HexWrx2",
-"Dracovia,백록제국",
+"Iris,Persian_Empire,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
 "",
 "ae1b36a20b97"
 ],
 "Soviets":[
 "Jxune",
-"",
-"Soviet_Union,The_Covenant,U.S.A,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국",
+"Dracovia,U.S.A,동로마_제국,백록제국,오스만제국,일본",
+"Soviet_Union,The_Covenant,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국",
 "2a06a645319d"
 ],
 "The_Covenant":[
 "Ludwig_H",
-"U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국",
-"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,오세아니아,오스만제국",
+"Dev,New_Scotland,고독한_황제펭귄왕국,러시아_제국,오세아니아,이스라엘,인도_제국,조정",
+"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,오스만제국",
 "81ae37fdd700"
 ],
 "U.S.A":[
 "White_lyxxng",
-"The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국",
-"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국",
+"Dracovia,Soviets,동로마_제국,백록제국,오스만제국,일본",
+"Persian_Empire,Victoria,대한제국,로마_제국,오세아니아,인도_제국",
 "e4874e284a13"
 ],
 "UK_Canada":[
 "WFD_Leon_yumi",
-"The_Covenant,U.S.A,UK_Reino_Bolivar,대영제국",
-"Persian_Empire,Soviets,Victoria,대한제국,로마_제국,오세아니아,오스만제국,인도_제국",
+"Iris,Persian_Empire,Soviet_Union,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"Soviets,로마_제국,오세아니아,오스만제국,인도_제국",
 "a1f88ee3d666"
 ],
 "UK_Reino_Bolivar":[
-"inteca2020",
-"The_Covenant,U.S.A,UK_Canada,대영제국",
+"sidgdguu1",
+"Iris,Persian_Empire,Soviet_Union,UK_Canada,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
 "로마_제국,오스만제국",
 "df8c86c16508"
 ],
@@ -146,7 +146,7 @@
 ],
 "Victoria":[
 "alskapdiakd",
-"Persian_Empire,대한제국,동로마_제국,인도_제국",
+"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
 "",
 "5c85fe42fa08"
 ],
@@ -158,13 +158,13 @@
 ],
 "고독한_황제펭귄왕국":[
 "idontknowthats",
-"",
+"Dev,New_Scotland,The_Covenant,러시아_제국,오세아니아,이스라엘,인도_제국,조정",
 "",
 "2fe856c46a62"
 ],
 "곰국":[
 "Ushil",
-"",
+"Asgard,DOGE,대한,로마_제국,아르카디아,아르텔_학장국,에르디아_제국",
 "Dev",
 "a2873917b270"
 ],
@@ -200,8 +200,8 @@
 ],
 "대영제국":[
 "LeoShossa",
-"The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar",
-"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국",
+"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"Soviets,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국",
 "c953feb1c853"
 ],
 "대청":[
@@ -212,20 +212,20 @@
 ],
 "대한":[
 "RIfmr111",
-"아르텔_학장국",
-"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국",
+"Asgard,DOGE,곰국,로마_제국,아르카디아,아르텔_학장국,에르디아_제국",
+"Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,오세아니아,오스만제국,인도_제국",
 "762d17f962f1"
 ],
 "대한제국":[
 "_KIUU",
-"Persian_Empire,Victoria,동로마_제국,인도_제국",
-"The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,곰국,대영제국,몽골제국",
+"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"The_Covenant,U.S.A,곰국",
 "5ec1c4131584"
 ],
 "동로마_제국":[
 "Mgong0212",
-"Persian_Empire,Victoria,대한제국,인도_제국",
-"The_Covenant,U.S.A,대한,몽골제국,아르텔_학장국",
+"Dracovia,Soviets,U.S.A,백록제국,오스만제국,일본",
+"The_Covenant,대한,몽골제국,아르텔_학장국",
 "a99b127a03ff"
 ],
 "동유랑제국":[
@@ -236,13 +236,13 @@
 ],
 "러시아_제국":[
 "22ow",
-"이스라엘",
+"Dev,New_Scotland,The_Covenant,고독한_황제펭귄왕국,오세아니아,이스라엘,인도_제국,조정",
 "",
 "c39ad94247ec"
 ],
 "로마_제국":[
 "RM_dugary",
-"오세아니아,오스만제국",
+"Asgard,DOGE,곰국,대한,아르카디아,아르텔_학장국,에르디아_제국",
 "The_Covenant",
 "944ed12b540c"
 ],
@@ -260,7 +260,7 @@
 ],
 "몽골제국":[
 "ME_hillgeem",
-"",
+"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,불가리아_차르국,프린스오브_웨일스_대공국",
 "",
 "df3882613a9a"
 ],
@@ -284,7 +284,7 @@
 ],
 "백록제국":[
 "seotae1245",
-"Soviet_Union",
+"Dracovia,Soviets,U.S.A,동로마_제국,오스만제국,일본",
 "",
 "52812f496726"
 ],
@@ -296,7 +296,7 @@
 ],
 "불가리아_차르국":[
 "yaexc123",
-"",
+"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,프린스오브_웨일스_대공국",
 "",
 "32455581433c"
 ],
@@ -320,13 +320,13 @@
 ],
 "아르카디아":[
 "sihoo5050",
-"",
+"Asgard,DOGE,곰국,대한,로마_제국,아르텔_학장국,에르디아_제국",
 "Iris",
 "269d96af44e5"
 ],
 "아르텔_학장국":[
 "FT_IGLOO",
-"대한",
+"Asgard,DOGE,곰국,대한,로마_제국,아르카디아,에르디아_제국",
 "Victoria,동로마_제국,인도_제국",
 "8e56b5e69981"
 ],
@@ -338,7 +338,7 @@
 ],
 "에르디아_제국":[
 "EL_sann55",
-"조정",
+"Asgard,DOGE,곰국,대한,로마_제국,아르카디아,아르텔_학장국",
 "",
 "25a364e91244"
 ],
@@ -350,14 +350,14 @@
 ],
 "오세아니아":[
 "ZXNM1295",
-"로마_제국,오스만제국",
-"The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,대한,아르텔_학장국",
+"Dev,New_Scotland,The_Covenant,고독한_황제펭귄왕국,러시아_제국,이스라엘,인도_제국,조정",
+"UK_Canada,UK_Reino_Bolivar,대영제국,대한,아르텔_학장국",
 "da0ca448fc1c"
 ],
 "오스만제국":[
 "GamePlay1004",
-"로마_제국,오세아니아",
-"The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국",
+"Dracovia,Soviets,U.S.A,동로마_제국,백록제국,일본",
+"The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국",
 "ad21c48ff01b"
 ],
 "운하":[
@@ -368,19 +368,19 @@
 ],
 "이스라엘":[
 "Glo_T",
-"러시아_제국",
+"Dev,New_Scotland,The_Covenant,고독한_황제펭귄왕국,러시아_제국,오세아니아,인도_제국,조정",
 "",
 "2ec9e780005f"
 ],
 "인도_제국":[
 "haneol1126",
-"Persian_Empire,Victoria,대한제국,동로마_제국",
+"Dev,New_Scotland,The_Covenant,고독한_황제펭귄왕국,러시아_제국,오세아니아,이스라엘,조정",
 "",
 "e9808e6cb5e6"
 ],
 "일본":[
 "G_Gardener",
-"",
+"Dracovia,Soviets,U.S.A,동로마_제국,백록제국,오스만제국",
 "",
 "f7a6f3b3fc80"
 ],
@@ -392,7 +392,7 @@
 ],
 "조정":[
 "TC_song2009",
-"에르디아_제국",
+"Dev,New_Scotland,The_Covenant,고독한_황제펭귄왕국,러시아_제국,오세아니아,이스라엘,인도_제국",
 "",
 "b7f5e104ac76"
 ],
@@ -428,7 +428,7 @@
 ],
 "프린스오브_웨일스_대공국":[
 "Jay_Lyra",
-"Affinity",
+"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국",
 "",
 "70753fe03b7c"
 ],
@@ -23117,7 +23117,7 @@
 "부시장",
 "PVP, 지휘관, 부관, 군인",
 "",
-"",
+"10시 30분",
 "d8ed0f42b53b"
 ],
 "Back_for_More":[
@@ -30837,7 +30837,7 @@
 "엔트레리오스",
 "아르헨티나",
 "",
-"총리",
+"총리, PVP",
 "",
 "",
 "078443006cf9"
@@ -35752,7 +35752,7 @@
 "New_Scotland",
 "사무관, 행정관, 부시장",
 "PVP, 군인, 지휘관, 대신, 총리",
-"Christmas &4 한 &a 정 &4 판 &3 크일",
+"디코만 &a아닌거지 &c사령관 입니다ㅠ",
 "",
 "cb636d69ac52"
 ],
@@ -98014,7 +98014,7 @@
 "Soviet_Union",
 "",
 "PVP",
-"",
+"&6&l조리퐁",
 "",
 "346f6cf2b023"
 ],
@@ -353560,8 +353560,8 @@
 "오세아니아",
 "부시장",
 "보급관, PVP, 군인, 대신",
-"<#FF5D00>&l이스<#FF8C00>&l크&6&l라에디",
-"&6&l카운실",
+"김에디",
+"가짜 고위직",
 "89759d532d98"
 ],
 "mineseong625":[
@@ -402264,10 +402264,10 @@
 "a035bb6d33c8"
 ],
 "shxxd_12":[
+"캔버라",
+"오세아니아",
 "",
-"",
-"",
-"",
+"군인, PVP",
 "",
 "",
 "2c233c0783ae"
@@ -423365,7 +423365,7 @@
 "부시장",
 "대신, PVP, 군인",
 "&b&l현역 물개&b",
-"&e&l일병 4호봉",
+"&e&l일병 5호봉",
 "6ff225a78373"
 ],
 "tjdgus8229":[
@@ -455230,7 +455230,7 @@
 "48f186820c93"
 ],
 "리우데자네이루":[
-"inteca2020",
+"sidgdguu1",
 "UK_Reino_Bolivar",
 "f0b549a70e84"
 ],
