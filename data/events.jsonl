@@ -17835,3 +17835,10 @@
 {"t":1798809076014,"type":"nation_rank","r":"Sp_NU_NU","na":["오세아니아"],"v":"PVP, 군인, 부관, 보급관, 지휘관","v2":"PVP, 군인, 부관, 보급관, 지휘관, 대신"}
 {"t":1798809076014,"type":"nation_rank","r":"wedsteam2169324","na":["오세아니아"],"v":"부관, 지휘관, PVP, 군인","v2":"부관, 지휘관, PVP, 군인, 대신"}
 {"t":1798809076014,"type":"nation_rank","r":"_growl_","na":["U.S.A"],"v":"PVP, 부관","v2":"PVP"}
+{"t":1798809709093,"type":"nation_enemy","na":["대한","로마_제국"]}
+{"t":1798809709093,"type":"nation_rank","r":"all4u0404","na":["오세아니아"],"v":"PVP, 군인, 대신","v2":"PVP, 군인, 외교관, 대신"}
+{"t":1798809709093,"type":"nation_rank","r":"ccidedd","na":["오세아니아"],"v":"PVP","v2":"부관, PVP"}
+{"t":1798809709093,"type":"nation_rank","r":"hyun_1122","na":["오세아니아"],"v":"PVP","v2":"부관, PVP"}
+{"t":1798809709093,"type":"town_rank","r":"jsh110614","tw":["Oregon"],"v":"부시장","v2":""}
+{"t":1798809709093,"type":"town_rank","r":"Little_Lucas_","tw":["후드"],"v":"부시장","v2":""}
+{"t":1798809709093,"type":"nation_rank","r":"Oc_Jimin0730","na":["오세아니아"],"v":"PVP","v2":"PVP, 부관"}
