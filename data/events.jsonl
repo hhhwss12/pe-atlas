@@ -17846,3 +17846,6 @@
 {"t":1798810286613,"type":"town_rank","r":"inteca2020","tw":["리우데자네이루"],"v":"부시장","v2":""}
 {"t":1798810286613,"type":"title","r":"Jaewon_Ee","v":"&4&l주석","v2":""}
 {"t":1798810286613,"type":"town_rank","r":"_growl_","tw":["Los_Angeles"],"v":"","v2":"부시장"}
+{"t":1798810887253,"type":"town_move","r":"balckcircle","tw":["Poland","엔트레리오스"],"from":"Poland","to":"엔트레리오스"}
+{"t":1798810887253,"type":"nation_move","r":"balckcircle","na":["The_Covenant","아르헨티나"],"from":"The_Covenant","to":"아르헨티나"}
+{"t":1798810887253,"type":"nation_rank","r":"Lee_bin","na":["Iris"],"v":"PVP","v2":""}
