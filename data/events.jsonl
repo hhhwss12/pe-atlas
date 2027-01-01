@@ -17621,3 +17621,7 @@
 {"t":1798804887666,"type":"town_move","r":"JustMusic0201","tw":["Spain","Acadia"],"from":"Spain","to":"Acadia"}
 {"t":1798804887666,"type":"nation_move","r":"JustMusic0201","na":["The_Covenant","America_Empire"],"from":"The_Covenant","to":"America_Empire"}
 {"t":1798804887666,"type":"title","r":"JustMusic0201","v":"","v2":""}
+{"t":1798805485715,"type":"title","r":"ikki_dol","v":"&2&l이끼돌","v2":""}
+{"t":1798805485715,"type":"town_rank","r":"JustMusic0201","tw":["Acadia"],"v":"부시장","v2":""}
+{"t":1798805485715,"type":"nation_rank","r":"JustMusic0201","na":["America_Empire"],"v":"대신","v2":""}
+{"t":1798805485715,"type":"resident_new","r":"motori2"}
