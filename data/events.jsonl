@@ -17397,3 +17397,6 @@
 {"t":1798800086985,"type":"nation_move","r":"MA5O","na":["보물사냥꾼","Dev"],"from":"보물사냥꾼","to":"Dev"}
 {"t":1798800086985,"type":"town_leave","r":"Mal_itIIyr","tw":["RIOT"],"from":"RIOT"}
 {"t":1798800086985,"type":"nation_leave","r":"Mal_itIIyr","na":["대한제국"],"from":"대한제국"}
+{"t":1798800686904,"type":"resident_new","r":"chanonno"}
+{"t":1798800686904,"type":"nation_rank","r":"sillang14","na":["조정"],"v":"PVP","v2":""}
+{"t":1798800686904,"type":"nation_rank","r":"White_whxle","na":["U.S.A"],"v":"군인, 부관, 지휘관, PVP, 보급관","v2":"군인, 부관, 지휘관, PVP"}
