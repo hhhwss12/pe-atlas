@@ -17331,3 +17331,9 @@
 {"t":1798792892691,"type":"resident_new","r":"ccm0802"}
 {"t":1798792892691,"type":"title","r":"Tak_The_Beggar","v":"&l&c[&r &e&lH &l&c]&r &f&o정일탁&r","v2":"이쁜이"}
 {"t":1798792892691,"type":"nation_rank","r":"_zlapa_","na":["아르카디아"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798793485769,"type":"town_join","r":"ccm0802","tw":["백하"],"to":"백하"}
+{"t":1798793485769,"type":"nation_join","r":"ccm0802","na":["백록제국"],"to":"백록제국"}
+{"t":1798793485769,"type":"town_move","r":"molaping","tw":["Alfheim","Parkeunhyuk"],"from":"Alfheim","to":"Parkeunhyuk"}
+{"t":1798793485769,"type":"town_leave","r":"Whitenight_0928","tw":["송령직할시"],"from":"송령직할시"}
+{"t":1798793485769,"type":"nation_leave","r":"Whitenight_0928","na":["조정"],"from":"조정"}
+{"t":1798793485769,"type":"title","r":"Whitenight_0928","v":"","v2":""}
