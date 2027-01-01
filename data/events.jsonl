@@ -17303,3 +17303,6 @@
 {"t":1798789290480,"type":"town_rename","from":"이지윤_왕","to":"김지용","tw":["김지용"]}
 {"t":1798789290480,"type":"nation_rank","r":"joowonjun","na":["대영제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798789290480,"type":"title","r":"untan2","v":"&a 연탄","v2":""}
+{"t":1798789887164,"type":"title","r":"AE_JAERI","v":"&l&b제리","v2":""}
+{"t":1798789887164,"type":"town_move","r":"Miko__1","tw":["Vardheim","김지용"],"from":"Vardheim","to":"김지용"}
+{"t":1798789887164,"type":"nation_rank","r":"Miko__1","na":["Asgard"],"v":"","v2":"PVP"}
