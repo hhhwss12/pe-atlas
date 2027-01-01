@@ -17236,3 +17236,6 @@
 {"t":1798780853132,"type":"title","r":"_jaebin","v":"&#9ab0ea&l재빈","v2":""}
 {"t":1798780853132,"type":"town_move","r":"_zzang_","tw":["마데이라","다윈"],"from":"마데이라","to":"다윈"}
 {"t":1798780853132,"type":"nation_move","r":"_zzang_","na":["김밥천국","오세아니아"],"from":"김밥천국","to":"오세아니아"}
+{"t":1798781493277,"type":"nation_rank","r":"2pro__","na":["오세아니아"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798781493277,"type":"town_leave","r":"_miku_lover","tw":["코스탄티니예"],"from":"코스탄티니예"}
+{"t":1798781493277,"type":"nation_leave","r":"_miku_lover","na":["오스만제국"],"from":"오스만제국"}
