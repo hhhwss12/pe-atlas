@@ -17389,3 +17389,11 @@
 {"t":1798799486049,"type":"resident_new","r":"arcato2025"}
 {"t":1798799486049,"type":"nation_rank","r":"dhflRHor","na":["대한제국"],"v":"PVP, 군인, 대신","v2":"PVP, 군인"}
 {"t":1798799486049,"type":"title","r":"Tak_The_Beggar","v":"&l&c[&r &e&lH &l&c]&r &f&o정일탁&r","v2":"이쁜이공주님"}
+{"t":1798800086985,"type":"town_leave","r":"kreeczz","tw":["Spain"],"from":"Spain"}
+{"t":1798800086985,"type":"nation_leave","r":"kreeczz","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1798800086985,"type":"title","r":"kreeczz","v":"","v2":""}
+{"t":1798800086985,"type":"resident_new","r":"kty10","tw":["RIOT"],"na":["대한제국"]}
+{"t":1798800086985,"type":"town_move","r":"MA5O","tw":["피라미드","Dev_Island"],"from":"피라미드","to":"Dev_Island"}
+{"t":1798800086985,"type":"nation_move","r":"MA5O","na":["보물사냥꾼","Dev"],"from":"보물사냥꾼","to":"Dev"}
+{"t":1798800086985,"type":"town_leave","r":"Mal_itIIyr","tw":["RIOT"],"from":"RIOT"}
+{"t":1798800086985,"type":"nation_leave","r":"Mal_itIIyr","na":["대한제국"],"from":"대한제국"}
