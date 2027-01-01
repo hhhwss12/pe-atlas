@@ -17842,3 +17842,7 @@
 {"t":1798809709093,"type":"town_rank","r":"jsh110614","tw":["Oregon"],"v":"부시장","v2":""}
 {"t":1798809709093,"type":"town_rank","r":"Little_Lucas_","tw":["후드"],"v":"부시장","v2":""}
 {"t":1798809709093,"type":"nation_rank","r":"Oc_Jimin0730","na":["오세아니아"],"v":"PVP","v2":"PVP, 부관"}
+{"t":1798810286613,"type":"town_mayor","tw":["Los_Angeles"],"from":"White_wooseok","to":"_growl_"}
+{"t":1798810286613,"type":"town_rank","r":"inteca2020","tw":["리우데자네이루"],"v":"부시장","v2":""}
+{"t":1798810286613,"type":"title","r":"Jaewon_Ee","v":"&4&l주석","v2":""}
+{"t":1798810286613,"type":"town_rank","r":"_growl_","tw":["Los_Angeles"],"v":"","v2":"부시장"}
