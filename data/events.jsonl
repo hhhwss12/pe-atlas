@@ -17386,3 +17386,6 @@
 {"t":1798798286021,"type":"town_rename","from":"써브웨이_이탈리안","to":"마을_아닙니다","tw":["마을_아닙니다"]}
 {"t":1798798896892,"type":"town_join","r":"oyessss","tw":["Maria"],"to":"Maria"}
 {"t":1798798896892,"type":"nation_join","r":"oyessss","na":["대한제국"],"to":"대한제국"}
+{"t":1798799486049,"type":"resident_new","r":"arcato2025"}
+{"t":1798799486049,"type":"nation_rank","r":"dhflRHor","na":["대한제국"],"v":"PVP, 군인, 대신","v2":"PVP, 군인"}
+{"t":1798799486049,"type":"title","r":"Tak_The_Beggar","v":"&l&c[&r &e&lH &l&c]&r &f&o정일탁&r","v2":"이쁜이공주님"}
