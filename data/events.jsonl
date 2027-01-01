@@ -17625,3 +17625,10 @@
 {"t":1798805485715,"type":"town_rank","r":"JustMusic0201","tw":["Acadia"],"v":"부시장","v2":""}
 {"t":1798805485715,"type":"nation_rank","r":"JustMusic0201","na":["America_Empire"],"v":"대신","v2":""}
 {"t":1798805485715,"type":"resident_new","r":"motori2"}
+{"t":1798806104376,"type":"nation_leader","na":["North_American_Union"],"from":"_h8_sk","to":"StokCity"}
+{"t":1798806104376,"type":"town_mayor","tw":["Wrigley"],"from":"_h8_sk","to":"StokCity"}
+{"t":1798806104376,"type":"title","r":"gomyjun","v":"국세청장","v2":"조셉"}
+{"t":1798806104376,"type":"title","r":"jeongdoyun","v":"군수청","v2":"정도윤"}
+{"t":1798806104376,"type":"town_move","r":"povispuppy11","tw":["Spain","Acadia"],"from":"Spain","to":"Acadia"}
+{"t":1798806104376,"type":"nation_move","r":"povispuppy11","na":["The_Covenant","America_Empire"],"from":"The_Covenant","to":"America_Empire"}
+{"t":1798806104376,"type":"title","r":"povispuppy11","v":"","v2":""}
