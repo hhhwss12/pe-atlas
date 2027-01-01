@@ -2,7 +2,7 @@
 "n":{
 "Affinity":[
 "Verity_6",
-"",
+"프린스오브_웨일스_대공국",
 "",
 "96bd4bee7d6a"
 ],
@@ -14,25 +14,25 @@
 ],
 "Asgard":[
 "Ag_jinjin",
-"DOGE,곰국,대한,로마_제국,아르카디아,아르텔_학장국,아르헨티나,에르디아_제국",
+"DOGE",
 "",
 "1b94b9dc4255"
 ],
 "DOGE":[
 "lil0ri",
-"Asgard,곰국,대한,로마_제국,아르카디아,아르텔_학장국,아르헨티나,에르디아_제국",
+"Asgard",
 "",
 "19e6ad71ca44"
 ],
 "Dev":[
 "Heiz",
-"New_Scotland,The_Covenant,고독한_황제펭귄왕국,러시아_제국,오세아니아,인도_제국,조정",
+"",
 "文",
 "6bcf7309d828"
 ],
 "Dracovia":[
 "Klyckz",
-"Soviets,U.S.A,동로마_제국,백록제국,오스만제국,일본",
+"Soviet_Union",
 "",
 "7b87e488c4c4"
 ],
@@ -50,7 +50,7 @@
 ],
 "Iris":[
 "_MuMMu_",
-"Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"",
 "아르카디아",
 "eb9b553f7a8e"
 ],
@@ -80,7 +80,7 @@
 ],
 "New_Scotland":[
 "yulwooJ",
-"Dev,The_Covenant,고독한_황제펭귄왕국,러시아_제국,오세아니아,인도_제국,조정",
+"",
 "",
 "7a851fd2957c"
 ],
@@ -98,43 +98,43 @@
 ],
 "Persian_Empire":[
 "minimini_umini",
-"Iris,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"Victoria,대한제국,동로마_제국,인도_제국",
 "",
 "d74323ea5619"
 ],
 "Soviet_Union":[
 "HexWrx2",
-"Iris,Persian_Empire,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"Dracovia,백록제국",
 "",
 "ae1b36a20b97"
 ],
 "Soviets":[
 "Jxune",
-"Dracovia,U.S.A,동로마_제국,백록제국,오스만제국,일본",
+"",
 "Soviet_Union,The_Covenant,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국",
 "2a06a645319d"
 ],
 "The_Covenant":[
 "Ludwig_H",
-"Dev,New_Scotland,고독한_황제펭귄왕국,러시아_제국,오세아니아,인도_제국,조정",
+"U.S.A,UK_Canada,UK_Reino_Bolivar,대영제국",
 "Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,오스만제국",
 "81ae37fdd700"
 ],
 "U.S.A":[
 "lily_chise14",
-"Dracovia,Soviets,동로마_제국,백록제국,오스만제국,일본",
+"The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국",
 "Persian_Empire,Victoria,대한제국,로마_제국,오세아니아,인도_제국",
 "e4874e284a13"
 ],
 "UK_Canada":[
 "WFD_Leon_yumi",
-"Iris,Persian_Empire,Soviet_Union,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"The_Covenant,U.S.A,UK_Reino_Bolivar,대영제국",
 "Soviets,로마_제국,오세아니아,오스만제국,인도_제국",
 "a1f88ee3d666"
 ],
 "UK_Reino_Bolivar":[
 "sidgdguu1",
-"Iris,Persian_Empire,Soviet_Union,UK_Canada,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"The_Covenant,U.S.A,UK_Canada,대영제국",
 "로마_제국,오스만제국",
 "df8c86c16508"
 ],
@@ -146,7 +146,7 @@
 ],
 "Victoria":[
 "alskapdiakd",
-"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,대영제국,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"Persian_Empire,대한제국,동로마_제국,인도_제국",
 "",
 "5c85fe42fa08"
 ],
@@ -158,13 +158,13 @@
 ],
 "고독한_황제펭귄왕국":[
 "idontknowthats",
-"Dev,New_Scotland,The_Covenant,러시아_제국,오세아니아,인도_제국,조정",
+"",
 "",
 "2fe856c46a62"
 ],
 "곰국":[
 "Ushil",
-"Asgard,DOGE,대한,로마_제국,아르카디아,아르텔_학장국,아르헨티나,에르디아_제국",
+"",
 "Dev",
 "a2873917b270"
 ],
@@ -200,7 +200,7 @@
 ],
 "대영제국":[
 "LeoShossa",
-"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대한제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"The_Covenant,U.S.A,UK_Canada,UK_Reino_Bolivar",
 "Soviets,동로마_제국,로마_제국,오세아니아,오스만제국,인도_제국",
 "c953feb1c853"
 ],
@@ -212,19 +212,19 @@
 ],
 "대한":[
 "RIfmr111",
-"Asgard,DOGE,곰국,로마_제국,아르카디아,아르텔_학장국,아르헨티나,에르디아_제국",
+"아르텔_학장국",
 "Persian_Empire,Soviets,Victoria,대한제국,동로마_제국,오세아니아,오스만제국,인도_제국",
 "762d17f962f1"
 ],
 "대한제국":[
 "_KIUU",
-"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,몽골제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"Persian_Empire,Victoria,동로마_제국,인도_제국",
 "The_Covenant,U.S.A,곰국",
 "5ec1c4131584"
 ],
 "동로마_제국":[
 "Mgong0212",
-"Dracovia,Soviets,U.S.A,백록제국,오스만제국,일본",
+"Persian_Empire,Victoria,대한제국,인도_제국",
 "The_Covenant,대한,몽골제국,아르텔_학장국",
 "a99b127a03ff"
 ],
@@ -236,13 +236,13 @@
 ],
 "러시아_제국":[
 "22ow",
-"Dev,New_Scotland,The_Covenant,고독한_황제펭귄왕국,오세아니아,이스라엘,인도_제국,조정",
+"이스라엘",
 "",
 "c39ad94247ec"
 ],
 "로마_제국":[
 "RM_dugary",
-"Asgard,DOGE,곰국,대한,아르카디아,아르텔_학장국,아르헨티나,에르디아_제국",
+"오세아니아,오스만제국",
 "The_Covenant",
 "944ed12b540c"
 ],
@@ -260,7 +260,7 @@
 ],
 "몽골제국":[
 "ME_hillgeem",
-"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,불가리아_차르국,프린스오브_웨일스_대공국",
+"",
 "",
 "df3882613a9a"
 ],
@@ -284,7 +284,7 @@
 ],
 "백록제국":[
 "seotae1245",
-"Dracovia,Soviets,U.S.A,동로마_제국,오스만제국,일본",
+"Soviet_Union",
 "",
 "52812f496726"
 ],
@@ -296,7 +296,7 @@
 ],
 "불가리아_차르국":[
 "yaexc123",
-"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,프린스오브_웨일스_대공국",
+"",
 "",
 "32455581433c"
 ],
@@ -320,25 +320,25 @@
 ],
 "아르카디아":[
 "sihoo5050",
-"Asgard,DOGE,곰국,대한,로마_제국,아르텔_학장국,아르헨티나,에르디아_제국",
+"",
 "Iris",
 "269d96af44e5"
 ],
 "아르텔_학장국":[
 "FT_IGLOO",
-"Asgard,DOGE,곰국,대한,로마_제국,아르카디아,아르헨티나,에르디아_제국",
+"대한",
 "Victoria,동로마_제국,인도_제국",
 "8e56b5e69981"
 ],
 "아르헨티나":[
 "taekwonboy7",
-"Asgard,DOGE,곰국,대한,로마_제국,아르카디아,아르텔_학장국,에르디아_제국",
+"",
 "",
 "6b25e4f86514"
 ],
 "에르디아_제국":[
 "EL_sann55",
-"Asgard,DOGE,곰국,대한,로마_제국,아르카디아,아르텔_학장국,아르헨티나",
+"조정",
 "",
 "25a364e91244"
 ],
@@ -350,13 +350,13 @@
 ],
 "오세아니아":[
 "ZXNM1295",
-"Dev,New_Scotland,The_Covenant,고독한_황제펭귄왕국,러시아_제국,인도_제국,조정",
+"로마_제국,오스만제국",
 "UK_Canada,UK_Reino_Bolivar,대영제국,대한,아르텔_학장국",
 "da0ca448fc1c"
 ],
 "오스만제국":[
 "GamePlay1004",
-"Dracovia,Soviets,U.S.A,동로마_제국,백록제국,일본",
+"로마_제국,오세아니아",
 "The_Covenant,UK_Canada,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국",
 "ad21c48ff01b"
 ],
@@ -374,13 +374,13 @@
 ],
 "인도_제국":[
 "haneol1126",
-"Dev,New_Scotland,The_Covenant,고독한_황제펭귄왕국,러시아_제국,오세아니아,조정",
+"Persian_Empire,Victoria,대한제국,동로마_제국",
 "",
 "e9808e6cb5e6"
 ],
 "일본":[
 "G_Gardener",
-"Dracovia,Soviets,U.S.A,동로마_제국,백록제국,오스만제국",
+"",
 "",
 "f7a6f3b3fc80"
 ],
@@ -392,7 +392,7 @@
 ],
 "조정":[
 "TC_song2009",
-"Dev,New_Scotland,The_Covenant,고독한_황제펭귄왕국,러시아_제국,오세아니아,인도_제국",
+"에르디아_제국",
 "",
 "b7f5e104ac76"
 ],
@@ -428,7 +428,7 @@
 ],
 "프린스오브_웨일스_대공국":[
 "Jay_Lyra",
-"Iris,Persian_Empire,Soviet_Union,UK_Canada,UK_Reino_Bolivar,Victoria,대영제국,대한제국,몽골제국,불가리아_차르국",
+"Affinity",
 "",
 "70753fe03b7c"
 ],
@@ -1818,7 +1818,7 @@
 "4e154ed32cb6"
 ],
 "0_Luna_9":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -2088,7 +2088,7 @@
 "61092cc8c469"
 ],
 "0atmeal1233":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -4743,7 +4743,7 @@
 "3f3d0e34b44f"
 ],
 "1_UZI1125":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -9549,7 +9549,7 @@
 "fbf52425f41e"
 ],
 "707UDT":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -10449,7 +10449,7 @@
 "0d257344c365"
 ],
 "9446_Re4pxr":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -12753,7 +12753,7 @@
 "28d31134cd61"
 ],
 "ART_ROPE":[
-"California",
+"후드",
 "U.S.A",
 "부시장",
 "군인, PVP, 부관, 지휘관, 보급관",
@@ -26442,7 +26442,7 @@
 "f4ce8fe06985"
 ],
 "BlackWhite_Blit":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -28233,7 +28233,7 @@
 "c3bc1aa8e8eb"
 ],
 "BornToKi11":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -29790,7 +29790,7 @@
 "43aae31a6a02"
 ],
 "C0rvus_P":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -37638,7 +37638,7 @@
 "d797086955ae"
 ],
 "Core_0926":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -38520,7 +38520,7 @@
 "bce042b17ee2"
 ],
 "Craft_wpwkr18":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -38772,7 +38772,7 @@
 "c6ca950de289"
 ],
 "Cree_shark":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -40158,7 +40158,7 @@
 "7c1751ed9e7d"
 ],
 "Cynical_0":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -40635,7 +40635,7 @@
 "8a32c014d3d9"
 ],
 "DALJIK":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -47889,7 +47889,7 @@
 "b0fd7df6ecc4"
 ],
 "Dextus":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -57222,7 +57222,7 @@
 "a4d34e881997"
 ],
 "ExtremeRip":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -58815,7 +58815,7 @@
 "c456df8cd8c4"
 ],
 "FasteningTick99":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -60030,7 +60030,7 @@
 "b64258f862ae"
 ],
 "FlutterCoder":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -67194,7 +67194,7 @@
 "49976e111d90"
 ],
 "Gingsoon":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -69471,7 +69471,7 @@
 "093072c14bc7"
 ],
 "Grande7":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -73494,7 +73494,7 @@
 "afb90c684f52"
 ],
 "HOLLLOLOLOLLLOLO":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -79425,7 +79425,7 @@
 "8063c72e169f"
 ],
 "Heyt1n":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -91053,7 +91053,7 @@
 "406bf34bc083"
 ],
 "JIMINSON_":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -92007,7 +92007,7 @@
 "c1d1d1b7bfc9"
 ],
 "JJunser":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -92943,7 +92943,7 @@
 "7f0ab0083f75"
 ],
 "JUNG_SEUNG_HYUK":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -92961,7 +92961,7 @@
 "83d403c0a5be"
 ],
 "JUNJUNEE2024":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -93006,7 +93006,7 @@
 "fc85be650cbc"
 ],
 "JUNOMAN2":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -100188,7 +100188,7 @@
 "6c0f84abd0a1"
 ],
 "K0000K":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -105804,7 +105804,7 @@
 "1f060b605b4c"
 ],
 "Kang72191":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -117855,7 +117855,7 @@
 "e35b2d3d4a50"
 ],
 "Leonardo_da_Vin7":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -119421,7 +119421,7 @@
 "5a5a9b24540d"
 ],
 "Little_Lucas_":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP, 군인, 대신",
@@ -120141,7 +120141,7 @@
 "7caecb02f67e"
 ],
 "Losok":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -130023,7 +130023,7 @@
 "f7ac9bcc821c"
 ],
 "Mid_Vamos":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -131265,7 +131265,7 @@
 "25bf77890573"
 ],
 "MinedApple9585":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -132957,7 +132957,7 @@
 "d1610e7ec774"
 ],
 "Moka_Coffee":[
-"California",
+"후드",
 "U.S.A",
 "부시장",
 "PVP, 부관, 군인",
@@ -133596,7 +133596,7 @@
 "a92c41e5304f"
 ],
 "Moonlight3123":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "군인, PVP, 대신",
@@ -136854,7 +136854,7 @@
 "b0b37271eef5"
 ],
 "NOVA_2214":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -148212,7 +148212,7 @@
 "b39d0410b0e7"
 ],
 "PCRTOJ":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -148590,7 +148590,7 @@
 "2ad1fe3d90e5"
 ],
 "PICO_ianLover":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -149355,7 +149355,7 @@
 "da34d453c984"
 ],
 "PMKJun":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -151110,7 +151110,7 @@
 "ec7a19a10474"
 ],
 "Panic0201":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -152559,7 +152559,7 @@
 "bb745a97c900"
 ],
 "PetiteDuck":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -152595,7 +152595,7 @@
 "b5783cce1c6a"
 ],
 "Pfannkuchen23":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "부시장",
 "군인, PVP",
@@ -157581,7 +157581,7 @@
 "6ad8380e16cd"
 ],
 "RA1_0924":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -158355,7 +158355,7 @@
 "6ff8e36f5c9c"
 ],
 "RIPPEDGERM50":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -164061,7 +164061,7 @@
 "57f136d01ce2"
 ],
 "Rockk0":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -166446,7 +166446,7 @@
 "2b0f869201c5"
 ],
 "S2o_":[
-"California",
+"후드",
 "U.S.A",
 "부시장",
 "군인, PVP, 부관",
@@ -169650,7 +169650,7 @@
 "c49e660f53e6"
 ],
 "SPELLIR":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -174105,7 +174105,7 @@
 "e9df10636d84"
 ],
 "SeoPrince":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -184545,7 +184545,7 @@
 "a0e26708a76b"
 ],
 "Sv2egbL0bhCrmSv2":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -184680,7 +184680,7 @@
 "21e64d704a26"
 ],
 "SweetHyeonu":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -190611,7 +190611,7 @@
 "25f71fc61847"
 ],
 "Tokki_buunies":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -191673,7 +191673,7 @@
 "4dd66c9a4dd8"
 ],
 "Tsmaug":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -198882,7 +198882,7 @@
 "0e785cad5fee"
 ],
 "White_JJXN":[
-"California",
+"후드",
 "U.S.A",
 "부시장",
 "PVP",
@@ -198999,10 +198999,10 @@
 "57cce3058292"
 ],
 "White_lyxxng":[
+"후드",
+"U.S.A",
 "",
-"",
-"",
-"",
+"군인",
 "",
 "",
 "7c8365ab6d0d"
@@ -199044,7 +199044,7 @@
 "7ae8376f66f5"
 ],
 "White_weapxn":[
-"California",
+"후드",
 "U.S.A",
 "행정관, 부시장",
 "군인, PVP, 대신, 보급관",
@@ -199053,7 +199053,7 @@
 "7f53f365247b"
 ],
 "White_whxle":[
-"California",
+"후드",
 "U.S.A",
 "부시장",
 "군인, 부관, 지휘관, PVP, 보급관",
@@ -207594,7 +207594,7 @@
 "13bfbdffa12a"
 ],
 "Yuru126":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -208584,7 +208584,7 @@
 "fecc8ca9667d"
 ],
 "Zakroid":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -209637,7 +209637,7 @@
 "560d2cac60e7"
 ],
 "Zzskw8227s":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -224640,7 +224640,7 @@
 "389ddba8f11d"
 ],
 "amazing_man1":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -224838,7 +224838,7 @@
 "c0cd3c3d74bc"
 ],
 "amx101e":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -227223,7 +227223,7 @@
 "7b97fca02f27"
 ],
 "aronkiller4444":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -229293,7 +229293,7 @@
 "db688f0d88fe"
 ],
 "baboo0504":[
-"California",
+"후드",
 "U.S.A",
 "",
 "군인, PVP",
@@ -233109,7 +233109,7 @@
 "b83a39bdd8a9"
 ],
 "bestchezburger":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -238392,7 +238392,7 @@
 "87ccadf130f1"
 ],
 "byeolly":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -243288,7 +243288,7 @@
 "cc7e063506c9"
 ],
 "chldbstjd1122":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -254061,7 +254061,7 @@
 "d635ac5dac23"
 ],
 "dbswo_0120":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -262413,7 +262413,7 @@
 "7b63c84186a4"
 ],
 "dongmin_8705s":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -264870,7 +264870,7 @@
 "e6e564b361f0"
 ],
 "duffhduffh40":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -268083,7 +268083,7 @@
 "04f488086173"
 ],
 "elrmaster":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -271458,7 +271458,7 @@
 "ad8855ebd9ff"
 ],
 "fallwalk":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -273006,7 +273006,7 @@
 "f941bb9924a0"
 ],
 "flashTree":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -278460,7 +278460,7 @@
 "8edd13d29480"
 ],
 "ghyy000000":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -283689,7 +283689,7 @@
 "35040bbd1691"
 ],
 "gurum9":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -286893,7 +286893,7 @@
 "3a4f4a651ee9"
 ],
 "hamyoungmin":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -291654,7 +291654,7 @@
 "f00bfb27eda8"
 ],
 "hetgom":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -291726,7 +291726,7 @@
 "16c956ee7997"
 ],
 "heukdubu":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -296406,7 +296406,7 @@
 "d6662eab4bb6"
 ],
 "huhaka0303":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -299466,7 +299466,7 @@
 "1740d806a0fe"
 ],
 "hyungjoo3138":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -304200,7 +304200,7 @@
 "ed3e324b7209"
 ],
 "iphone04071227":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -310041,7 +310041,7 @@
 "c3842b92fb38"
 ],
 "jih3109":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -318231,7 +318231,7 @@
 "15077beb1c85"
 ],
 "junghoo11":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -327393,7 +327393,7 @@
 "b400a815447a"
 ],
 "kimgaori1234":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -336051,7 +336051,7 @@
 "f523ada8e632"
 ],
 "kshunine":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -339066,7 +339066,7 @@
 "66acdea5ac13"
 ],
 "latesnowleopard":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -344997,7 +344997,7 @@
 "c6eaf4b6af1b"
 ],
 "lotfill":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -345861,7 +345861,7 @@
 "52f40ba1c3e2"
 ],
 "lsw694":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -351225,7 +351225,7 @@
 "b7843c34335f"
 ],
 "meongmung_i":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -359766,7 +359766,7 @@
 "92a79be71add"
 ],
 "msgflavour":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -361017,7 +361017,7 @@
 "94001c0cfaa0"
 ],
 "myaseu11ll":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -364041,7 +364041,7 @@
 "ad8759edbd0f"
 ],
 "neum0102":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -366471,7 +366471,7 @@
 "e7066cf7d8e9"
 ],
 "nonon1324":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -371934,7 +371934,7 @@
 "01b255a8e768"
 ],
 "p2wp":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -383679,7 +383679,7 @@
 "ccde375c1861"
 ],
 "qwer39097":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -385533,7 +385533,7 @@
 "cf582619f96f"
 ],
 "realt1ol_":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -394920,7 +394920,7 @@
 "c1bf1def57aa"
 ],
 "sare_101":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -396279,7 +396279,7 @@
 "4645a1050874"
 ],
 "secret_10":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -397116,7 +397116,7 @@
 "962908a15dc8"
 ],
 "seogyun":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -401373,7 +401373,7 @@
 "f2ee284c4a09"
 ],
 "shine_red":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -409068,7 +409068,7 @@
 "05ec164ecc13"
 ],
 "soedaro":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -411084,7 +411084,7 @@
 "4d0da051580a"
 ],
 "soraefo9":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -429777,7 +429777,7 @@
 "e5b23af40daa"
 ],
 "uydsegbr":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -430101,7 +430101,7 @@
 "e94c7ef97cec"
 ],
 "vamaaaaa99":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -434970,7 +434970,7 @@
 "9d476820c911"
 ],
 "wjdcksdyd123":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "",
 "PVP",
@@ -435825,7 +435825,7 @@
 "cda341265662"
 ],
 "wkwl129021":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -443340,7 +443340,7 @@
 "e15dbafac078"
 ],
 "ydbeixb":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -444114,7 +444114,7 @@
 "e09d2e353747"
 ],
 "yellow_423":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -446823,7 +446823,7 @@
 "b01f8acae814"
 ],
 "yoodoyeong":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -447768,7 +447768,7 @@
 "90da871e4c41"
 ],
 "youaresorude":[
-"써브웨이_이탈리안",
+"이슬람제국",
 "오스만제국",
 "부시장",
 "군인, PVP",
@@ -448749,7 +448749,7 @@
 "a8f4cc8e6b60"
 ],
 "youyouinha":[
-"California",
+"후드",
 "U.S.A",
 "",
 "PVP",
@@ -454618,11 +454618,6 @@
 "DOGE",
 "0baa6d49def2"
 ],
-"California":[
-"Little_Lucas_",
-"U.S.A",
-"33632d36011f"
-],
 "Chile":[
 "Duck_00601",
 "UK_Reino_Bolivar",
@@ -455563,11 +455558,6 @@
 "정기선",
 "73d1f2d4f566"
 ],
-"써브웨이_이탈리안":[
-"Moonlight3123",
-"오스만제국",
-"e093e5b3bb36"
-],
 "아나디르_기지":[
 "NPC66",
 "정기선",
@@ -455807,6 +455797,11 @@
 "MatthiasCorvinus",
 "오스만제국",
 "c1002afbf07b"
+],
+"이슬람제국":[
+"Moonlight3123",
+"오스만제국",
+"e093e5b3bb36"
 ],
 "이엔의마왕성":[
 "ien9199",
@@ -456122,6 +456117,11 @@
 "NPC22",
 "정기선",
 "cd668471c387"
+],
+"후드":[
+"White_lyxxng",
+"U.S.A",
+"33632d36011f"
 ],
 "흑요석__광산":[
 "NPC146",
