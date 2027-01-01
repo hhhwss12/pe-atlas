@@ -17888,13 +17888,13 @@
 {"t":1798812086810,"type":"town_rank","r":"_growl_","tw":["Los_Angeles"],"v":"부시장","v2":""}
 {"t":1798812086810,"type":"town_leave","r":"_HazelNUTs","tw":["백운군관구"],"from":"백운군관구"}
 {"t":1798812687898,"type":"town_rename","from":"Los_Angeles","to":"슬라임왕국","tw":["슬라임왕국"]}
-{"t":1798812687898,"type":"nation_new","r":"mooncw0622","na":["Space_Empire"]}
+{"t":1798812687898,"type":"nation_new","r":"mooncw0622","na":["대한민국"]}
 {"t":1798812687898,"type":"nation_ally","na":["Dracovia","백록제국"]}
-{"t":1798812687898,"type":"town_new","r":"mooncw0622","tw":["은마터마을"],"na":["Space_Empire"]}
+{"t":1798812687898,"type":"town_new","r":"mooncw0622","tw":["은마터마을"],"na":["대한민국"]}
 {"t":1798812687898,"type":"title","r":"Back_f0r_More","v":"","v2":""}
 {"t":1798812687898,"type":"resident_new","r":"EverBV"}
 {"t":1798812687898,"type":"town_join","r":"mooncw0622","tw":["은마터마을"],"to":"은마터마을"}
-{"t":1798812687898,"type":"nation_join","r":"mooncw0622","na":["Space_Empire"],"to":"Space_Empire"}
+{"t":1798812687898,"type":"nation_join","r":"mooncw0622","na":["대한민국"],"to":"대한민국"}
 {"t":1798813286532,"type":"town_rename","from":"슬라임왕국","to":"Los_Angeles","tw":["Los_Angeles"]}
 {"t":1798813286532,"type":"town_rename","from":"후드","to":"San_Francisco","tw":["San_Francisco"]}
 {"t":1798813286532,"type":"town_leave","r":"burgunkingg","tw":["미소녀들"],"from":"미소녀들"}
@@ -17922,3 +17922,15 @@
 {"t":1798815103269,"type":"title","r":"taekwonboy7","v":"&b 태권보이","v2":"&b제2육군대원수"}
 {"t":1798815103269,"type":"title","r":"White_wooseok","v":"&4&l🐉L.A 부시장","v2":"&l우석"}
 {"t":1798815103269,"type":"title","r":"_FemmeSoule","v":"&4&lHex","v2":""}
+{"t":1798815687886,"type":"nation_rename","from":"Space_Empire","to":"대한민국","na":["대한민국"]}
+{"t":1798815687886,"type":"nation_enemy","na":["오세아니아","The_Covenant"]}
+{"t":1798815687886,"type":"nation_enemy","na":["오세아니아","U.S.A"]}
+{"t":1798815687886,"type":"title","r":"balckcircle","v":"&a KFC","v2":"&a하사"}
+{"t":1798815687886,"type":"title","r":"dkdrlahWl_55","v":"&a 도치","v2":"&a일병"}
+{"t":1798815687886,"type":"town_join","r":"motori2","tw":["Los_Angeles"],"to":"Los_Angeles"}
+{"t":1798815687886,"type":"nation_join","r":"motori2","na":["U.S.A"],"to":"U.S.A"}
+{"t":1798815687886,"type":"title","r":"motori2","v":"","v2":"&4모토리"}
+{"t":1798815687886,"type":"title","r":"Nemo_on_top","v":"&a 네모","v2":"&a 이병"}
+{"t":1798815687886,"type":"title","r":"Noraaang","v":"&a 노랑","v2":"&a이병"}
+{"t":1798815687886,"type":"title","r":"wincon_2026KR","v":"&a 현클","v2":"&a이병"}
+{"t":1798815687886,"type":"title","r":"xnsjzn01","v":"&a도라애몽","v2":"&a상병"}
