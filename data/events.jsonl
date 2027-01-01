@@ -17384,3 +17384,5 @@
 {"t":1798797694755,"type":"town_rank","r":"sinsa0541","tw":["크림"],"v":"부시장","v2":""}
 {"t":1798797694755,"type":"nation_rank","r":"TownyAPI","na":["Dev"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
 {"t":1798798286021,"type":"town_rename","from":"써브웨이_이탈리안","to":"마을_아닙니다","tw":["마을_아닙니다"]}
+{"t":1798798896892,"type":"town_join","r":"oyessss","tw":["Maria"],"to":"Maria"}
+{"t":1798798896892,"type":"nation_join","r":"oyessss","na":["대한제국"],"to":"대한제국"}
