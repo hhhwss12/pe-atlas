@@ -17279,3 +17279,11 @@
 {"t":1798787557910,"type":"nation_move","r":"V1ovId","na":["Persian_Empire","Asgard"],"from":"Persian_Empire","to":"Asgard"}
 {"t":1798787557910,"type":"title","r":"yj140622","v":"&a","v2":""}
 {"t":1798787557910,"type":"title","r":"z_____________","v":"&lzeze이야","v2":""}
+{"t":1798788088273,"type":"resident_new","r":"doa8875"}
+{"t":1798788088273,"type":"title","r":"kimwoobin_0921","v":"&a","v2":"ㅣ 계란"}
+{"t":1798788088273,"type":"title","r":"ljhoon14","v":"&a","v2":"ㅣ 훈이"}
+{"t":1798788088273,"type":"town_join","r":"Plandq","tw":["루에리아"],"to":"루에리아"}
+{"t":1798788088273,"type":"nation_join","r":"Plandq","na":["UK_Reino_Bolivar"],"to":"UK_Reino_Bolivar"}
+{"t":1798788088273,"type":"title","r":"RedTeacher62008","v":"&a","v2":"ㅣ 빵상"}
+{"t":1798788088273,"type":"town_join","r":"untan2","tw":["헤자즈"],"to":"헤자즈"}
+{"t":1798788088273,"type":"nation_join","r":"untan2","na":["오스만제국"],"to":"오스만제국"}
