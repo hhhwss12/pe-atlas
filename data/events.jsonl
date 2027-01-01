@@ -17936,3 +17936,6 @@
 {"t":1798815687886,"type":"title","r":"xnsjzn01","v":"&a도라애몽","v2":"&a상병"}
 {"t":1798816284851,"type":"resident_new","r":"Mnango"}
 {"t":1798816284851,"type":"title","r":"motori2","v":"","v2":"<#463517>&l모토리"}
+{"t":1798816892279,"type":"town_join","r":"Mnango","tw":["Spain"],"to":"Spain"}
+{"t":1798816892279,"type":"nation_join","r":"Mnango","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798816892279,"type":"title","r":"_Run2","v":"조용히해라잉","v2":"마 하다"}
