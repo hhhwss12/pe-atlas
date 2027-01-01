@@ -17254,15 +17254,15 @@
 {"t":1798787557910,"type":"resident_rename","from":"Jiheon47","to":"V1ovId","r":"V1ovId"}
 {"t":1798787557910,"type":"resident_rename","from":"Yeon_Gyu_sik","to":"Strong_snowman1","r":"Strong_snowman1"}
 {"t":1798787557910,"type":"town_rename","from":"화룡","to":"Alfheim","tw":["Alfheim"]}
-{"t":1798787557910,"type":"town_new","r":"Juhoping","tw":["김지용"],"na":["Asgard"]}
+{"t":1798787557910,"type":"town_new","r":"Juhoping","tw":["Parkeunhyuk"],"na":["Asgard"]}
 {"t":1798787557910,"type":"nation_rank","r":"AE_JAERI","na":["The_Covenant"],"v":"PVP","v2":""}
-{"t":1798787557910,"type":"town_move","r":"Craft_Jiyunping","tw":["Alfheim","김지용"],"from":"Alfheim","to":"김지용"}
-{"t":1798787557910,"type":"town_move","r":"eunhyukping","tw":["Alfheim","김지용"],"from":"Alfheim","to":"김지용"}
+{"t":1798787557910,"type":"town_move","r":"Craft_Jiyunping","tw":["Alfheim","Parkeunhyuk"],"from":"Alfheim","to":"Parkeunhyuk"}
+{"t":1798787557910,"type":"town_move","r":"eunhyukping","tw":["Alfheim","Parkeunhyuk"],"from":"Alfheim","to":"Parkeunhyuk"}
 {"t":1798787557910,"type":"town_join","r":"gwanh0000","tw":["COIN"],"to":"COIN"}
 {"t":1798787557910,"type":"nation_join","r":"gwanh0000","na":["DOGE"],"to":"DOGE"}
 {"t":1798787557910,"type":"title","r":"gwanh0000","v":"&l&e[&r &f&lN &l&e]&r &f&o고구마&r","v2":""}
-{"t":1798787557910,"type":"town_move","r":"Juhoping","tw":["Alfheim","김지용"],"from":"Alfheim","to":"김지용"}
-{"t":1798787557910,"type":"town_move","r":"kes0414","tw":["Alfheim","김지용"],"from":"Alfheim","to":"김지용"}
+{"t":1798787557910,"type":"town_move","r":"Juhoping","tw":["Alfheim","Parkeunhyuk"],"from":"Alfheim","to":"Parkeunhyuk"}
+{"t":1798787557910,"type":"town_move","r":"kes0414","tw":["Alfheim","Parkeunhyuk"],"from":"Alfheim","to":"Parkeunhyuk"}
 {"t":1798787557910,"type":"title","r":"kimwoobin_0921","v":"&a","v2":""}
 {"t":1798787557910,"type":"resident_new","r":"Komic_pvp","tw":["히말라야"],"na":["인도_제국"]}
 {"t":1798787557910,"type":"town_join","r":"ksw2014","tw":["COIN"],"to":"COIN"}
@@ -17275,7 +17275,7 @@
 {"t":1798787557910,"type":"resident_new","r":"SneeryRain7567","tw":["시드니"],"na":["오세아니아"]}
 {"t":1798787557910,"type":"resident_new","r":"untan2"}
 {"t":1798787557910,"type":"nation_rank","r":"UN_KICE","na":["Soviet_Union"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부관"}
-{"t":1798787557910,"type":"town_move","r":"V1ovId","tw":["페르세폴리스","김지용"],"from":"페르세폴리스","to":"김지용"}
+{"t":1798787557910,"type":"town_move","r":"V1ovId","tw":["페르세폴리스","Parkeunhyuk"],"from":"페르세폴리스","to":"Parkeunhyuk"}
 {"t":1798787557910,"type":"nation_move","r":"V1ovId","na":["Persian_Empire","Asgard"],"from":"Persian_Empire","to":"Asgard"}
 {"t":1798787557910,"type":"title","r":"yj140622","v":"&a","v2":""}
 {"t":1798787557910,"type":"title","r":"z_____________","v":"&lzeze이야","v2":""}
@@ -17294,7 +17294,7 @@
 {"t":1798788688282,"type":"nation_join","r":"doa8875","na":["New_Scotland"],"to":"New_Scotland"}
 {"t":1798788688282,"type":"town_join","r":"joowonjun","tw":["런던"],"to":"런던"}
 {"t":1798788688282,"type":"nation_join","r":"joowonjun","na":["대영제국"],"to":"대영제국"}
-{"t":1798788688282,"type":"town_rank","r":"kes0414","tw":["김지용"],"v":"부시장","v2":""}
+{"t":1798788688282,"type":"town_rank","r":"kes0414","tw":["Parkeunhyuk"],"v":"부시장","v2":""}
 {"t":1798788688282,"type":"nation_rank","r":"kyk1228","na":["Iris"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798788688282,"type":"town_leave","r":"wonjune_0716","tw":["런던"],"from":"런던"}
 {"t":1798788688282,"type":"nation_leave","r":"wonjune_0716","na":["대영제국"],"from":"대영제국"}
@@ -17304,5 +17304,7 @@
 {"t":1798789290480,"type":"nation_rank","r":"joowonjun","na":["대영제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798789290480,"type":"title","r":"untan2","v":"&a 연탄","v2":""}
 {"t":1798789887164,"type":"title","r":"AE_JAERI","v":"&l&b제리","v2":""}
-{"t":1798789887164,"type":"town_move","r":"Miko__1","tw":["Vardheim","김지용"],"from":"Vardheim","to":"김지용"}
+{"t":1798789887164,"type":"town_move","r":"Miko__1","tw":["Vardheim","Parkeunhyuk"],"from":"Vardheim","to":"Parkeunhyuk"}
 {"t":1798789887164,"type":"nation_rank","r":"Miko__1","na":["Asgard"],"v":"","v2":"PVP"}
+{"t":1798790494501,"type":"town_rename","from":"김지용","to":"Parkeunhyuk","tw":["Parkeunhyuk"]}
+{"t":1798790494501,"type":"title","r":"lovelycat0412","v":"&3&l고양이","v2":""}
