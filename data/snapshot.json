@@ -32,7 +32,7 @@
 ],
 "Dracovia":[
 "Klyckz",
-"Soviet_Union",
+"Soviet_Union,백록제국",
 "",
 "7b87e488c4c4"
 ],
@@ -113,6 +113,12 @@
 "",
 "Soviet_Union,The_Covenant,UK_Reino_Bolivar,대영제국,대한,몽골제국,아르텔_학장국",
 "2a06a645319d"
+],
+"Space_Empire":[
+"mooncw0622",
+"",
+"",
+"a44d704445ad"
 ],
 "The_Covenant":[
 "Ludwig_H",
@@ -278,7 +284,7 @@
 ],
 "백록제국":[
 "seotae1245",
-"Soviet_Union",
+"Dracovia,Soviet_Union",
 "",
 "52812f496726"
 ],
@@ -7257,7 +7263,7 @@
 "4234db04a6f0"
 ],
 "2tuk":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -21783,7 +21789,7 @@
 "e1d0ca4c29f2"
 ],
 "BLTnotsandwich":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -23111,7 +23117,7 @@
 "부시장",
 "PVP, 지휘관, 부관, 군인",
 "",
-"10시 30분",
+"",
 "d8ed0f42b53b"
 ],
 "Back_for_More":[
@@ -32808,7 +32814,7 @@
 "9976dd628853"
 ],
 "Carnazer":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -33186,7 +33192,7 @@
 "6116f8cee1f6"
 ],
 "CausewayBay_":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -35814,7 +35820,7 @@
 "9521841bbdb6"
 ],
 "Chucho_99":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -40962,7 +40968,7 @@
 "d47588e0f2fa"
 ],
 "DAY_Eclipse":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -44490,7 +44496,7 @@
 "6b30d8d87e86"
 ],
 "D_jiho0715":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -45453,7 +45459,7 @@
 "eeab57a18d79"
 ],
 "Danah_1":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -45768,7 +45774,7 @@
 "21e71859e6a3"
 ],
 "DantaBug":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "군인, PVP, 부관",
@@ -46443,7 +46449,7 @@
 "b41441ae8bc9"
 ],
 "David14097":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -50133,7 +50139,7 @@
 "17155bd18595"
 ],
 "Dong_e1108":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -53931,7 +53937,7 @@
 "8bc105df9e67"
 ],
 "EXTEXTEXTEXT":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -57098,6 +57104,15 @@
 "",
 "9db781865fb0"
 ],
+"EverBV":[
+"",
+"",
+"",
+"",
+"",
+"",
+"b4b371989035"
+],
 "Evermaster":[
 "",
 "",
@@ -59646,7 +59661,7 @@
 "2b5de41e77ea"
 ],
 "FlaM1":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -71733,7 +71748,7 @@
 "3d967700aec1"
 ],
 "HAHAUPJA":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -72390,7 +72405,7 @@
 "f69814fdb336"
 ],
 "HDESL":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -74631,7 +74646,7 @@
 "17a242ee4de3"
 ],
 "HYUPILOT":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -78033,7 +78048,7 @@
 "7fdbfb9eafea"
 ],
 "He2f":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -90498,7 +90513,7 @@
 "3879baff2ead"
 ],
 "JESTER_NEW":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -94278,7 +94293,7 @@
 "3acc6ca6ca94"
 ],
 "Jaehyun48":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -96159,7 +96174,7 @@
 "a8858aaf949f"
 ],
 "Ji_huuun_":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -96420,7 +96435,7 @@
 "8f636b8914e2"
 ],
 "Jijonjigyun_n1":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -98958,7 +98973,7 @@
 "bde24557f4a3"
 ],
 "June6974":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -102153,7 +102168,7 @@
 "1f1c07679860"
 ],
 "KJH_HJK":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -104619,7 +104634,7 @@
 "079e0c6bb98b"
 ],
 "KUMETI0_0":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -110406,7 +110421,7 @@
 "4b2b6b1acedd"
 ],
 "Kona07":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -113556,7 +113571,7 @@
 "d42debf0ad9b"
 ],
 "LHM0303":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -120756,7 +120771,7 @@
 "1c10ee3f1507"
 ],
 "Lsw0405_":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -123393,7 +123408,7 @@
 "3923a3535860"
 ],
 "MDTheo":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -171543,7 +171558,7 @@
 "91b452133c2e"
 ],
 "SaJeVl":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -176439,7 +176454,7 @@
 "4dcebac21232"
 ],
 "Shinkaisyozyo":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "군인",
@@ -181848,7 +181863,7 @@
 "076bcdd5d1be"
 ],
 "Ssucksijin":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -185709,7 +185724,7 @@
 "04d9bde5687e"
 ],
 "TEnnUCEO_":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -188355,7 +188370,7 @@
 "ea6b0639eee0"
 ],
 "TaxingSeal":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -188931,7 +188946,7 @@
 "f8d5f1bc0935"
 ],
 "TenzKR1":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -192972,7 +192987,7 @@
 "b5beefa7022a"
 ],
 "UR_anjini10":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -198930,7 +198945,7 @@
 "8442c73d6cdd"
 ],
 "White_Water982":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "부시장",
 "군인, PVP",
@@ -199011,7 +199026,7 @@
 "78ed9f51adea"
 ],
 "White_ru":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "군인, PVP, 대신",
@@ -199047,7 +199062,7 @@
 "12dbe2e69501"
 ],
 "White_wooseok":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "부시장",
 "군인, 대신, PVP",
@@ -215193,7 +215208,7 @@
 "3287894e9943"
 ],
 "_VIAWAK":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP, 군인",
@@ -218262,7 +218277,7 @@
 "3d6e080d6d41"
 ],
 "_growl_":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "부시장",
 "PVP, 부관",
@@ -224157,7 +224172,7 @@
 "3fb240654bc3"
 ],
 "alpha8648":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -235713,7 +235728,7 @@
 "4c4c6a6e728a"
 ],
 "bmamaza":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -250095,7 +250110,7 @@
 "d46e8543e11a"
 ],
 "cute5353":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -258726,7 +258741,7 @@
 "99df63a57f31"
 ],
 "dlnang":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -268032,7 +268047,7 @@
 "090bee829389"
 ],
 "ellycian1490":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -272586,7 +272601,7 @@
 "d0c3f81ccda2"
 ],
 "firestar3114":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -273864,7 +273879,7 @@
 "dbf161626f21"
 ],
 "fpqldkxks15":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -301935,7 +301950,7 @@
 "4611b1977a06"
 ],
 "illiiilliillllii":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -312870,7 +312885,7 @@
 "cdf38ed40a5a"
 ],
 "jjaauu":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -317631,7 +317646,7 @@
 "ccb96ab905bf"
 ],
 "jun_min301":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -317973,7 +317988,7 @@
 "642af7c7a634"
 ],
 "junfay":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -319647,7 +319662,7 @@
 "7f04068d28f6"
 ],
 "junuben":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -324012,7 +324027,7 @@
 "4bd9172b7220"
 ],
 "kekker7":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "부시장",
 "군인, 지휘관, PVP, 대신, 보급관",
@@ -327207,7 +327222,7 @@
 "3f2344ec9f7c"
 ],
 "kimdoyoon_cute":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -340635,7 +340650,7 @@
 "6c2ccb5fe52c"
 ],
 "leelaang":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "",
@@ -357726,7 +357741,7 @@
 "f296eef8d924"
 ],
 "momgyu123":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -357807,7 +357822,7 @@
 "035664b005ef"
 ],
 "momskimchi":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -358536,8 +358551,8 @@
 "0a548453573b"
 ],
 "mooncw0622":[
-"",
-"",
+"은마터마을",
+"Space_Empire",
 "",
 "",
 "",
@@ -365052,7 +365067,7 @@
 "4e84ce45a92d"
 ],
 "ninez90":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -391341,7 +391356,7 @@
 "4e2c0a599225"
 ],
 "rudgur":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -401430,7 +401445,7 @@
 "587a6c2aa649"
 ],
 "shinhyez22":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -418881,7 +418896,7 @@
 "fd4f984a9591"
 ],
 "sweet_day":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -426522,7 +426537,7 @@
 "ae8d46b5e4cf"
 ],
 "ttagttaguti123":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -439716,7 +439731,7 @@
 "6b15e5a80da5"
 ],
 "wqdsawd":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -441669,7 +441684,7 @@
 "b31513dd2021"
 ],
 "xolleell3007":[
-"Los_Angeles",
+"슬라임왕국",
 "U.S.A",
 "",
 "PVP",
@@ -454706,11 +454721,6 @@
 "Soviet_Union",
 "70d83e29d879"
 ],
-"Los_Angeles":[
-"Shinkaisyozyo",
-"U.S.A",
-"ab1a31d2e7c6"
-],
 "Luca":[
 "alskapdiakd",
 "Victoria",
@@ -455496,6 +455506,11 @@
 "",
 "2bf9877ea1b2"
 ],
+"슬라임왕국":[
+"Shinkaisyozyo",
+"U.S.A",
+"ab1a31d2e7c6"
+],
 "습기의_바다_달_기지":[
 "NPC113",
 "달_기지",
@@ -455785,6 +455800,11 @@
 "J00B1",
 "파나마_공화국",
 "8c77c2e16717"
+],
+"은마터마을":[
+"mooncw0622",
+"Space_Empire",
+"68fd89291bea"
 ],
 "이라크":[
 "MatthiasCorvinus",
