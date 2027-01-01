@@ -17617,3 +17617,7 @@
 {"t":1798803085711,"type":"title","r":"Lapras_12","v":"&x&0&0&A&4&3&9입대 D-3","v2":""}
 {"t":1798803085711,"type":"title","r":"yonggang0928","v":"{AA0000}&l욘깡","v2":""}
 {"t":1798803687509,"type":"nation_rank","r":"JK_eIbowno5","na":["Soviets"],"v":"PVP, 군인, 지휘관","v2":"PVP, 군인"}
+{"t":1798804887666,"type":"nation_rank","r":"dhflRHor","na":["대한제국"],"v":"PVP, 군인","v2":"PVP, 군인, 대신"}
+{"t":1798804887666,"type":"town_move","r":"JustMusic0201","tw":["Spain","Acadia"],"from":"Spain","to":"Acadia"}
+{"t":1798804887666,"type":"nation_move","r":"JustMusic0201","na":["The_Covenant","America_Empire"],"from":"The_Covenant","to":"America_Empire"}
+{"t":1798804887666,"type":"title","r":"JustMusic0201","v":"","v2":""}
