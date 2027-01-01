@@ -17368,3 +17368,13 @@
 {"t":1798795890928,"type":"town_move","r":"_nugum","tw":["페르세폴리스","Germany"],"from":"페르세폴리스","to":"Germany"}
 {"t":1798795890928,"type":"nation_move","r":"_nugum","na":["Persian_Empire","The_Covenant"],"from":"Persian_Empire","to":"The_Covenant"}
 {"t":1798795890928,"type":"title","r":"_nugum","v":"","v2":""}
+{"t":1798796489448,"type":"town_move","r":"KSP0000","tw":["비키니시티","New_Sealand"],"from":"비키니시티","to":"New_Sealand"}
+{"t":1798796489448,"type":"nation_move","r":"KSP0000","na":["사나이클럽","The_Covenant"],"from":"사나이클럽","to":"The_Covenant"}
+{"t":1798796489448,"type":"town_rank","r":"ktj110520","tw":["뉴올리언스"],"v":"사무관, 행정관","v2":"사무관"}
+{"t":1798796489448,"type":"town_leave","r":"pen0119","tw":["RIOT"],"from":"RIOT"}
+{"t":1798796489448,"type":"nation_leave","r":"pen0119","na":["대한제국"],"from":"대한제국"}
+{"t":1798796489448,"type":"town_join","r":"SantaJeomto","tw":["하바롭스크"],"to":"하바롭스크"}
+{"t":1798796489448,"type":"nation_join","r":"SantaJeomto","na":["대청"],"to":"대청"}
+{"t":1798796489448,"type":"title","r":"SantaJeomto","v":"&#9ab0ea&l점토","v2":""}
+{"t":1798796489448,"type":"town_join","r":"wkdwns888","tw":["RIOT"],"to":"RIOT"}
+{"t":1798796489448,"type":"nation_join","r":"wkdwns888","na":["대한제국"],"to":"대한제국"}
