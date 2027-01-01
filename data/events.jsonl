@@ -17940,3 +17940,8 @@
 {"t":1798816892279,"type":"nation_join","r":"Mnango","na":["The_Covenant"],"to":"The_Covenant"}
 {"t":1798816892279,"type":"title","r":"_Run2","v":"조용히해라잉","v2":"마 하다"}
 {"t":1798817488751,"type":"title","r":"_Run2","v":"??","v2":"마하닥"}
+{"t":1798818086418,"type":"town_join","r":"Astar_0326","tw":["Vardheim"],"to":"Vardheim"}
+{"t":1798818086418,"type":"nation_join","r":"Astar_0326","na":["Asgard"],"to":"Asgard"}
+{"t":1798818086418,"type":"town_join","r":"ISsdsd","tw":["Poland"],"to":"Poland"}
+{"t":1798818086418,"type":"nation_join","r":"ISsdsd","na":["The_Covenant"],"to":"The_Covenant"}
+{"t":1798818086418,"type":"title","r":"ISsdsd","v":"&9playground","v2":""}
