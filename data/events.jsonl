@@ -17380,3 +17380,6 @@
 {"t":1798796489448,"type":"nation_join","r":"wkdwns888","na":["대한제국"],"to":"대한제국"}
 {"t":1798797078229,"type":"title","r":"Healia_","v":"<#A42424>おかしい&f","v2":"전통주공연"}
 {"t":1798797078229,"type":"resident_new","r":"oyessss"}
+{"t":1798797694755,"type":"title","r":"Plandq","v":"히포","v2":""}
+{"t":1798797694755,"type":"town_rank","r":"sinsa0541","tw":["크림"],"v":"부시장","v2":""}
+{"t":1798797694755,"type":"nation_rank","r":"TownyAPI","na":["Dev"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
