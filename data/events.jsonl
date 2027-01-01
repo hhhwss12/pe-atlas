@@ -17849,3 +17849,8 @@
 {"t":1798810887253,"type":"town_move","r":"balckcircle","tw":["Poland","엔트레리오스"],"from":"Poland","to":"엔트레리오스"}
 {"t":1798810887253,"type":"nation_move","r":"balckcircle","na":["The_Covenant","아르헨티나"],"from":"The_Covenant","to":"아르헨티나"}
 {"t":1798810887253,"type":"nation_rank","r":"Lee_bin","na":["Iris"],"v":"PVP","v2":""}
+{"t":1798811487596,"type":"town_move","r":"HAHAUPJA","tw":["Oregon","Los_Angeles"],"from":"Oregon","to":"Los_Angeles"}
+{"t":1798811487596,"type":"nation_rank","r":"HAHAUPJA","na":["U.S.A"],"v":"","v2":"PVP"}
+{"t":1798811487596,"type":"title","r":"HAHAUPJA","v":"","v2":""}
+{"t":1798811487596,"type":"town_rank","r":"StokCity","tw":["Wrigley"],"v":"","v2":"부시장"}
+{"t":1798811487596,"type":"title","r":"_FemmeSoule","v":"&4&lESC","v2":""}
