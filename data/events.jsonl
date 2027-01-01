@@ -17911,3 +17911,8 @@
 {"t":1798813889770,"type":"town_rename","from":"이탈리안_비엠티","to":"서로마","tw":["서로마"]}
 {"t":1798813889770,"type":"town_join","r":"ohyeseok","tw":["뉴올리언스"],"to":"뉴올리언스"}
 {"t":1798813889770,"type":"nation_join","r":"ohyeseok","na":["UK_Canada"],"to":"UK_Canada"}
+{"t":1798814486944,"type":"town_move","r":"Angry_Taehyun","tw":["헤자즈","Washington_D.C."],"from":"헤자즈","to":"Washington_D.C."}
+{"t":1798814486944,"type":"nation_move","r":"Angry_Taehyun","na":["오스만제국","U.S.A"],"from":"오스만제국","to":"U.S.A"}
+{"t":1798814486944,"type":"title","r":"Angry_Taehyun","v":"","v2":""}
+{"t":1798814486944,"type":"nation_rank","r":"goman1211","na":["몽골제국"],"v":"PVP, 군인, 지휘관","v2":"PVP, 군인"}
+{"t":1798814486944,"type":"nation_rank","r":"Shinkaisyozyo","na":["U.S.A"],"v":"군인, 대신, 부관","v2":"군인"}
