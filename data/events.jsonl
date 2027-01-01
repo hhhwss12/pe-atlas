@@ -17949,3 +17949,7 @@
 {"t":1798818690307,"type":"title","r":"JIJIPA","v":"군수청","v2":"로튼"}
 {"t":1798818690307,"type":"nation_rank","r":"nnksn2n","na":["이스라엘"],"v":"PVP, 대신","v2":"PVP"}
 {"t":1798818690307,"type":"resident_new","r":"RONFFF"}
+{"t":1798819891936,"type":"resident_new","r":"LucaBrandt"}
+{"t":1798819891936,"type":"town_join","r":"RONFFF","tw":["Davis"],"to":"Davis"}
+{"t":1798819891936,"type":"nation_join","r":"RONFFF","na":["Dracovia"],"to":"Dracovia"}
+{"t":1798819891936,"type":"title","r":"RONFFF","v":"","v2":"&a&l알"}
