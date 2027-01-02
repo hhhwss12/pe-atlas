@@ -18056,3 +18056,5 @@
 {"t":1798870285019,"type":"town_leave","r":"on1q","tw":["RIOT"],"from":"RIOT"}
 {"t":1798870285019,"type":"nation_leave","r":"on1q","na":["대한제국"],"from":"대한제국"}
 {"t":1798870886876,"type":"nation_rank","r":"Yunsul_0514","na":["Finland_Kingdom"],"v":"PVP","v2":""}
+{"t":1798871484595,"type":"resident_new","r":"TAO_cute"}
+{"t":1798871484595,"type":"title","r":"yurangsa1506","v":"&l닭","v2":""}
