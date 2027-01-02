@@ -18203,3 +18203,10 @@
 {"t":1798894865209,"type":"town_join","r":"HongSamS2","tw":["하바롭스크"],"to":"하바롭스크"}
 {"t":1798894865209,"type":"nation_join","r":"HongSamS2","na":["대청"],"to":"대청"}
 {"t":1798894865209,"type":"nation_rank","r":"yongryeongi","na":["아르텔_학장국"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
+{"t":1798895463619,"type":"town_join","r":"ChaniH","tw":["송령직할시"],"to":"송령직할시"}
+{"t":1798895463619,"type":"nation_join","r":"ChaniH","na":["조정"],"to":"조정"}
+{"t":1798895463619,"type":"title","r":"HongSamS2","v":"&#9ab0ea&l홍삼","v2":""}
+{"t":1798895463619,"type":"town_rank","r":"povispuppy11","tw":["Acadia"],"v":"부시장","v2":""}
+{"t":1798895463619,"type":"town_move","r":"Toa_Buma","tw":["Salekhard","Stellive"],"from":"Salekhard","to":"Stellive"}
+{"t":1798895463619,"type":"nation_move","r":"Toa_Buma","na":["Soviet_Union","아르텔_학장국"],"from":"Soviet_Union","to":"아르텔_학장국"}
+{"t":1798895463619,"type":"title","r":"Toa_Buma","v":"","v2":""}
