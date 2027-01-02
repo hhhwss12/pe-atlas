@@ -18050,3 +18050,8 @@
 {"t":1798869085300,"type":"town_leave","r":"Napoleon__I","tw":["키프로스_군관구[테마]"],"from":"키프로스_군관구[테마]"}
 {"t":1798869686111,"type":"town_join","r":"bossme3311","tw":["자카멘스크"],"to":"자카멘스크"}
 {"t":1798869686111,"type":"nation_join","r":"bossme3311","na":["몽골제국"],"to":"몽골제국"}
+{"t":1798870285019,"type":"title","r":"bossme3311","v":"","v2":"맹구"}
+{"t":1798870285019,"type":"town_move","r":"ohyeseok","tw":["뉴올리언스","RIOT"],"from":"뉴올리언스","to":"RIOT"}
+{"t":1798870285019,"type":"nation_move","r":"ohyeseok","na":["UK_Canada","대한제국"],"from":"UK_Canada","to":"대한제국"}
+{"t":1798870285019,"type":"town_leave","r":"on1q","tw":["RIOT"],"from":"RIOT"}
+{"t":1798870285019,"type":"nation_leave","r":"on1q","na":["대한제국"],"from":"대한제국"}
