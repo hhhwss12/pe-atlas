@@ -18180,3 +18180,7 @@
 {"t":1798891261003,"type":"nation_rank","r":"komily","na":["아르텔_학장국"],"v":"PVP","v2":""}
 {"t":1798891261003,"type":"nation_rank","r":"St_jinwoo","na":["오스만제국"],"v":"군인, PVP, 부관","v2":"군인, PVP"}
 {"t":1798891261003,"type":"title","r":"_FemmeSoule","v":"&3&l미스틱","v2":""}
+{"t":1798892464264,"type":"nation_unenemy","na":["Soviets","Soviet_Union"]}
+{"t":1798892464264,"type":"resident_new","r":"SternDragoon62","tw":["노보로시스크"],"na":["오스만제국"]}
+{"t":1798892464264,"type":"town_leave","r":"V1ovId","tw":["박은혁갤러리"],"from":"박은혁갤러리"}
+{"t":1798892464264,"type":"nation_leave","r":"V1ovId","na":["Asgard"],"from":"Asgard"}
