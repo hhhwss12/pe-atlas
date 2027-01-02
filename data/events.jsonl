@@ -18037,3 +18037,7 @@
 {"t":1798865486508,"type":"resident_new","r":"Rionkwon"}
 {"t":1798866084115,"type":"town_join","r":"Rionkwon","tw":["뉴질랜드"],"to":"뉴질랜드"}
 {"t":1798866084115,"type":"nation_join","r":"Rionkwon","na":["오세아니아"],"to":"오세아니아"}
+{"t":1798866686408,"type":"title","r":"Rionkwon","v":"환","v2":""}
+{"t":1798866686408,"type":"town_join","r":"yurangsa1506","tw":["송령직할시"],"to":"송령직할시"}
+{"t":1798866686408,"type":"nation_join","r":"yurangsa1506","na":["조정"],"to":"조정"}
+{"t":1798866686408,"type":"title","r":"yurangsa1506","v":"&f닭","v2":""}
