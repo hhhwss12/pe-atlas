@@ -18162,3 +18162,7 @@
 {"t":1798888262774,"type":"nation_enemy","na":["로마_제국","대한"]}
 {"t":1798888262774,"type":"nation_enemy","na":["로마_제국","에르디아_제국"]}
 {"t":1798888262774,"type":"nation_enemy","na":["로마_제국","조정"]}
+{"t":1798888861067,"type":"nation_unenemy","na":["Asgard","에르디아_제국"]}
+{"t":1798888861067,"type":"title","r":"haluAkaneLize","v":"","v2":"하루"}
+{"t":1798888861067,"type":"resident_new","r":"LinedBark386537"}
+{"t":1798888861067,"type":"title","r":"SwiftSL","v":"","v2":"로빗"}
