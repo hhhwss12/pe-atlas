@@ -18112,3 +18112,9 @@
 {"t":1798879862393,"type":"nation_rank","r":"TC_mandoo","na":["이스라엘"],"v":"PVP","v2":""}
 {"t":1798880462589,"type":"resident_new","r":"235ueeu"}
 {"t":1798880462589,"type":"title","r":"hina_fan","v":"&l&e[&r &f&lN &l&e]&r &f&o사과&r","v2":""}
+{"t":1798881062335,"type":"town_join","r":"235ueeu","tw":["Acadia"],"to":"Acadia"}
+{"t":1798881062335,"type":"nation_join","r":"235ueeu","na":["America_Empire"],"to":"America_Empire"}
+{"t":1798881062335,"type":"town_leave","r":"opanovx","tw":["Spain"],"from":"Spain"}
+{"t":1798881062335,"type":"nation_leave","r":"opanovx","na":["The_Covenant"],"from":"The_Covenant"}
+{"t":1798881062335,"type":"title","r":"opanovx","v":"","v2":""}
+{"t":1798881062335,"type":"title","r":"_FemmeSoule","v":"&4&lHs","v2":""}
