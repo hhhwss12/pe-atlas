@@ -18210,3 +18210,6 @@
 {"t":1798895463619,"type":"town_move","r":"Toa_Buma","tw":["Salekhard","Stellive"],"from":"Salekhard","to":"Stellive"}
 {"t":1798895463619,"type":"nation_move","r":"Toa_Buma","na":["Soviet_Union","아르텔_학장국"],"from":"Soviet_Union","to":"아르텔_학장국"}
 {"t":1798895463619,"type":"title","r":"Toa_Buma","v":"","v2":""}
+{"t":1798896061660,"type":"nation_enemy","na":["Victoria","로마_제국"]}
+{"t":1798896061660,"type":"town_new","r":"Napoleon__I","tw":["트란실바니아"]}
+{"t":1798896061660,"type":"town_join","r":"Napoleon__I","tw":["트란실바니아"],"to":"트란실바니아"}
