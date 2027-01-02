@@ -18187,3 +18187,10 @@
 {"t":1798893063912,"type":"nation_enemy","na":["러시아_제국","오스만제국"]}
 {"t":1798893063912,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
 {"t":1798893063912,"type":"town_rank","r":"CasotiId","tw":["Balti"],"v":"부시장","v2":""}
+{"t":1798893663850,"type":"nation_enemy","na":["Finland_Kingdom","로마_제국"]}
+{"t":1798893663850,"type":"nation_enemy","na":["로마_제국","Finland_Kingdom"]}
+{"t":1798893663850,"type":"nation_enemy","na":["이스라엘","오스만제국"]}
+{"t":1798893663850,"type":"nation_unenemy","na":["Finland_Kingdom","오세아니아"]}
+{"t":1798893663850,"type":"nation_unenemy","na":["로마_제국","에르디아_제국"]}
+{"t":1798893663850,"type":"nation_unenemy","na":["로마_제국","조정"]}
+{"t":1798893663850,"type":"nation_rank","r":"skys7048","na":["오세아니아"],"v":"PVP, 군인, 부관, 대신","v2":"PVP, 군인, 부관"}
