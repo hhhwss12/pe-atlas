@@ -5868,8 +5868,8 @@
 {"t":1797225055919,"type":"nation_rank","r":"all4u0404","na":["오세아니아"],"v":"PVP, 군인, 외교관, 대신","v2":"PVP, 군인, 외교관, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"Ang0l_","na":["Dreamless"],"v":"PVP, 군인, 대신","v2":"PVP, 군인, 부왕"}
 {"t":1797225055919,"type":"nation_rank","r":"Anl03","na":["UK_Canada"],"v":"PVP, 군인, 지휘관, 외교관, 대신","v2":"PVP, 군인, 지휘관, 외교관, 부왕"}
-{"t":1797225055919,"type":"town_rank","r":"AppleMengo","tw":["그린란드"],"v":"행정관, 부시장","v2":"부관, 부시장"}
-{"t":1797225055919,"type":"nation_rank","r":"AppleMengo","na":["대영제국"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
+{"t":1797225055919,"type":"town_rank","r":"A_mang02","tw":["그린란드"],"v":"행정관, 부시장","v2":"부관, 부시장"}
+{"t":1797225055919,"type":"nation_rank","r":"A_mang02","na":["대영제국"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
 {"t":1797225055919,"type":"town_rank","r":"APPLEWATCH0110","tw":["백하"],"v":"행정관","v2":"부관"}
 {"t":1797225055919,"type":"nation_rank","r":"Arbeni","na":["아르텔_학장국"],"v":"군인, PVP, 대신","v2":"군인, PVP, 부왕"}
 {"t":1797225055919,"type":"town_rank","r":"Arena76","tw":["Edo[江戸]"],"v":"행정관","v2":"부관"}
@@ -13484,7 +13484,7 @@
 {"t":1798196456026,"type":"town_leave","r":"drxmacocococo","tw":["미트라스"],"from":"미트라스"}
 {"t":1798196456026,"type":"nation_leave","r":"drxmacocococo","na":["에르디아_제국"],"from":"에르디아_제국"}
 {"t":1798196456026,"type":"title","r":"drxmacocococo","v":"","v2":""}
-{"t":1798197066271,"type":"title","r":"AppleMengo","v":"","v2":""}
+{"t":1798197066271,"type":"title","r":"A_mang02","v":"","v2":""}
 {"t":1798197066271,"type":"nation_rank","r":"bobo33ff","na":["미소녀국"],"v":"군인, PVP","v2":"군인"}
 {"t":1798197066271,"type":"town_rank","r":"duck13241","tw":["Helsinki"],"v":"행정관","v2":""}
 {"t":1798197066271,"type":"title","r":"Glo_T","v":"&l글로딱","v2":""}
@@ -18124,3 +18124,6 @@
 {"t":1798882263606,"type":"town_move","r":"White_mxnsxo","tw":["Washington_D.C.","San_Francisco"],"from":"Washington_D.C.","to":"San_Francisco"}
 {"t":1798882263606,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"군인","v2":"PVP, 군인, 지휘관, 대신, 보급관"}
 {"t":1798882263606,"type":"title","r":"White_mxnsxo","v":"","v2":""}
+{"t":1798884063111,"type":"resident_rename","from":"AppleMengo","to":"A_mang02","r":"A_mang02"}
+{"t":1798884063111,"type":"town_leave","r":"A_mang02","tw":["그린란드"],"from":"그린란드"}
+{"t":1798884063111,"type":"nation_leave","r":"A_mang02","na":["대영제국"],"from":"대영제국"}
