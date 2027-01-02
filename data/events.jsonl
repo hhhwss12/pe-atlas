@@ -18092,3 +18092,7 @@
 {"t":1798875656596,"type":"nation_join","r":"Hortree","na":["UK_Canada"],"to":"UK_Canada"}
 {"t":1798875656596,"type":"title","r":"Hortree","v":"캐나다","v2":"홀트리"}
 {"t":1798875656596,"type":"nation_rank","r":"JeeZIIEE","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1798876268789,"type":"resident_rename","from":"Honey_B_Love","to":"Lim_EunHyeok_16","r":"Lim_EunHyeok_16"}
+{"t":1798876268789,"type":"nation_rank","r":"rhemddj_2","na":["The_Covenant"],"v":"PVP","v2":""}
+{"t":1798876268789,"type":"town_join","r":"shark0818","tw":["뉴올리언스"],"to":"뉴올리언스"}
+{"t":1798876268789,"type":"nation_join","r":"shark0818","na":["UK_Canada"],"to":"UK_Canada"}
