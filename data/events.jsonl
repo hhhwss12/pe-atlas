@@ -18024,3 +18024,6 @@
 {"t":1798863085585,"type":"town_rank","r":"balckcircle","tw":["엔트레리오스"],"v":"행정관","v2":""}
 {"t":1798863085585,"type":"town_move","r":"joowonjun","tw":["런던","Manitoba"],"from":"런던","to":"Manitoba"}
 {"t":1798863085585,"type":"nation_move","r":"joowonjun","na":["대영제국","New_Scotland"],"from":"대영제국","to":"New_Scotland"}
+{"t":1798863686569,"type":"nation_rank","r":"joowonjun","na":["New_Scotland"],"v":"군인, PVP","v2":""}
+{"t":1798863686569,"type":"nation_rank","r":"sori9100","na":["대영제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798863686569,"type":"town_move","r":"St_Yona","tw":["마딱도란","아르카나"],"from":"마딱도란","to":"아르카나"}
