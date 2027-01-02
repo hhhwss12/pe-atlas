@@ -18086,3 +18086,9 @@
 {"t":1798875056629,"type":"nation_join","r":"ACO145","na":["UK_Canada"],"to":"UK_Canada"}
 {"t":1798875056629,"type":"town_move","r":"Choitherabbit","tw":["필맆ㄴ","하바롭스크"],"from":"필맆ㄴ","to":"하바롭스크"}
 {"t":1798875056629,"type":"nation_move","r":"Choitherabbit","na":["오세아니아","대청"],"from":"오세아니아","to":"대청"}
+{"t":1798875656596,"type":"town_rank","r":"ACO145","tw":["뉴올리언스"],"v":"행정관","v2":""}
+{"t":1798875656596,"type":"title","r":"ACO145","v":"캐나다","v2":"아코"}
+{"t":1798875656596,"type":"town_join","r":"Hortree","tw":["뉴올리언스"],"to":"뉴올리언스"}
+{"t":1798875656596,"type":"nation_join","r":"Hortree","na":["UK_Canada"],"to":"UK_Canada"}
+{"t":1798875656596,"type":"title","r":"Hortree","v":"캐나다","v2":"홀트리"}
+{"t":1798875656596,"type":"nation_rank","r":"JeeZIIEE","na":["The_Covenant"],"v":"PVP","v2":""}
