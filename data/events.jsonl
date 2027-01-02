@@ -18213,3 +18213,8 @@
 {"t":1798896061660,"type":"nation_enemy","na":["Victoria","로마_제국"]}
 {"t":1798896061660,"type":"town_new","r":"Napoleon__I","tw":["트란실바니아"]}
 {"t":1798896061660,"type":"town_join","r":"Napoleon__I","tw":["트란실바니아"],"to":"트란실바니아"}
+{"t":1798896661532,"type":"title","r":"ChaniH","v":"&b&l차니","v2":""}
+{"t":1798896661532,"type":"town_rank","r":"White_mxnsxo","tw":["San_Francisco"],"v":"부시장","v2":""}
+{"t":1798896661532,"type":"town_move","r":"White_Water982","tw":["Los_Angeles","Oregon"],"from":"Los_Angeles","to":"Oregon"}
+{"t":1798896661532,"type":"nation_rank","r":"White_Water982","na":["U.S.A"],"v":"군인","v2":"군인, PVP"}
+{"t":1798896661532,"type":"title","r":"White_Water982","v":"","v2":""}
