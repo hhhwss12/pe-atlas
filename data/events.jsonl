@@ -18156,3 +18156,9 @@
 {"t":1798887664405,"type":"town_leave","r":"zzano_","tw":["Katanka"],"from":"Katanka"}
 {"t":1798887664405,"type":"nation_leave","r":"zzano_","na":["Soviet_Union"],"from":"Soviet_Union"}
 {"t":1798887664405,"type":"title","r":"zzano_","v":"","v2":""}
+{"t":1798888262774,"type":"nation_enemy","na":["Asgard","에르디아_제국"]}
+{"t":1798888262774,"type":"nation_enemy","na":["Victoria","로마_제국"]}
+{"t":1798888262774,"type":"nation_enemy","na":["동로마_제국","에르디아_제국"]}
+{"t":1798888262774,"type":"nation_enemy","na":["로마_제국","대한"]}
+{"t":1798888262774,"type":"nation_enemy","na":["로마_제국","에르디아_제국"]}
+{"t":1798888262774,"type":"nation_enemy","na":["로마_제국","조정"]}
