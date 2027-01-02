@@ -18127,3 +18127,7 @@
 {"t":1798884063111,"type":"resident_rename","from":"AppleMengo","to":"A_mang02","r":"A_mang02"}
 {"t":1798884063111,"type":"town_leave","r":"A_mang02","tw":["그린란드"],"from":"그린란드"}
 {"t":1798884063111,"type":"nation_leave","r":"A_mang02","na":["대영제국"],"from":"대영제국"}
+{"t":1798884660744,"type":"town_join","r":"A_mang02","tw":["하바롭스크"],"to":"하바롭스크"}
+{"t":1798884660744,"type":"nation_join","r":"A_mang02","na":["대청"],"to":"대청"}
+{"t":1798884660744,"type":"title","r":"A_mang02","v":"&#9ab0ea&l아망","v2":""}
+{"t":1798884660744,"type":"town_move","r":"St_Yona","tw":["아르카나","이라크"],"from":"아르카나","to":"이라크"}
