@@ -18076,3 +18076,5 @@
 {"t":1798873257407,"type":"town_move","r":"unique_pjy","tw":["Spain","Acadia"],"from":"Spain","to":"Acadia"}
 {"t":1798873257407,"type":"nation_move","r":"unique_pjy","na":["The_Covenant","America_Empire"],"from":"The_Covenant","to":"America_Empire"}
 {"t":1798873257407,"type":"title","r":"unique_pjy","v":"&f캣로테","v2":""}
+{"t":1798873856520,"type":"nation_rank","r":"BelArom","na":["오스만제국"],"v":"PVP, 지휘관","v2":"PVP"}
+{"t":1798873856520,"type":"title","r":"dodoyang911","v":"캐나다","v2":"우유"}
