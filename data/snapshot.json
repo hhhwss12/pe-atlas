@@ -103,7 +103,7 @@
 "d74323ea5619"
 ],
 "Soviet_Union":[
-"HexWrx2",
+"wearchamp",
 "Dracovia,백록제국",
 "",
 "ae1b36a20b97"
@@ -79354,15 +79354,6 @@
 "&l&4최고회의",
 "",
 "5455f274290f"
-],
-"HexWrx2":[
-"Katanka",
-"Soviet_Union",
-"",
-"PVP, 군인",
-"&4&l서기장",
-"",
-"a7686c31a0fd"
 ],
 "Hex_Code_":[
 "",
@@ -432749,6 +432740,15 @@
 "",
 "5a092dd1a191"
 ],
+"wearchamp":[
+"Katanka",
+"Soviet_Union",
+"",
+"PVP, 군인",
+"&4&l서기장",
+"",
+"a7686c31a0fd"
+],
 "weare8046900":[
 "",
 "",
@@ -451307,6 +451307,15 @@
 "",
 "dc3dac6a2097"
 ],
+"yuta1311":[
+"세인트라",
+"미크로네시아_연방",
+"",
+"군인, PVP",
+"",
+"",
+"b81d56d4c168"
+],
 "yutaelim":[
 "",
 "",
@@ -454877,7 +454886,7 @@
 "79e49aef72fa"
 ],
 "Katanka":[
-"HexWrx2",
+"wearchamp",
 "Soviet_Union",
 "70d83e29d879"
 ],

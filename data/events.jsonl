@@ -16387,7 +16387,7 @@
 {"t":1798637466201,"type":"title","r":"HANYOUNG0725","v":"다다","v2":""}
 {"t":1798637466201,"type":"nation_rank","r":"happy__0","na":["오세아니아"],"v":"PVP","v2":""}
 {"t":1798637466201,"type":"title","r":"Heo0430","v":"&#f8fbad군수부 장관","v2":"ㅣ 쉬는시간"}
-{"t":1798637466201,"type":"nation_rank","r":"HexWrx2","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP, 군인, 총리"}
+{"t":1798637466201,"type":"nation_rank","r":"wearchamp","na":["Soviet_Union"],"v":"PVP, 군인","v2":"PVP, 군인, 총리"}
 {"t":1798637466201,"type":"town_join","r":"Hiez11","tw":["예루살렘"],"to":"예루살렘"}
 {"t":1798637466201,"type":"nation_join","r":"Hiez11","na":["이스라엘"],"to":"이스라엘"}
 {"t":1798637466201,"type":"title","r":"Hiez11","v":"&5&l러비","v2":""}
@@ -18131,3 +18131,5 @@
 {"t":1798884660744,"type":"nation_join","r":"A_mang02","na":["대청"],"to":"대청"}
 {"t":1798884660744,"type":"title","r":"A_mang02","v":"&#9ab0ea&l아망","v2":""}
 {"t":1798884660744,"type":"town_move","r":"St_Yona","tw":["아르카나","이라크"],"from":"아르카나","to":"이라크"}
+{"t":1798885263180,"type":"resident_rename","from":"HexWrx2","to":"wearchamp","r":"wearchamp"}
+{"t":1798885263180,"type":"resident_new","r":"yuta1311","tw":["세인트라"],"na":["미크로네시아_연방"]}
