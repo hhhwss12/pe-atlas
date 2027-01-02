@@ -18028,3 +18028,7 @@
 {"t":1798863686569,"type":"nation_rank","r":"sori9100","na":["대영제국"],"v":"PVP, 군인","v2":"PVP"}
 {"t":1798863686569,"type":"town_move","r":"St_Yona","tw":["마딱도란","아르카나"],"from":"마딱도란","to":"아르카나"}
 {"t":1798864332818,"type":"resident_rename","from":"bulbuldy","to":"sexyutae","r":"sexyutae"}
+{"t":1798864884996,"type":"town_move","r":"haha_hmmph","tw":["Alfheim","아르카나"],"from":"Alfheim","to":"아르카나"}
+{"t":1798864884996,"type":"nation_move","r":"haha_hmmph","na":["Asgard","오스만제국"],"from":"Asgard","to":"오스만제국"}
+{"t":1798864884996,"type":"title","r":"haha_hmmph","v":"","v2":""}
+{"t":1798864884996,"type":"resident_new","r":"pigmq"}
