@@ -6282,18 +6282,18 @@
 {"t":1797225055919,"type":"town_rank","r":"__murisu","tw":["코스탄티니예"],"v":"행정관","v2":"부관"}
 {"t":1797225662534,"type":"resident_new","r":"DingerBox"}
 {"t":1797225662534,"type":"nation_rank","r":"MEOWL_MysTic","na":["대한제국"],"v":"PVP, 군인","v2":"PVP, 군인, 대신"}
-{"t":1797226255779,"type":"town_new","r":"Baudouin__IV","tw":["키프로스_군관구[테마]"],"na":["키프로스_"]}
+{"t":1797226255779,"type":"town_new","r":"Baudouin__IV","tw":["니코시아"],"na":["키프로스_"]}
 {"t":1797226255779,"type":"town_gone","tw":["키프로스"]}
-{"t":1797226255779,"type":"town_move","r":"Baudouin__IV","tw":["키프로스","키프로스_군관구[테마]"],"from":"키프로스","to":"키프로스_군관구[테마]"}
-{"t":1797226255779,"type":"town_move","r":"corn_soup_good","tw":["키프로스","키프로스_군관구[테마]"],"from":"키프로스","to":"키프로스_군관구[테마]"}
+{"t":1797226255779,"type":"town_move","r":"Baudouin__IV","tw":["키프로스","니코시아"],"from":"키프로스","to":"니코시아"}
+{"t":1797226255779,"type":"town_move","r":"corn_soup_good","tw":["키프로스","니코시아"],"from":"키프로스","to":"니코시아"}
 {"t":1797226255779,"type":"town_join","r":"DingerBox","tw":["에세키보"],"to":"에세키보"}
 {"t":1797226255779,"type":"nation_join","r":"DingerBox","na":["아르카디아"],"to":"아르카디아"}
-{"t":1797226255779,"type":"town_move","r":"Minecraft2290","tw":["키프로스","키프로스_군관구[테마]"],"from":"키프로스","to":"키프로스_군관구[테마]"}
-{"t":1797226255779,"type":"town_move","r":"ssakura_yurei","tw":["키프로스","키프로스_군관구[테마]"],"from":"키프로스","to":"키프로스_군관구[테마]"}
+{"t":1797226255779,"type":"town_move","r":"Minecraft2290","tw":["키프로스","니코시아"],"from":"키프로스","to":"니코시아"}
+{"t":1797226255779,"type":"town_move","r":"ssakura_yurei","tw":["키프로스","니코시아"],"from":"키프로스","to":"니코시아"}
 {"t":1797226255779,"type":"resident_new","r":"x0xxl"}
 {"t":1797226856349,"type":"nation_new","r":"Baudouin__IV","na":["ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ"]}
 {"t":1797226856349,"type":"nation_gone","na":["키프로스_"]}
-{"t":1797226856349,"type":"town_nation","tw":["키프로스_군관구[테마]"],"na":["키프로스_","ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ"],"from":"키프로스_","to":"ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ"}
+{"t":1797226856349,"type":"town_nation","tw":["니코시아"],"na":["키프로스_","ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ"],"from":"키프로스_","to":"ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ"}
 {"t":1797228655922,"type":"resident_new","r":"HABA1"}
 {"t":1797229255955,"type":"town_join","r":"HABA1","tw":["모리아"],"to":"모리아"}
 {"t":1797229255955,"type":"nation_join","r":"HABA1","na":["대한"],"to":"대한"}
@@ -6301,7 +6301,7 @@
 {"t":1797231055858,"type":"nation_rank","r":"Lnoww","na":["동로마_제국"],"v":"PVP","v2":""}
 {"t":1797231656030,"type":"nation_new","r":"Baudouin__IV","na":["로마제국[Βασιλεία_Ῥωμαίων]"]}
 {"t":1797231656030,"type":"nation_gone","na":["ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ"]}
-{"t":1797231656030,"type":"town_nation","tw":["키프로스_군관구[테마]"],"na":["ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ","로마제국[Βασιλεία_Ῥωμαίων]"],"from":"ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ","to":"로마제국[Βασιλεία_Ῥωμαίων]"}
+{"t":1797231656030,"type":"town_nation","tw":["니코시아"],"na":["ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ","로마제국[Βασιλεία_Ῥωμαίων]"],"from":"ΒΑΣΙΛΕΙΑ_ΡΩΜΑΙΩΝ","to":"로마제국[Βασιλεία_Ῥωμαίων]"}
 {"t":1797231656030,"type":"resident_new","r":"junhuck0427"}
 {"t":1797231656030,"type":"title","r":"Lnoww","v":"IQ990","v2":""}
 {"t":1797232256553,"type":"town_join","r":"junhuck0427","tw":["시드니"],"to":"시드니"}
@@ -6324,11 +6324,11 @@
 {"t":1797237055978,"type":"resident_new","r":"Shark_Joe"}
 {"t":1797237655861,"type":"town_join","r":"cupramyeon0619","tw":["백하"],"to":"백하"}
 {"t":1797237655861,"type":"nation_join","r":"cupramyeon0619","na":["백록제국"],"to":"백록제국"}
-{"t":1797237655861,"type":"town_join","r":"JPEI0102","tw":["키프로스_군관구[테마]"],"to":"키프로스_군관구[테마]"}
+{"t":1797237655861,"type":"town_join","r":"JPEI0102","tw":["니코시아"],"to":"니코시아"}
 {"t":1797237655861,"type":"nation_join","r":"JPEI0102","na":["로마제국[Βασιλεία_Ῥωμαίων]"],"to":"로마제국[Βασιλεία_Ῥωμαίων]"}
 {"t":1797237655861,"type":"town_join","r":"Korea_1004","tw":["Katanka"],"to":"Katanka"}
 {"t":1797237655861,"type":"nation_join","r":"Korea_1004","na":["Soviet_Union"],"to":"Soviet_Union"}
-{"t":1797237655861,"type":"town_join","r":"Shark_Joe","tw":["키프로스_군관구[테마]"],"to":"키프로스_군관구[테마]"}
+{"t":1797237655861,"type":"town_join","r":"Shark_Joe","tw":["니코시아"],"to":"니코시아"}
 {"t":1797237655861,"type":"nation_join","r":"Shark_Joe","na":["로마제국[Βασιλεία_Ῥωμαίων]"],"to":"로마제국[Βασιλεία_Ῥωμαίων]"}
 {"t":1797238856031,"type":"town_rank","r":"baemgin","tw":["김진서갤러리"],"v":"행정관","v2":"부시장"}
 {"t":1797239455962,"type":"town_rank","r":"baemgin","tw":["김진서갤러리"],"v":"행정관, 사무관","v2":"행정관"}
@@ -12265,8 +12265,8 @@
 {"t":1798015287081,"type":"nation_rank","r":"320kg","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1798015287081,"type":"resident_new","r":"HAHAHAHSS"}
 {"t":1798015892578,"type":"nation_leader","na":["로마제국[Βασιλεία_Ῥωμαίων]"],"from":"Baudouin__IV","to":"Napoleon__I"}
-{"t":1798015892578,"type":"town_mayor","tw":["키프로스_군관구[테마]"],"from":"Baudouin__IV","to":"Napoleon__I"}
-{"t":1798015892578,"type":"resident_new","r":"Napoleon__I","tw":["키프로스_군관구[테마]"],"na":["로마제국[Βασιλεία_Ῥωμαίων]"]}
+{"t":1798015892578,"type":"town_mayor","tw":["니코시아"],"from":"Baudouin__IV","to":"Napoleon__I"}
+{"t":1798015892578,"type":"resident_new","r":"Napoleon__I","tw":["니코시아"],"na":["로마제국[Βασιλεία_Ῥωμαίων]"]}
 {"t":1798017098848,"type":"town_move","r":"RunamiYachiyo","tw":["유실상사","예루살렘"],"from":"유실상사","to":"예루살렘"}
 {"t":1798017098848,"type":"nation_move","r":"RunamiYachiyo","na":["곰국","이스라엘"],"from":"곰국","to":"이스라엘"}
 {"t":1798017098848,"type":"title","r":"TC_Yustin","v":"&#FFE33B&l유스틴","v2":"&#ffcc20&l[황제]"}
@@ -18005,11 +18005,11 @@
 {"t":1798859741805,"type":"nation_rank","r":"St_Yona","na":["오스만제국"],"v":"군인","v2":"지휘관, PVP, 군인"}
 {"t":1798859741805,"type":"title","r":"St_Yona","v":"","v2":""}
 {"t":1798859741805,"type":"nation_rank","r":"T1dhs","na":["Persian_Empire"],"v":"PVP, 군인","v2":"PVP"}
-{"t":1798859741805,"type":"town_move","r":"TC_mandoo","tw":["예루살렘","키프로스_군관구[테마]"],"from":"예루살렘","to":"키프로스_군관구[테마]"}
+{"t":1798859741805,"type":"town_move","r":"TC_mandoo","tw":["예루살렘","니코시아"],"from":"예루살렘","to":"니코시아"}
 {"t":1798859741805,"type":"nation_move","r":"TC_mandoo","na":["이스라엘","로마제국[Βασιλεία_Ῥωμαίων]"],"from":"이스라엘","to":"로마제국[Βασιλεία_Ῥωμαίων]"}
 {"t":1798859741805,"type":"title","r":"TC_mandoo","v":"","v2":""}
 {"t":1798860085643,"type":"nation_gone","na":["로마제국[Βασιλεία_Ῥωμαίων]"]}
-{"t":1798860085643,"type":"town_nation","tw":["키프로스_군관구[테마]"],"na":["로마제국[Βασιλεία_Ῥωμαίων]"],"from":"로마제국[Βασιλεία_Ῥωμαίων]","to":""}
+{"t":1798860085643,"type":"town_nation","tw":["니코시아"],"na":["로마제국[Βασιλεία_Ῥωμαίων]"],"from":"로마제국[Βασιλεία_Ῥωμαίων]","to":""}
 {"t":1798860085643,"type":"town_rank","r":"gqgqgq8989","tw":["RIOT"],"v":"부시장","v2":""}
 {"t":1798860085643,"type":"town_move","r":"MoMupziyong","tw":["엔트레리오스","박은혁갤러리"],"from":"엔트레리오스","to":"박은혁갤러리"}
 {"t":1798860085643,"type":"nation_move","r":"MoMupziyong","na":["아르헨티나","Asgard"],"from":"아르헨티나","to":"Asgard"}
@@ -18045,9 +18045,9 @@
 {"t":1798868484417,"type":"title","r":"bebe072500","v":"~ &a","v2":"ㅣ 비비"}
 {"t":1798868484417,"type":"nation_rank","r":"_Hanbe2","na":["U.S.A"],"v":"부관","v2":""}
 {"t":1798869085300,"type":"town_rename","from":"서로마","to":"이탈리안_비엠티","tw":["이탈리안_비엠티"]}
-{"t":1798869085300,"type":"town_mayor","tw":["키프로스_군관구[테마]"],"from":"Napoleon__I","to":"TC_mandoo"}
+{"t":1798869085300,"type":"town_mayor","tw":["니코시아"],"from":"Napoleon__I","to":"TC_mandoo"}
 {"t":1798869085300,"type":"resident_new","r":"bossme3311"}
-{"t":1798869085300,"type":"town_leave","r":"Napoleon__I","tw":["키프로스_군관구[테마]"],"from":"키프로스_군관구[테마]"}
+{"t":1798869085300,"type":"town_leave","r":"Napoleon__I","tw":["니코시아"],"from":"니코시아"}
 {"t":1798869686111,"type":"town_join","r":"bossme3311","tw":["자카멘스크"],"to":"자카멘스크"}
 {"t":1798869686111,"type":"nation_join","r":"bossme3311","na":["몽골제국"],"to":"몽골제국"}
 {"t":1798870285019,"type":"title","r":"bossme3311","v":"","v2":"맹구"}
@@ -18099,3 +18099,4 @@
 {"t":1798876862059,"type":"town_move","r":"DpXp","tw":["Oregon","Los_Angeles"],"from":"Oregon","to":"Los_Angeles"}
 {"t":1798876862059,"type":"nation_rank","r":"DpXp","na":["U.S.A"],"v":"","v2":"PVP"}
 {"t":1798876862059,"type":"title","r":"DpXp","v":"","v2":""}
+{"t":1798877463052,"type":"town_rename","from":"키프로스_군관구[테마]","to":"니코시아","tw":["니코시아"]}
