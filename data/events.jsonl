@@ -18110,3 +18110,5 @@
 {"t":1798879862393,"type":"town_join","r":"hina_fan","tw":["COIN"],"to":"COIN"}
 {"t":1798879862393,"type":"nation_join","r":"hina_fan","na":["DOGE"],"to":"DOGE"}
 {"t":1798879862393,"type":"nation_rank","r":"TC_mandoo","na":["이스라엘"],"v":"PVP","v2":""}
+{"t":1798880462589,"type":"resident_new","r":"235ueeu"}
+{"t":1798880462589,"type":"title","r":"hina_fan","v":"&l&e[&r &f&lN &l&e]&r &f&o사과&r","v2":""}
