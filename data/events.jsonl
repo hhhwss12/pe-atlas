@@ -18120,3 +18120,7 @@
 {"t":1798881062335,"type":"title","r":"_FemmeSoule","v":"&4&lHs","v2":""}
 {"t":1798881662199,"type":"title","r":"Defyra","v":"{AA0000}&l소렌","v2":""}
 {"t":1798881662199,"type":"title","r":"DpXp","v":"","v2":"푸로"}
+{"t":1798882263606,"type":"nation_rank","r":"AORRNR1234","na":["로마_제국"],"v":"PVP, 군인","v2":"PVP"}
+{"t":1798882263606,"type":"town_move","r":"White_mxnsxo","tw":["Washington_D.C.","San_Francisco"],"from":"Washington_D.C.","to":"San_Francisco"}
+{"t":1798882263606,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"군인","v2":"PVP, 군인, 지휘관, 대신, 보급관"}
+{"t":1798882263606,"type":"title","r":"White_mxnsxo","v":"","v2":""}
