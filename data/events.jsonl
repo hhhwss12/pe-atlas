@@ -18218,3 +18218,7 @@
 {"t":1798896661532,"type":"town_move","r":"White_Water982","tw":["Los_Angeles","Oregon"],"from":"Los_Angeles","to":"Oregon"}
 {"t":1798896661532,"type":"nation_rank","r":"White_Water982","na":["U.S.A"],"v":"군인","v2":"군인, PVP"}
 {"t":1798896661532,"type":"title","r":"White_Water982","v":"","v2":""}
+{"t":1798897263889,"type":"title","r":"Angry_Taehyun","v":"&1&l태현&r","v2":""}
+{"t":1798897263889,"type":"resident_new","r":"jny58"}
+{"t":1798897263889,"type":"resident_new","r":"pine____"}
+{"t":1798897263889,"type":"town_rank","r":"Toa_Buma","tw":["Stellive"],"v":"부시장","v2":""}
