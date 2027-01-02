@@ -18096,3 +18096,6 @@
 {"t":1798876268789,"type":"nation_rank","r":"rhemddj_2","na":["The_Covenant"],"v":"PVP","v2":""}
 {"t":1798876268789,"type":"town_join","r":"shark0818","tw":["뉴올리언스"],"to":"뉴올리언스"}
 {"t":1798876268789,"type":"nation_join","r":"shark0818","na":["UK_Canada"],"to":"UK_Canada"}
+{"t":1798876862059,"type":"town_move","r":"DpXp","tw":["Oregon","Los_Angeles"],"from":"Oregon","to":"Los_Angeles"}
+{"t":1798876862059,"type":"nation_rank","r":"DpXp","na":["U.S.A"],"v":"","v2":"PVP"}
+{"t":1798876862059,"type":"title","r":"DpXp","v":"","v2":""}
