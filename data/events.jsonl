@@ -18133,3 +18133,5 @@
 {"t":1798884660744,"type":"town_move","r":"St_Yona","tw":["아르카나","이라크"],"from":"아르카나","to":"이라크"}
 {"t":1798885263180,"type":"resident_rename","from":"HexWrx2","to":"wearchamp","r":"wearchamp"}
 {"t":1798885263180,"type":"resident_new","r":"yuta1311","tw":["세인트라"],"na":["미크로네시아_연방"]}
+{"t":1798885863322,"type":"title","r":"charlesbronxs","v":"&l올리베이라","v2":""}
+{"t":1798885863322,"type":"nation_rank","r":"White_mxnsxo","na":["U.S.A"],"v":"군인, 대신","v2":"군인"}
