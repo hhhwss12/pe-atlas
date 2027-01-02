@@ -18071,3 +18071,8 @@
 {"t":1798872086534,"type":"town_move","r":"tomin712","tw":["뉴올리언스","리우데자네이루"],"from":"뉴올리언스","to":"리우데자네이루"}
 {"t":1798872086534,"type":"nation_move","r":"tomin712","na":["UK_Canada","UK_Reino_Bolivar"],"from":"UK_Canada","to":"UK_Reino_Bolivar"}
 {"t":1798872086534,"type":"title","r":"tomin712","v":"","v2":""}
+{"t":1798873257407,"type":"resident_new","r":"dodoyang911","tw":["뉴올리언스"],"na":["UK_Canada"]}
+{"t":1798873257407,"type":"nation_rank","r":"Shinkaisyozyo","na":["U.S.A"],"v":"군인, 대신, 부관, PVP","v2":"군인, 대신, 부관"}
+{"t":1798873257407,"type":"town_move","r":"unique_pjy","tw":["Spain","Acadia"],"from":"Spain","to":"Acadia"}
+{"t":1798873257407,"type":"nation_move","r":"unique_pjy","na":["The_Covenant","America_Empire"],"from":"The_Covenant","to":"America_Empire"}
+{"t":1798873257407,"type":"title","r":"unique_pjy","v":"&f캣로테","v2":""}
