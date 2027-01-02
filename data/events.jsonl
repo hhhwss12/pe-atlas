@@ -18196,3 +18196,10 @@
 {"t":1798893663850,"type":"nation_rank","r":"skys7048","na":["오세아니아"],"v":"PVP, 군인, 부관, 대신","v2":"PVP, 군인, 부관"}
 {"t":1798894266247,"type":"town_rank","r":"yesbrian","tw":["사하라"],"v":"부시장","v2":""}
 {"t":1798894266247,"type":"nation_rank","r":"__SPARR0W__","na":["로마_제국"],"v":"PVP, 군인, 부관","v2":"PVP, 군인"}
+{"t":1798894865209,"type":"nation_unenemy","na":["Finland_Kingdom","로마_제국"]}
+{"t":1798894865209,"type":"nation_unenemy","na":["러시아_제국","오스만제국"]}
+{"t":1798894865209,"type":"nation_unenemy","na":["인도_제국","오스만제국"]}
+{"t":1798894865209,"type":"resident_new","r":"ChaniH"}
+{"t":1798894865209,"type":"town_join","r":"HongSamS2","tw":["하바롭스크"],"to":"하바롭스크"}
+{"t":1798894865209,"type":"nation_join","r":"HongSamS2","na":["대청"],"to":"대청"}
+{"t":1798894865209,"type":"nation_rank","r":"yongryeongi","na":["아르텔_학장국"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
