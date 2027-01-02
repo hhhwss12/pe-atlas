@@ -18078,3 +18078,6 @@
 {"t":1798873257407,"type":"title","r":"unique_pjy","v":"&f캣로테","v2":""}
 {"t":1798873856520,"type":"nation_rank","r":"BelArom","na":["오스만제국"],"v":"PVP, 지휘관","v2":"PVP"}
 {"t":1798873856520,"type":"title","r":"dodoyang911","v":"캐나다","v2":"우유"}
+{"t":1798874456991,"type":"town_move","r":"KR_UNDER","tw":["Texas","San_Francisco"],"from":"Texas","to":"San_Francisco"}
+{"t":1798874456991,"type":"title","r":"KR_UNDER","v":"","v2":""}
+{"t":1798874456991,"type":"nation_rank","r":"White_lyxxng","na":["U.S.A"],"v":"군인, PVP, 대신","v2":"군인, PVP"}
