@@ -18101,3 +18101,7 @@
 {"t":1798876862059,"type":"title","r":"DpXp","v":"","v2":""}
 {"t":1798877463052,"type":"town_rename","from":"키프로스_군관구[테마]","to":"니코시아","tw":["니코시아"]}
 {"t":1798878056417,"type":"nation_rank","r":"Hiez11","na":["이스라엘"],"v":"PVP","v2":""}
+{"t":1798878662139,"type":"town_nation","tw":["니코시아"],"na":["이스라엘"],"from":"","to":"이스라엘"}
+{"t":1798878662139,"type":"resident_new","r":"hina_fan"}
+{"t":1798878662139,"type":"title","r":"minimini_umini","v":"&l 황제","v2":"핑구"}
+{"t":1798878662139,"type":"title","r":"White_Water982","v":"&4&l 🐉L.A 부시장","v2":"&b&l물"}
