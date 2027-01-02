@@ -18021,3 +18021,6 @@
 {"t":1798861883862,"type":"town_leave","r":"minsang8368","tw":["RIOT"],"from":"RIOT"}
 {"t":1798861883862,"type":"nation_leave","r":"minsang8368","na":["대한제국"],"from":"대한제국"}
 {"t":1798861883862,"type":"title","r":"minsang8368","v":"","v2":""}
+{"t":1798863085585,"type":"town_rank","r":"balckcircle","tw":["엔트레리오스"],"v":"행정관","v2":""}
+{"t":1798863085585,"type":"town_move","r":"joowonjun","tw":["런던","Manitoba"],"from":"런던","to":"Manitoba"}
+{"t":1798863085585,"type":"nation_move","r":"joowonjun","na":["대영제국","New_Scotland"],"from":"대영제국","to":"New_Scotland"}
