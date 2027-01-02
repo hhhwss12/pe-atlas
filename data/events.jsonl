@@ -18107,3 +18107,6 @@
 {"t":1798878662139,"type":"title","r":"White_Water982","v":"&4&l 🐉L.A 부시장","v2":"&b&l물"}
 {"t":1798879262380,"type":"title","r":"DemonKingJungwoo","v":"&n&l&4 정우","v2":"&l PVP 1짱"}
 {"t":1798879262380,"type":"title","r":"minimini_umini","v":"&e&l [황제]","v2":"&e&l 핑구"}
+{"t":1798879862393,"type":"town_join","r":"hina_fan","tw":["COIN"],"to":"COIN"}
+{"t":1798879862393,"type":"nation_join","r":"hina_fan","na":["DOGE"],"to":"DOGE"}
+{"t":1798879862393,"type":"nation_rank","r":"TC_mandoo","na":["이스라엘"],"v":"PVP","v2":""}
