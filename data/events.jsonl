@@ -18032,3 +18032,6 @@
 {"t":1798864884996,"type":"nation_move","r":"haha_hmmph","na":["Asgard","오스만제국"],"from":"Asgard","to":"오스만제국"}
 {"t":1798864884996,"type":"title","r":"haha_hmmph","v":"","v2":""}
 {"t":1798864884996,"type":"resident_new","r":"pigmq"}
+{"t":1798865486508,"type":"town_join","r":"pigmq","tw":["San_Francisco"],"to":"San_Francisco"}
+{"t":1798865486508,"type":"nation_join","r":"pigmq","na":["U.S.A"],"to":"U.S.A"}
+{"t":1798865486508,"type":"resident_new","r":"Rionkwon"}
