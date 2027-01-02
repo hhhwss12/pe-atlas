@@ -18058,3 +18058,16 @@
 {"t":1798870886876,"type":"nation_rank","r":"Yunsul_0514","na":["Finland_Kingdom"],"v":"PVP","v2":""}
 {"t":1798871484595,"type":"resident_new","r":"TAO_cute"}
 {"t":1798871484595,"type":"title","r":"yurangsa1506","v":"&l닭","v2":""}
+{"t":1798872086534,"type":"nation_leader","na":["UK_Reino_Bolivar"],"from":"sidgdguu1","to":"tomin712"}
+{"t":1798872086534,"type":"town_mayor","tw":["리우데자네이루"],"from":"sidgdguu1","to":"tomin712"}
+{"t":1798872086534,"type":"town_leave","r":"FORTRESS1e","tw":["멸공"],"from":"멸공"}
+{"t":1798872086534,"type":"nation_leave","r":"FORTRESS1e","na":["몽골제국"],"from":"몽골제국"}
+{"t":1798872086534,"type":"title","r":"FORTRESS1e","v":"","v2":""}
+{"t":1798872086534,"type":"town_join","r":"TAO_cute","tw":["콜로네스"],"to":"콜로네스"}
+{"t":1798872086534,"type":"nation_join","r":"TAO_cute","na":["동로마_제국"],"to":"동로마_제국"}
+{"t":1798872086534,"type":"town_leave","r":"Temperdhoney22","tw":["멸공"],"from":"멸공"}
+{"t":1798872086534,"type":"nation_leave","r":"Temperdhoney22","na":["몽골제국"],"from":"몽골제국"}
+{"t":1798872086534,"type":"title","r":"Temperdhoney22","v":"","v2":""}
+{"t":1798872086534,"type":"town_move","r":"tomin712","tw":["뉴올리언스","리우데자네이루"],"from":"뉴올리언스","to":"리우데자네이루"}
+{"t":1798872086534,"type":"nation_move","r":"tomin712","na":["UK_Canada","UK_Reino_Bolivar"],"from":"UK_Canada","to":"UK_Reino_Bolivar"}
+{"t":1798872086534,"type":"title","r":"tomin712","v":"","v2":""}
