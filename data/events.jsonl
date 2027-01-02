@@ -18184,3 +18184,6 @@
 {"t":1798892464264,"type":"resident_new","r":"SternDragoon62","tw":["노보로시스크"],"na":["오스만제국"]}
 {"t":1798892464264,"type":"town_leave","r":"V1ovId","tw":["박은혁갤러리"],"from":"박은혁갤러리"}
 {"t":1798892464264,"type":"nation_leave","r":"V1ovId","na":["Asgard"],"from":"Asgard"}
+{"t":1798893063912,"type":"nation_enemy","na":["러시아_제국","오스만제국"]}
+{"t":1798893063912,"type":"nation_enemy","na":["인도_제국","오스만제국"]}
+{"t":1798893063912,"type":"town_rank","r":"CasotiId","tw":["Balti"],"v":"부시장","v2":""}
